@@ -1,6 +1,6 @@
 # 本地模型自驾规划测试 v1.0：正式测试
 
-计划 175 次，完成 159 次。
+计划 195 次，完成 179 次。
 
 计分方法见 README。三个等级逐级包含：**守规则** → **每天实际驾驶 ≤5 小时** → **每天车程误差 ≤30 分钟**。没写出行程的运行计入分母。样本小，差一两次不代表模型有差别；“待核对”指还没法判定，不算通过。
 
@@ -30,6 +30,8 @@
 | Qwen3.5-9B 4-bit | 9/10 | 7/9 | 0/9 | 0/9 | 99 | 62 | -33 | 78%（40 天） |
 | GLM-4.7-Flash 6-bit | 10/10 | 8/10 | 0/10 | 0/10 | 87 | 56 | -51 | 91%（33 天） |
 | Muse Glimmer 30B 4-bit | 10/10 | 7/10 | 1/10 | 0/10 | 36 | 27 | +15 | 43%（23 天） |
+| Gemini 4 Carbon | 5/5 | 5/5 | 5/5 | 0/5 | 18 | 10 | +8 | 33%（3 天） |
+| Gemini 4 Neon | 5/5 | 5/5 | 2/5 | 0/5 | 22 | 14 | -8 | 50%（8 天） |
 | Gemini 4 Hydrogen | 5/5 | 5/5 | 5/5 | 2/5 | 12 | 5 | -5 | 33%（6 天） |
 | Gemini 3.5 Flash Lite | 5/5 | 4/5 | 1/5 | 0/5 | 35 | 24 | -23 | 86%（14 天） |
 
@@ -51,6 +53,8 @@
 | Qwen3.5-9B 4-bit | 5/5 | 3/5 | 0/5 | 0/5 | 53 | 37 | +17 | 46%（13 天） |
 | GLM-4.7-Flash 6-bit | 5/5 | 4/5 | 0/5 | 0/5 | 35 | 18 | -7 | 47%（19 天） |
 | Muse Glimmer 30B 4-bit | 5/5 | 3/5 | 3/5 | 2/5 | 17 | 16 | -2 | 20%（10 天） |
+| Gemini 4 Carbon | 5/5 | 5/5 | 5/5 | 0/5 | 19 | 12 | +12 | 25%（4 天） |
+| Gemini 4 Neon | 5/5 | 5/5 | 5/5 | 0/5 | 17 | 12 | -1 | 71%（7 天） |
 | Gemini 4 Hydrogen | 5/5 | 5/5 | 5/5 | 0/5 | 20 | 11 | -5 | 83%（6 天） |
 | Gemini 3.5 Flash Lite | 5/5 | 5/5 | 1/5 | 0/5 | 28 | 11 | -18 | 80%（10 天） |
 
@@ -89,6 +93,8 @@
 | Qwen3.5-9B 4-bit | offline_zh | 56 | 46–78 | 0.3 | 53 | 100% | 0.0 |
 | GLM-4.7-Flash 6-bit | offline_zh | 72 | 65–83 | 0.7 | 37 | 100% | 0.0 |
 | Muse Glimmer 30B 4-bit | offline_zh | 160 | 144–181 | 6.2 | 19 | 100% | 0.0 |
+| Gemini 4 Carbon | offline_zh | 22 | 13–51 | 10.2 | 87 | — | 0.0 |
+| Gemini 4 Neon | offline_zh | 26 | 25–27 | 20.3 | — | 100% | 0.0 |
 | Gemini 4 Hydrogen | offline_zh | 74 | 11–205 | 107.4 | — | 0% | 0.0 |
 | Gemini 3.5 Flash Lite | offline_zh | 7 | 2–11 | 5.5 | 378 | 75% | 0.0 |
 | Qwen4-35B-A3B 4-bit | offline_en | 44 | 38–55 | 0.2 | 77 | 100% | 0.0 |
@@ -101,6 +107,8 @@
 | Qwen3.5-9B 4-bit | online_zh | 127 | 78–169 | 1.1 | 43 | 80% | 8.2 |
 | GLM-4.7-Flash 6-bit | online_zh | 513 | 318–630 | 1.2 | 16 | 0% | 24.0 |
 | Muse Glimmer 30B 4-bit | online_zh | 814 | 698–906 | 10.4 | 17 | 33% | 18.7 |
+| Gemini 4 Carbon | online_zh | 91 | 56–138 | 3.9 | 76 | — | 21.2 |
+| Gemini 4 Neon | online_zh | 44 | 40–48 | 9.1 | — | 60% | 9.6 |
 | Gemini 4 Hydrogen | online_zh | 68 | 16–237 | 7.1 | — | 0% | 7.0 |
 | Gemini 3.5 Flash Lite | online_zh | 20 | 14–27 | 2.2 | — | 60% | 10.2 |
 
@@ -173,6 +181,16 @@ splash_dflash2_repeat 原本想测“不开 Draft”，但 Splash 总会加载 D
 | v1.0__gemini-3.5-flash-lite__online_zh__t03__a01 | pass | fail | fail | 30 |  |
 | v1.0__gemini-3.5-flash-lite__online_zh__t04__a01 | pass | pass | fail | 11 |  |
 | v1.0__gemini-3.5-flash-lite__online_zh__t05__a01 | pass | fail | fail | 32 |  |
+| v1.0__gemini-4-carbon__offline_zh__t01__a01 | pass | pass | fail | 16 |  |
+| v1.0__gemini-4-carbon__offline_zh__t02__a01 | pass | pass | fail | 22 |  |
+| v1.0__gemini-4-carbon__offline_zh__t03__a01 | pass | pass | fail | 18 |  |
+| v1.0__gemini-4-carbon__offline_zh__t04__a01 | pass | pass | fail | 18 |  |
+| v1.0__gemini-4-carbon__offline_zh__t05__a01 | pass | pass | fail | 20 |  |
+| v1.0__gemini-4-carbon__online_zh__t01__a01 | pass | pass | fail | 19 |  |
+| v1.0__gemini-4-carbon__online_zh__t02__a01 | pass | pass | fail | 23 |  |
+| v1.0__gemini-4-carbon__online_zh__t03__a01 | pass | pass | fail | 17 |  |
+| v1.0__gemini-4-carbon__online_zh__t04__a01 | pass | pass | fail | 17 |  |
+| v1.0__gemini-4-carbon__online_zh__t05__a01 | pass | pass | fail | 22 |  |
 | v1.0__gemini-4-hydrogen__offline_zh__t01__a01 | pass | pass | pass | 13 |  |
 | v1.0__gemini-4-hydrogen__offline_zh__t02__a01 | pass | pass | fail | 13 |  |
 | v1.0__gemini-4-hydrogen__offline_zh__t03__a01 | pass | pass | fail | 11 |  |
@@ -183,6 +201,16 @@ splash_dflash2_repeat 原本想测“不开 Draft”，但 Splash 总会加载 D
 | v1.0__gemini-4-hydrogen__online_zh__t03__a01 | pass | pass | fail | 18 |  |
 | v1.0__gemini-4-hydrogen__online_zh__t04__a02 | pass | pass | fail | 19 |  |
 | v1.0__gemini-4-hydrogen__online_zh__t05__a02 | pass | pass | fail | 18 |  |
+| v1.0__gemini-4-neon__offline_zh__t01__a01 | pass | pass | fail | 15 |  |
+| v1.0__gemini-4-neon__offline_zh__t02__a01 | pass | fail | fail | 31 |  |
+| v1.0__gemini-4-neon__offline_zh__t03__a01 | pass | fail | fail | 19 |  |
+| v1.0__gemini-4-neon__offline_zh__t04__a01 | pass | fail | fail | 31 |  |
+| v1.0__gemini-4-neon__offline_zh__t05__a01 | pass | pass | fail | 13 |  |
+| v1.0__gemini-4-neon__online_zh__t01__a01 | pass | pass | fail | 15 |  |
+| v1.0__gemini-4-neon__online_zh__t02__a01 | pass | pass | fail | 19 |  |
+| v1.0__gemini-4-neon__online_zh__t03__a01 | pass | pass | fail | 18 |  |
+| v1.0__gemini-4-neon__online_zh__t04__a01 | pass | pass | fail | 16 |  |
+| v1.0__gemini-4-neon__online_zh__t05__a01 | pass | pass | fail | 19 |  |
 | v1.0__gemma4-26b-4bit__offline_en__t01__a01 | pass | fail | fail | 38 |  |
 | v1.0__gemma4-26b-4bit__offline_en__t02__a01 | pass | fail | fail | 53 |  |
 | v1.0__gemma4-26b-4bit__offline_en__t03__a01 | pass | fail | fail | 29 |  |

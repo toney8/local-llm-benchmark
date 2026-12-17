@@ -25,7 +25,7 @@ def decide(durations: list[float], rules: dict[str, Any], full: int) -> tuple[st
 
 
 def run_pilot(runner: Runner, model: Model, key: str | None, omlx: OMLX | None, gaz, routes) -> dict[str, Any]:
-    path = runner.results / "pilot" / f"v{runner.bench.version}" / f"{model.id}.json"
+    path = runner.results / "pilot" / f"v{runner.bench.runs_version}" / f"{model.id}.json"
     if path.exists():
         return json.loads(path.read_text(encoding="utf-8"))
     pilot = Runner(runner.bench, runner.results / "pilot", runner.hermes)

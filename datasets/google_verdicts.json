@@ -1,7 +1,7 @@
 {
  "requests": {
   "2026-12-16": 49,
-  "2026-12-17": 2
+  "2026-12-17": 29
  },
  "schema": 1,
  "verdicts": {
@@ -45,6 +45,16 @@
    "over_limit": false,
    "within_tolerance": true
   },
+  "anza_borrego>yuma|165": {
+   "checked_at": "2026-12-17T17:48:19+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "chandler>palm_springs|240": {
+   "checked_at": "2026-12-17T17:48:13+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
   "chiricahua>phoenix|210": {
    "checked_at": "2026-12-17T05:46:32+00:00",
    "over_limit": false,
@@ -52,6 +62,21 @@
   },
   "chiricahua>tucson|120": {
    "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "globe>willcox|150": {
+   "checked_at": "2026-12-17T18:02:57+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "globe>willcox|160": {
+   "checked_at": "2026-12-17T18:02:58+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "grand_canyon>holbrook|195": {
+   "checked_at": "2026-12-17T17:48:18+00:00",
    "over_limit": false,
    "within_tolerance": true
   },
@@ -79,6 +104,16 @@
    "checked_at": "2026-12-17T05:46:32+00:00",
    "over_limit": false,
    "within_tolerance": false
+  },
+  "grand_canyon>sedona|120": {
+   "checked_at": "2026-12-17T18:02:58+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "grand_canyon>sedona|165": {
+   "checked_at": "2026-12-17T17:48:19+00:00",
+   "over_limit": false,
+   "within_tolerance": true
   },
   "holbrook>chiricahua|135": {
    "checked_at": "2026-12-17T05:46:37+00:00",
@@ -110,6 +145,11 @@
    "over_limit": true,
    "within_tolerance": true
   },
+  "holbrook>globe|180": {
+   "checked_at": "2026-12-17T18:02:57+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
   "holbrook>grand_canyon|210": {
    "checked_at": "2026-12-17T05:46:34+00:00",
    "over_limit": false,
@@ -120,10 +160,20 @@
    "over_limit": false,
    "within_tolerance": false
   },
+  "holbrook>petrified_forest>globe|225": {
+   "checked_at": "2026-12-17T18:02:58+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
   "holbrook>petrified_forest>grand_canyon|210": {
    "checked_at": "2026-12-17T05:46:39+00:00",
    "over_limit": false,
    "within_tolerance": true
+  },
+  "holbrook>petrified_forest>show_low|135": {
+   "checked_at": "2026-12-17T17:48:18+00:00",
+   "over_limit": false,
+   "within_tolerance": false
   },
   "holbrook>petrified_forest|60": {
    "checked_at": "2026-12-17T05:46:35+00:00",
@@ -160,6 +210,11 @@
    "over_limit": false,
    "within_tolerance": true
   },
+  "joshua_tree>lake_havasu|180": {
+   "checked_at": "2026-12-17T17:48:13+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
   "joshua_tree>los_angeles|180": {
    "checked_at": "2026-12-17T05:46:36+00:00",
    "over_limit": false,
@@ -169,6 +224,11 @@
    "checked_at": "2026-12-17T05:46:33+00:00",
    "over_limit": false,
    "within_tolerance": false
+  },
+  "joshua_tree>phoenix|255": {
+   "checked_at": "2026-12-17T17:48:18+00:00",
+   "over_limit": false,
+   "within_tolerance": true
   },
   "joshua_tree>phoenix|270": {
    "checked_at": "2026-12-17T05:46:35+00:00",
@@ -185,6 +245,16 @@
    "over_limit": false,
    "within_tolerance": true
   },
+  "kingman>grand_canyon|195": {
+   "checked_at": "2026-12-17T18:02:57+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "kingman>joshua_tree|210": {
+   "checked_at": "2026-12-17T17:48:20+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
   "kingman>los_angeles|270": {
    "checked_at": "2026-12-17T05:46:37+00:00",
    "over_limit": true,
@@ -192,6 +262,11 @@
   },
   "kingman>sedona|180": {
    "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "lake_havasu>grand_canyon|210": {
+   "checked_at": "2026-12-17T17:48:13+00:00",
    "over_limit": false,
    "within_tolerance": true
   },
@@ -212,6 +287,11 @@
   },
   "los_angeles>anza_borrego|210": {
    "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "los_angeles>joshua_tree>twentynine_palms|180": {
+   "checked_at": "2026-12-17T18:02:57+00:00",
    "over_limit": false,
    "within_tolerance": false
   },
@@ -335,6 +415,11 @@
    "over_limit": false,
    "within_tolerance": true
   },
+  "safford>chiricahua>tucson|210": {
+   "checked_at": "2026-12-17T18:02:59+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
   "safford>chiricahua|85": {
    "checked_at": "2026-12-17T05:46:37+00:00",
    "over_limit": false,
@@ -345,10 +430,35 @@
    "over_limit": false,
    "within_tolerance": true
   },
+  "sedona>holbrook|150": {
+   "checked_at": "2026-12-17T18:02:56+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "sedona>holbrook|165": {
+   "checked_at": "2026-12-17T18:02:57+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "sedona>kingman|150": {
+   "checked_at": "2026-12-17T18:02:58+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
   "sedona>kingman|180": {
    "checked_at": "2026-12-17T05:46:34+00:00",
    "over_limit": false,
    "within_tolerance": true
+  },
+  "sedona>kingman|195": {
+   "checked_at": "2026-12-17T17:48:20+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "sedona>petrified_forest>holbrook|225": {
+   "checked_at": "2026-12-17T18:02:58+00:00",
+   "over_limit": false,
+   "within_tolerance": false
   },
   "tucson>chiricahua>tucson|240": {
    "checked_at": "2026-12-17T05:46:32+00:00",
@@ -380,6 +490,21 @@
    "over_limit": false,
    "within_tolerance": false
   },
+  "tucson>yuma|240": {
+   "checked_at": "2026-12-17T17:48:17+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "twentynine_palms>joshua_tree>kingman|240": {
+   "checked_at": "2026-12-17T17:48:16+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "twentynine_palms>kingman|195": {
+   "checked_at": "2026-12-17T18:02:57+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
   "willcox>blythe|240": {
    "checked_at": "2026-12-17T05:46:38+00:00",
    "over_limit": true,
@@ -387,6 +512,11 @@
   },
   "willcox>chiricahua>phoenix|282": {
    "checked_at": "2026-12-17T05:46:31+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "willcox>chiricahua>tucson|180": {
+   "checked_at": "2026-12-17T17:48:18+00:00",
    "over_limit": false,
    "within_tolerance": true
   },
@@ -412,6 +542,11 @@
   },
   "willcox>yuma|296": {
    "checked_at": "2026-12-17T05:46:36+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "winslow>petrified_forest>sedona|240": {
+   "checked_at": "2026-12-17T18:02:56+00:00",
    "over_limit": false,
    "within_tolerance": true
   },

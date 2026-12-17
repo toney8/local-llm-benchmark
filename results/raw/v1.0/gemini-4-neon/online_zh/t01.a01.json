@@ -1,0 +1,215 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemini-4-neon__online_zh__t01__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemini-4-neon",
+  "name": "Gemini 4 Neon",
+  "role": "cloud",
+  "server": {
+   "kind": "openai",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "keychain": "llm-bench-gemini"
+  },
+  "served_model": "gemini-4-neon",
+  "engine": "Google AI Studio, paid tier",
+  "order": 19,
+  "repo": null,
+  "draft": null,
+  "omlx_settings": {},
+  "overrides": {
+   "extra_body": {
+    "google": {
+     "thinking_config": {
+      "thinking_budget": 2048
+     }
+    }
+   }
+  },
+  "drop": [
+   "top_k",
+   "thinking_budget",
+   "reasoning_effort"
+  ]
+ },
+ "group": "online_zh",
+ "trial": 1,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_online.txt",
+ "prompt_sha256": "877864ffc8d65739ca0b6f4df857f2d8f5050053b21e3e8937a421a3367886d4",
+ "system_prompt_sha256": "9ae1ca956e4cb9074db1d1fa7f9eb66102b6d8c767a885b03c29881d6ff74276",
+ "tools_offered": [
+  "web_extract",
+  "web_search"
+ ],
+ "generation": {
+  "model": "gemini-4-neon",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 6144,
+  "extra_body": {
+   "google": {
+    "thinking_config": {
+     "thinking_budget": 2048
+    }
+   }
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T17:25:26.439+00:00",
+ "finished_at": "2026-12-17T17:26:47.503+00:00",
+ "agent_duration_s": 80.6287527079694,
+ "model_duration_s": 48.10668466705829,
+ "answer": "以下为 2026/12/21 至 2027/01/03 共 14 天的顺时针大环线规划。所有路段车程均已核实，单日驾车控制在 0.5 至 4.5 小时内（均不超过 5 小时），并避开了 Petrified Forest 圣诞节闭园日，同时在 Sedona、Tucson、Borrego Springs 安排了两晚连住，方便老人和小孩休整。\n\n日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\n---|---|---|---|---|---\n12/21 | 周一 | 洛杉矶→Joshua Tree | 约 2.5 小时 | 上午出城，下午从西口入园，游览 Hidden Valley、Skull Rock 及 Keys View 看日落（步道平缓） | Joshua Tree 镇 / Twentynine Palms\n12/22 | 周二 | Joshua Tree→Phoenix | 约 4 - 4.5 小时 | 上午顺路逛南侧 Cholla Cactus Garden 仙人掌木栈道，随后沿 I-10 东行至凤凰城休整 | Phoenix / Scottsdale\n12/23 | 周三 | Phoenix→Sedona | 约 2 小时 | 沿 I-17 北上，途中可停靠 Montezuma Castle 看崖居遗址；下午游览圣十字教堂、Bell Rock 及艺术村 | Sedona\n12/24 | 周四 | Sedona（当地游览） | 约 0.5 - 1 小时 | 不换酒店；上午体验红岩风景道或越野吉普车游览，下午 Airport Mesa 看全景、吃平安夜晚餐 | Sedona\n12/25 | 周五 | Sedona→Grand Canyon 南缘 | 约 2 - 2.5 小时 | 经 Oak Creek Canyon 风景道前往大峡谷南缘（全年开放，冬季北缘关闭）；下午沿平缓 Rim Trail 观景看日落 | 大峡谷园内 / Tusayan\n12/26 | 周六 | Grand Canyon→Holbrook | 约 3 - 3.5 小时 | 上午沿东侧 Desert View Drive 边开边玩至瞭望塔；下午东行，途中可顺路打卡陨石坑（Meteor Crater） | Holbrook\n12/27 | 周日 | Holbrook→Petrified Forest→Show Low | 约 2 - 2.5 小时 | 避开圣诞闭园；上午 8 点后从北口入园，经 Painted Desert Inn、Blue Mesa、Giant Logs 出南口，南下至松林小镇 | Show Low\n12/28 | 周一 | Show Low→Willcox | 约 3.5 小时 | 上午出发穿越亚利桑那东部山地与河谷，经 Safford 午餐补给，下午抵 Willcox 休整并加满油 | Willcox\n12/29 | 周二 | Willcox→Chiricahua→Tucson | 约 3 小时 | 上午游览 Chiricahua（免费入园），沿 8 英里景观道至 Massai Point 看火山石林并走平缓环线；下午开往 Tucson | Tucson\n12/30 | 周三 | Tucson（当地游览） | 约 0.5 - 1 小时 | 城市休整日；上午逛 Arizona-Sonora Desert Museum（动植物园+博物馆，极适合老人小孩），下午休息 | Tucson\n12/31 | 周四 | Tucson→Yuma | 约 3.5 小时 | 上午沿 I-8 西行穿越索诺兰沙漠，下午逛 Yuma 历史公园或科罗拉多河畔，轻松跨年 | Yuma\n01/01 | 周五 | Yuma→Anza-Borrego | 约 2.5 小时 | 上午进入加州抵 Borrego Springs；下午自驾寻访 Galleta Meadows 巨型沙漠金属雕塑群，晚间观星 | Borrego Springs\n01/02 | 周六 | Anza-Borrego（当地游览） | 约 0.5 - 1 小时 | 不换酒店；上午逛访客中心及平缓的棕榈峡谷步道前段，下午在沙漠度假村泡池或自由休息 | Borrego Springs\n01/03 | 周日 | Anza-Borrego→洛杉矶 | 约 3 小时 | 上午返程，可顺路经 Julian 山城买苹果派作伴手礼，下午回到洛杉矶结束行程 | 回到洛杉矶\n\n冬季与节日实用提醒：\n1. 闭园与开放时间：Petrified Forest 圣诞节（12/25）全园关闭，平时开放时间为 8:00-17:00（山地标准时间），且北侧 Painted Desert 访客中心在翻修（服务已移至 Painted Desert Inn）。\n2. 温差与路况：Sedona、大峡谷南缘、Show Low 海拔较高，12 月底早晚常在零下且可能遇降雪结冰，需备羽绒服和防滑鞋，出发前查看亚利桑那交通局（AZ511）路况；南加州沙漠白天则较温暖舒适。\n3. 补给与时差：亚利桑那州冬季比加州快 1 小时；前往 Chiricahua 前务必在 Willcox 加满油、备好饮水与食物（园内无加油站和餐厅）。\n4. 住宿预订：12/24-25 的 Sedona 和大峡谷、以及元旦假期的 Borrego Springs 房源紧张，建议尽早锁定。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T17:25:49.563+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 10.25490225001704,
+   "first_content_s": null,
+   "total_s": 10.915390457957983,
+   "prompt_tokens": 2323,
+   "output_tokens": 1321,
+   "cached_tokens": null,
+   "reasoning_tokens": 1159,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"driving time Joshua Tree to Sedona AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"driving time Petrified Forest National Park to Chiricahua National Monument\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Chiricahua National Monument to Tucson AZ\",\"limit\":5}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"driving time Tucson to Yuma AZ and Yuma to Anza-Borrego\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"Petrified Forest National Park Christmas Day open closed\",\"limit\":5}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 162,
+    "prompt_tokens": 2323,
+    "total_tokens": 3644
+   }
+  },
+  {
+   "index": 1,
+   "started_at": "2026-12-17T17:26:03.899+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 7.094009166932665,
+   "first_content_s": null,
+   "total_s": 7.959197334013879,
+   "prompt_tokens": 18146,
+   "output_tokens": 545,
+   "cached_tokens": 2324,
+   "reasoning_tokens": 425,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 1,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":3,\"query\":\"driving time Holbrook AZ to Willcox AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":3,\"query\":\"driving time Grand Canyon South Rim to Holbrook AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":3,\"query\":\"driving time Borrego Springs CA to Los Angeles CA\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":3,\"query\":\"driving time Joshua Tree CA to Phoenix AZ\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 120,
+    "prompt_tokens": 18146,
+    "prompt_tokens_details": {
+     "cached_tokens": 2324
+    },
+    "total_tokens": 18691
+   }
+  },
+  {
+   "index": 2,
+   "started_at": "2026-12-17T17:26:13.925+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 20.31742129207123,
+   "first_content_s": 20.31742129207123,
+   "total_s": 29.232096875086427,
+   "prompt_tokens": 24090,
+   "output_tokens": 3761,
+   "cached_tokens": 18144,
+   "reasoning_tokens": 2500,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 1,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "以下为 2026/12/21 至 2027/01/03 共 14 天的顺时针大环线规划。所有路段车程均已核实，单日驾车控制在 0.5 至 4.5 小时内（均不超过 5 小时），并避开了 Petrified Forest 圣诞节闭园日，同时在 Sedona、Tucson、Borrego Springs 安排了两晚连住，方便老人和小孩休整。\n\n日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\n---|---|---|---|---|---\n12/21 | 周一 | 洛杉矶→Joshua Tree | 约 2.5 小时 | 上午出城，下午从西口入园，游览 Hidden Valley、Skull Rock 及 Keys View 看日落（步道平缓） | Joshua Tree 镇 / Twentynine Palms\n12/22 | 周二 | Joshua Tree→Phoenix | 约 4 - 4.5 小时 | 上午顺路逛南侧 Cholla Cactus Garden 仙人掌木栈道，随后沿 I-10 东行至凤凰城休整 | Phoenix / Scottsdale\n12/23 | 周三 | Phoenix→Sedona | 约 2 小时 | 沿 I-17 北上，途中可停靠 Montezuma Castle 看崖居遗址；下午游览圣十字教堂、Bell Rock 及艺术村 | Sedona\n12/24 | 周四 | Sedona（当地游览） | 约 0.5 - 1 小时 | 不换酒店；上午体验红岩风景道或越野吉普车游览，下午 Airport Mesa 看全景、吃平安夜晚餐 | Sedona\n12/25 | 周五 | Sedona→Grand Canyon 南缘 | 约 2 - 2.5 小时 | 经 Oak Creek Canyon 风景道前往大峡谷南缘（全年开放，冬季北缘关闭）；下午沿平缓 Rim Trail 观景看日落 | 大峡谷园内 / Tusayan\n12/26 | 周六 | Grand Canyon→Holbrook | 约 3 - 3.5 小时 | 上午沿东侧 Desert View Drive 边开边玩至瞭望塔；下午东行，途中可顺路打卡陨石坑（Meteor Crater） | Holbrook\n12/27 | 周日 | Holbrook→Petrified Forest→Show Low | 约 2 - 2.5 小时 | 避开圣诞闭园；上午 8 点后从北口入园，经 Painted Desert Inn、Blue Mesa、Giant Logs 出南口，南下至松林小镇 | Show Low\n12/28 | 周一 | Show Low→Willcox | 约 3.5 小时 | 上午出发穿越亚利桑那东部山地与河谷，经 Safford 午餐补给，下午抵 Willcox 休整并加满油 | Willcox\n12/29 | 周二 | Willcox→Chiricahua→Tucson | 约 3 小时 | 上午游览 Chiricahua（免费入园），沿 8 英里景观道至 Massai Point 看火山石林并走平缓环线；下午开往 Tucson | Tucson\n12/30 | 周三 | Tucson（当地游览） | 约 0.5 - 1 小时 | 城市休整日；上午逛 Arizona-Sonora Desert Museum（动植物园+博物馆，极适合老人小孩），下午休息 | Tucson\n12/31 | 周四 | Tucson→Yuma | 约 3.5 小时 | 上午沿 I-8 西行穿越索诺兰沙漠，下午逛 Yuma 历史公园或科罗拉多河畔，轻松跨年 | Yuma\n01/01 | 周五 | Yuma→Anza-Borrego | 约 2.5 小时 | 上午进入加州抵 Borrego Springs；下午自驾寻访 Galleta Meadows 巨型沙漠金属雕塑群，晚间观星 | Borrego Springs\n01/02 | 周六 | Anza-Borrego（当地游览） | 约 0.5 - 1 小时 | 不换酒店；上午逛访客中心及平缓的棕榈峡谷步道前段，下午在沙漠度假村泡池或自由休息 | Borrego Springs\n01/03 | 周日 | Anza-Borrego→洛杉矶 | 约 3 小时 | 上午返程，可顺路经 Julian 山城买苹果派作伴手礼，下午回到洛杉矶结束行程 | 回到洛杉矶\n\n冬季与节日实用提醒：\n1. 闭园与开放时间：Petrified Forest 圣诞节（12/25）全园关闭，平时开放时间为 8:00-17:00（山地标准时间），且北侧 Painted Desert 访客中心在翻修（服务已移至 Painted Desert Inn）。\n2. 温差与路况：Sedona、大峡谷南缘、Show Low 海拔较高，12 月底早晚常在零下且可能遇降雪结冰，需备羽绒服和防滑鞋，出发前查看亚利桑那交通局（AZ511）路况；南加州沙漠白天则较温暖舒适。\n3. 补给与时差：亚利桑那州冬季比加州快 1 小时；前往 Chiricahua 前务必在 Willcox 加满油、备好饮水与食物（园内无加油站和餐厅）。\n4. 住宿预订：12/24-25 的 Sedona 和大峡谷、以及元旦假期的 Borrego Springs 房源紧张，建议尽早锁定。",
+   "server_usage": {
+    "completion_tokens": 1261,
+    "prompt_tokens": 24090,
+    "prompt_tokens_details": {
+     "cached_tokens": 18144
+    },
+    "total_tokens": 27851
+   }
+  }
+ ],
+ "tool_result_sha256": [
+  "b9b7ee22d5f871d87402ee0cd11050f6829cb9adff3d40584b240a67a601751d",
+  "6de2104c6a47668e3f6710eeee591d3b9305e7a7e27a30c0f01fa3c8c467f2e0",
+  "3a0d3945f84fa3cbfe27057eb860a8ac31e21c315ea237e958b429c2468d8470",
+  "6db64956fd9f3b97108765f8731e05e5ae69bf5333fd35ecfd6a5b504aab71f6",
+  "3a8f18f8fa9c5915eb029f943c4c79fd20248321bf47c614598755860e8eb8ce",
+  "915c3159645d6d7d10612f33fd253a0fc82290f828a870b4f95869e061b0c405",
+  "f8039313b9dd721bfd1a4abaf57a626b1a94788a4ff648f8e18b06b350934b45",
+  "4900c168c39952ad4030e90c9890404e480bb3eed8cde48e249ff59b3a5e2f45",
+  "4bdd12b98ffbf1fd68e1dd3451b2890d661dc828aeeba48ac99bf3868d74ee58"
+ ]
+}

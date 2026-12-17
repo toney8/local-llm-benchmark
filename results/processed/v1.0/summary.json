@@ -1046,6 +1046,236 @@
    "thinking_budget_hit_rate": 1.0
   },
   {
+   "model": "gemini-4-carbon",
+   "group": "offline_zh",
+   "planned": 5,
+   "finished": 5,
+   "answered": 5,
+   "statuses": {
+    "success": 5
+   },
+   "level1": {
+    "pass": 5,
+    "pending": 0,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655175313406071,
+     1.0
+    ]
+   },
+   "level2": {
+    "pass": 5,
+    "pending": 0,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655175313406071,
+     1.0
+    ]
+   },
+   "level3": {
+    "pass": 0,
+    "pending": 0,
+    "n": 5,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.43448246865939283
+    ]
+   },
+   "drivable": {
+    "pass": 5,
+    "pending": 0,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655175313406071,
+     1.0
+    ]
+   },
+   "failed_checks": {},
+   "accuracy": {
+    "driving_days": 59,
+    "scored_days": 59,
+    "coverage": 1.0,
+    "mae": 18.452542372881357,
+    "median_abs_error": 10.1,
+    "mean_signed_error": 7.683050847457627,
+    "underestimation_rate": 0.3728813559322034,
+    "overestimation_rate": 0.6271186440677966,
+    "under_by_more_than_tolerance": 0.05084745762711865,
+    "over_by_more_than_tolerance": 0.15254237288135594,
+    "long_days": 3,
+    "long_days_mean_signed_error": -6.033333333333332,
+    "long_days_under_by_more_than_tolerance": 0.3333333333333333
+   },
+   "mae_per_run": {
+    "n": 5,
+    "mean": 18.438030303030303,
+    "median": 17.733333333333334,
+    "sd": 2.345135833016595,
+    "min": 15.5,
+    "max": 21.691666666666666
+   },
+   "model_s": {
+    "n": 5,
+    "mean": 21.988116575195455,
+    "median": 15.399458582978696,
+    "sd": 16.378357049167594,
+    "min": 13.238144334056415,
+    "max": 51.225461333058774
+   },
+   "ttft_s": {
+    "n": 5,
+    "mean": 10.213258708571084,
+    "median": 3.065393583965488,
+    "sd": 16.85184008435298,
+    "min": 2.075263459002599,
+    "max": 40.34605658298824
+   },
+   "tokens_per_s": {
+    "n": 5,
+    "mean": 87.433414901263,
+    "median": 87.01481194702353,
+    "sd": 3.126287629848915,
+    "min": 83.82811568749543,
+    "max": 91.30113670120292
+   },
+   "output_tokens": {
+    "n": 5,
+    "mean": 1028.8,
+    "median": 1011.0,
+    "sd": 85.23027631071015,
+    "min": 912.0,
+    "max": 1137.0
+   },
+   "searches": {
+    "n": 5,
+    "mean": 0.0,
+    "median": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "thinking_budget_hit_rate": null
+  },
+  {
+   "model": "gemini-4-neon",
+   "group": "offline_zh",
+   "planned": 5,
+   "finished": 5,
+   "answered": 5,
+   "statuses": {
+    "success": 5
+   },
+   "level1": {
+    "pass": 5,
+    "pending": 0,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655175313406071,
+     1.0
+    ]
+   },
+   "level2": {
+    "pass": 2,
+    "pending": 0,
+    "n": 5,
+    "rate": 0.4,
+    "ci95": [
+     0.11762077314099711,
+     0.7692757205908813
+    ]
+   },
+   "level3": {
+    "pass": 0,
+    "pending": 0,
+    "n": 5,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.43448246865939283
+    ]
+   },
+   "drivable": {
+    "pass": 2,
+    "pending": 0,
+    "n": 5,
+    "rate": 0.4,
+    "ci95": [
+     0.11762077314099711,
+     0.7692757205908813
+    ]
+   },
+   "failed_checks": {},
+   "accuracy": {
+    "driving_days": 55,
+    "scored_days": 55,
+    "coverage": 1.0,
+    "mae": 21.687272727272727,
+    "median_abs_error": 14.1,
+    "mean_signed_error": -8.25090909090909,
+    "underestimation_rate": 0.5636363636363636,
+    "overestimation_rate": 0.43636363636363634,
+    "under_by_more_than_tolerance": 0.18181818181818182,
+    "over_by_more_than_tolerance": 0.07272727272727272,
+    "long_days": 8,
+    "long_days_mean_signed_error": -35.5375,
+    "long_days_under_by_more_than_tolerance": 0.5
+   },
+   "mae_per_run": {
+    "n": 5,
+    "mean": 21.71572727272727,
+    "median": 19.472727272727273,
+    "sd": 8.480456150993625,
+    "min": 13.125,
+    "max": 30.645454545454545
+   },
+   "model_s": {
+    "n": 5,
+    "mean": 26.43614430001471,
+    "median": 26.885185042046942,
+    "sd": 0.8241639476218603,
+    "min": 25.08234133303631,
+    "max": 27.019126625033095
+   },
+   "ttft_s": {
+    "n": 5,
+    "mean": 20.25670177496504,
+    "median": 20.221771082957275,
+    "sd": 1.3478184655065812,
+    "min": 18.743847957928665,
+    "max": 22.25992770900484
+   },
+   "tokens_per_s": {
+    "n": 0,
+    "mean": null,
+    "median": null,
+    "sd": null,
+    "min": null,
+    "max": null
+   },
+   "output_tokens": {
+    "n": 5,
+    "mean": 3386.6,
+    "median": 3351.0,
+    "sd": 328.3889462207886,
+    "min": 3028.0,
+    "max": 3723.0
+   },
+   "searches": {
+    "n": 5,
+    "mean": 0.0,
+    "median": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "thinking_budget_hit_rate": 1.0
+  },
+  {
    "model": "gemini-4-hydrogen",
    "group": "offline_zh",
    "planned": 5,
@@ -2546,6 +2776,236 @@
    "thinking_budget_hit_rate": 0.3333333333333333
   },
   {
+   "model": "gemini-4-carbon",
+   "group": "online_zh",
+   "planned": 5,
+   "finished": 5,
+   "answered": 5,
+   "statuses": {
+    "success": 5
+   },
+   "level1": {
+    "pass": 5,
+    "pending": 0,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655175313406071,
+     1.0
+    ]
+   },
+   "level2": {
+    "pass": 5,
+    "pending": 0,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655175313406071,
+     1.0
+    ]
+   },
+   "level3": {
+    "pass": 0,
+    "pending": 0,
+    "n": 5,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.43448246865939283
+    ]
+   },
+   "drivable": {
+    "pass": 5,
+    "pending": 0,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655175313406071,
+     1.0
+    ]
+   },
+   "failed_checks": {},
+   "accuracy": {
+    "driving_days": 55,
+    "scored_days": 55,
+    "coverage": 1.0,
+    "mae": 19.434545454545454,
+    "median_abs_error": 11.7,
+    "mean_signed_error": 12.285454545454545,
+    "underestimation_rate": 0.23636363636363636,
+    "overestimation_rate": 0.7636363636363637,
+    "under_by_more_than_tolerance": 0.03636363636363636,
+    "over_by_more_than_tolerance": 0.18181818181818182,
+    "long_days": 4,
+    "long_days_mean_signed_error": -16.275,
+    "long_days_under_by_more_than_tolerance": 0.25
+   },
+   "mae_per_run": {
+    "n": 5,
+    "mean": 19.434545454545454,
+    "median": 18.545454545454547,
+    "sd": 2.8281159222035948,
+    "min": 16.71818181818182,
+    "max": 22.972727272727273
+   },
+   "model_s": {
+    "n": 5,
+    "mean": 91.01544472400565,
+    "median": 67.85707995784469,
+    "sd": 38.77439157042656,
+    "min": 55.70441729098093,
+    "max": 138.48072058195248
+   },
+   "ttft_s": {
+    "n": 5,
+    "mean": 3.9222815332002936,
+    "median": 4.1114947500173,
+    "sd": 0.38481329645519713,
+    "min": 3.2562267909524962,
+    "max": 4.181415708968416
+   },
+   "tokens_per_s": {
+    "n": 5,
+    "mean": 75.84012320378923,
+    "median": 76.09038948377575,
+    "sd": 2.2142914713648905,
+    "min": 72.77855951811182,
+    "max": 78.79933570803085
+   },
+   "output_tokens": {
+    "n": 5,
+    "mean": 2613.8,
+    "median": 2519.0,
+    "sd": 242.24305975610528,
+    "min": 2387.0,
+    "max": 3020.0
+   },
+   "searches": {
+    "n": 5,
+    "mean": 21.2,
+    "median": 22.0,
+    "sd": 2.588435821108957,
+    "min": 18.0,
+    "max": 24.0
+   },
+   "thinking_budget_hit_rate": null
+  },
+  {
+   "model": "gemini-4-neon",
+   "group": "online_zh",
+   "planned": 5,
+   "finished": 5,
+   "answered": 5,
+   "statuses": {
+    "success": 5
+   },
+   "level1": {
+    "pass": 5,
+    "pending": 0,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655175313406071,
+     1.0
+    ]
+   },
+   "level2": {
+    "pass": 5,
+    "pending": 0,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655175313406071,
+     1.0
+    ]
+   },
+   "level3": {
+    "pass": 0,
+    "pending": 0,
+    "n": 5,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.43448246865939283
+    ]
+   },
+   "drivable": {
+    "pass": 5,
+    "pending": 0,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655175313406071,
+     1.0
+    ]
+   },
+   "failed_checks": {},
+   "accuracy": {
+    "driving_days": 54,
+    "scored_days": 54,
+    "coverage": 1.0,
+    "mae": 17.44814814814815,
+    "median_abs_error": 11.7,
+    "mean_signed_error": -0.9407407407407405,
+    "underestimation_rate": 0.46296296296296297,
+    "overestimation_rate": 0.5370370370370371,
+    "under_by_more_than_tolerance": 0.12962962962962962,
+    "over_by_more_than_tolerance": 0.07407407407407407,
+    "long_days": 7,
+    "long_days_mean_signed_error": -31.142857142857142,
+    "long_days_under_by_more_than_tolerance": 0.7142857142857143
+   },
+   "mae_per_run": {
+    "n": 5,
+    "mean": 17.419818181818183,
+    "median": 18.10909090909091,
+    "sd": 1.9516386842136046,
+    "min": 14.854545454545454,
+    "max": 19.263636363636365
+   },
+   "model_s": {
+    "n": 5,
+    "mean": 44.27962574220728,
+    "median": 45.83523662609514,
+    "sd": 3.4710610496037853,
+    "min": 39.73469362501055,
+    "max": 48.10668466705829
+   },
+   "ttft_s": {
+    "n": 5,
+    "mean": 9.07540706640575,
+    "median": 9.625815666047856,
+    "sd": 1.2979099140850807,
+    "min": 7.647283666068688,
+    "max": 10.25490225001704
+   },
+   "tokens_per_s": {
+    "n": 0,
+    "mean": null,
+    "median": null,
+    "sd": null,
+    "min": null,
+    "max": null
+   },
+   "output_tokens": {
+    "n": 5,
+    "mean": 4865.4,
+    "median": 4905.0,
+    "sd": 600.2806010525411,
+    "min": 4233.0,
+    "max": 5627.0
+   },
+   "searches": {
+    "n": 5,
+    "mean": 9.6,
+    "median": 9.0,
+    "sd": 2.073644135332772,
+    "min": 8.0,
+    "max": 13.0
+   },
+   "thinking_budget_hit_rate": 0.6
+  },
+  {
    "model": "gemini-4-hydrogen",
    "group": "online_zh",
    "planned": 5,
@@ -2898,6 +3358,6 @@
  ],
  "google_requests": {
   "2026-12-16": 49,
-  "2026-12-17": 2
+  "2026-12-17": 15
  }
 }

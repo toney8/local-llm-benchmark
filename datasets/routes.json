@@ -279,6 +279,24 @@
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
+  "cameron>holbrook": {
+   "destination": "holbrook",
+   "km": 219.7,
+   "minutes": 139.7,
+   "origin": "cameron",
+   "queried_at": "2026-12-17T17:53:21+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chandler>palm_springs": {
+   "destination": "palm_springs",
+   "km": 474.9,
+   "minutes": 280.9,
+   "origin": "chandler",
+   "queried_at": "2026-12-17T17:48:13+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
   "chandler>sedona": {
    "destination": "sedona",
    "km": 225.9,
@@ -495,6 +513,15 @@
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
+  "desert_view>cameron": {
+   "destination": "cameron",
+   "km": 52.7,
+   "minutes": 49.5,
+   "origin": "desert_view",
+   "queried_at": "2026-12-17T17:53:19+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
   "el_centro>san_diego": {
    "destination": "san_diego",
    "km": 183.0,
@@ -577,11 +604,12 @@
    "traffic": "none (free-flow profile)"
   },
   "flagstaff>sedona": {
+   "avoids_closures": true,
    "destination": "sedona",
-   "km": 47.2,
-   "minutes": 34.7,
+   "km": 92.8,
+   "minutes": 55.6,
    "origin": "flagstaff",
-   "queried_at": "2026-12-17T00:02:28+00:00",
+   "queried_at": "2026-12-17T17:55:49+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -639,12 +667,30 @@
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
+  "globe>holbrook": {
+   "destination": "holbrook",
+   "km": 217.0,
+   "minutes": 140.8,
+   "origin": "globe",
+   "queried_at": "2026-12-17T17:48:06+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
   "globe>los_angeles": {
    "destination": "los_angeles",
    "km": 740.3,
    "minutes": 440.0,
    "origin": "globe",
    "queried_at": "2026-12-17T02:25:57+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "globe>petrified_forest": {
+   "destination": "petrified_forest",
+   "km": 259.2,
+   "minutes": 167.8,
+   "origin": "globe",
+   "queried_at": "2026-12-17T17:48:05+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -675,6 +721,15 @@
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
+  "grand_canyon>desert_view": {
+   "destination": "desert_view",
+   "km": 38.4,
+   "minutes": 32.5,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-17T17:53:18+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
   "grand_canyon>flagstaff": {
    "destination": "flagstaff",
    "km": 126.8,
@@ -694,11 +749,12 @@
    "traffic": "none (free-flow profile)"
   },
   "grand_canyon>jerome": {
+   "avoids_closures": true,
    "destination": "jerome",
-   "km": 227.3,
-   "minutes": 158.5,
+   "km": 236.3,
+   "minutes": 161.4,
    "origin": "grand_canyon",
-   "queried_at": "2026-12-17T02:51:25+00:00",
+   "queried_at": "2026-12-17T17:56:13+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -775,11 +831,12 @@
    "traffic": "none (free-flow profile)"
   },
   "grand_canyon>sedona": {
+   "avoids_closures": true,
    "destination": "sedona",
-   "km": 182.3,
-   "minutes": 124.4,
+   "km": 227.8,
+   "minutes": 145.3,
    "origin": "grand_canyon",
-   "queried_at": "2026-12-16T20:04:04+00:00",
+   "queried_at": "2026-12-17T17:56:27+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -798,6 +855,15 @@
    "minutes": 69.1,
    "origin": "grand_canyon",
    "queried_at": "2026-12-16T20:04:32+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>winslow": {
+   "destination": "winslow",
+   "km": 233.2,
+   "minutes": 146.6,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-17T17:48:14+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -874,11 +940,12 @@
    "traffic": "none (free-flow profile)"
   },
   "holbrook>sedona": {
+   "avoids_closures": true,
    "destination": "sedona",
-   "km": 191.1,
-   "minutes": 113.5,
+   "km": 236.6,
+   "minutes": 134.4,
    "origin": "holbrook",
-   "queried_at": "2026-12-16T21:47:33+00:00",
+   "queried_at": "2026-12-17T17:56:45+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -955,11 +1022,12 @@
    "traffic": "none (free-flow profile)"
   },
   "jerome>flagstaff": {
+   "avoids_closures": true,
    "destination": "flagstaff",
-   "km": 92.5,
-   "minutes": 69.1,
+   "km": 123.4,
+   "minutes": 78.6,
    "origin": "jerome",
-   "queried_at": "2026-12-17T02:51:26+00:00",
+   "queried_at": "2026-12-17T17:57:00+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -1125,6 +1193,15 @@
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
+  "joshua_tree>williams": {
+   "destination": "williams",
+   "km": 519.0,
+   "minutes": 339.4,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-17T17:20:55+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
   "joshua_tree>yucca_valley": {
    "destination": "yucca_valley",
    "km": 10.9,
@@ -1170,6 +1247,15 @@
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
+  "kingman>joshua_tree": {
+   "destination": "joshua_tree",
+   "km": 337.2,
+   "minutes": 241.4,
+   "origin": "kingman",
+   "queried_at": "2026-12-17T17:48:19+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
   "kingman>las_vegas": {
    "destination": "las_vegas",
    "km": 173.8,
@@ -1189,11 +1275,12 @@
    "traffic": "none (free-flow profile)"
   },
   "kingman>sedona": {
+   "avoids_closures": true,
    "destination": "sedona",
-   "km": 279.6,
-   "minutes": 159.8,
+   "km": 325.2,
+   "minutes": 180.8,
    "origin": "kingman",
-   "queried_at": "2026-12-17T02:07:12+00:00",
+   "queried_at": "2026-12-17T17:57:42+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -1216,11 +1303,21 @@
    "traffic": "none (free-flow profile)"
   },
   "lake_havasu>sedona": {
+   "avoids_closures": true,
    "destination": "sedona",
-   "km": 374.3,
-   "minutes": 217.9,
+   "km": 419.9,
+   "minutes": 238.8,
    "origin": "lake_havasu",
-   "queried_at": "2026-12-16T20:04:31+00:00",
+   "queried_at": "2026-12-17T17:57:48+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "lake_havasu>twentynine_palms": {
+   "destination": "twentynine_palms",
+   "km": 238.3,
+   "minutes": 186.4,
+   "origin": "lake_havasu",
+   "queried_at": "2026-12-17T17:48:07+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -1279,11 +1376,12 @@
    "traffic": "none (free-flow profile)"
   },
   "las_vegas>sedona": {
+   "avoids_closures": true,
    "destination": "sedona",
-   "km": 451.0,
-   "minutes": 267.0,
+   "km": 496.6,
+   "minutes": 287.9,
    "origin": "las_vegas",
-   "queried_at": "2026-12-17T02:07:44+00:00",
+   "queried_at": "2026-12-17T17:58:01+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -1441,11 +1539,12 @@
    "traffic": "none (free-flow profile)"
   },
   "needles>sedona": {
+   "avoids_closures": true,
    "destination": "sedona",
-   "km": 376.8,
-   "minutes": 213.8,
+   "km": 422.3,
+   "minutes": 234.7,
    "origin": "needles",
-   "queried_at": "2026-12-17T02:25:49+00:00",
+   "queried_at": "2026-12-17T17:58:31+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -1575,6 +1674,15 @@
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
+  "petrified_forest>globe": {
+   "destination": "globe",
+   "km": 259.1,
+   "minutes": 166.7,
+   "origin": "petrified_forest",
+   "queried_at": "2026-12-17T17:48:17+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
   "petrified_forest>grand_canyon": {
    "destination": "grand_canyon",
    "km": 326.9,
@@ -1639,11 +1747,12 @@
    "traffic": "none (free-flow profile)"
   },
   "petrified_forest>sedona": {
+   "avoids_closures": true,
    "destination": "sedona",
-   "km": 232.0,
-   "minutes": 136.3,
+   "km": 277.5,
+   "minutes": 157.2,
    "origin": "petrified_forest",
-   "queried_at": "2026-12-16T20:04:11+00:00",
+   "queried_at": "2026-12-17T17:59:05+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -1671,6 +1780,15 @@
    "minutes": 293.2,
    "origin": "petrified_forest",
    "queried_at": "2026-12-16T22:16:44+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "petrified_forest>winslow": {
+   "destination": "winslow",
+   "km": 94.0,
+   "minutes": 55.0,
+   "origin": "petrified_forest",
+   "queried_at": "2026-12-17T17:48:09+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -2026,11 +2144,12 @@
    "traffic": "none (free-flow profile)"
   },
   "santa_fe>sedona": {
+   "avoids_closures": true,
    "destination": "sedona",
-   "km": 663.9,
-   "minutes": 374.4,
+   "km": 709.4,
+   "minutes": 395.3,
    "origin": "santa_fe",
-   "queried_at": "2026-12-17T06:31:48+00:00",
+   "queried_at": "2026-12-17T18:00:11+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -2080,29 +2199,32 @@
    "traffic": "none (free-flow profile)"
   },
   "sedona>flagstaff": {
+   "avoids_closures": true,
    "destination": "flagstaff",
-   "km": 47.5,
-   "minutes": 35.3,
+   "km": 93.3,
+   "minutes": 55.5,
    "origin": "sedona",
-   "queried_at": "2026-12-16T20:11:32+00:00",
+   "queried_at": "2026-12-17T18:00:21+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
   "sedona>grand_canyon": {
+   "avoids_closures": true,
    "destination": "grand_canyon",
-   "km": 183.5,
-   "minutes": 125.2,
+   "km": 229.4,
+   "minutes": 145.4,
    "origin": "sedona",
-   "queried_at": "2026-12-16T20:03:58+00:00",
+   "queried_at": "2026-12-17T18:00:24+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
   "sedona>holbrook": {
+   "avoids_closures": true,
    "destination": "holbrook",
-   "km": 191.1,
-   "minutes": 113.5,
+   "km": 236.9,
+   "minutes": 133.7,
    "origin": "sedona",
-   "queried_at": "2026-12-17T05:20:42+00:00",
+   "queried_at": "2026-12-17T18:00:27+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -2116,29 +2238,32 @@
    "traffic": "none (free-flow profile)"
   },
   "sedona>kingman": {
+   "avoids_closures": true,
    "destination": "kingman",
-   "km": 281.1,
-   "minutes": 161.8,
+   "km": 327.0,
+   "minutes": 182.0,
    "origin": "sedona",
-   "queried_at": "2026-12-17T02:07:33+00:00",
+   "queried_at": "2026-12-17T18:00:31+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
   "sedona>lake_havasu": {
+   "avoids_closures": true,
    "destination": "lake_havasu",
-   "km": 375.7,
-   "minutes": 219.0,
+   "km": 421.6,
+   "minutes": 239.2,
    "origin": "sedona",
-   "queried_at": "2026-12-17T08:13:19+00:00",
+   "queried_at": "2026-12-17T18:00:34+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
   "sedona>las_vegas": {
+   "avoids_closures": true,
    "destination": "las_vegas",
-   "km": 452.3,
-   "minutes": 269.1,
+   "km": 498.1,
+   "minutes": 289.3,
    "origin": "sedona",
-   "queried_at": "2026-12-17T02:07:47+00:00",
+   "queried_at": "2026-12-17T18:00:37+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -2152,20 +2277,22 @@
    "traffic": "none (free-flow profile)"
   },
   "sedona>needles": {
+   "avoids_closures": true,
    "destination": "needles",
-   "km": 378.0,
-   "minutes": 215.0,
+   "km": 423.9,
+   "minutes": 235.2,
    "origin": "sedona",
-   "queried_at": "2026-12-17T06:24:55+00:00",
+   "queried_at": "2026-12-17T18:00:42+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
   "sedona>page": {
+   "avoids_closures": true,
    "destination": "page",
-   "km": 263.4,
-   "minutes": 175.0,
+   "km": 309.3,
+   "minutes": 195.2,
    "origin": "sedona",
-   "queried_at": "2026-12-17T02:51:31+00:00",
+   "queried_at": "2026-12-17T18:00:45+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -2179,11 +2306,12 @@
    "traffic": "none (free-flow profile)"
   },
   "sedona>petrified_forest": {
+   "avoids_closures": true,
    "destination": "petrified_forest",
-   "km": 232.3,
-   "minutes": 137.0,
+   "km": 278.2,
+   "minutes": 157.2,
    "origin": "sedona",
-   "queried_at": "2026-12-16T20:03:59+00:00",
+   "queried_at": "2026-12-17T18:00:49+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -2206,11 +2334,12 @@
    "traffic": "none (free-flow profile)"
   },
   "sedona>williams": {
+   "avoids_closures": true,
    "destination": "williams",
-   "km": 96.1,
-   "minutes": 61.6,
+   "km": 142.0,
+   "minutes": 81.8,
    "origin": "sedona",
-   "queried_at": "2026-12-16T21:47:25+00:00",
+   "queried_at": "2026-12-17T18:00:55+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -2556,6 +2685,24 @@
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
+  "twentynine_palms>lake_havasu": {
+   "destination": "lake_havasu",
+   "km": 238.3,
+   "minutes": 185.8,
+   "origin": "twentynine_palms",
+   "queried_at": "2026-12-17T17:48:16+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "twentynine_palms>palm_springs": {
+   "destination": "palm_springs",
+   "km": 79.3,
+   "minutes": 74.5,
+   "origin": "twentynine_palms",
+   "queried_at": "2026-12-17T17:48:08+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
   "twentynine_palms>san_diego": {
    "destination": "san_diego",
    "km": 267.6,
@@ -2592,12 +2739,30 @@
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
+  "willcox>chandler": {
+   "destination": "chandler",
+   "km": 285.6,
+   "minutes": 165.7,
+   "origin": "willcox",
+   "queried_at": "2026-12-17T17:48:12+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
   "willcox>chiricahua": {
    "destination": "chiricahua",
    "km": 60.3,
    "minutes": 62.0,
    "origin": "willcox",
    "queried_at": "2026-12-16T20:04:50+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "willcox>globe": {
+   "destination": "globe",
+   "km": 199.3,
+   "minutes": 129.9,
+   "origin": "willcox",
+   "queried_at": "2026-12-17T17:48:04+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
@@ -2754,12 +2919,31 @@
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
+  "winslow>grand_canyon": {
+   "destination": "grand_canyon",
+   "km": 232.8,
+   "minutes": 146.0,
+   "origin": "winslow",
+   "queried_at": "2026-12-17T17:48:10+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
   "winslow>petrified_forest": {
    "destination": "petrified_forest",
    "km": 94.3,
    "minutes": 55.9,
    "origin": "winslow",
    "queried_at": "2026-12-17T02:25:55+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "winslow>sedona": {
+   "avoids_closures": true,
+   "destination": "sedona",
+   "km": 183.4,
+   "minutes": 105.3,
+   "origin": "winslow",
+   "queried_at": "2026-12-17T18:02:32+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },

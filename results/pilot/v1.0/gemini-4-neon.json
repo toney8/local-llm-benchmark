@@ -1,0 +1,17 @@
+{
+ "model": "gemini-4-neon",
+ "decision": "full",
+ "offline_trials": 5,
+ "duration_s": 28.51043424999807,
+ "parsed_days": 13,
+ "level1": "pass",
+ "unknown_places": [],
+ "reasoning_tokens": 2374,
+ "thinking_budget_kept": false,
+ "engine": null,
+ "output_tokens_per_s": null,
+ "tools_offered": [],
+ "notes": [
+  "success: answered"
+ ]
+}

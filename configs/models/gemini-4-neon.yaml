@@ -1,0 +1,14 @@
+id: gemini-4-neon
+name: Gemini 4 Neon
+order: 19
+role: cloud
+served_model: gemini-4-neon
+engine: Google AI Studio, paid tier
+server:
+  kind: openai
+  base_url: https://generativelanguage.googleapis.com/v1beta/openai
+  key_env: GEMINI_API_KEY
+  keychain: llm-bench-gemini
+drop: [top_k, thinking_budget, reasoning_effort]
+overrides:
+  extra_body: {google: {thinking_config: {thinking_budget: 2048}}}

@@ -718,5 +718,13 @@
   "name": "Silver City, Grant County, New Mexico, United States",
   "query": "Silver City, New Mexico",
   "geocoded_at": "2026-12-17T06:31:41+00:00"
+ },
+ "desert_view": {
+  "lat": 36.0440087,
+  "lon": -111.8262067,
+  "osm": "way/171444052",
+  "name": "Desert View Watchtower, Bus Loading, Coconino County, Arizona, United States",
+  "query": "Desert View Watchtower, Arizona",
+  "geocoded_at": "2026-12-17T17:53:17+00:00"
  }
 }

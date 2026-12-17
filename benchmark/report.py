@@ -168,7 +168,7 @@ def write_report(bench: Benchmark, models: dict[str, Model], data: dict[str, Any
     charts = {**{f"levels_{g}": chart_levels(summary, names, g, out, f"{note}. {GROUPS[g]}.") for g in bench.groups}, "web": chart_web(summary, names, out, note),
               "time": chart_time(trials, names, out, note),
               **{f"claims_{g}": chart_claims(data["days"], names, g, out, note) for g in bench.groups}}
-    perf_files = sorted((results / "performance" / f"v{bench.version}").glob("*.json"))
+    perf_files = sorted((results / "performance" / f"v{bench.runs_version}").glob("*.json"))
     perf = json.loads(perf_files[0].read_text(encoding="utf-8")) if perf_files else {}
     charts["performance"] = chart_perf(perf, out)
 

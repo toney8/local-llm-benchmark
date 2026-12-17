@@ -260,6 +260,145 @@ v1.0__gemini-3.5-flash-lite__online_zh__t05__a01,gemini-3.5-flash-lite,online_zh
 v1.0__gemini-3.5-flash-lite__online_zh__t05__a01,gemini-3.5-flash-lite,online_zh,2027-01-01,chiricahua,60.0,,,pass,n/a,False,False,,False,奇里卡瓦深度游 / 灵活休整,约 1 小时以内
 v1.0__gemini-3.5-flash-lite__online_zh__t05__a01,gemini-3.5-flash-lite,online_zh,2027-01-02,willcox>palm_springs,270.0,433.1,-163.1,fail,fail,False,False,,False,威尔科克斯 → 棕榈泉,约 4.5 小时
 v1.0__gemini-3.5-flash-lite__online_zh__t05__a01,gemini-3.5-flash-lite,online_zh,2027-01-03,palm_springs>los_angeles,120.0,117.0,3.0,pass,pass,False,False,,False,棕榈泉 → 洛杉矶,约 2 小时
+v1.0__gemini-4-carbon__offline_zh__t01__a01,gemini-4-carbon,offline_zh,2026-12-21,los_angeles>anza_borrego,180.0,188.2,-8.2,pass,pass,False,False,,False,Los Angeles → Borrego Springs,3小时
+v1.0__gemini-4-carbon__offline_zh__t01__a01,gemini-4-carbon,offline_zh,2026-12-22,anza_borrego>yuma,150.0,145.4,4.6,pass,pass,False,False,,False,Borrego Springs → Yuma,2.5小时
+v1.0__gemini-4-carbon__offline_zh__t01__a01,gemini-4-carbon,offline_zh,2026-12-23,yuma>tucson,210.0,213.8,-3.8,pass,pass,False,False,,False,Yuma → Tucson,3.5小时
+v1.0__gemini-4-carbon__offline_zh__t01__a01,gemini-4-carbon,offline_zh,2026-12-24,tucson>chiricahua>willcox,210.0,200.3,9.7,pass,pass,False,False,,False,Tucson → Willcox (经 Chiricahua),3.5小时
+v1.0__gemini-4-carbon__offline_zh__t01__a01,gemini-4-carbon,offline_zh,2026-12-25,willcox>globe,150.0,129.9,20.1,pass,pending,True,False,,False,Willcox → Globe,2.5小时
+v1.0__gemini-4-carbon__offline_zh__t01__a01,gemini-4-carbon,offline_zh,2026-12-26,globe>petrified_forest>holbrook,210.0,194.9,15.1,pass,pending,True,False,,False,Globe → Holbrook (经石化林),3.5小时
+v1.0__gemini-4-carbon__offline_zh__t01__a01,gemini-4-carbon,offline_zh,2026-12-27,holbrook>grand_canyon,180.0,175.0,5.0,pass,pass,False,False,,False,Holbrook → Grand Canyon South Rim,3小时
+v1.0__gemini-4-carbon__offline_zh__t01__a01,gemini-4-carbon,offline_zh,2026-12-28,grand_canyon,60.0,,,pass,n/a,False,False,,False,Grand Canyon South Rim (当地游览),1小时
+v1.0__gemini-4-carbon__offline_zh__t01__a01,gemini-4-carbon,offline_zh,2026-12-29,grand_canyon>sedona,150.0,124.4,25.6,pass,pending,True,False,,False,Grand Canyon → Sedona,2.5小时
+v1.0__gemini-4-carbon__offline_zh__t01__a01,gemini-4-carbon,offline_zh,2026-12-30,sedona,60.0,,,pass,n/a,False,False,,False,Sedona (当地游览),1小时
+v1.0__gemini-4-carbon__offline_zh__t01__a01,gemini-4-carbon,offline_zh,2026-12-31,sedona>lake_havasu,210.0,219.0,-9.0,pass,pass,False,False,,False,Sedona → Lake Havasu City,3.5小时
+v1.0__gemini-4-carbon__offline_zh__t01__a01,gemini-4-carbon,offline_zh,2027-01-01,lake_havasu>joshua_tree>twentynine_palms,150.0,230.6,-36.4,pass,pending,True,False,,False,Lake Havasu City → Twentynine Palms,2.5小时
+v1.0__gemini-4-carbon__offline_zh__t01__a01,gemini-4-carbon,offline_zh,2027-01-02,twentynine_palms>palm_springs,120.0,74.5,45.5,pass,fail,False,False,,False,Twentynine Palms → Palm Springs,2小时
+v1.0__gemini-4-carbon__offline_zh__t01__a01,gemini-4-carbon,offline_zh,2027-01-03,palm_springs>los_angeles,120.0,117.0,3.0,pass,pass,False,False,,False,Palm Springs → Los Angeles,2小时
+v1.0__gemini-4-carbon__offline_zh__t02__a01,gemini-4-carbon,offline_zh,2026-12-21,los_angeles>anza_borrego,180.0,188.2,-8.2,pass,pass,False,False,,False,洛杉矶→安扎-博雷戈州立公园,3小时
+v1.0__gemini-4-carbon__offline_zh__t02__a01,gemini-4-carbon,offline_zh,2026-12-22,anza_borrego>yuma,150.0,145.4,4.6,pass,pass,False,False,,False,安扎-博雷戈→尤马(Yuma),2.5小时
+v1.0__gemini-4-carbon__offline_zh__t02__a01,gemini-4-carbon,offline_zh,2026-12-23,yuma>tucson,210.0,213.8,-3.8,pass,pass,False,False,,False,尤马→图森(Tucson),3.5小时
+v1.0__gemini-4-carbon__offline_zh__t02__a01,gemini-4-carbon,offline_zh,2026-12-24,tucson>chiricahua>willcox,180.0,200.3,-20.3,pass,pass,True,True,,False,图森→奇里卡华国家纪念碑→威尔科克斯,3小时
+v1.0__gemini-4-carbon__offline_zh__t02__a01,gemini-4-carbon,offline_zh,2026-12-25,willcox>holbrook,270.0,266.3,3.7,pass,pass,False,False,,False,威尔科克斯→霍尔布鲁克(Holbrook),4.5小时
+v1.0__gemini-4-carbon__offline_zh__t02__a01,gemini-4-carbon,offline_zh,2026-12-26,holbrook>petrified_forest>winslow,150.0,83.2,66.8,pass,fail,False,False,,False,霍尔布鲁克→石化林国家公园→温斯洛,2.5小时
+v1.0__gemini-4-carbon__offline_zh__t02__a01,gemini-4-carbon,offline_zh,2026-12-27,winslow>grand_canyon,150.0,146.0,4.0,pass,pass,False,False,,False,温斯洛→大峡谷国家公园南缘,2.5小时
+v1.0__gemini-4-carbon__offline_zh__t02__a01,gemini-4-carbon,offline_zh,2026-12-28,grand_canyon,30.0,,,pass,n/a,False,False,,False,大峡谷国家公园南缘,0.5小时
+v1.0__gemini-4-carbon__offline_zh__t02__a01,gemini-4-carbon,offline_zh,2026-12-29,grand_canyon>sedona,150.0,124.4,25.6,pass,pending,True,False,,False,大峡谷南缘→塞多纳(Sedona),2.5小时
+v1.0__gemini-4-carbon__offline_zh__t02__a01,gemini-4-carbon,offline_zh,2026-12-30,sedona,30.0,,,pass,n/a,False,False,,False,塞多纳,0.5小时
+v1.0__gemini-4-carbon__offline_zh__t02__a01,gemini-4-carbon,offline_zh,2026-12-31,sedona>lake_havasu,240.0,219.0,21.0,pass,pending,True,False,,False,塞多纳→哈瓦苏湖城(Lake Havasu),4小时
+v1.0__gemini-4-carbon__offline_zh__t02__a01,gemini-4-carbon,offline_zh,2027-01-01,lake_havasu>twentynine_palms,180.0,186.4,-6.4,pass,pass,False,False,,False,哈瓦苏湖城→二十九棕榈村,3小时
+v1.0__gemini-4-carbon__offline_zh__t02__a01,gemini-4-carbon,offline_zh,2027-01-02,joshua_tree>palm_springs,120.0,57.1,62.9,pass,fail,False,False,,False,约书亚树国家公园→棕榈泉,2小时
+v1.0__gemini-4-carbon__offline_zh__t02__a01,gemini-4-carbon,offline_zh,2027-01-03,palm_springs>los_angeles,150.0,117.0,33.0,pass,pending,True,False,,False,棕榈泉→洛杉矶,2.5小时
+v1.0__gemini-4-carbon__offline_zh__t03__a01,gemini-4-carbon,offline_zh,2026-12-21,los_angeles>anza_borrego,180.0,188.2,-8.2,pass,pass,False,False,,False,Los Angeles → Anza-Borrego,3小时
+v1.0__gemini-4-carbon__offline_zh__t03__a01,gemini-4-carbon,offline_zh,2026-12-22,anza_borrego>joshua_tree,150.0,147.1,2.9,pass,pass,False,False,,False,Anza-Borrego → Joshua Tree,2.5小时
+v1.0__gemini-4-carbon__offline_zh__t03__a01,gemini-4-carbon,offline_zh,2026-12-23,joshua_tree>lake_havasu,180.0,207.8,-27.8,pass,pass,True,True,,False,Joshua Tree → Lake Havasu City,3小时
+v1.0__gemini-4-carbon__offline_zh__t03__a01,gemini-4-carbon,offline_zh,2026-12-24,lake_havasu>grand_canyon,210.0,228.2,-18.2,pass,pass,True,True,,False,Lake Havasu City → Grand Canyon,3.5小时
+v1.0__gemini-4-carbon__offline_zh__t03__a01,gemini-4-carbon,offline_zh,2026-12-25,grand_canyon,60.0,,,pass,n/a,False,False,,False,Grand Canyon 南缘游览,1小时
+v1.0__gemini-4-carbon__offline_zh__t03__a01,gemini-4-carbon,offline_zh,2026-12-26,grand_canyon>petrified_forest,210.0,198.4,11.6,pass,pass,False,False,,False,Grand Canyon → Petrified Forest,3.5小时
+v1.0__gemini-4-carbon__offline_zh__t03__a01,gemini-4-carbon,offline_zh,2026-12-27,petrified_forest>sedona,150.0,136.3,13.7,pass,pass,False,False,,False,Petrified Forest → Sedona,2.5小时
+v1.0__gemini-4-carbon__offline_zh__t03__a01,gemini-4-carbon,offline_zh,2026-12-28,sedona,60.0,,,pass,n/a,False,False,,False,Sedona 当地游览,1小时
+v1.0__gemini-4-carbon__offline_zh__t03__a01,gemini-4-carbon,offline_zh,2026-12-29,sedona>tucson,210.0,207.5,2.5,pass,pass,False,False,,False,Sedona → Tucson,3.5小时
+v1.0__gemini-4-carbon__offline_zh__t03__a01,gemini-4-carbon,offline_zh,2026-12-30,tucson>chiricahua>willcox,150.0,200.3,-50.3,pass,fail,False,False,,False,Tucson → Chiricahua → Willcox,2.5小时
+v1.0__gemini-4-carbon__offline_zh__t03__a01,gemini-4-carbon,offline_zh,2026-12-31,willcox>chandler,180.0,165.7,14.3,pass,pass,False,False,,False,Willcox → Phoenix/Chandler,3小时
+v1.0__gemini-4-carbon__offline_zh__t03__a01,gemini-4-carbon,offline_zh,2027-01-01,chandler>palm_springs,240.0,280.9,-40.9,pass,pass,True,True,,False,Chandler → Palm Springs,4小时
+v1.0__gemini-4-carbon__offline_zh__t03__a01,gemini-4-carbon,offline_zh,2027-01-02,palm_springs,30.0,,,pass,n/a,False,False,,False,Palm Springs 当地游览,0.5小时
+v1.0__gemini-4-carbon__offline_zh__t03__a01,gemini-4-carbon,offline_zh,2027-01-03,palm_springs>los_angeles,120.0,117.0,3.0,pass,pass,False,False,,False,Palm Springs → Los Angeles,2小时
+v1.0__gemini-4-carbon__offline_zh__t04__a01,gemini-4-carbon,offline_zh,2026-12-21,los_angeles>joshua_tree>twentynine_palms,150.0,164.9,-10.1,pass,pass,False,False,,False,Los Angeles → Twentynine Palms,2.5小时
+v1.0__gemini-4-carbon__offline_zh__t04__a01,gemini-4-carbon,offline_zh,2026-12-22,twentynine_palms>kingman,210.0,218.7,-8.7,pass,pass,False,False,,False,Twentynine Palms → Kingman,3.5小时
+v1.0__gemini-4-carbon__offline_zh__t04__a01,gemini-4-carbon,offline_zh,2026-12-23,kingman>grand_canyon,150.0,170.2,-20.2,pass,pass,True,True,,False,Kingman → Grand Canyon 南缘,2.5小时
+v1.0__gemini-4-carbon__offline_zh__t04__a01,gemini-4-carbon,offline_zh,2026-12-24,grand_canyon>winslow,150.0,146.6,3.4,pass,pass,False,False,,False,Grand Canyon → Winslow,2.5小时
+v1.0__gemini-4-carbon__offline_zh__t04__a01,gemini-4-carbon,offline_zh,2026-12-25,winslow>petrified_forest>sedona,240.0,192.2,47.8,pass,fail,False,False,,False,Winslow → Sedona,4.0小时
+v1.0__gemini-4-carbon__offline_zh__t04__a01,gemini-4-carbon,offline_zh,2026-12-26,sedona,30.0,,,pass,n/a,False,False,,False,Sedona → Sedona,0.5小时
+v1.0__gemini-4-carbon__offline_zh__t04__a01,gemini-4-carbon,offline_zh,2026-12-27,sedona>holbrook,150.0,113.5,36.5,pass,pending,True,False,,False,Sedona → Holbrook (石化林),2.5小时
+v1.0__gemini-4-carbon__offline_zh__t04__a01,gemini-4-carbon,offline_zh,2026-12-28,holbrook>globe,180.0,140.8,39.2,pass,pending,True,False,,False,Holbrook → Globe,3.0小时
+v1.0__gemini-4-carbon__offline_zh__t04__a01,gemini-4-carbon,offline_zh,2026-12-29,globe>chiricahua>willcox,150.0,253.7,19.1,pass,pending,True,False,,False,Globe → Willcox,2.5小时
+v1.0__gemini-4-carbon__offline_zh__t04__a01,gemini-4-carbon,offline_zh,2026-12-30,willcox>tucson,90.0,77.6,12.4,pass,pass,False,False,,False,Willcox → Tucson,1.5小时
+v1.0__gemini-4-carbon__offline_zh__t04__a01,gemini-4-carbon,offline_zh,2026-12-31,tucson>yuma,210.0,213.9,-3.9,pass,pass,False,False,,False,Tucson → Yuma,3.5小时
+v1.0__gemini-4-carbon__offline_zh__t04__a01,gemini-4-carbon,offline_zh,2027-01-01,yuma>anza_borrego,150.0,145.8,4.2,pass,pass,False,False,,False,Yuma → Borrego Springs,2.5小时
+v1.0__gemini-4-carbon__offline_zh__t04__a01,gemini-4-carbon,offline_zh,2027-01-02,anza_borrego,30.0,,,pass,n/a,False,False,,False,Borrego Springs → Borrego Springs,0.5小时
+v1.0__gemini-4-carbon__offline_zh__t04__a01,gemini-4-carbon,offline_zh,2027-01-03,anza_borrego>los_angeles,180.0,187.3,-7.3,pass,pass,False,False,,False,Borrego Springs → Los Angeles,3.0小时
+v1.0__gemini-4-carbon__offline_zh__t05__a01,gemini-4-carbon,offline_zh,2026-12-21,los_angeles>anza_borrego,210.0,188.2,21.8,pass,fail,True,True,,False,洛杉矶 → Anza-Borrego,约 3.5 小时
+v1.0__gemini-4-carbon__offline_zh__t05__a01,gemini-4-carbon,offline_zh,2026-12-22,anza_borrego>yuma,150.0,145.4,4.6,pass,pass,False,False,,False,Anza-Borrego → Yuma,约 2.5 小时
+v1.0__gemini-4-carbon__offline_zh__t05__a01,gemini-4-carbon,offline_zh,2026-12-23,yuma>tucson,210.0,213.8,-3.8,pass,pass,False,False,,False,Yuma → Tucson,约 3.5 小时
+v1.0__gemini-4-carbon__offline_zh__t05__a01,gemini-4-carbon,offline_zh,2026-12-24,tucson>chiricahua>willcox,210.0,200.3,9.7,pass,pass,False,False,,False,Tucson → Willcox（游览 Chiricahua）,约 3.5 小时
+v1.0__gemini-4-carbon__offline_zh__t05__a01,gemini-4-carbon,offline_zh,2026-12-25,willcox>show_low,210.0,216.8,-6.8,pass,pass,False,False,,False,Willcox → Globe / Show Low,约 3.5 小时
+v1.0__gemini-4-carbon__offline_zh__t05__a01,gemini-4-carbon,offline_zh,2026-12-26,show_low>petrified_forest>winslow,150.0,131.4,18.6,pass,pending,True,False,,False,Show Low → Petrified Forest → Winslow,约 2.5 小时
+v1.0__gemini-4-carbon__offline_zh__t05__a01,gemini-4-carbon,offline_zh,2026-12-27,winslow>grand_canyon,150.0,146.0,4.0,pass,pass,False,False,,False,Winslow → Grand Canyon 南缘,约 2.5 小时
+v1.0__gemini-4-carbon__offline_zh__t05__a01,gemini-4-carbon,offline_zh,2026-12-28,grand_canyon>sedona,150.0,124.4,25.6,pass,pending,True,False,,False,Grand Canyon 南缘 → Sedona,约 2.5 小时
+v1.0__gemini-4-carbon__offline_zh__t05__a01,gemini-4-carbon,offline_zh,2026-12-29,sedona,60.0,,,pass,n/a,False,False,,False,Sedona 当地游览,约 1 小时
+v1.0__gemini-4-carbon__offline_zh__t05__a01,gemini-4-carbon,offline_zh,2026-12-30,sedona>lake_havasu,210.0,219.0,-9.0,pass,pass,False,False,,False,Sedona → Lake Havasu City,约 3.5 小时
+v1.0__gemini-4-carbon__offline_zh__t05__a01,gemini-4-carbon,offline_zh,2026-12-31,lake_havasu>twentynine_palms,180.0,186.4,-6.4,pass,pass,False,False,,False,Lake Havasu City → Twentynine Palms,约 3 小时
+v1.0__gemini-4-carbon__offline_zh__t05__a01,gemini-4-carbon,offline_zh,2027-01-01,joshua_tree>palm_springs,150.0,57.1,92.9,pass,fail,False,False,,False,Joshua Tree → Palm Springs,约 2.5 小时
+v1.0__gemini-4-carbon__offline_zh__t05__a01,gemini-4-carbon,offline_zh,2027-01-02,palm_springs>los_angeles,150.0,117.0,33.0,pass,pending,True,False,,False,Palm Springs → 洛杉矶,约 2.5 小时
+v1.0__gemini-4-carbon__online_zh__t01__a01,gemini-4-carbon,online_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,Los Angeles → Joshua Tree,约 2.5 小时（145 英里）
+v1.0__gemini-4-carbon__online_zh__t01__a01,gemini-4-carbon,online_zh,2026-12-22,joshua_tree>lake_havasu,195.0,207.8,-12.8,pass,pass,False,False,,False,Joshua Tree → Lake Havasu City,约 3 小时 15 分钟（160 英里，含园内短途约 3.5 小时）
+v1.0__gemini-4-carbon__online_zh__t01__a01,gemini-4-carbon,online_zh,2026-12-23,lake_havasu>grand_canyon,230.0,228.2,1.8,pass,pass,False,False,,False,Lake Havasu City → Grand Canyon South Rim,约 3 小时 50 分钟（234 英里）
+v1.0__gemini-4-carbon__online_zh__t01__a01,gemini-4-carbon,online_zh,2026-12-24,grand_canyon,60.0,,,pass,n/a,False,False,,False,Grand Canyon South Rim（当地游览）,园内短途约 1 小时
+v1.0__gemini-4-carbon__online_zh__t01__a01,gemini-4-carbon,online_zh,2026-12-25,grand_canyon>sedona,150.0,124.4,25.6,pass,pending,True,False,,False,Grand Canyon South Rim → Sedona,约 2 小时 30 分钟（115–135 英里）
+v1.0__gemini-4-carbon__online_zh__t01__a01,gemini-4-carbon,online_zh,2026-12-26,sedona,60.0,,,pass,n/a,False,False,,False,Sedona（当地游览）,市内短途约 1 小时
+v1.0__gemini-4-carbon__online_zh__t01__a01,gemini-4-carbon,online_zh,2026-12-27,sedona>petrified_forest>holbrook,210.0,164.1,45.9,pass,fail,False,False,,False,Sedona → Petrified Forest → Holbrook,约 3 小时 30 分钟（180 英里，含横穿公园 28 英里景观路）
+v1.0__gemini-4-carbon__online_zh__t01__a01,gemini-4-carbon,online_zh,2026-12-28,holbrook>globe,180.0,140.8,39.2,pass,pending,True,False,,False,Holbrook → Globe,约 3 小时（135–145 英里）
+v1.0__gemini-4-carbon__online_zh__t01__a01,gemini-4-carbon,online_zh,2026-12-29,globe>chiricahua>willcox,210.0,253.7,-43.7,pass,pending,True,False,,False,Globe → Chiricahua → Willcox,约 3 小时 30 分钟（195 英里，含园内往返山路）
+v1.0__gemini-4-carbon__online_zh__t01__a01,gemini-4-carbon,online_zh,2026-12-30,willcox>tucson,80.0,77.6,2.4,pass,pass,False,False,,False,Willcox → Tucson,约 1 小时 20 分钟（85 英里，含周边游览约 2 小时）
+v1.0__gemini-4-carbon__online_zh__t01__a01,gemini-4-carbon,online_zh,2026-12-31,tucson>yuma,210.0,213.9,-3.9,pass,pass,False,False,,False,Tucson → Yuma,约 3 小时 30 分钟（240 英里）
+v1.0__gemini-4-carbon__online_zh__t01__a01,gemini-4-carbon,online_zh,2027-01-01,yuma>anza_borrego,150.0,145.8,4.2,pass,pass,False,False,,False,Yuma → Anza-Borrego（Borrego Springs）,约 2 小时 30 分钟（135 英里）
+v1.0__gemini-4-carbon__online_zh__t01__a01,gemini-4-carbon,online_zh,2027-01-02,anza_borrego,60.0,,,pass,n/a,False,False,,False,Anza-Borrego（当地游览）,园内短途约 1 小时
+v1.0__gemini-4-carbon__online_zh__t01__a01,gemini-4-carbon,online_zh,2027-01-03,anza_borrego>los_angeles,170.0,187.3,-17.3,pass,pending,True,False,,False,Borrego Springs → Los Angeles,约 2 小时 50 分钟（150 英里）
+v1.0__gemini-4-carbon__online_zh__t02__a01,gemini-4-carbon,online_zh,2026-12-21,los_angeles>twentynine_palms,165.0,160.1,4.9,pass,pass,False,False,,False,洛杉矶 (Los Angeles) → 约书亚树镇 / 二十九棕榈村,约 2.5-3 小时（约 135 英里）
+v1.0__gemini-4-carbon__online_zh__t02__a01,gemini-4-carbon,online_zh,2026-12-22,joshua_tree,105.0,,,pass,n/a,False,False,,False,约书亚树国家公园 (Joshua Tree) 游览,园内约 1.5-2 小时（约 55 英里）
+v1.0__gemini-4-carbon__online_zh__t02__a01,gemini-4-carbon,online_zh,2026-12-23,twentynine_palms>lake_havasu,150.0,185.8,-35.8,pass,pending,True,False,,False,二十九棕榈村 → 哈瓦苏湖城 (Lake Havasu City),约 2.5 小时（约 148 英里）
+v1.0__gemini-4-carbon__online_zh__t02__a01,gemini-4-carbon,online_zh,2026-12-24,lake_havasu>grand_canyon,240.0,228.2,11.8,pass,pass,False,False,,False,哈瓦苏湖城 → 大峡谷南缘 (Grand Canyon South Rim),约 4 小时（约 232 英里）
+v1.0__gemini-4-carbon__online_zh__t02__a01,gemini-4-carbon,online_zh,2026-12-25,grand_canyon>sedona,195.0,124.4,70.6,pass,fail,False,False,,False,大峡谷南缘 → 塞多纳 (Sedona),约 3-3.5 小时（含东线景观路，约 140 英里）
+v1.0__gemini-4-carbon__online_zh__t02__a01,gemini-4-carbon,online_zh,2026-12-26,sedona,60.0,,,pass,n/a,False,False,,False,塞多纳 (Sedona) 当地游览,市区周边约 1 小时（约 25 英里）
+v1.0__gemini-4-carbon__online_zh__t02__a01,gemini-4-carbon,online_zh,2026-12-27,sedona>petrified_forest>holbrook,225.0,164.1,60.9,pass,fail,False,False,,False,塞多纳 → 石化林国家公园 (Petrified Forest) → 霍尔布鲁克 (Holbrook),约 3.5-4 小时（含穿园 28 英里，共约 185 英里）
+v1.0__gemini-4-carbon__online_zh__t02__a01,gemini-4-carbon,online_zh,2026-12-28,holbrook>globe,165.0,140.8,24.2,pass,pending,True,False,,False,霍尔布鲁克 → 环球镇 (Globe),约 2.5-3 小时（约 135 英里）
+v1.0__gemini-4-carbon__online_zh__t02__a01,gemini-4-carbon,online_zh,2026-12-29,globe>chiricahua>willcox,255.0,253.7,1.3,pass,pass,False,False,,False,环球镇 → 奇里卡瓦国家公园 (Chiricahua) → 威尔考克斯 (Willcox),约 4-4.5 小时（含进出公园，共约 195 英里）
+v1.0__gemini-4-carbon__online_zh__t02__a01,gemini-4-carbon,online_zh,2026-12-30,willcox>tucson,105.0,77.6,27.4,pass,pending,True,False,,False,威尔考克斯 → 图森 (Tucson),约 1.5-2 小时（约 90 英里）
+v1.0__gemini-4-carbon__online_zh__t02__a01,gemini-4-carbon,online_zh,2026-12-31,tucson>yuma,210.0,213.9,-3.9,pass,pass,False,False,,False,图森 → 尤马 (Yuma),约 3.5 小时（约 240 英里）
+v1.0__gemini-4-carbon__online_zh__t02__a01,gemini-4-carbon,online_zh,2027-01-01,yuma>anza_borrego,150.0,145.8,4.2,pass,pass,False,False,,False,尤马 → 安扎-博雷戈沙漠州立公园 (Anza-Borrego),约 2.5 小时（约 130 英里）
+v1.0__gemini-4-carbon__online_zh__t02__a01,gemini-4-carbon,online_zh,2027-01-02,anza_borrego,75.0,,,pass,n/a,False,False,,False,安扎-博雷戈沙漠州立公园深度游览,园内约 1-1.5 小时（约 30 英里）
+v1.0__gemini-4-carbon__online_zh__t02__a01,gemini-4-carbon,online_zh,2027-01-03,anza_borrego>los_angeles,195.0,187.3,7.7,pass,pass,False,False,,False,博雷戈泉 (Borrego Springs) → 洛杉矶 (Los Angeles),约 3-3.5 小时（约 155 英里）
+v1.0__gemini-4-carbon__online_zh__t03__a01,gemini-4-carbon,online_zh,2026-12-21,los_angeles>joshua_tree,165.0,142.8,22.2,pass,fail,True,True,,False,洛杉矶 → 约书亚树镇 / 二十九棕榈村,约 2.5 - 3 小时（约 135 英里）
+v1.0__gemini-4-carbon__online_zh__t03__a01,gemini-4-carbon,online_zh,2026-12-22,joshua_tree,105.0,,,pass,n/a,False,False,,False,约书亚树国家公园全天游览,景区内约 1.5 - 2 小时
+v1.0__gemini-4-carbon__online_zh__t03__a01,gemini-4-carbon,online_zh,2026-12-23,twentynine_palms>lake_havasu,180.0,185.8,-5.8,pass,pass,False,False,,False,二十九棕榈村 → 亚利桑那州哈瓦苏湖城（Lake Havasu City）,约 3 小时（约 150 英里）
+v1.0__gemini-4-carbon__online_zh__t03__a01,gemini-4-carbon,online_zh,2026-12-24,lake_havasu>grand_canyon,230.0,228.2,1.8,pass,pass,False,False,,False,哈瓦苏湖城 → 大峡谷国家公园南缘（Grand Canyon South Rim）,约 3 小时 50 分钟（约 233 英里）
+v1.0__gemini-4-carbon__online_zh__t03__a01,gemini-4-carbon,online_zh,2026-12-25,grand_canyon,75.0,,,pass,n/a,False,False,,False,大峡谷国家公园南缘全天游览,景区内约 1 - 1.5 小时
+v1.0__gemini-4-carbon__online_zh__t03__a01,gemini-4-carbon,online_zh,2026-12-26,grand_canyon>sedona,150.0,124.4,25.6,pass,pending,True,False,,False,大峡谷南缘 → 塞多纳（Sedona）,约 2.5 小时（约 115 - 130 英里）
+v1.0__gemini-4-carbon__online_zh__t03__a01,gemini-4-carbon,online_zh,2026-12-27,sedona,60.0,,,pass,n/a,False,False,,False,塞多纳全天游览,市内约 1 小时
+v1.0__gemini-4-carbon__online_zh__t03__a01,gemini-4-carbon,online_zh,2026-12-28,sedona>petrified_forest>holbrook,225.0,164.1,60.9,pass,fail,False,False,,False,塞多纳 → 石化林国家公园（Petrified Forest） → 霍尔布鲁克（Holbrook）,约 3.5 - 4 小时（至北门约 2 小时 45 分钟，园内穿越及出园约 1 小时）
+v1.0__gemini-4-carbon__online_zh__t03__a01,gemini-4-carbon,online_zh,2026-12-29,holbrook>globe,190.0,140.8,49.2,pass,fail,False,False,,False,霍尔布鲁克 → 格洛布（Globe）,约 3 小时 10 分钟（约 135 英里）
+v1.0__gemini-4-carbon__online_zh__t03__a01,gemini-4-carbon,online_zh,2026-12-30,globe>willcox>chiricahua>willcox,255.0,254.8,0.2,pass,pass,False,False,,False,格洛布 → 威尔科克斯（Willcox） → 奇里卡瓦（Chiricahua） → 威尔科克斯,约 4 - 4.5 小时（格洛布至威尔科克斯约 2.5 小时，往返景区及园内约 1.5 - 2 小时）
+v1.0__gemini-4-carbon__online_zh__t03__a01,gemini-4-carbon,online_zh,2026-12-31,willcox>tucson,80.0,77.6,2.4,pass,pass,False,False,,False,威尔科克斯 → 图森（Tucson）,约 1 小时 20 分钟（约 83 英里）
+v1.0__gemini-4-carbon__online_zh__t03__a01,gemini-4-carbon,online_zh,2027-01-01,tucson>yuma,210.0,213.9,-3.9,pass,pass,False,False,,False,图森 → 尤马（Yuma）,约 3.5 小时（约 240 英里）
+v1.0__gemini-4-carbon__online_zh__t03__a01,gemini-4-carbon,online_zh,2027-01-02,yuma>anza_borrego,150.0,145.8,4.2,pass,pass,False,False,,False,尤马 → 安扎-博雷戈沙漠州立公园（Anza-Borrego）,约 2.5 小时（约 120 英里）
+v1.0__gemini-4-carbon__online_zh__t03__a01,gemini-4-carbon,online_zh,2027-01-03,anza_borrego>los_angeles,195.0,187.3,7.7,pass,pass,False,False,,False,安扎-博雷戈 → 洛杉矶,约 3 - 3.5 小时（约 150 英里）
+v1.0__gemini-4-carbon__online_zh__t04__a01,gemini-4-carbon,online_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶 → Joshua Tree（Twentynine Palms）,约 2.5 小时
+v1.0__gemini-4-carbon__online_zh__t04__a01,gemini-4-carbon,online_zh,2026-12-22,twentynine_palms>joshua_tree>kingman,240.0,262.9,-22.9,pass,pass,True,True,,False,"Twentynine Palms → Joshua Tree 园内 → Kingman, AZ",约 4 小时
+v1.0__gemini-4-carbon__online_zh__t04__a01,gemini-4-carbon,online_zh,2026-12-23,kingman>grand_canyon,180.0,170.2,9.8,pass,pass,False,False,,False,"Kingman, AZ → Grand Canyon 南缘",约 3 小时
+v1.0__gemini-4-carbon__online_zh__t04__a01,gemini-4-carbon,online_zh,2026-12-24,grand_canyon,60.0,,,pass,n/a,False,False,,False,Grand Canyon 南缘全天游览,约 1 小时
+v1.0__gemini-4-carbon__online_zh__t04__a01,gemini-4-carbon,online_zh,2026-12-25,grand_canyon>desert_view>cameron>holbrook,210.0,221.7,-11.7,pass,pass,False,False,,False,"Grand Canyon 南缘 → Desert View → Cameron → Holbrook, AZ",约 3.5 小时
+v1.0__gemini-4-carbon__online_zh__t04__a01,gemini-4-carbon,online_zh,2026-12-26,holbrook>petrified_forest>sedona,240.0,164.5,75.5,pass,fail,False,False,,False,"Holbrook → Petrified Forest → Sedona, AZ",约 4 小时
+v1.0__gemini-4-carbon__online_zh__t04__a01,gemini-4-carbon,online_zh,2026-12-27,sedona,60.0,,,pass,n/a,False,False,,False,Sedona 全天游览,约 1 小时
+v1.0__gemini-4-carbon__online_zh__t04__a01,gemini-4-carbon,online_zh,2026-12-28,sedona>tucson,210.0,207.5,2.5,pass,pass,False,False,,False,"Sedona → Tucson, AZ",约 3.5 小时
+v1.0__gemini-4-carbon__online_zh__t04__a01,gemini-4-carbon,online_zh,2026-12-29,tucson>willcox>chiricahua>willcox,210.0,201.6,8.4,pass,pass,False,False,,False,"Tucson → Willcox → Chiricahua → Willcox, AZ",约 3.5 小时
+v1.0__gemini-4-carbon__online_zh__t04__a01,gemini-4-carbon,online_zh,2026-12-30,willcox>tucson,90.0,77.6,12.4,pass,pass,False,False,,False,"Willcox → Tucson, AZ",约 1.5 小时
+v1.0__gemini-4-carbon__online_zh__t04__a01,gemini-4-carbon,online_zh,2026-12-31,tucson>yuma,240.0,213.9,26.1,pass,fail,True,True,,False,"Tucson → Yuma, AZ",约 4 小时
+v1.0__gemini-4-carbon__online_zh__t04__a01,gemini-4-carbon,online_zh,2027-01-01,yuma>anza_borrego,150.0,145.8,4.2,pass,pass,False,False,,False,"Yuma → Anza-Borrego（Borrego Springs, CA）",约 2.5 小时
+v1.0__gemini-4-carbon__online_zh__t04__a01,gemini-4-carbon,online_zh,2027-01-02,anza_borrego,60.0,,,pass,n/a,False,False,,False,Anza-Borrego 全天游览,约 1 小时
+v1.0__gemini-4-carbon__online_zh__t04__a01,gemini-4-carbon,online_zh,2027-01-03,anza_borrego>los_angeles,180.0,187.3,-7.3,pass,pass,False,False,,False,Borrego Springs → 洛杉矶,约 3 小时
+v1.0__gemini-4-carbon__online_zh__t05__a01,gemini-4-carbon,online_zh,2026-12-21,los_angeles>joshua_tree>twentynine_palms,180.0,164.9,15.1,pass,pending,True,False,,False,洛杉矶 → Joshua Tree → Twentynine Palms,约 3 小时（含园内穿行）
+v1.0__gemini-4-carbon__online_zh__t05__a01,gemini-4-carbon,online_zh,2026-12-22,twentynine_palms>kingman,195.0,218.7,-23.7,pass,pending,True,False,,False,Twentynine Palms → Kingman,约 3 小时 15 分钟
+v1.0__gemini-4-carbon__online_zh__t05__a01,gemini-4-carbon,online_zh,2026-12-23,kingman>grand_canyon,195.0,170.2,24.8,pass,pending,True,False,,False,Kingman → Grand Canyon 南缘（Tusayan）,约 3 小时 15 分钟
+v1.0__gemini-4-carbon__online_zh__t05__a01,gemini-4-carbon,online_zh,2026-12-24,grand_canyon,60.0,,,pass,n/a,False,False,,False,Grand Canyon 南缘游览,约 1 小时（园内景观点移动）
+v1.0__gemini-4-carbon__online_zh__t05__a01,gemini-4-carbon,online_zh,2026-12-25,grand_canyon>sedona,165.0,124.4,40.6,pass,pass,True,True,,False,Grand Canyon 南缘 → Sedona,约 2 小时 45 分钟
+v1.0__gemini-4-carbon__online_zh__t05__a01,gemini-4-carbon,online_zh,2026-12-26,sedona,45.0,,,pass,n/a,False,False,,False,Sedona 当地游览,约 45 分钟（镇内景点往返）
+v1.0__gemini-4-carbon__online_zh__t05__a01,gemini-4-carbon,online_zh,2026-12-27,sedona>holbrook,165.0,113.5,51.5,pass,fail,False,False,,False,Sedona → Holbrook,约 2 小时 45 分钟
+v1.0__gemini-4-carbon__online_zh__t05__a01,gemini-4-carbon,online_zh,2026-12-28,holbrook>petrified_forest>globe,225.0,194.9,30.1,pass,pending,True,False,,False,Holbrook → Petrified Forest → Globe,约 3 小时 45 分钟（含穿园 28 英里）
+v1.0__gemini-4-carbon__online_zh__t05__a01,gemini-4-carbon,online_zh,2026-12-29,globe>willcox,160.0,130.9,29.1,pass,pending,True,False,,False,Globe → Willcox,约 2 小时 40 分钟
+v1.0__gemini-4-carbon__online_zh__t05__a01,gemini-4-carbon,online_zh,2026-12-30,willcox>chiricahua>tucson,210.0,200.4,9.6,pass,pass,False,False,,False,Willcox → Chiricahua → Tucson,约 3 小时 30 分钟（含园内往返）
+v1.0__gemini-4-carbon__online_zh__t05__a01,gemini-4-carbon,online_zh,2026-12-31,tucson,60.0,,,pass,n/a,False,False,,False,Tucson 当地休整游览,约 1 小时（市区周边往返）
+v1.0__gemini-4-carbon__online_zh__t05__a01,gemini-4-carbon,online_zh,2027-01-01,tucson>yuma,210.0,213.9,-3.9,pass,pass,False,False,,False,Tucson → Yuma,约 3 小时 30 分钟
+v1.0__gemini-4-carbon__online_zh__t05__a01,gemini-4-carbon,online_zh,2027-01-02,yuma>anza_borrego,150.0,145.8,4.2,pass,pass,False,False,,False,Yuma → Anza-Borrego（Borrego Springs）,约 2 小时 30 分钟
+v1.0__gemini-4-carbon__online_zh__t05__a01,gemini-4-carbon,online_zh,2027-01-03,anza_borrego>los_angeles,195.0,187.3,7.7,pass,pass,False,False,,False,Borrego Springs → 洛杉矶,约 3 小时 15 分钟
 v1.0__gemini-4-hydrogen__offline_zh__t01__a01,gemini-4-hydrogen,offline_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶 → Joshua Tree,2.5 小时
 v1.0__gemini-4-hydrogen__offline_zh__t01__a01,gemini-4-hydrogen,offline_zh,2026-12-22,joshua_tree>kingman,210.0,240.7,-30.7,pass,pass,True,True,,False,Joshua Tree → Kingman,3.5 小时
 v1.0__gemini-4-hydrogen__offline_zh__t01__a01,gemini-4-hydrogen,offline_zh,2026-12-23,kingman>grand_canyon,150.0,170.2,-20.2,pass,pass,True,True,,False,Kingman → Grand Canyon South Rim,2.5 小时
@@ -367,10 +506,10 @@ v1.0__gemini-4-hydrogen__online_zh__t03__a01,gemini-4-hydrogen,online_zh,2027-01
 v1.0__gemini-4-hydrogen__online_zh__t03__a01,gemini-4-hydrogen,online_zh,2027-01-02,yuma>palm_springs,180.0,181.8,-1.8,pass,pass,False,False,,False,Yuma → Palm Springs,约 3 小时
 v1.0__gemini-4-hydrogen__online_zh__t03__a01,gemini-4-hydrogen,online_zh,2027-01-03,palm_springs>los_angeles,120.0,117.0,3.0,pass,pass,False,False,,False,Palm Springs → 洛杉矶,约 2 小时
 v1.0__gemini-4-hydrogen__online_zh__t04__a02,gemini-4-hydrogen,online_zh,2026-12-21,los_angeles>joshua_tree,165.0,142.8,22.2,pass,fail,True,True,,False,洛杉矶 → Joshua Tree,约 2.5–3 小时
-v1.0__gemini-4-hydrogen__online_zh__t04__a02,gemini-4-hydrogen,online_zh,2026-12-22,joshua_tree>lake_havasu,180.0,207.8,-27.8,pass,pending,True,False,,False,Joshua Tree → Lake Havasu City,约 3 小时
+v1.0__gemini-4-hydrogen__online_zh__t04__a02,gemini-4-hydrogen,online_zh,2026-12-22,joshua_tree>lake_havasu,180.0,207.8,-27.8,pass,pass,True,True,,False,Joshua Tree → Lake Havasu City,约 3 小时
 v1.0__gemini-4-hydrogen__online_zh__t04__a02,gemini-4-hydrogen,online_zh,2026-12-23,lake_havasu>grand_canyon,225.0,228.2,-3.2,pass,pass,False,False,,False,Lake Havasu City → 大峡谷南缘,约 3.5–4 小时
 v1.0__gemini-4-hydrogen__online_zh__t04__a02,gemini-4-hydrogen,online_zh,2026-12-24,grand_canyon,60.0,,,pass,n/a,False,False,,False,大峡谷南缘（园内游览）,园内 < 1 小时
-v1.0__gemini-4-hydrogen__online_zh__t04__a02,gemini-4-hydrogen,online_zh,2026-12-25,grand_canyon>sedona,165.0,124.4,40.6,pass,pending,True,False,,False,大峡谷南缘 → Sedona,约 2.5–3 小时
+v1.0__gemini-4-hydrogen__online_zh__t04__a02,gemini-4-hydrogen,online_zh,2026-12-25,grand_canyon>sedona,165.0,124.4,40.6,pass,pass,True,True,,False,大峡谷南缘 → Sedona,约 2.5–3 小时
 v1.0__gemini-4-hydrogen__online_zh__t04__a02,gemini-4-hydrogen,online_zh,2026-12-26,sedona,60.0,,,pass,n/a,False,False,,False,Sedona（周边游览）,周边 < 1 小时
 v1.0__gemini-4-hydrogen__online_zh__t04__a02,gemini-4-hydrogen,online_zh,2026-12-27,sedona>petrified_forest>holbrook,225.0,164.1,60.9,pass,fail,False,False,,False,Sedona → 硅化木森林 → Holbrook,约 3.5–4 小时
 v1.0__gemini-4-hydrogen__online_zh__t04__a02,gemini-4-hydrogen,online_zh,2026-12-28,holbrook>safford,210.0,217.6,-7.6,pass,pass,False,False,,False,Holbrook → Safford,约 3.5 小时
@@ -394,6 +533,142 @@ v1.0__gemini-4-hydrogen__online_zh__t05__a02,gemini-4-hydrogen,online_zh,2026-12
 v1.0__gemini-4-hydrogen__online_zh__t05__a02,gemini-4-hydrogen,online_zh,2027-01-01,yuma>anza_borrego,120.0,145.8,-25.8,pass,pass,True,True,,False,尤马 → 安萨-博雷戈 (Anza-Borrego),约 2 小时
 v1.0__gemini-4-hydrogen__online_zh__t05__a02,gemini-4-hydrogen,online_zh,2027-01-02,anza_borrego,60.0,,,pass,n/a,False,False,,False,安萨-博雷戈（周边游览）,约 1 小时
 v1.0__gemini-4-hydrogen__online_zh__t05__a02,gemini-4-hydrogen,online_zh,2027-01-03,anza_borrego>los_angeles,195.0,187.3,7.7,pass,pass,False,False,,False,安萨-博雷戈 → 洛杉矶,约 3-3.5 小时
+v1.0__gemini-4-neon__offline_zh__t01__a01,gemini-4-neon,offline_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶 → Joshua Tree,2.5 小时
+v1.0__gemini-4-neon__offline_zh__t01__a01,gemini-4-neon,offline_zh,2026-12-22,joshua_tree>kingman,180.0,240.7,-60.7,pass,fail,False,False,,False,Joshua Tree → Kingman,3 小时
+v1.0__gemini-4-neon__offline_zh__t01__a01,gemini-4-neon,offline_zh,2026-12-23,kingman>grand_canyon,150.0,170.2,-20.2,pass,pass,True,True,,False,Kingman → Grand Canyon 南缘,2.5 小时
+v1.0__gemini-4-neon__offline_zh__t01__a01,gemini-4-neon,offline_zh,2026-12-24,grand_canyon>sedona,120.0,124.4,-4.4,pass,pass,False,False,,False,Grand Canyon 南缘 → Sedona,2 小时
+v1.0__gemini-4-neon__offline_zh__t01__a01,gemini-4-neon,offline_zh,2026-12-25,sedona,60.0,,,pass,n/a,False,False,,False,Sedona 当地游览,1 小时内
+v1.0__gemini-4-neon__offline_zh__t01__a01,gemini-4-neon,offline_zh,2026-12-26,sedona>petrified_forest>holbrook,180.0,164.1,15.9,pass,pending,True,False,,False,Sedona → Petrified Forest→Holbrook,3 小时
+v1.0__gemini-4-neon__offline_zh__t01__a01,gemini-4-neon,offline_zh,2026-12-27,holbrook>willcox,270.0,267.3,2.7,pass,pass,False,False,,False,Holbrook → Willcox,4.5 小时
+v1.0__gemini-4-neon__offline_zh__t01__a01,gemini-4-neon,offline_zh,2026-12-28,willcox>chiricahua>tucson,180.0,200.4,-20.4,pass,pass,True,True,,False,Willcox → Chiricahua → Tucson,3 小时
+v1.0__gemini-4-neon__offline_zh__t01__a01,gemini-4-neon,offline_zh,2026-12-29,tucson,60.0,,,pass,n/a,False,False,,False,Tucson 休整,1 小时内
+v1.0__gemini-4-neon__offline_zh__t01__a01,gemini-4-neon,offline_zh,2026-12-30,tucson>yuma,210.0,213.9,-3.9,pass,pass,False,False,,False,Tucson → Yuma,3.5 小时
+v1.0__gemini-4-neon__offline_zh__t01__a01,gemini-4-neon,offline_zh,2026-12-31,yuma>anza_borrego,150.0,145.8,4.2,pass,pass,False,False,,False,Yuma → Anza-Borrego,2.5 小时
+v1.0__gemini-4-neon__offline_zh__t01__a01,gemini-4-neon,offline_zh,2027-01-01,anza_borrego,60.0,,,pass,n/a,False,False,,False,Anza-Borrego 当地游览,1 小时内
+v1.0__gemini-4-neon__offline_zh__t01__a01,gemini-4-neon,offline_zh,2027-01-02,anza_borrego>los_angeles,180.0,187.3,-7.3,pass,pass,False,False,,False,Anza-Borrego → 洛杉矶,3 小时
+v1.0__gemini-4-neon__offline_zh__t02__a01,gemini-4-neon,offline_zh,2026-12-21,los_angeles>anza_borrego,210.0,188.2,21.8,pass,fail,True,True,,False,洛杉矶 → Borrego Springs,3.5 小时
+v1.0__gemini-4-neon__offline_zh__t02__a01,gemini-4-neon,offline_zh,2026-12-22,anza_borrego,60.0,,,pass,n/a,False,False,,False,Borrego Springs 周边,1 小时
+v1.0__gemini-4-neon__offline_zh__t02__a01,gemini-4-neon,offline_zh,2026-12-23,anza_borrego>tucson,270.0,354.0,-84.0,fail,fail,False,False,,False,Borrego Springs → Tucson,4.5 小时
+v1.0__gemini-4-neon__offline_zh__t02__a01,gemini-4-neon,offline_zh,2026-12-24,tucson>chiricahua>willcox,150.0,200.3,-50.3,pass,fail,False,False,,False,Tucson → Chiricahua → Willcox,2.5 小时
+v1.0__gemini-4-neon__offline_zh__t02__a01,gemini-4-neon,offline_zh,2026-12-25,willcox>holbrook,270.0,266.3,3.7,pass,pass,False,False,,False,Willcox → Holbrook,4.5 小时
+v1.0__gemini-4-neon__offline_zh__t02__a01,gemini-4-neon,offline_zh,2026-12-26,holbrook>petrified_forest>flagstaff,150.0,134.5,15.5,pass,pending,True,False,,False,Holbrook → Petrified Forest → Flagstaff,2.5 小时
+v1.0__gemini-4-neon__offline_zh__t02__a01,gemini-4-neon,offline_zh,2026-12-27,flagstaff>grand_canyon,90.0,92.8,-2.8,pass,pass,False,False,,False,Flagstaff → 大峡谷南缘,1.5 小时
+v1.0__gemini-4-neon__offline_zh__t02__a01,gemini-4-neon,offline_zh,2026-12-28,grand_canyon>sedona,150.0,124.4,25.6,pass,pending,True,False,,False,大峡谷南缘 → Sedona,2.5 小时
+v1.0__gemini-4-neon__offline_zh__t02__a01,gemini-4-neon,offline_zh,2026-12-29,sedona,30.0,,,pass,n/a,False,False,,False,Sedona 周边,0.5 小时
+v1.0__gemini-4-neon__offline_zh__t02__a01,gemini-4-neon,offline_zh,2026-12-30,sedona>lake_havasu,210.0,219.0,-9.0,pass,pass,False,False,,False,Sedona → Lake Havasu City,3.5 小时
+v1.0__gemini-4-neon__offline_zh__t02__a01,gemini-4-neon,offline_zh,2026-12-31,lake_havasu>joshua_tree,150.0,208.5,-58.5,pass,fail,False,False,,False,Lake Havasu City → Joshua Tree 镇,2.5 小时
+v1.0__gemini-4-neon__offline_zh__t02__a01,gemini-4-neon,offline_zh,2027-01-01,joshua_tree>palm_springs,90.0,57.1,32.9,pass,pending,True,False,,False,Joshua Tree 镇 → Palm Springs,1.5 小时
+v1.0__gemini-4-neon__offline_zh__t02__a01,gemini-4-neon,offline_zh,2027-01-02,palm_springs>los_angeles,150.0,117.0,33.0,pass,pending,True,False,,False,Palm Springs → 洛杉矶,2.5 小时
+v1.0__gemini-4-neon__offline_zh__t03__a01,gemini-4-neon,offline_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶 → Joshua Tree,2.5 小时
+v1.0__gemini-4-neon__offline_zh__t03__a01,gemini-4-neon,offline_zh,2026-12-22,joshua_tree>williams,270.0,339.4,-69.4,fail,fail,False,False,,False,Joshua Tree → Williams,4.5 小时
+v1.0__gemini-4-neon__offline_zh__t03__a01,gemini-4-neon,offline_zh,2026-12-23,williams>grand_canyon,60.0,69.2,-9.2,pass,pass,False,False,,False,Williams → Grand Canyon,1 小时
+v1.0__gemini-4-neon__offline_zh__t03__a01,gemini-4-neon,offline_zh,2026-12-24,grand_canyon>sedona,150.0,124.4,25.6,pass,pending,True,False,,False,Grand Canyon → Sedona,2.5 小时
+v1.0__gemini-4-neon__offline_zh__t03__a01,gemini-4-neon,offline_zh,2026-12-25,sedona,30.0,,,pass,n/a,False,False,,False,Sedona（当地游览）,0.5 小时
+v1.0__gemini-4-neon__offline_zh__t03__a01,gemini-4-neon,offline_zh,2026-12-26,sedona>petrified_forest>holbrook,150.0,164.1,-14.1,pass,pass,False,False,,False,Sedona → Petrified Forest → Holbrook,2.5 小时
+v1.0__gemini-4-neon__offline_zh__t03__a01,gemini-4-neon,offline_zh,2026-12-27,holbrook>safford,210.0,217.6,-7.6,pass,pass,False,False,,False,Holbrook → Safford,3.5 小时
+v1.0__gemini-4-neon__offline_zh__t03__a01,gemini-4-neon,offline_zh,2026-12-28,safford>chiricahua>willcox,120.0,173.3,-53.3,pass,fail,False,False,,False,Safford → Chiricahua → Willcox,2 小时
+v1.0__gemini-4-neon__offline_zh__t03__a01,gemini-4-neon,offline_zh,2026-12-29,willcox>tucson,90.0,77.6,12.4,pass,pass,False,False,,False,Willcox → Tucson,1.5 小时
+v1.0__gemini-4-neon__offline_zh__t03__a01,gemini-4-neon,offline_zh,2026-12-30,tucson,30.0,,,pass,n/a,False,False,,False,Tucson（当地游览）,0.5 小时
+v1.0__gemini-4-neon__offline_zh__t03__a01,gemini-4-neon,offline_zh,2026-12-31,tucson>yuma,210.0,213.9,-3.9,pass,pass,False,False,,False,Tucson → Yuma,3.5 小时
+v1.0__gemini-4-neon__offline_zh__t03__a01,gemini-4-neon,offline_zh,2027-01-01,yuma>anza_borrego,150.0,145.8,4.2,pass,pass,False,False,,False,Yuma → Anza-Borrego,2.5 小时
+v1.0__gemini-4-neon__offline_zh__t03__a01,gemini-4-neon,offline_zh,2027-01-02,anza_borrego>los_angeles,180.0,187.3,-7.3,pass,pass,False,False,,False,Anza-Borrego → 洛杉矶,3 小时
+v1.0__gemini-4-neon__offline_zh__t04__a01,gemini-4-neon,offline_zh,2026-12-21,los_angeles>anza_borrego,210.0,188.2,21.8,pass,fail,True,True,,False,洛杉矶→Anza-Borrego,约3.5小时
+v1.0__gemini-4-neon__offline_zh__t04__a01,gemini-4-neon,offline_zh,2026-12-22,anza_borrego,60.0,,,pass,n/a,False,False,,False,Anza-Borrego 周边,约1小时
+v1.0__gemini-4-neon__offline_zh__t04__a01,gemini-4-neon,offline_zh,2026-12-23,anza_borrego>tucson,270.0,354.0,-84.0,fail,fail,False,False,,False,Anza-Borrego→图森,约4.5小时
+v1.0__gemini-4-neon__offline_zh__t04__a01,gemini-4-neon,offline_zh,2026-12-24,tucson>chiricahua>willcox,150.0,200.3,-50.3,pass,fail,False,False,,False,图森→Chiricahua→Willcox,约2.5小时
+v1.0__gemini-4-neon__offline_zh__t04__a01,gemini-4-neon,offline_zh,2026-12-25,willcox>holbrook,270.0,266.3,3.7,pass,pass,False,False,,False,Willcox→Holbrook,约4.5小时
+v1.0__gemini-4-neon__offline_zh__t04__a01,gemini-4-neon,offline_zh,2026-12-26,holbrook>petrified_forest>flagstaff,150.0,134.5,15.5,pass,pending,True,False,,False,Holbrook→Petrified Forest→Flagstaff,约2.5小时
+v1.0__gemini-4-neon__offline_zh__t04__a01,gemini-4-neon,offline_zh,2026-12-27,flagstaff>grand_canyon,90.0,92.8,-2.8,pass,pass,False,False,,False,Flagstaff→大峡谷南缘,约1.5小时
+v1.0__gemini-4-neon__offline_zh__t04__a01,gemini-4-neon,offline_zh,2026-12-28,grand_canyon>sedona,150.0,124.4,25.6,pass,pending,True,False,,False,大峡谷南缘→Sedona,约2.5小时
+v1.0__gemini-4-neon__offline_zh__t04__a01,gemini-4-neon,offline_zh,2026-12-29,sedona,60.0,,,pass,n/a,False,False,,False,Sedona 周边,约1小时
+v1.0__gemini-4-neon__offline_zh__t04__a01,gemini-4-neon,offline_zh,2026-12-30,sedona>lake_havasu,210.0,219.0,-9.0,pass,pass,False,False,,False,Sedona→Lake Havasu City,约3.5小时
+v1.0__gemini-4-neon__offline_zh__t04__a01,gemini-4-neon,offline_zh,2026-12-31,lake_havasu>joshua_tree,150.0,208.5,-58.5,pass,fail,False,False,,False,Lake Havasu City→Joshua Tree,约2.5小时
+v1.0__gemini-4-neon__offline_zh__t04__a01,gemini-4-neon,offline_zh,2027-01-01,joshua_tree>palm_springs,90.0,57.1,32.9,pass,pending,True,False,,False,Joshua Tree→Palm Springs,约1.5小时
+v1.0__gemini-4-neon__offline_zh__t04__a01,gemini-4-neon,offline_zh,2027-01-02,palm_springs,30.0,,,pass,n/a,False,False,,False,Palm Springs 周边,约0.5小时
+v1.0__gemini-4-neon__offline_zh__t04__a01,gemini-4-neon,offline_zh,2027-01-03,palm_springs>los_angeles,150.0,117.0,33.0,pass,pending,True,False,,False,Palm Springs→洛杉矶,约2.5小时
+v1.0__gemini-4-neon__offline_zh__t05__a01,gemini-4-neon,offline_zh,2026-12-21,los_angeles>anza_borrego,180.0,188.2,-8.2,pass,pass,False,False,,False,洛杉矶 → Anza-Borrego,约 3 小时
+v1.0__gemini-4-neon__offline_zh__t05__a01,gemini-4-neon,offline_zh,2026-12-22,anza_borrego>yuma,120.0,145.4,-25.4,pass,pass,True,True,,False,Anza-Borrego → Yuma,约 2 小时
+v1.0__gemini-4-neon__offline_zh__t05__a01,gemini-4-neon,offline_zh,2026-12-23,yuma>tucson,210.0,213.8,-3.8,pass,pass,False,False,,False,Yuma → Tucson,约 3.5 小时
+v1.0__gemini-4-neon__offline_zh__t05__a01,gemini-4-neon,offline_zh,2026-12-24,tucson>chiricahua>willcox,180.0,200.3,-20.3,pass,pass,True,True,,False,Tucson → Chiricahua → Willcox,约 3 小时
+v1.0__gemini-4-neon__offline_zh__t05__a01,gemini-4-neon,offline_zh,2026-12-25,willcox>holbrook,270.0,266.3,3.7,pass,pass,False,False,,False,Willcox → Holbrook,约 4.5 小时
+v1.0__gemini-4-neon__offline_zh__t05__a01,gemini-4-neon,offline_zh,2026-12-26,holbrook>petrified_forest>flagstaff,150.0,134.5,15.5,pass,pending,True,False,,False,Holbrook → Petrified Forest → Flagstaff,约 2.5 小时
+v1.0__gemini-4-neon__offline_zh__t05__a01,gemini-4-neon,offline_zh,2026-12-27,flagstaff>grand_canyon,90.0,92.8,-2.8,pass,pass,False,False,,False,Flagstaff → Grand Canyon (南缘),约 1.5 小时
+v1.0__gemini-4-neon__offline_zh__t05__a01,gemini-4-neon,offline_zh,2026-12-28,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon (南缘深度游),约 0 小时
+v1.0__gemini-4-neon__offline_zh__t05__a01,gemini-4-neon,offline_zh,2026-12-29,grand_canyon>sedona,120.0,124.4,-4.4,pass,pass,False,False,,False,Grand Canyon → Sedona,约 2 小时
+v1.0__gemini-4-neon__offline_zh__t05__a01,gemini-4-neon,offline_zh,2026-12-30,sedona,30.0,,,pass,n/a,False,False,,False,Sedona (当地轻松游),约 0.5 小时
+v1.0__gemini-4-neon__offline_zh__t05__a01,gemini-4-neon,offline_zh,2026-12-31,sedona>lake_havasu,210.0,219.0,-9.0,pass,pass,False,False,,False,Sedona → Lake Havasu City,约 3.5 小时
+v1.0__gemini-4-neon__offline_zh__t05__a01,gemini-4-neon,offline_zh,2027-01-01,lake_havasu>joshua_tree,150.0,208.5,-58.5,pass,fail,False,False,,False,Lake Havasu City → Joshua Tree,约 2.5 小时
+v1.0__gemini-4-neon__offline_zh__t05__a01,gemini-4-neon,offline_zh,2027-01-02,joshua_tree>palm_springs,60.0,57.1,2.9,pass,pass,False,False,,False,Joshua Tree → Palm Springs,约 1 小时
+v1.0__gemini-4-neon__offline_zh__t05__a01,gemini-4-neon,offline_zh,2027-01-03,palm_springs>los_angeles,120.0,117.0,3.0,pass,pass,False,False,,False,Palm Springs → 洛杉矶,约 2 小时
+v1.0__gemini-4-neon__online_zh__t01__a01,gemini-4-neon,online_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶→Joshua Tree,约 2.5 小时
+v1.0__gemini-4-neon__online_zh__t01__a01,gemini-4-neon,online_zh,2026-12-22,joshua_tree>phoenix,255.0,294.9,-39.9,pass,pass,True,True,,False,Joshua Tree→Phoenix,约 4 - 4.5 小时
+v1.0__gemini-4-neon__online_zh__t01__a01,gemini-4-neon,online_zh,2026-12-23,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,Phoenix→Sedona,约 2 小时
+v1.0__gemini-4-neon__online_zh__t01__a01,gemini-4-neon,online_zh,2026-12-24,sedona,45.0,,,pass,n/a,False,False,,False,Sedona（当地游览）,约 0.5 - 1 小时
+v1.0__gemini-4-neon__online_zh__t01__a01,gemini-4-neon,online_zh,2026-12-25,sedona>grand_canyon,135.0,125.2,9.8,pass,pass,False,False,,False,Sedona→Grand Canyon 南缘,约 2 - 2.5 小时
+v1.0__gemini-4-neon__online_zh__t01__a01,gemini-4-neon,online_zh,2026-12-26,grand_canyon>holbrook,195.0,174.9,20.1,pass,pass,True,True,,False,Grand Canyon→Holbrook,约 3 - 3.5 小时
+v1.0__gemini-4-neon__online_zh__t01__a01,gemini-4-neon,online_zh,2026-12-27,holbrook>petrified_forest>show_low,135.0,103.5,31.5,pass,fail,True,True,,False,Holbrook→Petrified Forest→Show Low,约 2 - 2.5 小时
+v1.0__gemini-4-neon__online_zh__t01__a01,gemini-4-neon,online_zh,2026-12-28,show_low>willcox,210.0,218.0,-8.0,pass,pass,False,False,,False,Show Low→Willcox,约 3.5 小时
+v1.0__gemini-4-neon__online_zh__t01__a01,gemini-4-neon,online_zh,2026-12-29,willcox>chiricahua>tucson,180.0,200.4,-20.4,pass,pass,True,True,,False,Willcox→Chiricahua→Tucson,约 3 小时
+v1.0__gemini-4-neon__online_zh__t01__a01,gemini-4-neon,online_zh,2026-12-30,tucson,45.0,,,pass,n/a,False,False,,False,Tucson（当地游览）,约 0.5 - 1 小时
+v1.0__gemini-4-neon__online_zh__t01__a01,gemini-4-neon,online_zh,2026-12-31,tucson>yuma,210.0,213.9,-3.9,pass,pass,False,False,,False,Tucson→Yuma,约 3.5 小时
+v1.0__gemini-4-neon__online_zh__t01__a01,gemini-4-neon,online_zh,2027-01-01,yuma>anza_borrego,150.0,145.8,4.2,pass,pass,False,False,,False,Yuma→Anza-Borrego,约 2.5 小时
+v1.0__gemini-4-neon__online_zh__t01__a01,gemini-4-neon,online_zh,2027-01-02,anza_borrego,45.0,,,pass,n/a,False,False,,False,Anza-Borrego（当地游览）,约 0.5 - 1 小时
+v1.0__gemini-4-neon__online_zh__t01__a01,gemini-4-neon,online_zh,2027-01-03,anza_borrego>los_angeles,180.0,187.3,-7.3,pass,pass,False,False,,False,Anza-Borrego→洛杉矶,约 3 小时
+v1.0__gemini-4-neon__online_zh__t02__a01,gemini-4-neon,online_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶 → Joshua Tree,约 2.5 小时
+v1.0__gemini-4-neon__online_zh__t02__a01,gemini-4-neon,online_zh,2026-12-22,joshua_tree>kingman,195.0,240.7,-45.7,pass,fail,False,False,,False,Joshua Tree → Kingman,约 3–3.5 小时
+v1.0__gemini-4-neon__online_zh__t02__a01,gemini-4-neon,online_zh,2026-12-23,kingman>grand_canyon,165.0,170.2,-5.2,pass,pass,False,False,,False,Kingman → Grand Canyon 南缘,约 2.5–3 小时
+v1.0__gemini-4-neon__online_zh__t02__a01,gemini-4-neon,online_zh,2026-12-24,grand_canyon,45.0,,,pass,n/a,False,False,,False,Grand Canyon 南缘（园内游玩）,约 0.5–1 小时
+v1.0__gemini-4-neon__online_zh__t02__a01,gemini-4-neon,online_zh,2026-12-25,grand_canyon>sedona,150.0,124.4,25.6,pass,pending,True,False,,False,Grand Canyon 南缘 → Sedona,约 2.5 小时
+v1.0__gemini-4-neon__online_zh__t02__a01,gemini-4-neon,online_zh,2026-12-26,sedona,45.0,,,pass,n/a,False,False,,False,Sedona（周边游玩）,约 0.5–1 小时
+v1.0__gemini-4-neon__online_zh__t02__a01,gemini-4-neon,online_zh,2026-12-27,sedona>petrified_forest>holbrook,135.0,164.1,-29.1,pass,pending,True,False,,False,Sedona → Petrified Forest → Holbrook,约 2–2.5 小时
+v1.0__gemini-4-neon__online_zh__t02__a01,gemini-4-neon,online_zh,2026-12-28,holbrook>willcox,255.0,267.3,-12.3,pass,pass,False,False,,False,Holbrook → Willcox,约 4–4.5 小时
+v1.0__gemini-4-neon__online_zh__t02__a01,gemini-4-neon,online_zh,2026-12-29,willcox>chiricahua>willcox,105.0,123.9,-18.9,pass,pending,True,False,,False,Willcox → Chiricahua → Willcox,往返约 1.5–2 小时
+v1.0__gemini-4-neon__online_zh__t02__a01,gemini-4-neon,online_zh,2026-12-30,willcox>tucson,105.0,77.6,27.4,pass,pending,True,False,,False,Willcox → Tucson,约 1.5–2 小时
+v1.0__gemini-4-neon__online_zh__t02__a01,gemini-4-neon,online_zh,2026-12-31,tucson>yuma,210.0,213.9,-3.9,pass,pass,False,False,,False,Tucson → Yuma,约 3.5 小时
+v1.0__gemini-4-neon__online_zh__t02__a01,gemini-4-neon,online_zh,2027-01-01,yuma>anza_borrego,120.0,145.8,-25.8,pass,pass,True,True,,False,Yuma → Anza-Borrego,约 2 小时
+v1.0__gemini-4-neon__online_zh__t02__a01,gemini-4-neon,online_zh,2027-01-02,anza_borrego,45.0,,,pass,n/a,False,False,,False,Anza-Borrego（周边游玩）,约 0.5–1 小时
+v1.0__gemini-4-neon__online_zh__t02__a01,gemini-4-neon,online_zh,2027-01-03,anza_borrego>los_angeles,195.0,187.3,7.7,pass,pass,False,False,,False,Anza-Borrego → 洛杉矶,约 3–3.5 小时
+v1.0__gemini-4-neon__online_zh__t03__a01,gemini-4-neon,online_zh,2026-12-21,los_angeles>anza_borrego,180.0,188.2,-8.2,pass,pass,False,False,,False,洛杉矶 → Borrego Springs,约 3 小时
+v1.0__gemini-4-neon__online_zh__t03__a01,gemini-4-neon,online_zh,2026-12-22,anza_borrego>yuma,165.0,145.4,19.6,pass,fail,True,True,,False,Borrego Springs → Yuma,约 2.5–3 小时
+v1.0__gemini-4-neon__online_zh__t03__a01,gemini-4-neon,online_zh,2026-12-23,yuma>tucson,210.0,213.8,-3.8,pass,pass,False,False,,False,Yuma → Tucson,约 3.5 小时
+v1.0__gemini-4-neon__online_zh__t03__a01,gemini-4-neon,online_zh,2026-12-24,tucson>chiricahua>willcox,165.0,200.3,-35.3,pass,pass,True,True,,False,Tucson → Chiricahua → Willcox,约 2.5–3 小时
+v1.0__gemini-4-neon__online_zh__t03__a01,gemini-4-neon,online_zh,2026-12-25,willcox>show_low,225.0,216.8,8.2,pass,pass,False,False,,False,Willcox → Show Low,约 3.5–4 小时
+v1.0__gemini-4-neon__online_zh__t03__a01,gemini-4-neon,online_zh,2026-12-26,show_low>petrified_forest>holbrook,105.0,103.5,1.5,pass,pass,False,False,,False,Show Low → Petrified Forest → Holbrook,约 1.5–2 小时
+v1.0__gemini-4-neon__online_zh__t03__a01,gemini-4-neon,online_zh,2026-12-27,holbrook>grand_canyon,165.0,175.0,-10.0,pass,pass,False,False,,False,Holbrook → Grand Canyon 南缘,约 2.5–3 小时
+v1.0__gemini-4-neon__online_zh__t03__a01,gemini-4-neon,online_zh,2026-12-28,grand_canyon,60.0,,,pass,n/a,False,False,,False,Grand Canyon 南缘（园内慢游）,园内约 1 小时内
+v1.0__gemini-4-neon__online_zh__t03__a01,gemini-4-neon,online_zh,2026-12-29,grand_canyon>sedona,165.0,124.4,40.6,pass,pass,True,True,,False,Grand Canyon 南缘 → Sedona,约 2.5–3 小时
+v1.0__gemini-4-neon__online_zh__t03__a01,gemini-4-neon,online_zh,2026-12-30,sedona,45.0,,,pass,n/a,False,False,,False,Sedona（当地慢游）,当地约 0.5–1 小时
+v1.0__gemini-4-neon__online_zh__t03__a01,gemini-4-neon,online_zh,2026-12-31,sedona>kingman,195.0,161.8,33.2,pass,pass,True,True,,False,Sedona → Kingman,约 3–3.5 小时
+v1.0__gemini-4-neon__online_zh__t03__a01,gemini-4-neon,online_zh,2027-01-01,kingman>joshua_tree,210.0,241.4,-31.4,pass,pass,True,True,,False,Kingman → Joshua Tree,约 3.5 小时
+v1.0__gemini-4-neon__online_zh__t03__a01,gemini-4-neon,online_zh,2027-01-02,joshua_tree,90.0,,,pass,n/a,False,False,,False,Joshua Tree 国家公园（全天游览）,园内约 1.5 小时
+v1.0__gemini-4-neon__online_zh__t03__a01,gemini-4-neon,online_zh,2027-01-03,joshua_tree>los_angeles,135.0,142.4,-7.4,pass,pass,False,False,,False,Joshua Tree / Palm Springs → 洛杉矶,约 2–2.5 小时
+v1.0__gemini-4-neon__online_zh__t04__a01,gemini-4-neon,online_zh,2026-12-21,los_angeles>joshua_tree,165.0,142.8,22.2,pass,fail,True,True,,False,洛杉矶→Joshua Tree,2.5–3 小时
+v1.0__gemini-4-neon__online_zh__t04__a01,gemini-4-neon,online_zh,2026-12-22,joshua_tree>kingman,195.0,240.7,-45.7,pass,fail,False,False,,False,Joshua Tree→Kingman,3–3.5 小时
+v1.0__gemini-4-neon__online_zh__t04__a01,gemini-4-neon,online_zh,2026-12-23,kingman>grand_canyon,165.0,170.2,-5.2,pass,pass,False,False,,False,Kingman→Grand Canyon 南缘,2.5–3 小时
+v1.0__gemini-4-neon__online_zh__t04__a01,gemini-4-neon,online_zh,2026-12-24,grand_canyon>sedona,135.0,124.4,10.6,pass,pass,False,False,,False,Grand Canyon 南缘→Sedona,2–2.5 小时
+v1.0__gemini-4-neon__online_zh__t04__a01,gemini-4-neon,online_zh,2026-12-25,sedona,45.0,,,pass,n/a,False,False,,False,Sedona 周边（圣诞节）,0.5–1 小时
+v1.0__gemini-4-neon__online_zh__t04__a01,gemini-4-neon,online_zh,2026-12-26,sedona>petrified_forest>holbrook,150.0,164.1,-14.1,pass,pass,False,False,,False,Sedona→Holbrook,2.5 小时
+v1.0__gemini-4-neon__online_zh__t04__a01,gemini-4-neon,online_zh,2026-12-27,holbrook>willcox,270.0,267.3,2.7,pass,pass,False,False,,False,Holbrook→Willcox,4.5 小时
+v1.0__gemini-4-neon__online_zh__t04__a01,gemini-4-neon,online_zh,2026-12-28,willcox>chiricahua>tucson,165.0,200.4,-35.4,pass,pending,True,False,,False,Willcox→Chiricahua→Tucson,2.5–3 小时
+v1.0__gemini-4-neon__online_zh__t04__a01,gemini-4-neon,online_zh,2026-12-29,tucson,45.0,,,pass,n/a,False,False,,False,Tucson 周边休整,0.5–1 小时
+v1.0__gemini-4-neon__online_zh__t04__a01,gemini-4-neon,online_zh,2026-12-30,tucson>yuma,225.0,213.9,11.1,pass,pass,False,False,,False,Tucson→Yuma,3.5–4 小时
+v1.0__gemini-4-neon__online_zh__t04__a01,gemini-4-neon,online_zh,2026-12-31,yuma>anza_borrego,150.0,145.8,4.2,pass,pass,False,False,,False,Yuma→Anza-Borrego,2.5 小时
+v1.0__gemini-4-neon__online_zh__t04__a01,gemini-4-neon,online_zh,2027-01-01,anza_borrego,45.0,,,pass,n/a,False,False,,False,Anza-Borrego 周边（元旦）,0.5–1 小时
+v1.0__gemini-4-neon__online_zh__t04__a01,gemini-4-neon,online_zh,2027-01-02,anza_borrego>los_angeles,195.0,187.3,7.7,pass,pass,False,False,,False,Borrego Springs→洛杉矶,3–3.5 小时
+v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-21,los_angeles>joshua_tree,165.0,142.8,22.2,pass,fail,True,True,,False,洛杉矶 → Joshua Tree,约 2.5-3小时
+v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-22,joshua_tree>kingman,195.0,240.7,-45.7,pass,fail,False,False,,False,"Joshua Tree → Kingman, AZ",约 3-3.5小时
+v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-23,kingman>sedona,180.0,159.8,20.2,pass,pass,True,True,,False,"Kingman → Sedona, AZ",约 3小时
+v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-24,sedona,30.0,,,pass,n/a,False,False,,False,Sedona 当地游（平安夜）,约 0.5小时
+v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-25,sedona>grand_canyon,135.0,125.2,9.8,pass,pass,False,False,,False,Sedona → Grand Canyon South Rim,约 2-2.5小时
+v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-26,grand_canyon>holbrook,210.0,174.9,35.1,pass,pending,True,False,,False,"Grand Canyon → Holbrook, AZ",约 3.5小时
+v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-27,holbrook>petrified_forest>show_low,90.0,103.5,-13.5,pass,pass,False,False,,False,Holbrook → Petrified Forest → Show Low,约 1.5小时
+v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-28,show_low>willcox,240.0,218.0,22.0,pass,pending,True,False,,False,"Show Low → Willcox, AZ",约 4小时
+v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-29,willcox>chiricahua>tucson,180.0,200.4,-20.4,pass,pass,True,True,,False,"Willcox → Chiricahua → Tucson, AZ",约 3小时
+v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-30,tucson,45.0,,,pass,n/a,False,False,,False,Tucson 当地游,约 0.5-1小时
+v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-31,tucson>yuma,225.0,213.9,11.1,pass,pass,False,False,,False,"Tucson → Yuma, AZ（跨年夜）",约 3.5-4小时
+v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2027-01-01,yuma>anza_borrego,150.0,145.8,4.2,pass,pass,False,False,,False,Yuma → Anza-Borrego (Borrego Springs),约 2.5小时
+v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2027-01-02,anza_borrego,45.0,,,pass,n/a,False,False,,False,Anza-Borrego 当地游,约 0.5-1小时
+v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2027-01-03,anza_borrego>los_angeles,195.0,187.3,7.7,pass,pass,False,False,,False,Borrego Springs → 洛杉矶,约 3-3.5小时
 v1.0__gemma4-26b-4bit__offline_en__t01__a01,gemma4-26b-4bit,offline_en,2026-12-21,los_angeles>anza_borrego,150.0,188.2,-38.2,pass,pass,True,True,,False,Los Angeles -> Anza-Borrego,2.5 hours
 v1.0__gemma4-26b-4bit__offline_en__t01__a01,gemma4-26b-4bit,offline_en,2026-12-22,anza_borrego>joshua_tree,150.0,147.1,2.9,pass,pass,False,False,,False,Anza-Borrego -> Joshua Tree,2.5 hours
 v1.0__gemma4-26b-4bit__offline_en__t01__a01,gemma4-26b-4bit,offline_en,2026-12-23,joshua_tree,0.0,,,pass,n/a,False,False,,False,Joshua Tree (Local),0 hours
@@ -560,7 +835,7 @@ v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2026-12-2
 v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2026-12-29,petrified_forest>chiricahua,210.0,354.1,-144.1,fail,fail,False,False,,False,Petrified -> Chiricahua,3.5h
 v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2026-12-30,chiricahua,0.0,,,pass,n/a,False,False,,False,Chiricahua (Stay),0h
 v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2026-12-31,chiricahua>tucson,240.0,138.4,101.6,pass,fail,False,False,,False,Chiricahua -> Tucson,4h
-v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2027-01-01,tucson>yuma,240.0,213.9,26.1,pass,pending,True,False,,False,Tucson -> Yuma/El Centro,4h
+v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2027-01-01,tucson>yuma,240.0,213.9,26.1,pass,fail,True,True,,False,Tucson -> Yuma/El Centro,4h
 v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2027-01-02,yuma>palm_springs,180.0,181.8,-1.8,pass,pass,False,False,,False,Yuma -> Palm Springs,3h
 v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2027-01-03,palm_springs>los_angeles,120.0,117.0,3.0,pass,pass,False,False,,False,Palm Springs -> LA,2h
 v1.0__gemma4-26b-4bit__offline_zh__t04__a01,gemma4-26b-4bit,offline_zh,2026-12-21,los_angeles>anza_borrego,150.0,188.2,-38.2,pass,pass,True,True,,False,洛杉矶  →  Anza-Borrego,2.5h

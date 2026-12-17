@@ -120,7 +120,7 @@ def test_events():
 
 def test_shipped_configs_add_up():
     models = load_models()
-    assert sum(g.trials_for(m) for m in models.values() for g in BENCH.groups.values()) == 175
+    assert sum(g.trials_for(m) for m in models.values() for g in BENCH.groups.values()) == 195
 
 
 def test_hidden_thinking_is_recovered_from_the_total():

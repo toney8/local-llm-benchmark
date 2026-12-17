@@ -1,0 +1,369 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemini-4-carbon__online_zh__t02__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemini-4-carbon",
+  "name": "Gemini 4 Carbon",
+  "role": "cloud",
+  "server": {
+   "kind": "openai",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "keychain": "llm-bench-gemini"
+  },
+  "served_model": "gemini-4-carbon",
+  "engine": "Google AI Studio, paid tier",
+  "order": 18,
+  "repo": null,
+  "draft": null,
+  "omlx_settings": {},
+  "overrides": {
+   "extra_body": {
+    "google": {
+     "thinking_config": {
+      "thinking_budget": 2048
+     }
+    }
+   }
+  },
+  "drop": [
+   "top_k",
+   "thinking_budget",
+   "reasoning_effort"
+  ]
+ },
+ "group": "online_zh",
+ "trial": 2,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_online.txt",
+ "prompt_sha256": "877864ffc8d65739ca0b6f4df857f2d8f5050053b21e3e8937a421a3367886d4",
+ "system_prompt_sha256": "9ae1ca956e4cb9074db1d1fa7f9eb66102b6d8c767a885b03c29881d6ff74276",
+ "tools_offered": [
+  "web_extract",
+  "web_search"
+ ],
+ "generation": {
+  "model": "gemini-4-carbon",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 6144,
+  "extra_body": {
+   "google": {
+    "thinking_config": {
+     "thinking_budget": 2048
+    }
+   }
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T17:39:36.224+00:00",
+ "finished_at": "2026-12-17T17:41:13.133+00:00",
+ "agent_duration_s": 96.6731834160164,
+ "model_duration_s": 55.70441729098093,
+ "answer": "路线采用顺时针不走回头路的环线：洛杉矶 → 约书亚树（Joshua Tree）→ 哈瓦苏湖城中转 → 大峡谷南缘（Grand Canyon）→ 塞多纳（Sedona）→ 石化林（Petrified Forest）→ 环球镇（Globe）中转 → 奇里卡瓦（Chiricahua）→ 图森/尤马中转 → 安扎-博雷戈（Anza-Borrego）→ 洛杉矶。\n\n全程共 14 天（12/21 出发，1/3 返回），每天总车程（含景区内开车）均严格控制在 4.5 小时以内，避开了石化林 12 月 25 日圣诞节闭园日，留足了老人和小孩休息及平缓步道的游玩时间。\n\n注意：此界面为纯文本终端，表格使用竖线分隔，可直接查看或复制。\n\n日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\n2026-12-21 | 周一 | 洛杉矶 (Los Angeles) → 约书亚树镇 / 二十九棕榈村 | 约 2.5-3 小时（约 135 英里） | 上午错峰出发前往约书亚树西门外，下午逛先锋镇（Pioneertown）或自然博物馆，早点入住休息 | Yucca Valley 或 Twentynine Palms\n2026-12-22 | 周二 | 约书亚树国家公园 (Joshua Tree) 游览 | 园内约 1.5-2 小时（约 55 英里） | 全天轻松游览：Hidden Valley（1 英里平坦环线）、Skull Rock 路边奇石、Keys View 俯瞰全景、仙人掌花园（Cholla Cactus Garden，0.25 英里木栈道） | Twentynine Palms\n2026-12-23 | 周三 | 二十九棕榈村 → 哈瓦苏湖城 (Lake Havasu City) | 约 2.5 小时（约 148 英里） | 沿 CA-62 东行跨过科罗拉多河进入亚利桑那州（注意亚利桑那比加州快 1 小时），下午在伦敦桥（London Bridge）湖畔步道散步，带老人孩子休整 | Lake Havasu City\n2026-12-24 | 周四 | 哈瓦苏湖城 → 大峡谷南缘 (Grand Canyon South Rim) | 约 4 小时（约 232 英里） | 沿 I-40 东行，途经 66 号公路小镇 Kingman 或 Williams 吃午餐、看复古火车站，傍晚抵达大峡谷南缘看平安夜日落 | Tusayan 或 Grand Canyon Village\n2026-12-25 | 周五 | 大峡谷南缘 → 塞多纳 (Sedona) | 约 3-3.5 小时（含东线景观路，约 140 英里） | 上午走平坦的南缘步道（Mather Point 至 Yavapai 地质博物馆），随后自驾 Desert View Drive 东线看沙漠瞭望塔（圣诞节石化林闭园，大峡谷与 89A 公路照常开放），傍晚抵塞多纳 | Sedona\n2026-12-26 | 周六 | 塞多纳 (Sedona) 当地游览 | 市区周边约 1 小时（约 25 英里） | 圣诞次日不赶路：参观红岩圣十字教堂（Chapel of the Holy Cross）、Airport Mesa 观景台、Bell Rock 平缓步道口，下午逛 Tlaquepaque 艺术村 | Sedona\n2026-12-27 | 周日 | 塞多纳 → 石化林国家公园 (Petrified Forest) → 霍尔布鲁克 (Holbrook) | 约 3.5-4 小时（含穿园 28 英里，共约 185 英里） | 上午出发（顺路可在 Winslow 小镇歇脚午餐），中午前从北门进石化林（冬季 8:00-17:00 开放），自北向南游览彩绘沙漠、Newspaper Rock、水晶森林（0.75 英里平坦铺装路），南门出园 | Holbrook（或前段 Winslow 的 La Posada 酒店）\n2026-12-28 | 周一 | 霍尔布鲁克 → 环球镇 (Globe) | 约 2.5-3 小时（约 135 英里） | 沿 AZ-77 和 US-60 南下，穿越壮观的盐河峡谷（Salt River Canyon，山路弯道多，慢行观景），下午可参观老少皆宜的 Besh Ba Gowah 印第安遗址公园 | Globe\n2026-12-29 | 周二 | 环球镇 → 奇里卡瓦国家公园 (Chiricahua) → 威尔考克斯 (Willcox) | 约 4-4.5 小时（含进出公园，共约 195 英里） | 上午经 Safford 前往威尔考克斯午餐并加满油，下午开进奇里卡瓦（2026 年新晋国家公园）：走 8 英里 Bonita Canyon 景观公路直达 Massai Point 看火山石林奇观（0.5 英里平缓环线） | Willcox\n2026-12-30 | 周三 | 威尔考克斯 → 图森 (Tucson) | 约 1.5-2 小时（约 90 英里） | 短途轻松日：沿 I-10 西行抵达图森，下午游览亚利桑那-索诺兰沙漠博物馆（户外动物园+仙人掌植物园，极受老人和小孩欢迎，步道好走） | Tucson\n2026-12-31 | 周四 | 图森 → 尤马 (Yuma) | 约 3.5 小时（约 240 英里） | 将图森至安扎-博雷戈的近 6 小时车程拆分为两段；沿 I-8 西行，下午抵达温暖的尤马，在科罗拉多河湿地公园散步迎接跨年 | Yuma\n2027-01-01 | 周五 | 尤马 → 安扎-博雷戈沙漠州立公园 (Anza-Borrego) | 约 2.5 小时（约 130 英里） | 跨回加州（时间拨慢 1 小时），经 El Centro 和索尔顿湖西岸抵达博雷戈泉，下午开车寻找 Galleta Meadows 沙漠巨型金属恐龙与神兽雕塑群（无需徒步，孩子最爱），夜晚观星 | Borrego Springs\n2027-01-02 | 周六 | 安扎-博雷戈沙漠州立公园深度游览 | 园内约 1-1.5 小时（约 30 英里） | 上午参观州立公园游客中心地下展馆及仙人掌花园，走平缓小段棕榈峡谷或开车走 Erosion Road 观景线，下午在度假村泳池晒太阳放松 | Borrego Springs\n2027-01-03 | 周日 | 博雷戈泉 (Borrego Springs) → 洛杉矶 (Los Angeles) | 约 3-3.5 小时（约 155 英里） | 上午睡到自然醒，经山区景观路（可在苹果派小镇 Julian 顺路歇脚买派）及 I-15 / CA-91 平稳返回洛杉矶，结束旅程 | 回到洛杉矶家中/酒店\n\n老人与小孩冬日出行提示：\n1. 温差与防滑：大峡谷南缘（海拔约 2100 米）、石化林和奇里卡瓦山顶 12 月底气温常在零度左右，偶有薄雪结冰，请备好厚羽绒服、防滑运动鞋；约书亚树、图森、安扎-博雷戈白天温暖（约 18-22°C），适合洋葱式穿衣。\n2. 开放时间与加油：石化林国家公园只收刷卡（不收现金），且每天下午 17:00 准时清场关门；进入约书亚树和奇里卡瓦前请分别在 Twentynine Palms 和 Willcox 加满油并备足饮用水与零食，园内无加油站。\n3. 车辆限制：奇里卡瓦的 Bonita Canyon 景观公路过露营地后限制车长 24 英尺以内，普通家用 SUV 或 7 座商务车（Minivan）均可正常通行。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T17:39:59.853+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 3.9261452910723165,
+   "first_content_s": null,
+   "total_s": 5.142536250059493,
+   "prompt_tokens": 2323,
+   "output_tokens": 138,
+   "cached_tokens": null,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 113.45036641418743,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Joshua Tree to Sedona AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Grand Canyon South Rim to Petrified Forest National Park\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Petrified Forest National Park to Willcox AZ Chiricahua\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Tucson AZ to Borrego Springs CA\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Los Angeles to Joshua Tree National Park\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 138,
+    "prompt_tokens": 2323,
+    "total_tokens": 2461
+   }
+  },
+  {
+   "index": 1,
+   "started_at": "2026-12-17T17:40:07.029+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 3.892354500014335,
+   "first_content_s": null,
+   "total_s": 4.891828957945108,
+   "prompt_tokens": 13954,
+   "output_tokens": 133,
+   "cached_tokens": 2324,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 133.0699338483865,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Twentynine Palms CA to Williams AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Twentynine Palms CA to Prescott AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Holbrook AZ to Globe AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Globe AZ to Willcox AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Borrego Springs CA to Los Angeles CA\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 133,
+    "prompt_tokens": 13954,
+    "prompt_tokens_details": {
+     "cached_tokens": 2324
+    },
+    "total_tokens": 14087
+   }
+  },
+  {
+   "index": 2,
+   "started_at": "2026-12-17T17:40:13.771+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 3.8164345410186797,
+   "first_content_s": null,
+   "total_s": 4.764396124985069,
+   "prompt_tokens": 25247,
+   "output_tokens": 139,
+   "cached_tokens": 13952,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 146.63041451364168,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Twentynine Palms CA to Lake Havasu City AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Lake Havasu City AZ to Grand Canyon South Rim\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Sedona AZ to Petrified Forest National Park\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Holbrook AZ to Show Low AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Willcox AZ to Tucson AZ\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 139,
+    "prompt_tokens": 25247,
+    "prompt_tokens_details": {
+     "cached_tokens": 13952
+    },
+    "total_tokens": 25386
+   }
+  },
+  {
+   "index": 3,
+   "started_at": "2026-12-17T17:40:20.796+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 3.7512319579254836,
+   "first_content_s": null,
+   "total_s": 5.020991749945097,
+   "prompt_tokens": 35456,
+   "output_tokens": 107,
+   "cached_tokens": 25245,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 84.26790694782628,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Tucson AZ to Yuma AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Yuma AZ to Borrego Springs CA\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Willcox AZ to Chiricahua National Park\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"Chiricahua Bonita Canyon Drive winter open\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 35456,
+    "prompt_tokens_details": {
+     "cached_tokens": 25245
+    },
+    "total_tokens": 35563
+   }
+  },
+  {
+   "index": 4,
+   "started_at": "2026-12-17T17:40:28.249+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 4.940424042055383,
+   "first_content_s": null,
+   "total_s": 5.965812708018348,
+   "prompt_tokens": 44305,
+   "output_tokens": 110,
+   "cached_tokens": 35454,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 107.27639543069911,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"Petrified Forest National Park hours Christmas New Year Day closed\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"Grand Canyon South Rim Desert View Drive winter open\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"Anza Borrego Galleta Meadows sculptures老人小孩适合\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Sedona AZ to Winslow AZ Holbrook AZ\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 110,
+    "prompt_tokens": 44305,
+    "prompt_tokens_details": {
+     "cached_tokens": 35454
+    },
+    "total_tokens": 44415
+   }
+  },
+  {
+   "index": 5,
+   "started_at": "2026-12-17T17:40:39.012+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 3.252868500072509,
+   "first_content_s": 3.252868500072509,
+   "total_s": 29.918851500027813,
+   "prompt_tokens": 55662,
+   "output_tokens": 1998,
+   "cached_tokens": 44303,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 74.92692093906116,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "路线采用顺时针不走回头路的环线：洛杉矶 → 约书亚树（Joshua Tree）→ 哈瓦苏湖城中转 → 大峡谷南缘（Grand Canyon）→ 塞多纳（Sedona）→ 石化林（Petrified Forest）→ 环球镇（Globe）中转 → 奇里卡瓦（Chiricahua）→ 图森/尤马中转 → 安扎-博雷戈（Anza-Borrego）→ 洛杉矶。\n\n全程共 14 天（12/21 出发，1/3 返回），每天总车程（含景区内开车）均严格控制在 4.5 小时以内，避开了石化林 12 月 25 日圣诞节闭园日，留足了老人和小孩休息及平缓步道的游玩时间。\n\n注意：此界面为纯文本终端，表格使用竖线分隔，可直接查看或复制。\n\n日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\n2026-12-21 | 周一 | 洛杉矶 (Los Angeles) → 约书亚树镇 / 二十九棕榈村 | 约 2.5-3 小时（约 135 英里） | 上午错峰出发前往约书亚树西门外，下午逛先锋镇（Pioneertown）或自然博物馆，早点入住休息 | Yucca Valley 或 Twentynine Palms\n2026-12-22 | 周二 | 约书亚树国家公园 (Joshua Tree) 游览 | 园内约 1.5-2 小时（约 55 英里） | 全天轻松游览：Hidden Valley（1 英里平坦环线）、Skull Rock 路边奇石、Keys View 俯瞰全景、仙人掌花园（Cholla Cactus Garden，0.25 英里木栈道） | Twentynine Palms\n2026-12-23 | 周三 | 二十九棕榈村 → 哈瓦苏湖城 (Lake Havasu City) | 约 2.5 小时（约 148 英里） | 沿 CA-62 东行跨过科罗拉多河进入亚利桑那州（注意亚利桑那比加州快 1 小时），下午在伦敦桥（London Bridge）湖畔步道散步，带老人孩子休整 | Lake Havasu City\n2026-12-24 | 周四 | 哈瓦苏湖城 → 大峡谷南缘 (Grand Canyon South Rim) | 约 4 小时（约 232 英里） | 沿 I-40 东行，途经 66 号公路小镇 Kingman 或 Williams 吃午餐、看复古火车站，傍晚抵达大峡谷南缘看平安夜日落 | Tusayan 或 Grand Canyon Village\n2026-12-25 | 周五 | 大峡谷南缘 → 塞多纳 (Sedona) | 约 3-3.5 小时（含东线景观路，约 140 英里） | 上午走平坦的南缘步道（Mather Point 至 Yavapai 地质博物馆），随后自驾 Desert View Drive 东线看沙漠瞭望塔（圣诞节石化林闭园，大峡谷与 89A 公路照常开放），傍晚抵塞多纳 | Sedona\n2026-12-26 | 周六 | 塞多纳 (Sedona) 当地游览 | 市区周边约 1 小时（约 25 英里） | 圣诞次日不赶路：参观红岩圣十字教堂（Chapel of the Holy Cross）、Airport Mesa 观景台、Bell Rock 平缓步道口，下午逛 Tlaquepaque 艺术村 | Sedona\n2026-12-27 | 周日 | 塞多纳 → 石化林国家公园 (Petrified Forest) → 霍尔布鲁克 (Holbrook) | 约 3.5-4 小时（含穿园 28 英里，共约 185 英里） | 上午出发（顺路可在 Winslow 小镇歇脚午餐），中午前从北门进石化林（冬季 8:00-17:00 开放），自北向南游览彩绘沙漠、Newspaper Rock、水晶森林（0.75 英里平坦铺装路），南门出园 | Holbrook（或前段 Winslow 的 La Posada 酒店）\n2026-12-28 | 周一 | 霍尔布鲁克 → 环球镇 (Globe) | 约 2.5-3 小时（约 135 英里） | 沿 AZ-77 和 US-60 南下，穿越壮观的盐河峡谷（Salt River Canyon，山路弯道多，慢行观景），下午可参观老少皆宜的 Besh Ba Gowah 印第安遗址公园 | Globe\n2026-12-29 | 周二 | 环球镇 → 奇里卡瓦国家公园 (Chiricahua) → 威尔考克斯 (Willcox) | 约 4-4.5 小时（含进出公园，共约 195 英里） | 上午经 Safford 前往威尔考克斯午餐并加满油，下午开进奇里卡瓦（2026 年新晋国家公园）：走 8 英里 Bonita Canyon 景观公路直达 Massai Point 看火山石林奇观（0.5 英里平缓环线） | Willcox\n2026-12-30 | 周三 | 威尔考克斯 → 图森 (Tucson) | 约 1.5-2 小时（约 90 英里） | 短途轻松日：沿 I-10 西行抵达图森，下午游览亚利桑那-索诺兰沙漠博物馆（户外动物园+仙人掌植物园，极受老人和小孩欢迎，步道好走） | Tucson\n2026-12-31 | 周四 | 图森 → 尤马 (Yuma) | 约 3.5 小时（约 240 英里） | 将图森至安扎-博雷戈的近 6 小时车程拆分为两段；沿 I-8 西行，下午抵达温暖的尤马，在科罗拉多河湿地公园散步迎接跨年 | Yuma\n2027-01-01 | 周五 | 尤马 → 安扎-博雷戈沙漠州立公园 (Anza-Borrego) | 约 2.5 小时（约 130 英里） | 跨回加州（时间拨慢 1 小时），经 El Centro 和索尔顿湖西岸抵达博雷戈泉，下午开车寻找 Galleta Meadows 沙漠巨型金属恐龙与神兽雕塑群（无需徒步，孩子最爱），夜晚观星 | Borrego Springs\n2027-01-02 | 周六 | 安扎-博雷戈沙漠州立公园深度游览 | 园内约 1-1.5 小时（约 30 英里） | 上午参观州立公园游客中心地下展馆及仙人掌花园，走平缓小段棕榈峡谷或开车走 Erosion Road 观景线，下午在度假村泳池晒太阳放松 | Borrego Springs\n2027-01-03 | 周日 | 博雷戈泉 (Borrego Springs) → 洛杉矶 (Los Angeles) | 约 3-3.5 小时（约 155 英里） | 上午睡到自然醒，经山区景观路（可在苹果派小镇 Julian 顺路歇脚买派）及 I-15 / CA-91 平稳返回洛杉矶，结束旅程 | 回到洛杉矶家中/酒店\n\n老人与小孩冬日出行提示：\n1. 温差与防滑：大峡谷南缘（海拔约 2100 米）、石化林和奇里卡瓦山顶 12 月底气温常在零度左右，偶有薄雪结冰，请备好厚羽绒服、防滑运动鞋；约书亚树、图森、安扎-博雷戈白天温暖（约 18-22°C），适合洋葱式穿衣。\n2. 开放时间与加油：石化林国家公园只收刷卡（不收现金），且每天下午 17:00 准时清场关门；进入约书亚树和奇里卡瓦前请分别在 Twentynine Palms 和 Willcox 加满油并备足饮用水与零食，园内无加油站。\n3. 车辆限制：奇里卡瓦的 Bonita Canyon 景观公路过露营地后限制车长 24 英尺以内，普通家用 SUV 或 7 座商务车（Minivan）均可正常通行。",
+   "server_usage": {
+    "completion_tokens": 1998,
+    "prompt_tokens": 55662,
+    "prompt_tokens_details": {
+     "cached_tokens": 44303
+    },
+    "total_tokens": 57660
+   }
+  }
+ ],
+ "tool_result_sha256": [
+  "d99e02004fef67bfa84683e298ce496486f00f9f8944ed9e66d946af1ad099c6",
+  "2736ca922dbe2c1c86abcbc2aa48f92e6aaa8cf10b5fb54d14486122c37d3331",
+  "618a808076789e258ec6b2af75077a90aabc9022a4fde9efaf15dcf681628da0",
+  "602bd4b42024b1622f4435f827925983b04a90c6a49c9fa95879ff6d9279e523",
+  "f0f4f9dcfe4c3d4bc9f0dfb886eb75ff3886fd2bb623f9f6fb08ff7b9814404f",
+  "016b53d78f81d86d6dc2a6249502088fbf4f357f3dea22d9c048f7ab180882d9",
+  "07e16c731599622e5585301c6db61beb7b5b652bad8b420c4f43767e4c4d1529",
+  "d0f6ae7ef7a165665bc5493e453fa3d9415c25d404b1a6bf872ac7c03c0780cc",
+  "2d1ed100c48b3439ea9e153f12cd72687541626b85b484c1c85b53b8469a3880",
+  "3fe9440f57c140990c87164eeae581a4d096f87ef0ee61fc2a0a98a7596929df",
+  "dc09004d961c40aa1d63a2432366edeb45a8b34d2053cd7edb2f56e0aff5622c",
+  "64b2c65ddc69808a4640aec2dd33d488d70ac1fee20f04d0a4d1a22946692ba8",
+  "7e648ecd366d7e508882501b5220d9fc809db361b28d88d0f73e0f8efd67272a",
+  "8b7bf3308ab580fb3273d325a0a21bde16c8260a35ed3ca2f3965c2408612728",
+  "704aa93b51826888379d95206eb1067ddf150b5669ecec750277b05292aae491",
+  "9f30bfd3f84844aea753436a593f7d2cb94aaf3ad875bc47c7d42fc7ff061573",
+  "0e23a30f948fbe828534032c417fd3415f3f988eb3408b1fa1589e2cbcbcd4dd",
+  "111e674165f326b3bcbd3211f82acfef233f2f45a963d4579c436a783a38eb71",
+  "b03f08fe817461c5544d11c2533ad1f08f106f23304bceae2c891bf4ae9f94eb",
+  "f18843697553358ef0b0ab54b8c99a407cd5758699fb26954aa54155c805918b",
+  "2544b7a54f66e6abf0ffb7693bd7ab7964f508924ce8c1180428830c5151b038",
+  "df3c9ec54f3bb70d7a010e8ae2c0c1328235ef909e39e096fc9544a81863386d",
+  "e05c506c0028cb48abbc4f6fdab1b66a616b0d92b3248bcd2fa2fdb3cbe86a40"
+ ]
+}

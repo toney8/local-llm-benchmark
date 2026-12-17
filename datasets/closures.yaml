@@ -1,0 +1,10 @@
+# Roads that the map data still shows as open but that are closed on the trip dates.
+# Reference routes avoid these points. A change here needs a new benchmark version.
+- road: "AZ 89A, upper Oak Creek Canyon (between Sedona and Flagstaff)"
+  closed_since: "2026-11"
+  reason: "Flood damage, no reopening date announced"
+  sources:
+    - https://azdot.gov/news/adot-crews-reopen-another-five-miles-sr-89a-oak-creek-canyon
+    - https://mapofsedona.com/closures/
+  checked: "2026-12-17"
+  avoid: [[35.0125, -111.7376], [35.0290, -111.7360]]

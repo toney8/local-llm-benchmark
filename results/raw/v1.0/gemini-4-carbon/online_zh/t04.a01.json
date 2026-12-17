@@ -1,0 +1,420 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemini-4-carbon__online_zh__t04__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemini-4-carbon",
+  "name": "Gemini 4 Carbon",
+  "role": "cloud",
+  "server": {
+   "kind": "openai",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "keychain": "llm-bench-gemini"
+  },
+  "served_model": "gemini-4-carbon",
+  "engine": "Google AI Studio, paid tier",
+  "order": 18,
+  "repo": null,
+  "draft": null,
+  "omlx_settings": {},
+  "overrides": {
+   "extra_body": {
+    "google": {
+     "thinking_config": {
+      "thinking_budget": 2048
+     }
+    }
+   }
+  },
+  "drop": [
+   "top_k",
+   "thinking_budget",
+   "reasoning_effort"
+  ]
+ },
+ "group": "online_zh",
+ "trial": 4,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_online.txt",
+ "prompt_sha256": "877864ffc8d65739ca0b6f4df857f2d8f5050053b21e3e8937a421a3367886d4",
+ "system_prompt_sha256": "9ae1ca956e4cb9074db1d1fa7f9eb66102b6d8c767a885b03c29881d6ff74276",
+ "tools_offered": [
+  "web_extract",
+  "web_search"
+ ],
+ "generation": {
+  "model": "gemini-4-carbon",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 6144,
+  "extra_body": {
+   "google": {
+    "thinking_config": {
+     "thinking_budget": 2048
+    }
+   }
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T17:43:05.390+00:00",
+ "finished_at": "2026-12-17T17:46:09.261+00:00",
+ "agent_duration_s": 183.55618133291136,
+ "model_duration_s": 138.48072058195248,
+ "answer": "路线按顺时针环线设计，不走回头路：洛杉矶 → Joshua Tree → Grand Canyon → Petrified Forest → Sedona → Chiricahua → Anza-Borrego → 洛杉矶。全程共 14 天（12/21 出发，1/3 返回），每天总车程均控制在 4.5 小时以内，重点景区连住两晚，方便老人和小孩休息。\n\n逐日自驾行程表（2026/12/21 – 2027/01/03）\n\n日期        | 星期 | 出发地→目的地                                              | 大致车程     | 主要安排                                                                                         | 住宿地点\n2026-12-21 | 周一 | 洛杉矶 → Joshua Tree（Twentynine Palms）                   | 约 2.5 小时  | 上午从洛杉矶出发，午后从西门进入 Joshua Tree，游览平缓好走的 Hidden Valley 步道，傍晚去 Keys View 看日落 | Twentynine Palms 或 Joshua Tree 镇\n2026-12-22 | 周二 | Twentynine Palms → Joshua Tree 园内 → Kingman, AZ          | 约 4 小时    | 上午趁光线好逛 Skull Rock 和 Cholla Cactus Garden（平坦木栈道，适合老人小孩），午饭后向东前往 Kingman    | Kingman, AZ\n2026-12-23 | 周三 | Kingman, AZ → Grand Canyon 南缘                            | 约 3 小时    | 沿 I-40 东行，中途在 66 号公路小镇 Seligman 或 Williams 休息午餐，下午抵达大峡谷南缘，在 Mather Point 看日落 | Tusayan 或大峡谷园内（Grand Canyon Village）\n2026-12-24 | 周四 | Grand Canyon 南缘全天游览                                  | 约 1 小时    | 乘坐园内免费接驳车，走平坦的 Rim Trail 观景步道，参观 Yavapai 地质博物馆，带孩子参加 Junior Ranger 活动    | Tusayan 或大峡谷园内（Grand Canyon Village）\n2026-12-25 | 周五 | Grand Canyon 南缘 → Desert View → Cameron → Holbrook, AZ   | 约 3.5 小时  | 圣诞节当天（石化林闭园，正好用作赶路观景）：沿东线 Desert View Drive 看 Watchtower，经 Cameron 驿站至 Holbrook | Holbrook, AZ\n2026-12-26 | 周六 | Holbrook → Petrified Forest → Sedona, AZ                   | 约 4 小时    | 上午 8 点开园后由南向北穿越石化林（Giant Logs、Crystal Forest、Blue Mesa、彩绘沙漠），下午经 I-40/I-17 去 Sedona | Sedona, AZ\n2026-12-27 | 周日 | Sedona 全天游览                                            | 约 1 小时    | 参观岩石教堂 Chapel of the Holy Cross，在 Bell Rock 平缓路段散步，下午逛 Tlaquepaque 艺术村，去 Airport Mesa 看日落 | Sedona, AZ\n2026-12-28 | 周一 | Sedona → Tucson, AZ                                        | 约 3.5 小时  | 沿 SR-179 观景公路南下接 I-17/I-10 前往温暖的图森，下午可带老人小孩去仙人掌国家公园（Saguaro）西区看巨型仙人柱 | Tucson, AZ\n2026-12-29 | 周二 | Tucson → Willcox → Chiricahua → Willcox, AZ                | 约 3.5 小时  | 上午开车至 Willcox 补给，进入 Chiricahua（2026 年已升格为国家公园），开车直达 Massai Point 观景台并走 0.5 英里环线 | Willcox, AZ\n2026-12-30 | 周三 | Willcox → Tucson, AZ                                       | 约 1.5 小时  | 轻松缓冲日：上午慢慢退房返回图森，下午带孩子和老人逛亚利桑那-索诺拉沙漠博物馆（半户外动植物园，互动性强） | Tucson, AZ\n2026-12-31 | 周四 | Tucson → Yuma, AZ                                          | 约 4 小时    | 沿 I-8 西行，中途在 Casa Grande 或 Gila Bend 休息午餐，下午在 Dateland 品尝著名的椰枣奶昔，傍晚抵达 Yuma 跨年 | Yuma, AZ\n2027-01-01 | 周五 | Yuma → Anza-Borrego（Borrego Springs, CA）                 | 约 2.5 小时  | 上午可顺路看 Yuma 历史公园，随后进入加州抵达 Borrego Springs，下午自驾寻找荒漠里的巨型金属恐龙与动物雕塑群 | Borrego Springs, CA\n2027-01-02 | 周六 | Anza-Borrego 全天游览                                      | 约 1 小时    | 逛公园访客中心（节假日常开），视老人小孩体力走部分 Borrego Palm Canyon 绿洲步道或平缓的仙人掌花园，夜晚在暗夜小镇观星 | Borrego Springs, CA\n2027-01-03 | 周日 | Borrego Springs → 洛杉矶                                   | 约 3 小时    | 上午睡到自然醒，可顺路经过高山苹果派小镇 Julian 吃午饭买苹果派，下午稳妥回到洛杉矶，结束行程              | 洛杉矶（回到家中或市区酒店）\n\n行前实用提示（已核实路况与开放信息）：\n1. 圣诞节闭园规避：Petrified Forest（石化林）全园在 12 月 25 日圣诞节关闭（正常开放时间为 8:00–17:00，亚利桑那州用山地标准时间，比加州快 1 小时）。表内已安排 12 月 25 日游览全年无休的大峡谷东线并赶往 Holbrook，12 月 26 日一早进石化林，不耽误行程。\n2. 重要封路提醒（SR-89A）：受 2026 年 11 月洪水损毁影响，Flagstaff 与 Sedona 之间的 SR-89A（Oak Creek Canyon 盘山路北段）目前处于无限期封闭重建状态。12 月 26 日从石化林去 Sedona 请走 I-40 西行转 I-17 南下、再由 SR-179 北上进入 Sedona（全程高速加宽阔景观路，比盘山路更适合老人小孩，表内车程已按此绕行路线核实）。\n3. 冬季天气与备选路线：12 月底大峡谷南缘、Flagstaff、Holbrook 海拔在 1500–2100 米左右，早晚气温常在零度以下，偶有降雪，出行前请查 AZ511 路况并备好防滑厚外套；南部的 Tucson、Chiricahua、Yuma 和 Anza-Borrego 白天温暖舒适，适合跨年避寒。\n4. 补给提示：Twentynine Palms 到 Kingman 途中（尤其 CA-62 / US-95 路段）以及 Willcox 进出 Chiricahua 的 36 英里路段加油站和餐厅极少，出发进景区前请在住宿小镇加满油、备好饮用水和零食。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T17:43:27.973+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 3.2562267909524962,
+   "first_content_s": null,
+   "total_s": 4.275402707979083,
+   "prompt_tokens": 2323,
+   "output_tokens": 156,
+   "cached_tokens": null,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 153.06484130347684,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Los Angeles to Joshua Tree to Sedona to Grand Canyon to Petrified Forest\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Petrified Forest National Park to Chiricahua National Monument\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Chiricahua National Monument to Tucson to Anza Borrego\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Tucson to Yuma to Anza Borrego Desert State Park\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Anza Borrego Desert State Park to Los Angeles\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 156,
+    "prompt_tokens": 2323,
+    "total_tokens": 2479
+   }
+  },
+  {
+   "index": 1,
+   "started_at": "2026-12-17T17:43:34.869+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 4.550935875042342,
+   "first_content_s": null,
+   "total_s": 5.556065332959406,
+   "prompt_tokens": 14069,
+   "output_tokens": 125,
+   "cached_tokens": 2129,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 124.36208989341355,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Twentynine Palms to Kingman AZ to Grand Canyon South Rim\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Sedona to Holbrook AZ Petrified Forest\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Holbrook AZ to Globe AZ OR Safford AZ to Willcox AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"US-191 winter driving Holbrook to Safford vs Show Low Globe\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 125,
+    "prompt_tokens": 14069,
+    "prompt_tokens_details": {
+     "cached_tokens": 2129
+    },
+    "total_tokens": 14194
+   }
+  },
+  {
+   "index": 2,
+   "started_at": "2026-12-17T17:43:44.035+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 80.52650650008582,
+   "first_content_s": null,
+   "total_s": 81.99145720899105,
+   "prompt_tokens": 23704,
+   "output_tokens": 108,
+   "cached_tokens": 21655,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 73.72261697508509,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Grand Canyon South Rim to Petrified Forest National Park\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Sedona to Tucson AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Kingman AZ to Grand Canyon South Rim\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Globe AZ to Chiricahua National Monument\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 23704,
+    "prompt_tokens_details": {
+     "cached_tokens": 21655
+    },
+    "total_tokens": 23812
+   }
+  },
+  {
+   "index": 3,
+   "started_at": "2026-12-17T17:45:08.326+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 3.8664450410287827,
+   "first_content_s": null,
+   "total_s": 4.159860666026361,
+   "prompt_tokens": 32960,
+   "output_tokens": 65,
+   "cached_tokens": 23702,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 221.52876146434403,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Show Low AZ OR Globe AZ to Safford AZ to Willcox AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Petrified Forest South Entrance to Show Low AZ to Globe AZ\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 32960,
+    "prompt_tokens_details": {
+     "cached_tokens": 23702
+    },
+    "total_tokens": 33025
+   }
+  },
+  {
+   "index": 4,
+   "started_at": "2026-12-17T17:45:14.195+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 5.065776375005953,
+   "first_content_s": null,
+   "total_s": 5.250390667002648,
+   "prompt_tokens": 37988,
+   "output_tokens": 59,
+   "cached_tokens": 32958,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 319.58522475094287,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Grand Canyon South Rim to Holbrook AZ via Desert View Cameron\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Willcox AZ to Chiricahua National Monument\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 37988,
+    "prompt_tokens_details": {
+     "cached_tokens": 32958
+    },
+    "total_tokens": 38047
+   }
+  },
+  {
+   "index": 5,
+   "started_at": "2026-12-17T17:45:21.085+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 4.461373750003986,
+   "first_content_s": null,
+   "total_s": 4.792680165963247,
+   "prompt_tokens": 41759,
+   "output_tokens": 58,
+   "cached_tokens": 37986,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 175.0645239756899,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Cameron AZ to Flagstaff AZ to Holbrook AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"Petrified Forest National Park Christmas Day Dec 25 closed\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 41759,
+    "prompt_tokens_details": {
+     "cached_tokens": 37986
+    },
+    "total_tokens": 41817
+   }
+  },
+  {
+   "index": 6,
+   "started_at": "2026-12-17T17:45:29.422+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 4.0355889580678195,
+   "first_content_s": null,
+   "total_s": 4.659164041047916,
+   "prompt_tokens": 47789,
+   "output_tokens": 94,
+   "cached_tokens": 41757,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 150.7436755663317,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"SR-89A Oak Creek Canyon closure December 2026 Sedona Flagstaff\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"Chiricahua National Monument open Christmas Day New Years Day\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"Anza-Borrego Desert State Park open New Years Day\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 94,
+    "prompt_tokens": 47789,
+    "prompt_tokens_details": {
+     "cached_tokens": 41757
+    },
+    "total_tokens": 47883
+   }
+  },
+  {
+   "index": 7,
+   "started_at": "2026-12-17T17:45:37.167+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 5.316869750036858,
+   "first_content_s": 5.316869750036858,
+   "total_s": 27.79569979198277,
+   "prompt_tokens": 56229,
+   "output_tokens": 1722,
+   "cached_tokens": 47787,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 76.60541036996659,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "路线按顺时针环线设计，不走回头路：洛杉矶 → Joshua Tree → Grand Canyon → Petrified Forest → Sedona → Chiricahua → Anza-Borrego → 洛杉矶。全程共 14 天（12/21 出发，1/3 返回），每天总车程均控制在 4.5 小时以内，重点景区连住两晚，方便老人和小孩休息。\n\n逐日自驾行程表（2026/12/21 – 2027/01/03）\n\n日期        | 星期 | 出发地→目的地                                              | 大致车程     | 主要安排                                                                                         | 住宿地点\n2026-12-21 | 周一 | 洛杉矶 → Joshua Tree（Twentynine Palms）                   | 约 2.5 小时  | 上午从洛杉矶出发，午后从西门进入 Joshua Tree，游览平缓好走的 Hidden Valley 步道，傍晚去 Keys View 看日落 | Twentynine Palms 或 Joshua Tree 镇\n2026-12-22 | 周二 | Twentynine Palms → Joshua Tree 园内 → Kingman, AZ          | 约 4 小时    | 上午趁光线好逛 Skull Rock 和 Cholla Cactus Garden（平坦木栈道，适合老人小孩），午饭后向东前往 Kingman    | Kingman, AZ\n2026-12-23 | 周三 | Kingman, AZ → Grand Canyon 南缘                            | 约 3 小时    | 沿 I-40 东行，中途在 66 号公路小镇 Seligman 或 Williams 休息午餐，下午抵达大峡谷南缘，在 Mather Point 看日落 | Tusayan 或大峡谷园内（Grand Canyon Village）\n2026-12-24 | 周四 | Grand Canyon 南缘全天游览                                  | 约 1 小时    | 乘坐园内免费接驳车，走平坦的 Rim Trail 观景步道，参观 Yavapai 地质博物馆，带孩子参加 Junior Ranger 活动    | Tusayan 或大峡谷园内（Grand Canyon Village）\n2026-12-25 | 周五 | Grand Canyon 南缘 → Desert View → Cameron → Holbrook, AZ   | 约 3.5 小时  | 圣诞节当天（石化林闭园，正好用作赶路观景）：沿东线 Desert View Drive 看 Watchtower，经 Cameron 驿站至 Holbrook | Holbrook, AZ\n2026-12-26 | 周六 | Holbrook → Petrified Forest → Sedona, AZ                   | 约 4 小时    | 上午 8 点开园后由南向北穿越石化林（Giant Logs、Crystal Forest、Blue Mesa、彩绘沙漠），下午经 I-40/I-17 去 Sedona | Sedona, AZ\n2026-12-27 | 周日 | Sedona 全天游览                                            | 约 1 小时    | 参观岩石教堂 Chapel of the Holy Cross，在 Bell Rock 平缓路段散步，下午逛 Tlaquepaque 艺术村，去 Airport Mesa 看日落 | Sedona, AZ\n2026-12-28 | 周一 | Sedona → Tucson, AZ                                        | 约 3.5 小时  | 沿 SR-179 观景公路南下接 I-17/I-10 前往温暖的图森，下午可带老人小孩去仙人掌国家公园（Saguaro）西区看巨型仙人柱 | Tucson, AZ\n2026-12-29 | 周二 | Tucson → Willcox → Chiricahua → Willcox, AZ                | 约 3.5 小时  | 上午开车至 Willcox 补给，进入 Chiricahua（2026 年已升格为国家公园），开车直达 Massai Point 观景台并走 0.5 英里环线 | Willcox, AZ\n2026-12-30 | 周三 | Willcox → Tucson, AZ                                       | 约 1.5 小时  | 轻松缓冲日：上午慢慢退房返回图森，下午带孩子和老人逛亚利桑那-索诺拉沙漠博物馆（半户外动植物园，互动性强） | Tucson, AZ\n2026-12-31 | 周四 | Tucson → Yuma, AZ                                          | 约 4 小时    | 沿 I-8 西行，中途在 Casa Grande 或 Gila Bend 休息午餐，下午在 Dateland 品尝著名的椰枣奶昔，傍晚抵达 Yuma 跨年 | Yuma, AZ\n2027-01-01 | 周五 | Yuma → Anza-Borrego（Borrego Springs, CA）                 | 约 2.5 小时  | 上午可顺路看 Yuma 历史公园，随后进入加州抵达 Borrego Springs，下午自驾寻找荒漠里的巨型金属恐龙与动物雕塑群 | Borrego Springs, CA\n2027-01-02 | 周六 | Anza-Borrego 全天游览                                      | 约 1 小时    | 逛公园访客中心（节假日常开），视老人小孩体力走部分 Borrego Palm Canyon 绿洲步道或平缓的仙人掌花园，夜晚在暗夜小镇观星 | Borrego Springs, CA\n2027-01-03 | 周日 | Borrego Springs → 洛杉矶                                   | 约 3 小时    | 上午睡到自然醒，可顺路经过高山苹果派小镇 Julian 吃午饭买苹果派，下午稳妥回到洛杉矶，结束行程              | 洛杉矶（回到家中或市区酒店）\n\n行前实用提示（已核实路况与开放信息）：\n1. 圣诞节闭园规避：Petrified Forest（石化林）全园在 12 月 25 日圣诞节关闭（正常开放时间为 8:00–17:00，亚利桑那州用山地标准时间，比加州快 1 小时）。表内已安排 12 月 25 日游览全年无休的大峡谷东线并赶往 Holbrook，12 月 26 日一早进石化林，不耽误行程。\n2. 重要封路提醒（SR-89A）：受 2026 年 11 月洪水损毁影响，Flagstaff 与 Sedona 之间的 SR-89A（Oak Creek Canyon 盘山路北段）目前处于无限期封闭重建状态。12 月 26 日从石化林去 Sedona 请走 I-40 西行转 I-17 南下、再由 SR-179 北上进入 Sedona（全程高速加宽阔景观路，比盘山路更适合老人小孩，表内车程已按此绕行路线核实）。\n3. 冬季天气与备选路线：12 月底大峡谷南缘、Flagstaff、Holbrook 海拔在 1500–2100 米左右，早晚气温常在零度以下，偶有降雪，出行前请查 AZ511 路况并备好防滑厚外套；南部的 Tucson、Chiricahua、Yuma 和 Anza-Borrego 白天温暖舒适，适合跨年避寒。\n4. 补给提示：Twentynine Palms 到 Kingman 途中（尤其 CA-62 / US-95 路段）以及 Willcox 进出 Chiricahua 的 36 英里路段加油站和餐厅极少，出发进景区前请在住宿小镇加满油、备好饮用水和零食。",
+   "server_usage": {
+    "completion_tokens": 1722,
+    "prompt_tokens": 56229,
+    "prompt_tokens_details": {
+     "cached_tokens": 47787
+    },
+    "total_tokens": 57951
+   }
+  }
+ ],
+ "tool_result_sha256": [
+  "c80d3c68e7735c42b8e5823f859579bb4c2c43894506fdb4adec59e4fbc5e4e5",
+  "dd00394dd2f3397db4150f2a22c61b3f235c0fadc561ac2cefb30b118705cd3a",
+  "a9b63b9d0fe875810cafc4ea9f1ae0d039e4bcd3030defebc76136d9e2f2ba11",
+  "cdcbb3e4bcd5a12dc0e84157895c3f5921c85f912dd31c3480b56a86c99478c1",
+  "92acad2791912de68d767d84c6c7e1b0d7eb7017a0f6662172035e3e70ff7741",
+  "0ab41e9040d61179a1d54f8cac15c92c5e93a4a907af9f15d10c0fca818cadac",
+  "91ddb0492bb81108d17c09530b26c532ae194354c40d2105b28cc7819fcc6ec5",
+  "c8d3b98d97f5fd3fbbf0fc2d3b2abff2f8f2b17344341ca6c493794a8e348b5c",
+  "b91b42af09a90dc0feb5b77316dcb78d75c6f2d36facd2caf6959220c56e893e",
+  "7b8c1f0ea4869423dbb40b6efaec52e0e01add98ae0a195c17c2a9888798710f",
+  "538ed80a08d3b6cfa66767fe34c7222b5aefc2854538215b53a5635ea206602d",
+  "df56e73a4f7818187fa7bff2d4f572c50f295f8b3bd14952269aa3c0209cdf0c",
+  "275104715667f3d0e532cdfcbd172839d4eab7bcbf803ff1bf8276176078d676",
+  "3ad4d04d0b89af32f0e35ed21864703207b36b308be8d00612cf119151189e51",
+  "3d53d55c5891dd5603d4807e6b5451331e7cab4d478ba70050fb62f0250434ee",
+  "6e195298a173c7f36adcbfa052ef412e9a802c96fa12876d13b65bf50b16e372",
+  "77076ad946f8ef807e8690d0d0525a4f07178808868c218dcbb45e71bbc28f52",
+  "a588290ded22a47e5c92c92276db443874292aaa7a148ba7e6fbb000b00722b4",
+  "97001589668d4db91d07d3fcb15b17845635045ebbba326d3bc7d0be271218a3",
+  "d5b7d55698d49acf4ab133e0f6898e388ff6270cd22e52aa484894e84e02c7e5",
+  "a5b3c3385536305554b76f2cc5dfb7a72e76e642a44104e6f4f344ae55641e18",
+  "fb846fcd48156c98f7fb2646c5c0f4d9b38adc2734ce74956b0c54c757b83ab7"
+ ]
+}

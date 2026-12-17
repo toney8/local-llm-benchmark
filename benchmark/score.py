@@ -50,7 +50,7 @@ def score_all(bench: Benchmark, models: dict[str, Model], use_google: bool = Fal
     routes = RouteTable(gaz, online=True)
     key = read_key("GOOGLE_MAPS_API_KEY", "llm-bench-gmaps") if use_google else None
     google = GoogleChecker(gaz, key)
-    attempts = load_attempts(results, bench.version)
+    attempts = load_attempts(results, bench.runs_version)
     if use_google:
         google_checks(attempts, gaz, routes, bench.rubric, google)
     trials, days = [], []

@@ -14,6 +14,7 @@ from pathlib import Path
 from typing import Sequence
 
 import httpx
+import yaml
 
 from .places import DATASETS, Gazetteer
 
@@ -30,6 +31,12 @@ def _save(path: Path, data: dict) -> None:
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(data, indent=1, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
     tmp.replace(path)
+
+
+def closed_points(path: Path = DATASETS / "closures.yaml") -> list[dict[str, float]]:
+    """Points on closed roads, which Valhalla is told to avoid."""
+    closures = yaml.safe_load(path.read_text(encoding="utf-8")) if path.exists() else []
+    return [{"lat": lat, "lon": lon} for c in closures or [] for lat, lon in c["avoid"]]
 
 
 @dataclass
@@ -70,6 +77,8 @@ class RouteTable:
     def _fetch(self, key: str, origin: str, destination: str) -> None:
         points = [self.gazetteer.coords[p] for p in (origin, destination)]
         body = {"locations": [{"lat": a, "lon": b} for a, b in points], "costing": "auto", "units": "kilometers"}
+        if closed := closed_points():
+            body["exclude_locations"] = closed
         for attempt in range(4):
             time.sleep(max(0.0, self.min_interval_s - (time.monotonic() - self._last)))
             self._last = time.monotonic()

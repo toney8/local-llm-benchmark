@@ -90,3 +90,4 @@ santa_fe: {query: "Santa Fe, New Mexico", aliases: [Santa Fe, 圣菲, 圣达菲]
 las_cruces: {query: "Las Cruces, New Mexico", aliases: [Las Cruces, 拉斯克鲁塞斯]}
 taos: {query: "Taos, New Mexico", aliases: [Taos, 陶斯]}
 silver_city: {query: "Silver City, New Mexico", aliases: [Silver City, 银城]}
+desert_view: {query: "Desert View Watchtower, Arizona", aliases: [Desert View, 沙漠观景台]}

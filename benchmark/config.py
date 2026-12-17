@@ -78,6 +78,11 @@ class Benchmark:
     rubric: dict[str, Any]
 
     @property
+    def runs_version(self) -> str:
+        """The version whose runs are scored. Stays the same when only the scoring data changes."""
+        return str(self.raw.get("runs_version") or self.version)
+
+    @property
     def config_hash(self) -> str:
         return sha256(json.dumps({k: self.raw[k] for k in ("hermes", "generation", "tool_result_tokens")}, sort_keys=True))
 

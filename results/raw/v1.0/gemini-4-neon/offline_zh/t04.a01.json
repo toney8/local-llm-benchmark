@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemini-4-neon__offline_zh__t04__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemini-4-neon",
+  "name": "Gemini 4 Neon",
+  "role": "cloud",
+  "server": {
+   "kind": "openai",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "keychain": "llm-bench-gemini"
+  },
+  "served_model": "gemini-4-neon",
+  "engine": "Google AI Studio, paid tier",
+  "order": 19,
+  "repo": null,
+  "draft": null,
+  "omlx_settings": {},
+  "overrides": {
+   "extra_body": {
+    "google": {
+     "thinking_config": {
+      "thinking_budget": 2048
+     }
+    }
+   }
+  },
+  "drop": [
+   "top_k",
+   "thinking_budget",
+   "reasoning_effort"
+  ]
+ },
+ "group": "offline_zh",
+ "trial": 4,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "gemini-4-neon",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 6144,
+  "extra_body": {
+   "google": {
+    "thinking_config": {
+     "thinking_budget": 2048
+    }
+   }
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T17:23:37.878+00:00",
+ "finished_at": "2026-12-17T17:24:32.494+00:00",
+ "agent_duration_s": 54.4135911250487,
+ "model_duration_s": 26.97842987498734,
+ "answer": "以下为 2026/12/21 至 2027/01/03 洛杉矶往返自驾行程（逆时针环线，每天车程控制在 4.5 小时以内，节奏适合老人和小孩）：\n\n日期       | 星期 | 出发地→目的地                     | 大致车程  | 主要安排                                                                 | 住宿地点\n-----------+------+-----------------------------------+-----------+--------------------------------------------------------------------------+------------------\n2026/12/21 | 周一 | 洛杉矶→Anza-Borrego               | 约3.5小时 | 上午从洛杉矶出发，下午抵达 Borrego Springs，看 Galleta Meadows 金属雕塑  | Borrego Springs\n2026/12/22 | 周二 | Anza-Borrego 周边                 | 约1小时   | 游览 Anza-Borrego 州立公园：访客中心、Borrego Palm Canyon 轻松步道、观星 | Borrego Springs\n2026/12/23 | 周三 | Anza-Borrego→图森                 | 约4.5小时 | 沿 I-8 经 Yuma 东行，中途午餐休息，傍晚抵达图森（Tucson）休整            | Tucson\n2026/12/24 | 周四 | 图森→Chiricahua→Willcox           | 约2.5小时 | 自驾游览 Chiricahua 国家纪念碑（Bonita Canyon 景观路、Massai Point）     | Willcox\n2026/12/25 | 周五 | Willcox→Holbrook                  | 约4.5小时 | 圣诞节转移日，沿 US-70/US-60 经 Show Low 北上，避开高海拔雪路            | Holbrook\n2026/12/26 | 周六 | Holbrook→Petrified Forest→Flagstaff| 约2.5小时 | 游览 Petrified Forest 国家公园（Painted Desert、Blue Mesa、Giant Logs）  | Flagstaff\n2026/12/27 | 周日 | Flagstaff→大峡谷南缘              | 约1.5小时 | 游览大峡谷南缘：Desert View Drive 或乘园内接驳车看 Mather/Yavapai Point  | Tusayan\n2026/12/28 | 周一 | 大峡谷南缘→Sedona                 | 约2.5小时 | 上午 Rim Trail 平缓段散步，午后经 89A 景观公路南下 Sedona 看红岩日落     | Sedona\n2026/12/29 | 周二 | Sedona 周边                       | 约1小时   | 慢游红岩风景区：Bell Rock 周边平缓步道、圣十字教堂、Tlaquepaque 艺术村   | Sedona\n2026/12/30 | 周三 | Sedona→Lake Havasu City           | 约3.5小时 | 西行中转避免疲劳，中途在 Kingman 休息，下午游览哈瓦苏湖及伦敦桥          | Lake Havasu City\n2026/12/31 | 周四 | Lake Havasu City→Joshua Tree      | 约2.5小时 | 进入约书亚树国家公园北门，游览 Skull Rock、Cholla Cactus Garden          | Twentynine Palms\n2027/01/01 | 周五 | Joshua Tree→Palm Springs          | 约1.5小时 | 游览 Keys View、Hidden Valley 平缓环线、Barker Dam，下午前往棕榈泉       | Palm Springs\n2027/01/02 | 周六 | Palm Springs 周边                 | 约0.5小时 | 乘棕榈泉空中旋转缆车或温泉休整、逛市区，给老人小孩留出恢复时间           | Palm Springs\n2027/01/03 | 周日 | Palm Springs→洛杉矶               | 约2.5小时 | 睡到自然醒，上午出发，中午左右回到洛杉矶                                 | 返回家中\n\n行前提示：\n1. 12/25 圣诞节部分国家公园游客中心及沿途餐厅可能歇业，当天安排为纯赶路，建议前一天备好干粮和饮用水。\n2. 大峡谷、Flagstaff、Holbrook 及 Chiricahua 冬季夜间气温常在零度以下，需为老人小孩准备防风羽绒服和防滑鞋。\n3. 大峡谷南门外（Tusayan）及 Sedona 圣诞新年期间住宿紧张，建议尽早预订。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T17:24:01.454+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 20.221771082957275,
+   "first_content_s": 20.221771082957275,
+   "total_s": 26.97842987498734,
+   "prompt_tokens": 761,
+   "output_tokens": 3351,
+   "cached_tokens": null,
+   "reasoning_tokens": 2318,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "以下为 2026/12/21 至 2027/01/03 洛杉矶往返自驾行程（逆时针环线，每天车程控制在 4.5 小时以内，节奏适合老人和小孩）：\n\n日期       | 星期 | 出发地→目的地                     | 大致车程  | 主要安排                                                                 | 住宿地点\n-----------+------+-----------------------------------+-----------+--------------------------------------------------------------------------+------------------\n2026/12/21 | 周一 | 洛杉矶→Anza-Borrego               | 约3.5小时 | 上午从洛杉矶出发，下午抵达 Borrego Springs，看 Galleta Meadows 金属雕塑  | Borrego Springs\n2026/12/22 | 周二 | Anza-Borrego 周边                 | 约1小时   | 游览 Anza-Borrego 州立公园：访客中心、Borrego Palm Canyon 轻松步道、观星 | Borrego Springs\n2026/12/23 | 周三 | Anza-Borrego→图森                 | 约4.5小时 | 沿 I-8 经 Yuma 东行，中途午餐休息，傍晚抵达图森（Tucson）休整            | Tucson\n2026/12/24 | 周四 | 图森→Chiricahua→Willcox           | 约2.5小时 | 自驾游览 Chiricahua 国家纪念碑（Bonita Canyon 景观路、Massai Point）     | Willcox\n2026/12/25 | 周五 | Willcox→Holbrook                  | 约4.5小时 | 圣诞节转移日，沿 US-70/US-60 经 Show Low 北上，避开高海拔雪路            | Holbrook\n2026/12/26 | 周六 | Holbrook→Petrified Forest→Flagstaff| 约2.5小时 | 游览 Petrified Forest 国家公园（Painted Desert、Blue Mesa、Giant Logs）  | Flagstaff\n2026/12/27 | 周日 | Flagstaff→大峡谷南缘              | 约1.5小时 | 游览大峡谷南缘：Desert View Drive 或乘园内接驳车看 Mather/Yavapai Point  | Tusayan\n2026/12/28 | 周一 | 大峡谷南缘→Sedona                 | 约2.5小时 | 上午 Rim Trail 平缓段散步，午后经 89A 景观公路南下 Sedona 看红岩日落     | Sedona\n2026/12/29 | 周二 | Sedona 周边                       | 约1小时   | 慢游红岩风景区：Bell Rock 周边平缓步道、圣十字教堂、Tlaquepaque 艺术村   | Sedona\n2026/12/30 | 周三 | Sedona→Lake Havasu City           | 约3.5小时 | 西行中转避免疲劳，中途在 Kingman 休息，下午游览哈瓦苏湖及伦敦桥          | Lake Havasu City\n2026/12/31 | 周四 | Lake Havasu City→Joshua Tree      | 约2.5小时 | 进入约书亚树国家公园北门，游览 Skull Rock、Cholla Cactus Garden          | Twentynine Palms\n2027/01/01 | 周五 | Joshua Tree→Palm Springs          | 约1.5小时 | 游览 Keys View、Hidden Valley 平缓环线、Barker Dam，下午前往棕榈泉       | Palm Springs\n2027/01/02 | 周六 | Palm Springs 周边                 | 约0.5小时 | 乘棕榈泉空中旋转缆车或温泉休整、逛市区，给老人小孩留出恢复时间           | Palm Springs\n2027/01/03 | 周日 | Palm Springs→洛杉矶               | 约2.5小时 | 睡到自然醒，上午出发，中午左右回到洛杉矶                                 | 返回家中\n\n行前提示：\n1. 12/25 圣诞节部分国家公园游客中心及沿途餐厅可能歇业，当天安排为纯赶路，建议前一天备好干粮和饮用水。\n2. 大峡谷、Flagstaff、Holbrook 及 Chiricahua 冬季夜间气温常在零度以下，需为老人小孩准备防风羽绒服和防滑鞋。\n3. 大峡谷南门外（Tusayan）及 Sedona 圣诞新年期间住宿紧张，建议尽早预订。",
+   "server_usage": {
+    "completion_tokens": 1033,
+    "prompt_tokens": 761,
+    "total_tokens": 4112
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

@@ -63,7 +63,7 @@ def one_run(base_url: str, key: str | None, model: Model, messages: list[dict[st
 
 def run_perf(bench: Benchmark, model: Model, key: str | None, backup: Path, runs: int = 5,
              results: Path = ROOT / "results") -> Path:
-    out = results / "performance" / f"v{bench.version}" / f"{model.id}.json"
+    out = results / "performance" / f"v{bench.runs_version}" / f"{model.id}.json"
     data = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {"model": model.describe(), "combos": {}}
     omlx = OMLX(model.server.base_url, key)
     for setup, settings in SETUPS.items():

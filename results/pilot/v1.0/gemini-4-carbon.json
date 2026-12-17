@@ -1,0 +1,17 @@
+{
+ "model": "gemini-4-carbon",
+ "decision": "full",
+ "offline_trials": 5,
+ "duration_s": 14.323291583918035,
+ "parsed_days": 14,
+ "level1": "pass",
+ "unknown_places": [],
+ "reasoning_tokens": null,
+ "thinking_budget_kept": null,
+ "engine": null,
+ "output_tokens_per_s": 100.7067016444094,
+ "tools_offered": [],
+ "notes": [
+  "success: answered"
+ ]
+}

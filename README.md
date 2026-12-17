@@ -4,7 +4,7 @@ Can the models that run on an everyday laptop plan a real multi-day road trip, w
 
 One prompt, many runs, scored by code against map data. It follows up on [7 LLMs, one road trip, zero correct plans](https://toney.pro/notes/local-models-itinerary-test.html), which ran most setups once. This version repeats every setup and checks every driving day.
 
-Results: `results/report/v1.0/report.md`.
+Results: `results/report/v1.1/report.md`. Version 1.1 scores the v1.0 runs again with corrected reference times; the v1.0 report is kept next to it.
 
 ## What is measured
 
@@ -38,7 +38,7 @@ Details that matter:
 - If an answer holds several tables, the one with the most days counts; on a tie, the first.
 - A wrong plan is a valid result and is never rerun. An empty or cut-off answer is a failure and is kept and reported. An online run that ends without a plan counts against the model. A reply that the server breaks off (no finish reason) or refuses is a transport failure: it is rerun and never counts for or against the model.
 
-**Real driving time** comes from OpenStreetMap data through Valhalla, without live traffic. On 18 legs from the original article it differed from Google Maps by 17 minutes on average. Days close to a limit are checked again with the Google Routes API, as far as a small request budget goes; only the yes/no verdict is kept, as Google's terms do not allow storing its durations.
+**Real driving time** comes from OpenStreetMap data through Valhalla, without live traffic. Roads closed on the trip dates are listed in `datasets/closures.yaml` and avoided. On 18 legs from the original article it differed from Google Maps by 17 minutes on average. Days close to a limit are checked again with the Google Routes API, as far as a small request budget goes; only the yes/no verdict is kept, as Google's terms do not allow storing its durations.
 
 ## Run it yourself
 
@@ -76,7 +76,7 @@ PYTHONPATH=. uv run python scripts/run_variant.py <model> <tag> --set name=value
 uv run pytest                   # unit tests
 ```
 
-## Comparing with v1.0
+## Comparing with these results
 
 - Results compare only within one version. Any change to the prompt, scoring, reference times, Hermes image or token limits needs a new version.
 - Qwen4-35B-A3B 4-bit is the anchor. Run it again first; if it has moved, so has the setup.
@@ -99,7 +99,7 @@ configs/      benchmark, scoring, server and model settings
 prompts/      the exact prompts
 datasets/     places (OpenStreetMap coordinates) and reference driving times
 benchmark/    the code
-research/     run log (in Chinese) and the limits shown in the report
+research/     run logs (in Chinese) and the limits shown in the report
 results/      raw runs, processed tables, charts and report
 ```
 

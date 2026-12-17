@@ -107,7 +107,7 @@ class Runner:
 
     # ---- files -------------------------------------------------------------------------------
     def folder(self, model: Model, group: str) -> Path:
-        return self.results / "raw" / f"v{self.bench.version}" / model.id / group
+        return self.results / "raw" / f"v{self.bench.runs_version}" / model.id / group
 
     def attempts(self, model: Model, group: str) -> list[dict[str, Any]]:
         files = sorted(self.folder(model, group).glob("t*.a*.json"))
@@ -160,8 +160,8 @@ class Runner:
         web = [{"tool_call_id": m.get("tool_call_id"), "content": m["content"]}
                for m in (calls[-1].request.get("messages", []) if calls else []) if m.get("role") == "tool"]
         record = {
-            "schema": 1, "run_id": f"v{self.bench.version}__{model.id}__{group.name}__t{trial:02d}__a{attempt:02d}",
-            "benchmark_version": self.bench.version, "config_hash": self.bench.config_hash,
+            "schema": 1, "run_id": f"v{self.bench.runs_version}__{model.id}__{group.name}__t{trial:02d}__a{attempt:02d}",
+            "benchmark_version": self.bench.runs_version, "config_hash": self.bench.config_hash,
             "model": model.describe(), "group": group.name, "trial": trial, "attempt": attempt, "preview": quick,
             "status": outcome.status, "reason": outcome.reason,
             "prompt_file": group.prompt_file, "prompt_sha256": sha256(group.prompt),

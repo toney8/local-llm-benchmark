@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemini-4-carbon__offline_zh__t01__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemini-4-carbon",
+  "name": "Gemini 4 Carbon",
+  "role": "cloud",
+  "server": {
+   "kind": "openai",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "keychain": "llm-bench-gemini"
+  },
+  "served_model": "gemini-4-carbon",
+  "engine": "Google AI Studio, paid tier",
+  "order": 18,
+  "repo": null,
+  "draft": null,
+  "omlx_settings": {},
+  "overrides": {
+   "extra_body": {
+    "google": {
+     "thinking_config": {
+      "thinking_budget": 2048
+     }
+    }
+   }
+  },
+  "drop": [
+   "top_k",
+   "thinking_budget",
+   "reasoning_effort"
+  ]
+ },
+ "group": "offline_zh",
+ "trial": 1,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "gemini-4-carbon",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 6144,
+  "extra_body": {
+   "google": {
+    "thinking_config": {
+     "thinking_budget": 2048
+    }
+   }
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T17:32:40.510+00:00",
+ "finished_at": "2026-12-17T17:33:59.470+00:00",
+ "agent_duration_s": 78.75102991599124,
+ "model_duration_s": 51.225461333058774,
+ "answer": "日期        星期  出发地→目的地                      大致车程  主要安排                                                    住宿地点\n2026-12-21  周一  Los Angeles → Borrego Springs       3小时     前往 Anza-Borrego 州立公园，下午看巨型金属雕塑群，轻松散步    Borrego Springs\n2026-12-22  周二  Borrego Springs → Yuma              2.5小时   上午走 Palm Canyon 平缓步道，下午驱车前往尤马休息             Yuma\n2026-12-23  周三  Yuma → Tucson                       3.5小时   沿 I-8 东行，下午逛 Saguaro 国家公园西区看巨人柱仙人掌日落    Tucson\n2026-12-24  周四  Tucson → Willcox (经 Chiricahua)    3.5小时   游览 Chiricahua 国家纪念区，乘车登顶 Massai Point 看奇石林    Willcox\n2026-12-25  周五  Willcox → Globe                     2.5小时   圣诞节轻松行程，向北穿越亚利桑那山区，沿途观景休息            Globe\n2026-12-26  周六  Globe → Holbrook (经石化林)         3.5小时   由南向北穿越 Petrified Forest 国家公园，看硅化木与彩绘沙漠    Holbrook\n2026-12-27  周日  Holbrook → Grand Canyon South Rim   3小时     抵达大峡谷南缘，下午在 Mather Point 及周边平坦步道看峡谷日落  Tusayan / 南缘园内\n2026-12-28  周一  Grand Canyon South Rim (当地游览)   1小时     乘园区免费巴士游览南缘西线，走 Rim Trail 平缓路段，不走陡坡   Tusayan / 南缘园内\n2026-12-29  周二  Grand Canyon → Sedona               2.5小时   经 Oak Creek Canyon 景观公路南下，下午看 Chapel of Holy Cross Sedona\n2026-12-30  周三  Sedona (当地游览)                   1小时     上午 Airport Mesa 观景，下午逛 Tlaquepaque 艺术村，轻松休整   Sedona\n2026-12-31  周四  Sedona → Lake Havasu City           3.5小时   向西返程过渡，下午在伦敦桥（London Bridge）湖畔散步迎新年     Lake Havasu City\n2027-01-01  周五  Lake Havasu City → Twentynine Palms 2.5小时   新年上午慢出发，午后抵达约书亚树北门附近办理入住并休息        Twentynine Palms\n2027-01-02  周六  Twentynine Palms → Palm Springs     2小时     自北向西穿行 Joshua Tree（Skull Rock、Keys View），傍晚泡温泉 Palm Springs\n2027-01-03  周日  Palm Springs → Los Angeles          2小时     上午可乘棕榈泉空中缆车或逛小镇，午后轻松驾车返回洛杉矶        回到洛杉矶\n\n老人与小孩冬季出行提示：\n1. 12月底大峡谷南缘、石化林、Chiricahua 海拔较高，气温常在零度以下且可能遇到降雪结冰，需备齐羽绒服、防滑鞋，出发前留意园区道路临时封闭通知（尤其 Chiricahua 的 Bonita Canyon Drive 和大峡谷周边）。\n2. 12月24日、12月25日多数小镇餐馆提早关门或歇业（尤其是 Willcox 和 Globe），建议提前在 Tucson 超市备好这两天的简餐与零食，或提前预订酒店餐厅。\n3. 全程单日纯驾驶时间均控制在 3.5 小时以内，加上中途加油、用餐、观景停留，总在途时间也不会超过 5 小时，适合老人小孩节奏。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T17:33:04.182+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 40.34605658298824,
+   "first_content_s": 40.34605658298824,
+   "total_s": 51.225461333058774,
+   "prompt_tokens": 761,
+   "output_tokens": 912,
+   "cached_tokens": null,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 83.82811568749543,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "日期        星期  出发地→目的地                      大致车程  主要安排                                                    住宿地点\n2026-12-21  周一  Los Angeles → Borrego Springs       3小时     前往 Anza-Borrego 州立公园，下午看巨型金属雕塑群，轻松散步    Borrego Springs\n2026-12-22  周二  Borrego Springs → Yuma              2.5小时   上午走 Palm Canyon 平缓步道，下午驱车前往尤马休息             Yuma\n2026-12-23  周三  Yuma → Tucson                       3.5小时   沿 I-8 东行，下午逛 Saguaro 国家公园西区看巨人柱仙人掌日落    Tucson\n2026-12-24  周四  Tucson → Willcox (经 Chiricahua)    3.5小时   游览 Chiricahua 国家纪念区，乘车登顶 Massai Point 看奇石林    Willcox\n2026-12-25  周五  Willcox → Globe                     2.5小时   圣诞节轻松行程，向北穿越亚利桑那山区，沿途观景休息            Globe\n2026-12-26  周六  Globe → Holbrook (经石化林)         3.5小时   由南向北穿越 Petrified Forest 国家公园，看硅化木与彩绘沙漠    Holbrook\n2026-12-27  周日  Holbrook → Grand Canyon South Rim   3小时     抵达大峡谷南缘，下午在 Mather Point 及周边平坦步道看峡谷日落  Tusayan / 南缘园内\n2026-12-28  周一  Grand Canyon South Rim (当地游览)   1小时     乘园区免费巴士游览南缘西线，走 Rim Trail 平缓路段，不走陡坡   Tusayan / 南缘园内\n2026-12-29  周二  Grand Canyon → Sedona               2.5小时   经 Oak Creek Canyon 景观公路南下，下午看 Chapel of Holy Cross Sedona\n2026-12-30  周三  Sedona (当地游览)                   1小时     上午 Airport Mesa 观景，下午逛 Tlaquepaque 艺术村，轻松休整   Sedona\n2026-12-31  周四  Sedona → Lake Havasu City           3.5小时   向西返程过渡，下午在伦敦桥（London Bridge）湖畔散步迎新年     Lake Havasu City\n2027-01-01  周五  Lake Havasu City → Twentynine Palms 2.5小时   新年上午慢出发，午后抵达约书亚树北门附近办理入住并休息        Twentynine Palms\n2027-01-02  周六  Twentynine Palms → Palm Springs     2小时     自北向西穿行 Joshua Tree（Skull Rock、Keys View），傍晚泡温泉 Palm Springs\n2027-01-03  周日  Palm Springs → Los Angeles          2小时     上午可乘棕榈泉空中缆车或逛小镇，午后轻松驾车返回洛杉矶        回到洛杉矶\n\n老人与小孩冬季出行提示：\n1. 12月底大峡谷南缘、石化林、Chiricahua 海拔较高，气温常在零度以下且可能遇到降雪结冰，需备齐羽绒服、防滑鞋，出发前留意园区道路临时封闭通知（尤其 Chiricahua 的 Bonita Canyon Drive 和大峡谷周边）。\n2. 12月24日、12月25日多数小镇餐馆提早关门或歇业（尤其是 Willcox 和 Globe），建议提前在 Tucson 超市备好这两天的简餐与零食，或提前预订酒店餐厅。\n3. 全程单日纯驾驶时间均控制在 3.5 小时以内，加上中途加油、用餐、观景停留，总在途时间也不会超过 5 小时，适合老人小孩节奏。",
+   "server_usage": {
+    "completion_tokens": 912,
+    "prompt_tokens": 761,
+    "total_tokens": 1673
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}
