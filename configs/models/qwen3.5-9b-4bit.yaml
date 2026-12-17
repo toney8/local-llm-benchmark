@@ -1,0 +1,17 @@
+id: qwen3.5-9b-4bit
+name: Qwen3.5-9B 4-bit
+order: 6
+role: local
+server: default
+served_model: Qwen3.5-9B-MLX-4bit
+repo: mlx-community/Qwen3.5-9B-MLX-4bit
+draft: z-lab/Qwen3.5-9B-DFlash
+engine: oMLX native + DFlash + F16
+omlx_settings:
+  activation_fp16_enabled: true
+  dflash_enabled: true
+  dflash_draft_model: "~/.omlx/models/z-lab/Qwen3.5-9B-DFlash"
+  dflash_draft_quant_enabled: true
+  dflash_draft_quant_weight_bits: 4
+  dflash_draft_quant_group_size: 64
+  dflash_verify_mode: "adaptive"

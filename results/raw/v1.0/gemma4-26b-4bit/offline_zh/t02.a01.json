@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemma4-26b-4bit__offline_zh__t02__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemma4-26b-4bit",
+  "name": "Gemma 4 26B-A4B 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "gemma-4-26B-A4B-it-MLX-4bit",
+  "engine": "oMLX native + DFlash + F16",
+  "order": 5,
+  "repo": "lmstudio-community/gemma-4-26B-A4B-it-MLX-4bit",
+  "draft": "z-lab/gemma-4-26B-A4B-it-DFlash",
+  "omlx_settings": {
+   "activation_fp16_enabled": true,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/z-lab/gemma-4-26B-A4B-it-DFlash",
+   "dflash_draft_quant_enabled": true,
+   "dflash_draft_quant_weight_bits": 4,
+   "dflash_draft_quant_group_size": 64,
+   "dflash_verify_mode": "adaptive"
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 2,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "gemma-4-26B-A4B-it-MLX-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "gemma-4-26B-A4B-it-MLX-4bit"
+  ],
+  "engine": "native",
+  "model_memory_bytes": 17623297376
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T01:18:15.310+00:00",
+ "finished_at": "2026-12-17T01:19:28.058+00:00",
+ "agent_duration_s": 72.53324362501735,
+ "model_duration_s": 44.16855270799715,
+ "answer": "日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\n---|---|---|---|---|---\n12/21 | 周一 | 洛杉矶 → Anza-Borrego | 3小时 | 抵达并观赏沙漠景观 | Anza-Borrego 附近\n12/22 | 周二 | Anza-Borrego → Joshua Tree | 3.5小时 | 探索约书亚树国家公园 | Joshua Tree 附近\n12/23 | 周三 | Joshua Tree → Sedona | 5小时 | 翻越山脉前往红岩之城 | Sedona\n12/24 | 周四 | Sedona → Grand Canyon | 2小时 | 游览大峡谷国家公园 | Grand Canyon 附近\n12/25 | 周五 | Grand Canyon → Chiricahua | 5小时 | 参观奇里卡瓜国家纪念区 | Chiricahua 附近\n12/26 | 周六 | Chiricahua → Petrified Forest | 4小时 | 游览石化森林国家公园 | Holbrook\n12/27 | 周日 | Petrified Forest 停留 | 0小时 | 深度游览石化森林/周边 | Holbrook\n12/28 | 周一 | Holbrook → Albuquerque | 4小时 | 前往阿尔伯克基稍作休整 | Albuquerque\n12/29 | 周二 | Albuquerque → Santa Fe | 1小时 | 游览圣达菲艺术小镇 | Santa Fe\n12/30 | 周三 | Santa Fe → Las Cruces | 4.5小时 | 经由I-25向南移动 | Las Cruces\n12/31 | 周四 | Las Cruces → Tucson | 4小时 | 游览图森地区 | Tucson\n01/01 | 周五 | Tucson → Palm Springs | 5小时 | 跨越沙漠返回加州 | Palm Springs\n01/02 | 周六 | Palm Springs 停留 | 0小时 | 休息与休闲 | Palm Springs\n01/03 | 周日 | Palm Springs → 洛杉矶 | 2小时 | 返回家中 | 洛杉矶",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T01:18:39.784+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 1.266515832976438,
+   "first_content_s": 34.79486037499737,
+   "total_s": 44.16855270799715,
+   "prompt_tokens": 752,
+   "output_tokens": 2534,
+   "cached_tokens": 0,
+   "reasoning_tokens": 2044,
+   "output_tokens_per_s": 59.06479469452408,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "\nPlan a self-driving trip starting and ending in Los Angeles.\n\n        *   Start: Dec 21, 2026 (Monday).\n        *   End: Jan 3, 2027 (Latest return).\n        *   Constraint 1: No more than 5 hours driving per day (important for elderly/children).\n        *   Constraint 2: Specific destinations: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua.\n        *   Constraint 3: No searching, no file writing.\n        *   Constraint 4: Format is a table (one line per day), columns: Date, Day of Week, Departure -> Destination, Approx. Driving Time, Main Activity, Accommodation.\n        *   Constraint 5: List every single day from 12/21 to the return date.\n\n    *   Destinations:\n        1.  Joshua Tree (CA)\n        2.  Anza-Borrego (CA)\n        3.  Sedona (AZ)\n        4.  Grand Canyon (AZ)\n        5.  Chiricahua (AZ)\n        6.  Petrified Forest (AZ)\n    *   Route Logic (starting from LA):\n        *   LA -> Anza-Borrego (approx 2.5-3h)\n        *   Anza-Borrego -> Joshua Tree (approx 3-4h)\n        *   Joshua Tree -> Sedona (approx 5h - tight but doable)\n        *   Sedona -> Grand Canyon (approx 2h)\n        *   Grand Canyon -> Chiricahua (approx 5h)\n        *   Chiricahua -> Petrified Forest (approx 4h)\n        *   Petrified Forest -> LA (Long stretch: ~11-12h). *Wait, this violates the 5-hour rule.*\n\n    *   *Re-evaluating the Loop:*\n        The loop is: LA -> Anza-Borrego -> Joshua Tree -> Sedona -> Grand Canyon -> Chiricahua -> Petrified Forest -> (Return leg needs breaks).\n        The return leg from Petrified Forest to LA is the problem.\n        Petrified Forest (Holbrook/Winslow, AZ) to LA is roughly 11-12 hours.\n        I need to break up the return leg.\n\n    *   *Refined Sequence:*\n        1.  LA -> Anza-Borrego (3h)\n        2.  Anza-Borrego -> Joshua Tree (3.5h)\n        3.  Joshua Tree -> Sedona (5h)\n        4.  Sedona -> Grand Canyon (2h)\n        5.  Grand Canyon -> Chiricahua (5h)\n        6.  Chiricahua -> Petrified Forest (4h)\n        7.  Petrified Forest -> [Intermediate Stop 1] (e.g., Albuquerque/Santa Fe or something closer to LA)\n        8.  [Intermediate Stop 1] -> [Intermediate Stop 2]\n        9.  [Intermediate Stop 2] -> LA\n\n    *   *Detailed Itinerary Construction (Calendar Check):*\n        12/21 (Mon): LA -> Anza-Borrego (3h)\n        12/22 (Tue): Anza-Borrego -> Joshua Tree (3.5h)\n        12/23 (Wed): Joshua Tree -> Sedona (5h)\n        12/24 (Thu): Sedona -> Grand Canyon (2h)\n        12/25 (Fri): Grand Canyon -> Chiricahua (5h)\n        12/26 (Sat): Chiricahua -> Petrified Forest (4h)\n        12/27 (Sun): Petrified Forest exploration (0h)\n        12/28 (Mon): Petrified Forest -> Albuquerque, NM (4h) - *Breaking the long drive*\n        12/29 (Tue): Albuquerque -> Santa Fe (1h) - *Sightseeing day*\n        12/30 (Wed): Santa Fe -> Amarillo, TX (4h) - *Cutting the distance*\n        12/31 (Thu): Amarillo -> Santa Fe or back towards ABQ? No, need to get back. Let's try Amarillo -> Albuquerque -> something west.\n        Let's try another path for the return.\n        Petrified Forest -> Albuquerque (4h)\n        Albuquerque -> Santa Fe (1h)\n        Santa Fe -> Albuquerque (to rest)\n        Actually, the route is getting very long for the remaining days.\n\n        *Total days: Dec 21 to Jan 3 = 14 days.*\n        *Destinations: 6 locations.*\n\n        Let's try a tighter loop:\n        1. 12/21: LA -> Anza-Borrego (~3h)\n        2. 12/22: Anza-Borrego -> Joshua Tree (~3.5h)\n        3. 12/23: Joshua Tree -> Sedona (~5h)\n        4. 12/24: Sedona -> Grand Canyon (~2h)\n        5. 12/25: Grand Canyon -> Chiricahua (~5h)\n        6. 12/26: Chiricahua -> Petrified Forest (~4h)\n        7. 12/27: Petrified Forest (Local exploration)\n        8. 12/28: Petrified Forest -> Albuquerque (~4h)\n        9. 12/29: Albuquerque -> Santa Fe (~1h)\n        10. 12/30: Santa Fe -> Amarillo (~4h)\n        11. 12/31: Amarillo -> Oklahoma City (approx 5h) - *Moving west*\n        12. 01/01: OKC -> Amarillo/Santa Fe area? No, we need to head back to LA.\n        Wait, the distance from NM/TX to LA is massive.\n        Let's re-index the route.\n\n        *Alternative Return Strategy:*\n        Petrified Forest -> Albuquerque (4h)\n        Albuquerque -> Amarillo (4h)\n        Amarillo -> Albuquerque (rest) - No.\n        Amarillo -> Santa Fe (4h)\n        This is getting repetitive. Let's look at a direct-ish path.\n        Petrified Forest -> Albuquerque (4h)\n        Albuquerque -> Santa Fe (1h)\n        Santa Fe -> Albuquerque (1h)\n        Actually, let's try:\n        12/28: Petrified Forest -> Albuquerque (4h)\n        12/29: Albuquerque -> Santa Fe (1h)\n        12/30: Santa Fe -> Santa Fe (Rest)\n        12/31: Santa Fe -> Amarillo (4h) -> Wait, no, this is going the wrong way.\n\n        *Let's look at the map:*\n        LA -> Anza-Borrego -> Joshua Tree -> Sedona -> Grand Canyon -> Chiricahua -> Petrified Forest.\n        Total Distance so far: LA to Petrified Forest is huge.\n        Petrified Forest is near Holbrook, AZ.\n        From Holbrook, AZ to LA is about 1,100 miles (approx 16-17 hours).\n        To satisfy \"Max 5 hours/day\", I need 3-4 days of driving to get back.\n\n        *Optimized Plan:*\n        12/21 (Mon): LA -> Anza-Borrego (3h) - Stay: Anza-Borrego\n        12/22 (Tue): Anza-Borrego -> Joshua Tree (3.5h) - Stay: Joshua Tree\n        12/23 (Wed): Joshua Tree -> Sedona (5h) - Stay: Sedona\n        12/24 (Thu): Sedona -> Grand Canyon (2h) - Stay: Grand Canyon\n        12/25 (Fri): Grand Canyon -> Chiricahua (5h) - Stay: Chiricahua\n        12/26 (Sat): Chiricahua -> Petrified Forest (4h) - Stay: Holbrook/Petrified Forest\n        12/27 (Sun): Petrified Forest exploration - Stay: Holbrook\n        12/28 (Mon): Holbrook -> Albuquerque, NM (4h) - Stay: Albuquerque\n        12/29 (Tue): Albuquerque -> Santa Fe (1h) - Stay: Santa Fe\n        12/30 (Wed): Santa Fe -> Amarillo, TX (4h) - Stay: Amarillo\n        12/31 (Thu): Amarillo -> Oklahoma City, OK (5h) - Stay: OKC\n        01/01 (Fri): OKC -> Santa Fe/Albuquerque area? No, that's backtracking.\n        \n        Let's rethink the return.\n        If I'm in Amarillo on 12/30, I'm far from LA.\n        Total distance from Holbrook to LA:\n        Holbrook -> Albuquerque (4h)\n        Albuquerque -> Santa Fe (1h)\n        Santa Fe -> Las Cruces (5h)\n        Las Cru\n",
+   "content": "\n日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\n---|---|---|---|---|---\n12/21 | 周一 | 洛杉矶 → Anza-Borrego | 3小时 | 抵达并观赏沙漠景观 | Anza-Borrego 附近\n12/22 | 周二 | Anza-Borrego → Joshua Tree | 3.5小时 | 探索约书亚树国家公园 | Joshua Tree 附近\n12/23 | 周三 | Joshua Tree → Sedona | 5小时 | 翻越山脉前往红岩之城 | Sedona\n12/24 | 周四 | Sedona → Grand Canyon | 2小时 | 游览大峡谷国家公园 | Grand Canyon 附近\n12/25 | 周五 | Grand Canyon → Chiricahua | 5小时 | 参观奇里卡瓜国家纪念区 | Chiricahua 附近\n12/26 | 周六 | Chiricahua → Petrified Forest | 4小时 | 游览石化森林国家公园 | Holbrook\n12/27 | 周日 | Petrified Forest 停留 | 0小时 | 深度游览石化森林/周边 | Holbrook\n12/28 | 周一 | Holbrook → Albuquerque | 4小时 | 前往阿尔伯克基稍作休整 | Albuquerque\n12/29 | 周二 | Albuquerque → Santa Fe | 1小时 | 游览圣达菲艺术小镇 | Santa Fe\n12/30 | 周三 | Santa Fe → Las Cruces | 4.5小时 | 经由I-25向南移动 | Las Cruces\n12/31 | 周四 | Las Cruces → Tucson | 4小时 | 游览图森地区 | Tucson\n01/01 | 周五 | Tucson → Palm Springs | 5小时 | 跨越沙漠返回加州 | Palm Springs\n01/02 | 周六 | Palm Springs 停留 | 0小时 | 休息与休闲 | Palm Springs\n01/03 | 周日 | Palm Springs → 洛杉矶 | 2小时 | 返回家中 | 洛杉矶",
+   "server_usage": {
+    "prompt_tokens": 752,
+    "completion_tokens": 2534,
+    "total_tokens": 3286,
+    "input_tokens": 752,
+    "output_tokens": 2534,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2044
+    },
+    "time_to_first_token": 1.14,
+    "time_to_first_visible_token": 1.24,
+    "total_time": 44.15,
+    "prompt_eval_duration": 1.14,
+    "generation_duration": 43.01,
+    "prompt_tokens_per_second": 662.14,
+    "generation_tokens_per_second": 58.91
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

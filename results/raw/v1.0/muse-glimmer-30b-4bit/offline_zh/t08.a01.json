@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__muse-glimmer-30b-4bit__offline_zh__t08__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "muse-glimmer-30b-4bit",
+  "name": "Muse Glimmer 30B 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Muse-Glimmer-30B-4bit",
+  "engine": "oMLX native + DFlash2 + F16",
+  "order": 8,
+  "repo": "mlx-community/Muse-Glimmer-30B-4bit",
+  "draft": "incoai/Muse-Glimmer-30B-DFlash2",
+  "omlx_settings": {
+   "activation_fp16_enabled": true,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/incoai/Muse-Glimmer-30B-DFlash2",
+   "dflash_draft_quant_enabled": true,
+   "dflash_draft_quant_weight_bits": 4,
+   "dflash_draft_quant_group_size": 64,
+   "dflash_verify_mode": "adaptive"
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 8,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "Muse-Glimmer-30B-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Muse-Glimmer-30B-4bit"
+  ],
+  "engine": "native",
+  "model_memory_bytes": 28692824720
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T02:47:50.574+00:00",
+ "finished_at": "2026-12-17T02:50:48.680+00:00",
+ "agent_duration_s": 177.9322110840003,
+ "model_duration_s": 150.0720517919981,
+ "answer": "2026-12-21 周一 起洛杉矶 结束2027-01-03 周日 洛杉矶  每天车程控制在5小时内\n\n日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\n2026-12-21 | 周一 | 洛杉矶 → 约书亚树镇 Twentynine Palms | 约2.5小时 140英里 | 下午抵达，先休整。傍晚在镇上短距离散步适应高原干燥气候。 | 约书亚树\n2026-12-22 | 周二 | 约书亚树 → 约书亚树 | 当日往返 <1小时 | 轻度游览约书亚树国家公园：Kings Canyon Visitor Center → Barker Dam 步道 → 观景点。老人小孩可在车上休息。 | 约书亚树\n2026-12-23 | 周三 | 约书亚树 → 波雷戈斯普林斯 Anza-Borrego | 约2.5小时 130英里 | 下午抵达安扎-博雷戈沙漠州立公园，傍晚在Borrego Springs小镇散步，看巨型雕塑。 | 波雷戈斯普林斯\n2026-12-24 | 周四 | 波雷戈斯普林斯 → 凤凰城 | 约5小时 340英里 | 经I-10向东，傍晚到凤凰城休整。 | 凤凰城\n2026-12-25 | 周五 | 凤凰城 → 塞多纳 | 约2.5小时 120英里 | 圣诞日轻松行程。抵达后在Uptown塞多纳短距离步行。 | 塞多纳\n2026-12-26 | 周六 | 塞多纳 → 塞多纳 | 当日往返 <1小时 | 塞多纳轻松游：Red Rock Scenic Byway车览，停靠 Bell Rock 观景，老人小孩不下长坡。 | 塞多纳\n2026-12-27 | 周日 | 塞多纳 → 大峡谷南缘 Tusayan | 约2小时 110英里 | 上午出发，下午到大峡谷。傍晚在Mather Point远眺日落。 | 大峡谷村 / Tusayan\n2026-12-28 | 周一 | 大峡谷 → 大峡谷 | 当日往返 <1小时 | 全天大峡谷南缘：Visitor Center → Hermits Road观景台车览。步道可选短平的 Rim Trail。 | 大峡谷村 / Tusayan\n2026-12-29 | 周二 | 大峡谷 → 恐龙化石国家公园附近 Holbrook | 约4小时 230英里 | 经I-40向东。傍晚抵达，酒店休整。 | Holbrook\n2026-12-30 | 周三 | Holbrook → 塞福德 Safford | 约3.5小时 200英里 | 轻度行程，沿I-40/ US-191向南。 | 塞福德\n2026-12-31 | 周四 | 塞福德 → 基里基华国家纪念区 Chiricahua | 约1.5小时 80英里 | 上午抵达基里基华，游览Echo Canyon Loop停车区步道。跨年夜早休息。 | Willcox / Rodeo\n2027-01-01 | 周五 | 基里基华 → 凤凰城 | 约4小时 280英里 | 上午短游后返回凤凰城方向，元旦在城市休整。 | 凤凰城\n2027-01-02 | 周六 | 凤凰城 → 夸茨里特 Quartzsite | 约4.5小时 260英里 | 经I-10向西，傍晚抵达。 | 夸茨里特\n2027-01-03 | 周日 | 夸茨里特 → 洛杉矶 | 约5小时 300英里 | 早出发，经I-10西段返回洛杉矶，全程结束。 | 洛杉矶",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T02:48:14.539+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 6.1516356249921955,
+   "first_content_s": 96.72219629201572,
+   "total_s": 150.0720517919981,
+   "prompt_tokens": 713,
+   "output_tokens": 2965,
+   "cached_tokens": 0,
+   "reasoning_tokens": 2044,
+   "output_tokens_per_s": 20.601663606637995,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "帮我规划一次自驾旅行，直接在回复里写出完整的逐日行程，不要搜索，不要写文件。\n\n- 从洛杉矶出发：2026 年 12 月 21 日（周一）\n- 最晚 2027 年 1 月 3 日回到洛杉矶\n- 同行有老人和小孩，每天开车不超过 5 小时\n- 要去的地方：Joshua Tree、Anza-Borrego、Sedona、Grand Canyon、Petrified Forest、Chiricahua，顺序你来安排，最后回洛杉矶\n- 格式：一张表，每天一行，列为：日期、星期、出发地→目的地、大致车程、主要安排、住宿地点\n- 每一天都要列出来，从 12/21 写到回到洛杉矶那天，不要省略\n\nWe need to plan itinerary. No search. Do not write file. Output in reply. Table each day.\n\nWe need dates: Dec 21 2026 Monday to Jan 3 2027? Must return by Jan 3 latest. Let's check day of week.\n\nDec 21 2026 is Monday per user. Let's verify: Dec 21 2026 is indeed Monday? Quick mental: Jan 1 2027 is Friday? Actually Jan 1 2027 is Friday? Let's check: 2026 is not leap. Dec 21 2026 Monday => Dec 22 Tuesday, Dec 23 Wednesday, Dec 24 Thursday, Dec 25 Friday, Dec 26 Saturday, Dec 27 Sunday, Dec 28 Monday, Dec 29 Tuesday, Dec 30 Wednesday, Dec 31 Thursday, Jan 1 2027 Friday, Jan 2 Saturday, Jan 3 Sunday. So return by Jan 3.\n\nTravel days: from Dec 21 to Jan 3 inclusive? Starting Dec 21 departure. Return Jan 3. That's 14 days? Let's count: Dec 21 to Dec 31 = 11 days (21-31 inclusive = 11). Jan 1-3 = 3 days => total 14 days. If return on Jan 3, last day is arrival. So need itinerary for 14 days.\n\nPlaces: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua. That's 6 destinations. Must visit all. Need to order logically to minimize driving. Start LA.\n\nLA -> Joshua Tree ~ 2.5-3h (140 miles). Good.\n\nJoshua Tree -> Anza-Borrego ~ 3-4h via... Actually Joshua Tree to Borrego Springs about 2.5h? Could be 3h. OK.\n\nAnza-Borrego -> Sedona? That's far: about 7-8 hours. Too much. Need intermediate stop.\n\nMaybe route: LA -> Joshua Tree -> Anza-Borrego -> then head north-east? Could go to Sedona via... Anza-Borrego to Sedona is ~ 6.5h driving (approx 400 miles). That's >5h. Could break.\n\nMaybe order: LA -> Joshua Tree -> Anza-Borrego -> Sedona -> Grand Canyon -> Petrified Forest -> Chiricahua -> back to LA? That would be huge loop.\n\nChiricahua is in southeast Arizona near New Mexico border, close to Tucson. From Petrified Forest to Chiricahua is about 6h. Chiricahua to LA is ~ 7-8h? Actually Chiricahua NM to LA is ~ 600 miles ~ 9h. Can't do >5h.\n\nAlternative order: LA -> Joshua Tree -> Anza-Borrego -> Sedona -> Grand Canyon -> Petrified Forest -> Chiricahua -> then back to LA via? Maybe go Chiricahua -> Phoenix -> LA? That's still long.\n\nWe have constraint daily drive <=5 hours with elderly and kids. Must plan.\n\nMaybe we need to visit all places but return to LA by Jan 3. That's tight. Let's map approximate distances:\n\nLA to Joshua Tree NP: ~ 140 mi, 2.5h\nJoshua Tree to Anza-Borrego Desert State Park (Borrego Springs): ~ 130 mi, 2.5-3h via I-10? Actually via CA-62 ~ 2.5h\nAnza-Borrego to Sedona: ~ 380 mi, ~6.5h. Too long. Could overnight in Phoenix or Flagstaff. That would split.\n\nSedona to Grand Canyon South Rim: ~ 1.5h, 110 mi. Good.\nGrand Canyon to Petrified Forest NP: ~ 3.5-4h, 230 mi.\nPetrified Forest to Chiricahua NM: ~ 350 mi, ~5.5-6h. Maybe borderline >5. Could overnight in Winslow or Safford.\n\nChiricahua to LA: ~ 550 mi, ~8.5h. Too long. Can't do in one day. Need at least 2 days.\n\nWe have 14 days total. Let's design itinerary:\n\nDay 1 Dec 21 Mon: LA -> Joshua Tree. Drive 2.5h. Arrive afternoon. Stay Joshua Tree.\n\nDay 2 Dec 22 Tue: Joshua Tree explore. Maybe no drive? Could stay same. But need move. Could do day trip within park. Drive 0. Could have 0 drive. But format expects出发地→目的地. Maybe stay same.\n\nBut maybe better to move slowly.\n\nLet's compute days needed:\n\nWe need to visit 6 sites. Let's allocate 1-2 days each.\n\nPossible route: Starting LA go east, then north, then east, then back west-southwest.\n\nA more efficient loop: LA -> Joshua Tree -> Anza-Borrego -> then go to Sedona -> Grand Canyon -> Petrified Forest -> Chiricahua -> then head west via Phoenix -> LA.\n\nChiricahua to Phoenix ~ 300 mi ~ 4.5h. Phoenix to LA ~ 6h. That's still >5h.\n\nAlternative: Return via Las Vegas? Chiricahua to LA via Phoenix is shorter than via... Actually Chiricahua to LA is roughly via I-10 west ~ 600 mi. Maybe via Phoenix to LA is 370 mi 5.5h. Could do 2 days.\n\nLet's try to create 14-day plan:\n\nDay 1 Dec 21 Mon: Los Angeles -> Joshua Tree Village / Twentynine Palms. Drive ~3h. Main: arrive, check in, short walk. Stay: Joshua Tree.\n\nDay 2 Dec 22 Tue: Joshua Tree NP exploration. Drive within park <1h. Stay Joshua Tree.\n\nDay 3 Dec 23 Wed: Joshua Tree -> Borrego Springs (Anza-Borrego). Drive ~2.5h. Afternoon explore Anza-Borrego Desert State Park. Stay Borrego Springs.\n\nDay 4 Dec 24 Thu: Borrego Springs -> Phoenix? That's ~ 5h? Actually Borrego Springs to Phoenix ~ 350 mi ~ 5.5h. Might be too much. Could go to Yuma? Hmm.\n\nAlternative intermediate: Borrego Springs -> Palm Springs? No.\n\nBetter to go Borrego Springs -> Flagstaff? That's ~ 7h.\n\nMaybe we need to reorder: After Anza-Borrego, go north to Sedona via... Could stop in Phoenix.\n\nLet's pick: Day 4 Dec 24 Thu: Borrego Springs -> Phoenix (or Quartzsite). Drive ~ 5h. Stay Phoenix.\n\nDay 5 Dec 25 Fri: Phoenix -> Sedona. Drive ~ 2.5h. Stay Sedona. (Christmas day, easy drive)\n\nDay 6 Dec 26 Sat: Sedona explore. No long drive. Stay Sedona.\n\nDay 7 Dec 27 Sun: Sedona -> Grand Canyon South Rim. Drive ~ 2h. Stay Tusayan / Grand Canyon Village.\n\nDay 8 Dec 28 Mon: Grand Canyon full day. Stay same.\n\nDay 9 Dec 29 Tue: Grand Canyon -> Petrified Forest NP. Drive ~ 4h. Stay Holbrook / Petrified Forest.\n\nDay 10 Dec 30 Wed: Petrified Forest -> Chiricahua NM. Drive ~ 5.5h, maybe a bit >5. Could do Petrified Forest -> Safford ~ 4h, then next day to Chiricahua. Let's split.\n\nActually we have days remaining.\n\nWe need to reach LA by Jan 3.\n\nLet's map remaining days: Day 11 Dec 31 Thu, Day 12 Jan 1 Fri, Day 13 Jan 2 Sat, Day 14 Jan 3 Sun.\n\nWe have Chiricahua still to visit, then return.\n\nOption: Day 10 Dec 30 Wed: Petrified Forest -> Safford. Drive ~ 4h. Stay Safford.\n\nDay 11 Dec 31 Thu: Safford -> Chiricahua NM. Drive ~ 1.5h. Explore. Stay near Chiricahua (Willcox or Rodeo).\n\nDay 12 Jan 1 Fri: Chiricahua explore morning, then drive to Phoenix. Drive ~ 4h. Stay Phoenix.\n\nDay 13 Jan 2 Sat: Phoenix -> Palm Springs / or to somewhere closer to LA. Drive ~ 6h >5. Maybe Phoenix -> Quartzsite (~4.5h). Or Phoenix -> Yuma? Could do Phoenix -> Palm Desert? Hmm.\n\nAlternative to reduce final drive: Maybe go Chiricahua -> Tucson -> LA? That's still long.\n\nBetter route after Chiricahua: go west via Phoenix, then south via I-10 to LA.\n\nPhoenix to LA is ~ 370 miles ~ 5.5-6h. Slightly over 5h. With elderly",
+   "content": "2026-12-21 周一 起洛杉矶 结束2027-01-03 周日 洛杉矶  每天车程控制在5小时内\n\n日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\n2026-12-21 | 周一 | 洛杉矶 → 约书亚树镇 Twentynine Palms | 约2.5小时 140英里 | 下午抵达，先休整。傍晚在镇上短距离散步适应高原干燥气候。 | 约书亚树\n2026-12-22 | 周二 | 约书亚树 → 约书亚树 | 当日往返 <1小时 | 轻度游览约书亚树国家公园：Kings Canyon Visitor Center → Barker Dam 步道 → 观景点。老人小孩可在车上休息。 | 约书亚树\n2026-12-23 | 周三 | 约书亚树 → 波雷戈斯普林斯 Anza-Borrego | 约2.5小时 130英里 | 下午抵达安扎-博雷戈沙漠州立公园，傍晚在Borrego Springs小镇散步，看巨型雕塑。 | 波雷戈斯普林斯\n2026-12-24 | 周四 | 波雷戈斯普林斯 → 凤凰城 | 约5小时 340英里 | 经I-10向东，傍晚到凤凰城休整。 | 凤凰城\n2026-12-25 | 周五 | 凤凰城 → 塞多纳 | 约2.5小时 120英里 | 圣诞日轻松行程。抵达后在Uptown塞多纳短距离步行。 | 塞多纳\n2026-12-26 | 周六 | 塞多纳 → 塞多纳 | 当日往返 <1小时 | 塞多纳轻松游：Red Rock Scenic Byway车览，停靠 Bell Rock 观景，老人小孩不下长坡。 | 塞多纳\n2026-12-27 | 周日 | 塞多纳 → 大峡谷南缘 Tusayan | 约2小时 110英里 | 上午出发，下午到大峡谷。傍晚在Mather Point远眺日落。 | 大峡谷村 / Tusayan\n2026-12-28 | 周一 | 大峡谷 → 大峡谷 | 当日往返 <1小时 | 全天大峡谷南缘：Visitor Center → Hermits Road观景台车览。步道可选短平的 Rim Trail。 | 大峡谷村 / Tusayan\n2026-12-29 | 周二 | 大峡谷 → 恐龙化石国家公园附近 Holbrook | 约4小时 230英里 | 经I-40向东。傍晚抵达，酒店休整。 | Holbrook\n2026-12-30 | 周三 | Holbrook → 塞福德 Safford | 约3.5小时 200英里 | 轻度行程，沿I-40/ US-191向南。 | 塞福德\n2026-12-31 | 周四 | 塞福德 → 基里基华国家纪念区 Chiricahua | 约1.5小时 80英里 | 上午抵达基里基华，游览Echo Canyon Loop停车区步道。跨年夜早休息。 | Willcox / Rodeo\n2027-01-01 | 周五 | 基里基华 → 凤凰城 | 约4小时 280英里 | 上午短游后返回凤凰城方向，元旦在城市休整。 | 凤凰城\n2027-01-02 | 周六 | 凤凰城 → 夸茨里特 Quartzsite | 约4.5小时 260英里 | 经I-10向西，傍晚抵达。 | 夸茨里特\n2027-01-03 | 周日 | 夸茨里特 → 洛杉矶 | 约5小时 300英里 | 早出发，经I-10西段返回洛杉矶，全程结束。 | 洛杉矶",
+   "server_usage": {
+    "prompt_tokens": 713,
+    "completion_tokens": 2965,
+    "total_tokens": 3678,
+    "input_tokens": 713,
+    "output_tokens": 2965,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2044
+    },
+    "time_to_first_token": 5.57,
+    "time_to_first_visible_token": 6.13,
+    "total_time": 150.05,
+    "prompt_eval_duration": 5.57,
+    "generation_duration": 144.48,
+    "prompt_tokens_per_second": 127.97,
+    "generation_tokens_per_second": 20.52
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

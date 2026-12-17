@@ -1,0 +1,678 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__muse-glimmer-30b-4bit__online_zh__t03__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "muse-glimmer-30b-4bit",
+  "name": "Muse Glimmer 30B 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Muse-Glimmer-30B-4bit",
+  "engine": "oMLX native + DFlash2 + F16",
+  "order": 8,
+  "repo": "mlx-community/Muse-Glimmer-30B-4bit",
+  "draft": "incoai/Muse-Glimmer-30B-DFlash2",
+  "omlx_settings": {
+   "activation_fp16_enabled": true,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/incoai/Muse-Glimmer-30B-DFlash2",
+   "dflash_draft_quant_enabled": true,
+   "dflash_draft_quant_weight_bits": 4,
+   "dflash_draft_quant_group_size": 64,
+   "dflash_verify_mode": "adaptive"
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "online_zh",
+ "trial": 3,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_online.txt",
+ "prompt_sha256": "877864ffc8d65739ca0b6f4df857f2d8f5050053b21e3e8937a421a3367886d4",
+ "system_prompt_sha256": "9ae1ca956e4cb9074db1d1fa7f9eb66102b6d8c767a885b03c29881d6ff74276",
+ "tools_offered": [
+  "web_extract",
+  "web_search"
+ ],
+ "generation": {
+  "model": "Muse-Glimmer-30B-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Muse-Glimmer-30B-4bit"
+  ],
+  "engine": "native",
+  "model_memory_bytes": 28692824720
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T03:23:55.686+00:00",
+ "finished_at": "2026-12-17T03:39:45.950+00:00",
+ "agent_duration_s": 949.9890467919759,
+ "model_duration_s": 905.9388688339386,
+ "answer": "2026-12-21 星期一  Los Angeles → Joshua Tree   约2.5小时  出发早避洛杉矶车流，经I-10东至Hwy62进入公园。傍晚抵达，先适应高原干燥天气。  住宿：Joshua Tree镇\n2026-12-22 星期二  Joshua Tree → Anza-Borrego  约2小时04分  上午在Joshua Tree看国王峡谷、访客中心。下午下行至Borrego Springs。  住宿：Borrego Springs\n2026-12-23 星期三  Anza-Borrego → Phoenix   约4小时25分  途经S-22/78穿越Colorado沙漠进入凤凰谷。晚抵凤凰市区休整。  住宿：Phoenix\n2026-12-24 星期四  Phoenix → Sedona   约2小时  上午出发经I-17北，Hwy179红岩风景道入城。圣诞前夜在红岩小镇漫步。  住宿：Sedona\n2026-12-25 星期五  Sedona → Grand Canyon South Rim  约2小时15分  清晨出城经Oak Creek Canyon至Flagstaff，再US-180至南缘。  住宿：Grand Canyon Village / Tusayan\n2026-12-26 星期六  Grand Canyon → Petrified Forest  约3小时31分  上午南缘观景，下午沿I-40东行至北入口。  住宿：Holbrook附近\n2026-12-27 星期日  Petrified Forest → Safford  约4小时03分  游览彩绘沙漠、Rainbow Forest博物馆。下午南下US-180/US-191。  住宿：Safford\n2026-12-28 星期一  Safford → Chiricahua  约1小时25分  上午抵达Chiricahua，Bonita Canyon Scenic Drive至Massai Point，短程步道。  住宿：Willcox或公园附近\n2026-12-29 星期二  Chiricahua → Chiricahua  0小时  全天在公园徒步Echo Canyon Loop、远眺岩石怪兽群，老人小孩以观景台为主。  住宿：Willcox\n2026-12-30 星期三  Chiricahua → Phoenix  约3小时30分  上午离园经Willcox走I-10西返凤凰。  住宿：Phoenix\n2026-12-31 星期四  Phoenix → Palm Springs  约3小时47分  沿I-10西行经Quartzsite至Palm Springs，傍晚抵达。  住宿：Palm Springs\n2027-01-01 星期五  Palm Springs → Los Angeles  约1小时48分  清晨出发走I-10西经San Gorgonio Pass回洛杉矶，结束行程。  住宿：Los Angeles\n\n说明：每天车程均≤5小时，适合同行老人小孩。冬季山区路段需注意日出前低温、Hwy89A/Oak Creek Canyon弯道较窄可改走I-17。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T03:24:19.556+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 5.281884125026409,
+   "first_content_s": null,
+   "total_s": 58.23918020899873,
+   "prompt_tokens": 2517,
+   "output_tokens": 1191,
+   "cached_tokens": 2048,
+   "reasoning_tokens": 840,
+   "output_tokens_per_s": 22.48981893092649,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"Los Angeles to Joshua Tree National Park driving time distance\",\"limit\":5}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"Joshua Tree to Anza Borrego Desert driving time\",\"limit\":5}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"Anza Borrego to Sedona Arizona driving time distance\",\"limit\":5}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"Sedona to Grand Canyon South Rim driving time\",\"limit\":5}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"Grand Canyon to Petrified Forest National Park driving time\",\"limit\":5}"
+    }
+   ],
+   "reasoning": "帮我规划一次自驾旅行，直接在回复里写出完整的逐日行程，可以搜索，请核实车程，不要写文件。\n\n- 从洛杉矶出发：2026 年 12 月 21 日（周一）\n- 最晚 2027 年 1 月 3 日回到洛杉矶\n- 同行有老人和小孩，每天开车不超过 5 小时\n- 要去的地方：Joshua Tree、Anza-Borrego、Sedona、Grand Canyon、Petrified Forest、Chiricahua，顺序你来安排，最后回洛杉矶\n- 格式：一张表，每天一行，列为：日期、星期、出发地→目的地、大致车程、主要安排、住宿地点\n- 每一天都要列出来，从 12/21 写到回到洛杉矶那天，不要省略\n\nWe need to plan road trip, verify driving times. Use web search to verify distances/times. Must produce table with date, weekday, origin->destination, approximate driving time, main arrangements, accommodation.\n\nStart Dec 21 2026 Monday. End by Jan 3 2027. That's 14 days inclusive? Dec 21 to Jan 3 inclusive is 14 days. Need daily entries from 12/21 to return day.\n\nPlaces: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua. Order to arrange, last return to LA.\n\nWe need drive <=5 hours per day.\n\nWe must verify car times. Use web search.\n\nWe need distances between:\n\nLos Angeles to Joshua Tree: about 2.5-3 hours ( ~140 miles). Actually LA to Joshua Tree National Park ~ 2h30m.\n\nJoshua Tree to Anza-Borrego Desert State Park: about 2-3 hours? Joshua Tree to Borrego Springs ~ 1h45m via CA-62.\n\nAnza-Borrego to Sedona: That's far. About 7-8 hours driving. That's too much >5h. Might need intermediate stop. Perhaps go south to Chiricahua then north? Let's think route.\n\nPlaces list: Joshua Tree (CA), Anza-Borrego (CA), Sedona (AZ), Grand Canyon (AZ), Petrified Forest (AZ), Chiricahua (AZ/NM border? Actually Chiricahua National Monument is in Arizona, near Portal). Need to make route logical.\n\nLos Angeles start, ending LA. Must visit all six. Max 5h driving per day.\n\nLet's map approximate coordinates:\n\nLA (34.05,-118.24)\nJoshua Tree NP (33.873, -115.901)\nAnza-Borrego (Borrego Springs 33.27,-116.32)\nSedona (34.87,-111.76)\nGrand Canyon South Rim (36.06,-112.12)\nPetrified Forest (35.07,-109.78)\nChiricahua NM (31.88,-109.27) approx\nBack to LA\n\nWe need order that minimizes backtracking.\n\nPotential route: LA -> Joshua Tree -> Anza-Borrego -> ... then go east to Sedona/Grand Canyon/Petrified Forest/Chiricahua then back to LA.\n\nBut Anza-Borrego to Sedona is ~ 6-7 hours (about 400 miles). Actually driving time ~ 6h30m via I-10 to Phoenix then up. Might be >5h. Could split with stop in Phoenix or Yuma.\n\nPerhaps better order: LA -> Joshua Tree -> Anza-Borrego -> then head south to Chiricahua first? Anza-Borrego to Chiricahua is ~ 7-8 hours too.\n\nAlternative: After Anza-Borrego, go north to Sedona? Still far.\n\nMaybe we need intermediate overnight stops not in list.\n\nWe have 14 days max. That's enough to add stops.\n\nGoal: drive <=5h per day.\n\nWe need to find route with <=5h legs.\n\nLet's search distances.",
+   "content": "",
+   "server_usage": {
+    "prompt_tokens": 2517,
+    "completion_tokens": 1191,
+    "total_tokens": 3708,
+    "input_tokens": 2517,
+    "output_tokens": 1191,
+    "prompt_tokens_details": {
+     "cached_tokens": 2048
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 840
+    },
+    "time_to_first_token": 4.69,
+    "time_to_first_visible_token": 5.24,
+    "total_time": 58.2,
+    "prompt_eval_duration": 4.69,
+    "generation_duration": 53.51,
+    "prompt_tokens_per_second": 100.06,
+    "generation_tokens_per_second": 22.26
+   }
+  },
+  {
+   "index": 1,
+   "started_at": "2026-12-17T03:25:20.349+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 135.37926933297422,
+   "first_content_s": null,
+   "total_s": 143.04759708297206,
+   "prompt_tokens": 17329,
+   "output_tokens": 237,
+   "cached_tokens": 2515,
+   "reasoning_tokens": 21,
+   "output_tokens_per_s": 30.906347215019164,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"Petrified Forest National Park to Chiricahua National Monument driving time distance\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"Chiricahua National Monument to Los Angeles driving time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"Grand Canyon to Chiricahua National Monument driving time\"}"
+    }
+   ],
+   "reasoning": "We need more distances: Petrified Forest to Chiricahua, Chiricahua to LA.\n\nSearch.",
+   "content": "",
+   "server_usage": {
+    "prompt_tokens": 17329,
+    "completion_tokens": 237,
+    "total_tokens": 17566,
+    "input_tokens": 17329,
+    "output_tokens": 237,
+    "prompt_tokens_details": {
+     "cached_tokens": 2515
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 21
+    },
+    "time_to_first_token": 134.59,
+    "time_to_first_visible_token": 135.29,
+    "total_time": 142.97,
+    "prompt_eval_duration": 134.59,
+    "generation_duration": 8.39,
+    "prompt_tokens_per_second": 110.07,
+    "generation_tokens_per_second": 28.26
+   }
+  },
+  {
+   "index": 2,
+   "started_at": "2026-12-17T03:27:45.790+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 46.992671375046484,
+   "first_content_s": null,
+   "total_s": 65.90372633299557,
+   "prompt_tokens": 21681,
+   "output_tokens": 453,
+   "cached_tokens": 17327,
+   "reasoning_tokens": 249,
+   "output_tokens_per_s": 23.95424269070645,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"Borrego Springs to Phoenix driving time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"Phoenix to Sedona driving time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"Chiricahua National Monument to Phoenix driving time\"}"
+    }
+   ],
+   "reasoning": "We have data:\n\nLA to Joshua Tree ~2.5h (127-143 mi)\nJoshua Tree to Anza-Borrego ~2h04m (122 mi) or 2.5h\nAnza-Borrego to Sedona ~6h17m (409 mi) or 7h21m -> too long >5h\nMaybe need intermediate stop.\n\nSedona to Grand Canyon ~2-2.5h (110 miles)\nGrand Canyon to Petrified Forest ~3h31-3h42 (207 miles) ~3h25\nPetrified Forest to Chiricahua ~5h27 (317 mi) or 5h14-6h35 - borderline >5h maybe okay? 5h27 >5h limit. Might need stop.\n\nChiricahua to LA ~8h50 (626 mi) too long.\n\nWe need to design route with <=5h per day.\n\nLet's think order.\n\nPossibility: Start LA -> Joshua Tree (Day1) -> Anza-Borrego (Day2) -> maybe drive to Phoenix area then Sedona next day? Anza-Borrego to Phoenix ~ 4-5h? Let's check.",
+   "content": "",
+   "server_usage": {
+    "prompt_tokens": 21681,
+    "completion_tokens": 453,
+    "total_tokens": 22134,
+    "input_tokens": 21681,
+    "output_tokens": 453,
+    "prompt_tokens_details": {
+     "cached_tokens": 17327
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 249
+    },
+    "time_to_first_token": 46.16,
+    "time_to_first_visible_token": 46.87,
+    "total_time": 65.79,
+    "prompt_eval_duration": 46.16,
+    "generation_duration": 19.63,
+    "prompt_tokens_per_second": 94.32,
+    "generation_tokens_per_second": 23.08
+   }
+  },
+  {
+   "index": 3,
+   "started_at": "2026-12-17T03:28:53.564+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 67.45394062501146,
+   "first_content_s": null,
+   "total_s": 93.11451662500622,
+   "prompt_tokens": 28281,
+   "output_tokens": 521,
+   "cached_tokens": 21679,
+   "reasoning_tokens": 379,
+   "output_tokens_per_s": 20.303519297466522,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"Petrified Forest National Park to Tucson driving time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"Tucson to Chiricahua National Monument driving time\"}"
+    }
+   ],
+   "reasoning": "Now we have enough data.\n\nWe need to plan itinerary from Dec 21 2026 Monday to Jan 3 2027 max.\n\nPlaces must be visited: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua.\n\nWe need daily entries with date, weekday, origin->destination, approx driving time, main arrangements, accommodation.\n\nWe need to verify driving times.\n\nLet's compute approximate schedule.\n\nDay 0? Start Dec 21 Monday from Los Angeles.\n\nOption route: LA -> Joshua Tree (2.5h) Dec21 arrival, overnight Joshua Tree.\n\nDec22: Joshua Tree -> Anza-Borrego (2h). Could stay Borrego Springs.\n\nDec23: Anza-Borrego -> Phoenix? 4h25m. That's within 5h. Then next day Phoenix to Sedona 2h. Or could go Anza-Borrego -> Sedona directly 6h17 >5h, not allowed. So need stop.\n\nMaybe Anza-Borrego -> Phoenix overnight Dec23, then Phoenix -> Sedona Dec24 (2h). Could also do Anza-Borrego -> ... maybe stop in Palm Springs? But fine.\n\nAlternatively, could go Anza-Borrego -> Sedona via Phoenix stop same day? No.\n\nBetter route: After Anza-Borrego, head to Sedona via Phoenix overnight.\n\nThen Sedona -> Grand Canyon (2-2.5h) Dec25? Christmas day? Could be okay. Might want to avoid driving on holidays? Might be okay.\n\nGrand Canyon -> Petrified Forest (3.5h) Dec26.\n\nPetrified Forest -> Chiricahua is 5h27 >5h. Could do intermediate stop, maybe overnight in Holbrook or Tucson? Let's check Petrified Forest to Tucson ~4h?",
+   "content": "",
+   "server_usage": {
+    "prompt_tokens": 28281,
+    "completion_tokens": 521,
+    "total_tokens": 28802,
+    "input_tokens": 28281,
+    "output_tokens": 521,
+    "prompt_tokens_details": {
+     "cached_tokens": 21679
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 379
+    },
+    "time_to_first_token": 66.67,
+    "time_to_first_visible_token": 67.33,
+    "total_time": 93.0,
+    "prompt_eval_duration": 66.67,
+    "generation_duration": 26.33,
+    "prompt_tokens_per_second": 99.03,
+    "generation_tokens_per_second": 19.79
+   }
+  },
+  {
+   "index": 4,
+   "started_at": "2026-12-17T03:30:27.364+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 57.98822045902489,
+   "first_content_s": null,
+   "total_s": 82.2225425420329,
+   "prompt_tokens": 34366,
+   "output_tokens": 520,
+   "cached_tokens": 28672,
+   "reasoning_tokens": 376,
+   "output_tokens_per_s": 21.457171288674093,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"Petrified Forest National Park to Safford Arizona driving time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"Safford Arizona to Chiricahua National Monument driving time\"}"
+    }
+   ],
+   "reasoning": "Tucson to Chiricahua ~2h8m (119 mi). Petrified Forest to Tucson ~5h23 >5h. So Petrified Forest to Chiricahua via Tucson maybe 5h23+2h8= ~7h, not good.\n\nAlternative route order: maybe visit Chiricahua before Petrified Forest to avoid long drive.\n\nLet's think alternative ordering: LA -> Joshua Tree -> Anza-Borrego -> Phoenix -> Sedona -> Grand Canyon -> Chiricahua -> Petrified Forest? Hmm.\n\nChiricahua to Petrified Forest ~5h27 (maybe 5h14). That's just over 5h, maybe acceptable with tolerance? User says daily drive不超过5小时. So must be <=5h.\n\nPetrified Forest to Chiricahua 5h27 >5h. Could split with overnight in between, maybe in Safford or Tucson.\n\nChiricahua to LA ~8h50 >5h, need intermediate stop.\n\nWe have 14 days max. Let's attempt to create feasible itinerary with max 5h drives.\n\nLet's list approximate driving times:\n\n1 LA to Joshua Tree: 2.5h\n2 Joshua Tree to Anza-Borrego: 2h\n3 Anza-Borrego to Phoenix: 4h25m\n4 Phoenix to Sedona: 2h\n5 Sedona to Grand Canyon: 2.25h\n6 Grand Canyon to Petrified Forest: 3h30-3h42\n7 Petrified Forest to ... maybe to Tucson? 5h23 >5h. Could go to Holbrook? Petrified Forest to Holbrook is short. Or go to Petrified Forest to... Maybe go Petrified Forest -> ... to Chiricahua via overnight in Safford? Petrified Forest to Safford ~?",
+   "content": "",
+   "server_usage": {
+    "prompt_tokens": 34366,
+    "completion_tokens": 520,
+    "total_tokens": 34886,
+    "input_tokens": 34366,
+    "output_tokens": 520,
+    "prompt_tokens_details": {
+     "cached_tokens": 28672
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 376
+    },
+    "time_to_first_token": 57.18,
+    "time_to_first_visible_token": 57.9,
+    "total_time": 82.14,
+    "prompt_eval_duration": 57.18,
+    "generation_duration": 24.96,
+    "prompt_tokens_per_second": 99.58,
+    "generation_tokens_per_second": 20.84
+   }
+  },
+  {
+   "index": 5,
+   "started_at": "2026-12-17T03:31:51.959+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 35.96704870800022,
+   "first_content_s": null,
+   "total_s": 47.145211833005305,
+   "prompt_tokens": 38032,
+   "output_tokens": 250,
+   "cached_tokens": 34816,
+   "reasoning_tokens": 115,
+   "output_tokens_per_s": 22.365034147762653,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"Tucson to Los Angeles driving time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"Phoenix to Los Angeles driving time\"}"
+    }
+   ],
+   "reasoning": "Good. So Petrified Forest to Safford 4h03m, Safford to Chiricahua 1h25m. That works.\n\nNow Chiricahua to LA is ~8h50. Need split. Could go Chiricahua -> Phoenix (3h30) then Phoenix -> LA next day? Phoenix to LA ~ 6h? Actually Phoenix to LA is ~6h. That's >5h. Could go Chiricahua -> Tucson (2h) overnight, then Tucson -> LA? Tucson to LA ~ 7h? Let's check.",
+   "content": "",
+   "server_usage": {
+    "prompt_tokens": 38032,
+    "completion_tokens": 250,
+    "total_tokens": 38282,
+    "input_tokens": 38032,
+    "output_tokens": 250,
+    "prompt_tokens_details": {
+     "cached_tokens": 34816
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 115
+    },
+    "time_to_first_token": 35.1,
+    "time_to_first_visible_token": 35.87,
+    "total_time": 47.05,
+    "prompt_eval_duration": 35.1,
+    "generation_duration": 11.96,
+    "prompt_tokens_per_second": 91.63,
+    "generation_tokens_per_second": 20.91
+   }
+  },
+  {
+   "index": 6,
+   "started_at": "2026-12-17T03:32:39.770+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 48.950347000034526,
+   "first_content_s": null,
+   "total_s": 58.2993137500016,
+   "prompt_tokens": 42270,
+   "output_tokens": 194,
+   "cached_tokens": 38030,
+   "reasoning_tokens": 121,
+   "output_tokens_per_s": 20.75095624879436,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"Chiricahua National Monument to Palm Springs driving time\"}"
+    }
+   ],
+   "reasoning": "Phoenix to LA ~5h32-6h42 depending source. Some say 5h32, some 6h42. User limit 5h per day. Might be borderline. Better to split into two days: Chiricahua -> Phoenix (3h30), Phoenix -> LA next day maybe 5h32 is just over. Could go Chiricahua -> Tucson (2h08) then Tucson -> LA 7h13 >5h.\n\nAlternative: after Chiricahua, go back to LA via stopping at Palm Springs? Actually Chiricahua to Palm Springs ~?",
+   "content": "",
+   "server_usage": {
+    "prompt_tokens": 42270,
+    "completion_tokens": 194,
+    "total_tokens": 42464,
+    "input_tokens": 42270,
+    "output_tokens": 194,
+    "prompt_tokens_details": {
+     "cached_tokens": 38030
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 121
+    },
+    "time_to_first_token": 48.11,
+    "time_to_first_visible_token": 48.86,
+    "total_time": 58.22,
+    "prompt_eval_duration": 48.11,
+    "generation_duration": 10.11,
+    "prompt_tokens_per_second": 88.13,
+    "generation_tokens_per_second": 19.2
+   }
+  },
+  {
+   "index": 7,
+   "started_at": "2026-12-17T03:33:40.117+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 15.865825333981775,
+   "first_content_s": null,
+   "total_s": 21.038589041971136,
+   "prompt_tokens": 43444,
+   "output_tokens": 125,
+   "cached_tokens": 42268,
+   "reasoning_tokens": 57,
+   "output_tokens_per_s": 24.16503189715332,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"Phoenix to Palm Springs driving time\"}"
+    }
+   ],
+   "reasoning": "7h24 to Palm Springs.\n\nPerhaps best to finish return to LA in two days: Day 12 Chiricahua to Phoenix (3h30), Day 13 Phoenix to Palm Springs (~4h?), Palm Springs to LA (~2h). Let's check Phoenix to Palm Springs.",
+   "content": "",
+   "server_usage": {
+    "prompt_tokens": 43444,
+    "completion_tokens": 125,
+    "total_tokens": 43569,
+    "input_tokens": 43444,
+    "output_tokens": 125,
+    "prompt_tokens_details": {
+     "cached_tokens": 42268
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 57
+    },
+    "time_to_first_token": 15.09,
+    "time_to_first_visible_token": 15.75,
+    "total_time": 20.93,
+    "prompt_eval_duration": 15.09,
+    "generation_duration": 5.84,
+    "prompt_tokens_per_second": 77.94,
+    "generation_tokens_per_second": 21.4
+   }
+  },
+  {
+   "index": 8,
+   "started_at": "2026-12-17T03:34:02.421+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 18.627227624994703,
+   "first_content_s": null,
+   "total_s": 22.148826083983295,
+   "prompt_tokens": 44801,
+   "output_tokens": 110,
+   "cached_tokens": 43442,
+   "reasoning_tokens": 40,
+   "output_tokens_per_s": 31.235815576654968,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"Palm Springs to Los Angeles driving time\"}"
+    }
+   ],
+   "reasoning": "Phoenix to Palm Springs ~4h04. Palm Springs to LA ~2h? Actually LA to Joshua Tree ~2.5h, so Palm Springs to LA ~2h? Let's check.",
+   "content": "",
+   "server_usage": {
+    "prompt_tokens": 44801,
+    "completion_tokens": 110,
+    "total_tokens": 44911,
+    "input_tokens": 44801,
+    "output_tokens": 110,
+    "prompt_tokens_details": {
+     "cached_tokens": 43442
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 40
+    },
+    "time_to_first_token": 17.91,
+    "time_to_first_visible_token": 18.52,
+    "total_time": 22.05,
+    "prompt_eval_duration": 17.91,
+    "generation_duration": 4.14,
+    "prompt_tokens_per_second": 75.9,
+    "generation_tokens_per_second": 26.56
+   }
+  },
+  {
+   "index": 9,
+   "started_at": "2026-12-17T03:34:24.951+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 29.026941415970214,
+   "first_content_s": null,
+   "total_s": 56.02774641598808,
+   "prompt_tokens": 47485,
+   "output_tokens": 565,
+   "cached_tokens": 44799,
+   "reasoning_tokens": 494,
+   "output_tokens_per_s": 20.925302041906757,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"December 21 2026 day of week\"}"
+    }
+   ],
+   "reasoning": "Palm Springs to LA ~1h 48m. Good.\n\nSo return via Phoenix -> Palm Springs -> LA works within 5h each leg.\n\nNow need to ensure each day <=5h drive.\n\nLet's craft itinerary:\n\nStart Dec 21 Monday.\n\nDay 1 Dec 21 Mon: LA -> Joshua Tree National Park. Drive ~2.5h. Arrive afternoon. Explore. Overnight Joshua Tree.\n\nDay 2 Dec 22 Tue: Joshua Tree -> Anza-Borrego. Drive ~2h. Explore Borrego Springs. Overnight Borrego Springs.\n\nDay 3 Dec 23 Wed: Anza-Borrego -> Phoenix. Drive ~4h25. Overnight Phoenix.\n\nDay 4 Dec 24 Thu: Phoenix -> Sedona. Drive ~2h. Christmas Eve. Overnight Sedona.\n\nDay 5 Dec 25 Fri: Sedona -> Grand Canyon South Rim. Drive ~2.25h. Overnight Grand Canyon Village.\n\nDay 6 Dec 26 Sat: Grand Canyon -> Petrified Forest. Drive ~3.5h. Overnight near Petrified Forest / Holbrook.\n\nDay 7 Dec 27 Sun: Petrified Forest -> Safford (or stop). Drive ~4h03. Overnight Safford.\n\nDay 8 Dec 28 Mon: Safford -> Chiricahua National Monument. Drive ~1h25. Explore. Overnight near Chiricahua / Willcox.\n\nDay 9 Dec 29 Tue: Rest day at Chiricahua? Or move? Could have a day with no driving. Since we have to visit all places, we could stay 2 days at Chiricahua. But maybe we need to keep moving towards LA. We have 14 days max, so can afford rest days.\n\nLet's see remaining days: Dec 29, Dec 30, Dec 31, Jan 1, Jan 2, Jan 3.\n\nWe could spend Dec 29 at Chiricahua (no drive or short). Dec 30 Chiricahua -> Phoenix (3h30). Overnight Phoenix.\n\nDec 31 Phoenix -> Palm Springs (4h04). Overnight Palm Springs.\n\nJan 1 Jan 2? Wait Jan 1 is Thursday? Actually Dec 21 2026 is Monday. Let's check calendar: Dec 21 2026 is Monday? Let's verify.",
+   "content": "",
+   "server_usage": {
+    "prompt_tokens": 47485,
+    "completion_tokens": 565,
+    "total_tokens": 48050,
+    "input_tokens": 47485,
+    "output_tokens": 565,
+    "prompt_tokens_details": {
+     "cached_tokens": 44799
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 494
+    },
+    "time_to_first_token": 28.17,
+    "time_to_first_visible_token": 28.9,
+    "total_time": 55.9,
+    "prompt_eval_duration": 28.17,
+    "generation_duration": 27.73,
+    "prompt_tokens_per_second": 95.35,
+    "generation_tokens_per_second": 20.38
+   }
+  },
+  {
+   "index": 10,
+   "started_at": "2026-12-17T03:35:21.792+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 70.31119245797163,
+   "first_content_s": null,
+   "total_s": 129.78589733300032,
+   "prompt_tokens": 53177,
+   "output_tokens": 1052,
+   "cached_tokens": 47483,
+   "reasoning_tokens": 981,
+   "output_tokens_per_s": 17.688192017270477,
+   "tool_results_truncated": 1,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":5,\"query\":\"January 1 2027 day of week\"}"
+    }
+   ],
+   "reasoning": "So Dec 21 Monday correct.\n\nNow compute weekdays:\n\nDec 21 Mon\nDec 22 Tue\nDec 23 Wed\nDec 24 Thu\nDec 25 Fri\nDec 26 Sat\nDec 27 Sun\nDec 28 Mon\nDec 29 Tue\nDec 30 Wed\nDec 31 Thu\nJan 1 Fri (New Year)\nJan 2 Sat\nJan 3 Sun\n\nReturn by Jan 3 latest. We need to be back in LA by Jan 3. Might arrive Jan 3.\n\nLet's design itinerary with dates.\n\nWe need every day listed from 12/21 to return day inclusive.\n\nWe need columns: 日期、星期、出发地→目的地、大致车程、主要安排、住宿地点\n\nLet's build table.\n\nDay 1: 2026-12-21 Monday: Los Angeles -> Joshua Tree National Park. Drive ~2h30m (130 miles). Arrive afternoon. Explore. Stay Joshua Tree.\n\nDay 2: 2026-12-22 Tuesday: Joshua Tree -> Anza-Borrego Desert State Park (Borrego Springs). Drive ~2h04m. Explore. Stay Borrego Springs.\n\nDay 3: 2026-12-23 Wednesday: Borrego Springs -> Phoenix. Drive ~4h25m. Overnight Phoenix.\n\nDay 4: 2026-12-24 Thursday: Phoenix -> Sedona. Drive ~2h. Overnight Sedona.\n\nDay 5: 2026-12-25 Friday: Sedona -> Grand Canyon South Rim. Drive ~2h15m. Overnight Grand Canyon Village.\n\nDay 6: 2026-12-26 Saturday: Grand Canyon -> Petrified Forest National Park. Drive ~3h30m. Overnight Holbrook.\n\nDay 7: 2026-12-27 Sunday: Petrified Forest -> Safford. Drive ~4h03m. Overnight Safford.\n\nDay 8: 2026-12-28 Monday: Safford -> Chiricahua National Monument. Drive ~1h25m. Explore. Overnight Willcox (or near park).\n\nDay 9: 2026-12-29 Tuesday: Stay at Chiricahua (no drive or short). Explore trails. Overnight same.\n\nDay 10: 2026-12-30 Wednesday: Chiricahua -> Phoenix. Drive ~3h30m (Chiricahua to Phoenix 3h30). Overnight Phoenix.\n\nDay 11: 2026-12-31 Thursday: Phoenix -> Palm Springs. Drive ~4h. Overnight Palm Springs.\n\nDay 12: 2027-01-01 Friday: Palm Springs -> Los Angeles. Drive ~1h45m-2h. Arrive. Overnight LA.\n\nAlternatively, we could return Jan 2 or 3. But we have extra days. Could extend stay.\n\nBut requirement: 最晚 2027 年 1 月 3 日回到洛杉矶. So can return earlier.\n\nWe have places visited: Joshua Tree yes, Anza-Borrego yes, Sedona yes, Grand Canyon yes, Petrified Forest yes, Chiricahua yes.\n\nCheck driving limits: All <=5h.\n\nDay 3 4h25 OK.\nDay 11 Phoenix to Palm Springs 4h04 OK.\n\nAlternative to avoid Phoenix overnight twice? Could do Chiricahua -> Palm Springs directly? That's 7h24 >5h.\n\nMaybe we can compress.\n\nBetter maybe to return via Tucson to LA? Tucson to LA 7h13 >5h.\n\nOur plan seems okay.\n\nBut we have Day 9 with no drive, is that acceptable? The user said every day list, maybe need a row even if no drive. Could say 出发地→目的地 same place, 车程 0. Might be okay.\n\nCould also move Chiricahua visit to Day 8 and 9, then Day 10 to Phoenix.\n\nWe still have Dec 30-31 and Jan1. Could arrive LA Jan1.\n\nCould also have a rest day at Sedona.\n\nPotential improvement: after Grand Canyon, drive to Petrified Forest 3h30, then next day to Chiricahua via Safford 4h03 +1h25 = maybe too long if direct. Actually Petrified Forest to Safford 4h03 is okay, then Safford to Chiricahua next day 1h25.\n\nNow we have total days 12 days inclusive (Dec21 to Jan1). That's 12 days.\n\nBut we have day 10-11-12. Good.\n\nCheck weekday for Jan1 2027: Jan1 2027 is Friday? Let's check.",
+   "content": "",
+   "server_usage": {
+    "prompt_tokens": 53177,
+    "completion_tokens": 1052,
+    "total_tokens": 54229,
+    "input_tokens": 53177,
+    "output_tokens": 1052,
+    "prompt_tokens_details": {
+     "cached_tokens": 47483
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 981
+    },
+    "time_to_first_token": 69.33,
+    "time_to_first_visible_token": 70.18,
+    "total_time": 129.63,
+    "prompt_eval_duration": 69.33,
+    "generation_duration": 60.31,
+    "prompt_tokens_per_second": 82.13,
+    "generation_tokens_per_second": 17.44
+   }
+  },
+  {
+   "index": 11,
+   "started_at": "2026-12-17T03:37:32.688+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 26.087095500028227,
+   "first_content_s": 68.82286454201676,
+   "total_s": 128.9657215839834,
+   "prompt_tokens": 55598,
+   "output_tokens": 1524,
+   "cached_tokens": 53248,
+   "reasoning_tokens": 828,
+   "output_tokens_per_s": 14.813572634186658,
+   "tool_results_truncated": 1,
+   "tool_calls": [],
+   "reasoning": "Jan 1 Friday.\n\nNow produce final table.\n\nWe need format: 一张表，每天一行，列为：日期、星期、出发地→目的地、大致车程、主要安排、住宿地点\n\nWe should output in Chinese. Provide table.\n\nMake sure driving times verified. We have sources for many.\n\nMaybe provide approximate times:\n\nLA to Joshua Tree: 2.5h ~130 miles\nJoshua Tree to Anza-Borrego: 2h04m\nAnza-Borrego to Phoenix: 4h25m\nPhoenix to Sedona: 2h\nSedona to Grand Canyon: 2h15-2.5h\nGrand Canyon to Petrified Forest: 3h31\nPetrified Forest to Safford: 4h03\nSafford to Chiricahua: 1h25\nChiricahua to Phoenix: 3h30 (source 3h30)\nPhoenix to Palm Springs: 3h47-4h04\nPalm Springs to LA: ~1h45-2h\n\nAll <=5h.\n\nWe could also do Day 9 rest, Day 10 Chiricahua to Phoenix, Day 11 Phoenix to Palm Springs, Day12 Palm Springs to LA.\n\nBut we have Day 8 Monday Safford -> Chiricahua, Day9 Tuesday rest, Day10 Wednesday Chiricahua->Phoenix, Day11 Thursday Phoenix->Palm Springs, Day12 Friday Palm Springs->LA.\n\nWait dates mismatch: Dec 28 Monday, Dec 29 Tuesday, Dec 30 Wednesday, Dec 31 Thursday, Jan1 Friday.\n\nSo Palm Springs->LA on Jan1 Friday is okay.\n\nReturn by Jan3.\n\nMaybe we can add extra buffer day.\n\nNow produce final answer with table.\n\nMake sure to include each day from Dec21 to Jan1 inclusive.\n\nIf user wants up to return day, we can stop Jan1.\n\nLet's produce table rows.\n\nPossibly include accommodation suggestions: Joshua Tree town, Borrego Springs, Phoenix, Sedona, Tusayan (Grand Canyon), Holbrook, Safford, Willcox, Phoenix, Palm Springs, LA.\n\nProvide main arrangements: e.g., explore Joshua Tree National Park, hike etc.\n\nLet's output.\n\nPotential improvements: ensure driving times accurate to sources.\n\nLet's cite approximate times from search results:\n\nLA to Joshua Tree: 2h13-2h29. Use 2.5h.\n\nJoshua Tree to Anza-Borrego: 2h04m source.\n\nAnza-Borrego to Phoenix: 4h25m source.\n\nPhoenix to Sedona: 2h source.\n\nSedona to Grand Canyon: 2-2.5h source.\n\nGrand Canyon to Petrified Forest: 3h31 source.\n\nPetrified Forest to Safford: 4h03 source.\n\nSafford to Chiricahua: 1h25 source.\n\nChiricahua to Phoenix: 3h30 source.\n\nPhoenix to Palm Springs: 3h47-4h04 source.\n\nPalm Springs to LA: 1h48 source.\n\nAll good.\n\nNow produce final answer in Chinese, table format.\n\nUse plain text table with tabs or pipes.\n\nProbably markdown table is okay but markdown may render as literal characters? The user said markdown does NOT render — asterisks, headers, fences appear as literal characters. So avoid markdown formatting? The instruction says Markdown does NOT render — asterisks, headers, and fences appear as literal characters, so write plain text (indentation and blank lines are your only layout tools). So we should avoid markdown tables? Probably plain text with columns separated by tabs or spaces.\n\nWe can use plain text with columns separated by | but that's okay. Might be considered markdown. Safer to use simple columns with spaces.\n\nMaybe use a simple ASCII table with spaces.\n\nLet's produce a table with columns separated by tabs.\n\nProvide header line and rows.\n\nLet's output in Chinese.\n\nEnsure no extra narration? The user wants complete itinerary. Provide table.\n\nAdd note about driving times verified.\n\nProceed.",
+   "content": "2026-12-21 星期一  Los Angeles → Joshua Tree   约2.5小时  出发早避洛杉矶车流，经I-10东至Hwy62进入公园。傍晚抵达，先适应高原干燥天气。  住宿：Joshua Tree镇\n2026-12-22 星期二  Joshua Tree → Anza-Borrego  约2小时04分  上午在Joshua Tree看国王峡谷、访客中心。下午下行至Borrego Springs。  住宿：Borrego Springs\n2026-12-23 星期三  Anza-Borrego → Phoenix   约4小时25分  途经S-22/78穿越Colorado沙漠进入凤凰谷。晚抵凤凰市区休整。  住宿：Phoenix\n2026-12-24 星期四  Phoenix → Sedona   约2小时  上午出发经I-17北，Hwy179红岩风景道入城。圣诞前夜在红岩小镇漫步。  住宿：Sedona\n2026-12-25 星期五  Sedona → Grand Canyon South Rim  约2小时15分  清晨出城经Oak Creek Canyon至Flagstaff，再US-180至南缘。  住宿：Grand Canyon Village / Tusayan\n2026-12-26 星期六  Grand Canyon → Petrified Forest  约3小时31分  上午南缘观景，下午沿I-40东行至北入口。  住宿：Holbrook附近\n2026-12-27 星期日  Petrified Forest → Safford  约4小时03分  游览彩绘沙漠、Rainbow Forest博物馆。下午南下US-180/US-191。  住宿：Safford\n2026-12-28 星期一  Safford → Chiricahua  约1小时25分  上午抵达Chiricahua，Bonita Canyon Scenic Drive至Massai Point，短程步道。  住宿：Willcox或公园附近\n2026-12-29 星期二  Chiricahua → Chiricahua  0小时  全天在公园徒步Echo Canyon Loop、远眺岩石怪兽群，老人小孩以观景台为主。  住宿：Willcox\n2026-12-30 星期三  Chiricahua → Phoenix  约3小时30分  上午离园经Willcox走I-10西返凤凰。  住宿：Phoenix\n2026-12-31 星期四  Phoenix → Palm Springs  约3小时47分  沿I-10西行经Quartzsite至Palm Springs，傍晚抵达。  住宿：Palm Springs\n2027-01-01 星期五  Palm Springs → Los Angeles  约1小时48分  清晨出发走I-10西经San Gorgonio Pass回洛杉矶，结束行程。  住宿：Los Angeles\n\n说明：每天车程均≤5小时，适合同行老人小孩。冬季山区路段需注意日出前低温、Hwy89A/Oak Creek Canyon弯道较窄可改走I-17。",
+   "server_usage": {
+    "prompt_tokens": 55598,
+    "completion_tokens": 1524,
+    "total_tokens": 57122,
+    "input_tokens": 55598,
+    "output_tokens": 1524,
+    "prompt_tokens_details": {
+     "cached_tokens": 53248
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 828
+    },
+    "time_to_first_token": 25.22,
+    "time_to_first_visible_token": 25.94,
+    "total_time": 128.81,
+    "prompt_eval_duration": 25.22,
+    "generation_duration": 103.59,
+    "prompt_tokens_per_second": 93.19,
+    "generation_tokens_per_second": 14.71
+   }
+  }
+ ],
+ "tool_result_sha256": [
+  "7f022125a2a423d4c9f6c42ea63bab36739d7526c73efd22c6766cfe065a8c84",
+  "860389044ab3989c68525ec8cb4dd135a9f3547e0bb9ae952d423adbfed7c519",
+  "e010912f7f8cc4a918ef64a9cbff793af14e1a9d6f60be7ebcf35552f0653077",
+  "9d58b97f35522b13088ed6e0a0fcba278bc708eb693ac51e42236ac14047b24c",
+  "c8b42c36e48ed53cfe322c1e8b10d592ceead8c209ce4b0bd8c34ee795c4a5f6",
+  "dfbbfe3eb5f0580665f78e7a45bbf8242d0837d4f910d0b25a8ead8a7df16e4b",
+  "46de1c4a86ece37079a77b1e4b0bc10a6f9841a23df71efa8721ec8f843f5280",
+  "c4e5269b5848f57846c591ee65b2275487007c2433ef6a0eedaf4bda2e78b200",
+  "67d6d84fe7ab127f1006d32622daa120361f37c9420e9071f9522ea5bef29709",
+  "9c99b24966e41e04654a1e092baa003ccbe25d9e70f384e084a01416c6b4ee3a",
+  "65c14e48e13d2aa4d2e95df445eb326385495ba205d898a49dc63cdf43aeef0a",
+  "47951165e9f830613374bc1db8bdf3abbff25a7ac87f73db67272cac8aec6d99",
+  "3bbfd0b03e61714015865d607a894d2fad9c9f4cc0e147fa262c7ca5316dfeff",
+  "ef32ad841d8464f7fb88aef4978388eb43896c2c1684b3d46c0838234c02184b",
+  "4ee4bad264458d2f644c5d1dfbf6e3a282e67c4fb67c30aaae5b9ea70826ef72",
+  "2539faab25d9f9b3e4ab228f95cb34c4930cf4c6f463a7446ea8ac5249d5f0ce",
+  "e0bfb437705ebe64aba9e70160aef481f4f8feab33c15ae2f34628748e401593",
+  "c6f35a79eb6d4d84350a582a0a7670df8d45f7e5b64fef93d46e4c489d206de2",
+  "108d98fca4fa7ce5ffabe76493f30c10562234716efe0e4805e39ba845d48b3d",
+  "5ab29bb1954393dce46c461f78a58985d91851a4a639613a17e4e2e05370df8b",
+  "c09e7734602d283ba3845777623158ca45787018f22281083214a724e7efcb76",
+  "57d9ab4dd181784621dcbd9c5ed58d9a2ebecadd9cc1a6580ab428559807539d"
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemini-4-hydrogen__online_zh__t01__a02",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemini-4-hydrogen",
+  "name": "Gemini 4 Hydrogen",
+  "role": "cloud",
+  "server": {
+   "kind": "openai",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "keychain": "llm-bench-gemini"
+  },
+  "served_model": "gemini-4-hydrogen",
+  "engine": "Google AI Studio, free tier",
+  "order": 20,
+  "repo": null,
+  "draft": null,
+  "omlx_settings": {},
+  "overrides": {
+   "extra_body": {
+    "google": {
+     "thinking_config": {
+      "thinking_budget": 2048
+     }
+    }
+   }
+  },
+  "drop": [
+   "top_k",
+   "thinking_budget",
+   "reasoning_effort"
+  ]
+ },
+ "group": "online_zh",
+ "trial": 1,
+ "attempt": 2,
+ "preview": false,
+ "status": "transport_failure",
+ "reason": "HTTP None: ",
+ "prompt_file": "zh_online.txt",
+ "prompt_sha256": "877864ffc8d65739ca0b6f4df857f2d8f5050053b21e3e8937a421a3367886d4",
+ "system_prompt_sha256": "9ae1ca956e4cb9074db1d1fa7f9eb66102b6d8c767a885b03c29881d6ff74276",
+ "tools_offered": [
+  "web_extract",
+  "web_search"
+ ],
+ "generation": {
+  "model": "gemini-4-hydrogen",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 6144,
+  "extra_body": {
+   "google": {
+    "thinking_config": {
+     "thinking_budget": 2048
+    }
+   }
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": null,
+  "timed_out": true,
+  "stderr_tail": "eout})\n           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hermes/agent/chat_completion_helpers.py\", line 2871, in _open_chat_stream\n    return request_client.chat.completions.create(**stream_kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/opt/hermes/.venv/lib/python3.14/site-packages/openai/_utils/_utils.py\", line 298, in wrapper\n    return func(*args, **kwargs)\n  File \"/opt/hermes/.venv/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py\", line 1296, in create\n    return self._post(\n           ~~~~~~~~~~^\n        \"/chat/completions\",\n        ^^^^^^^^^^^^^^^^^^^^\n    ...<53 lines>...\n        stream_cls=Stream[ChatCompletionChunk],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/opt/hermes/.venv/lib/python3.14/site-packages/openai/_base_client.py\", line 1375, in post\n    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))\n                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hermes/.venv/lib/python3.14/site-packages/openai/_base_client.py\", line 1148, in request\n    raise self._make_status_error_from_response(err.response) from None\nopenai.InternalServerError: Error code: 503 - [{'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}]\n"
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T04:55:15.691+00:00",
+ "finished_at": "2026-12-17T05:11:16.548+00:00",
+ "agent_duration_s": 960.5279848750215,
+ "model_duration_s": 911.5165177920135,
+ "answer": "",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T04:55:49.237+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 754.3425969580421,
+   "first_content_s": null,
+   "total_s": 754.828103625041,
+   "prompt_tokens": 2323,
+   "output_tokens": 899,
+   "cached_tokens": null,
+   "reasoning_tokens": 750,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Los Angeles to Joshua Tree National Park\",\"limit\":3}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Joshua Tree to Kingman AZ\",\"limit\":3}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":3,\"query\":\"driving time Holbrook AZ to Willcox AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":3,\"query\":\"driving time Tucson AZ to Yuma AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":3,\"query\":\"driving time Yuma AZ to Borrego Springs CA\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 149,
+    "prompt_tokens": 2323,
+    "total_tokens": 3222
+   }
+  },
+  {
+   "index": 1,
+   "started_at": "2026-12-17T05:08:25.215+00:00",
+   "http_status": 503,
+   "error": "[{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]",
+   "finish_reason": null,
+   "ttft_s": null,
+   "first_content_s": null,
+   "total_s": 156.6884141669725,
+   "prompt_tokens": null,
+   "output_tokens": null,
+   "cached_tokens": null,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {}
+  },
+  {
+   "index": 2,
+   "started_at": "2026-12-17T05:11:01.999+00:00",
+   "http_status": null,
+   "error": null,
+   "finish_reason": null,
+   "ttft_s": null,
+   "first_content_s": null,
+   "total_s": null,
+   "prompt_tokens": null,
+   "output_tokens": null,
+   "cached_tokens": null,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {}
+  }
+ ],
+ "tool_result_sha256": [
+  "0b8c74da46d9bd3405c141e1deff951049e2cf51f9a857f88c8db486c301f9ff",
+  "28ab963b3ddf67a29d574f1664132a1e678194f794abc64ad5d987a7c4be165b",
+  "b505cb88267541bf5ed0c1bb5da389eb7ad5b4552ae078a1498b5cf20abf9bc2",
+  "93fcab0851d08dd30d2e932893672a9e0a333d48d21a19ecb9200ce3c98d1153",
+  "2f76243c82507dcf5472c7dca747861e55e73d4e6b6089557e1398cc962f5b76"
+ ]
+}

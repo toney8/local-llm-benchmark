@@ -1,0 +1,21 @@
+{
+ "model": "qwen4-35b-6bit",
+ "decision": "full",
+ "offline_trials": 10,
+ "duration_s": 65.74309958401136,
+ "parsed_days": 14,
+ "level1": "pass",
+ "unknown_places": [
+  "卡布维",
+  "卡布维（Cabrillo/Cajon Junction）",
+  "索尔顿海（Salton City）"
+ ],
+ "reasoning_tokens": 2046,
+ "thinking_budget_kept": true,
+ "engine": "splash",
+ "output_tokens_per_s": 59.246423803166095,
+ "tools_offered": [],
+ "notes": [
+  "success: answered"
+ ]
+}

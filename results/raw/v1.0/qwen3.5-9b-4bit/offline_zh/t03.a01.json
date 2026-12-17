@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__qwen3.5-9b-4bit__offline_zh__t03__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "qwen3.5-9b-4bit",
+  "name": "Qwen3.5-9B 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Qwen3.5-9B-MLX-4bit",
+  "engine": "oMLX native + DFlash + F16",
+  "order": 6,
+  "repo": "mlx-community/Qwen3.5-9B-MLX-4bit",
+  "draft": "z-lab/Qwen3.5-9B-DFlash",
+  "omlx_settings": {
+   "activation_fp16_enabled": true,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/z-lab/Qwen3.5-9B-DFlash",
+   "dflash_draft_quant_enabled": true,
+   "dflash_draft_quant_weight_bits": 4,
+   "dflash_draft_quant_group_size": 64,
+   "dflash_verify_mode": "adaptive"
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 3,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "Qwen3.5-9B-MLX-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Qwen3.5-9B-MLX-4bit"
+  ],
+  "engine": "native",
+  "model_memory_bytes": 10672887736
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T01:53:48.956+00:00",
+ "finished_at": "2026-12-17T01:55:07.078+00:00",
+ "agent_duration_s": 77.86505612498149,
+ "model_duration_s": 50.20203491701977,
+ "answer": "Date       Day   Route                                Drive Time   Itinerary Highlights                      Accommodation\nDec 21  Mon  Los Angeles -> Joshua Tree          ~2.5h        Dinosaur Road, Blackrock, Star gazing      Joshua Tree National Park\nDec 22  Tue  Joshua Tree -> Anza-Borrego         ~2h          Palm Canyon, Borrego Pine Canyon           Anza Borrego Conservation Area\nDec 23  Wed  Borrego Springs -> Barstow (PA)     ~4h          Hike in Bristlecone Pine (if open)         Death Valley Junction\nDec 24  Thu  Barstow (PA) -> Las Vegas           ~3.5h        Drive through Badwater Basin (optional)     Hotel in Las Vegas\nDec 25  Fri  Las Vegas -> Sedona                 ~4h          Drive via Hualapai (if needed)             Oak Creek Canyon/Sedona\nDec 26  Sat  Sedona -> Grand Canyon South        ~2h          Red Rocks, Cathedral Rock                 Grand Canyon Lodging/South Rim\nDec 27  Sun  Grand Canyon -> Petrified Forest    ~30 min      Viewpoint, Ruins & Petroglyphs             Petrified Forest Visitor Center\nDec 28  Mon  Petrified Forest -> Chiricahua      ~45 min      Monument of Trees, Siphons                 Chiricahua National Monument\nDec 29  Tue  Chiricahua -> Flagstaff             ~3h          Drive to Flagstaff, Historic sites         Hotel near Flagstaff\nDec 30  Wed  Flagstaff -> Sedona                 ~1.5h        Return to Sedona, Red Rock State Park      Hotel near Sedona\nDec 31  Thu  Sedona -> Williams                 ~3h          Arizona Route 66 (Scenic)                 Historic Route 66\nJan  1  Fri  Williams -> Flagstaff              ~1.5h        Historic Route 66, Old Flagstaff          Hotel near Flagstaff\nJan  2  Sat  Flagstaff -> Los Angeles           ~5h          (I-17 to I-40 to I-15 to I-10)             Hotel en route or LA West Side\nJan  3  Sun  LA -> Los Angeles                  ~0h          Return to origin                         Los Angeles",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T01:54:12.790+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.13044887501746416,
+   "first_content_s": 38.14706191699952,
+   "total_s": 50.20203491701977,
+   "prompt_tokens": 727,
+   "output_tokens": 2552,
+   "cached_tokens": 722,
+   "reasoning_tokens": 2045,
+   "output_tokens_per_s": 50.96702944179294,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Plan a road trip itinerary.\n    *   **Departure:** Los Angeles, Dec 21, 2026 (Monday).\n    *   **Return:** Los Angeles, by Jan 3, 2027.\n    *   **Constraints:**\n        *   Travelers: Elderly + Child (implies need for manageable pace, breaks, accessibility).\n        *   Driving limit: Max 5 hours per day.\n        *   Destinations: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua.\n        *   Order: I arrange the order (not provided).\n        *   Return: To LA.\n        *   Format: Plain text table (ASCII-like, no markdown rendering), daily rows, columns: Date, Day, Route, Drive Time, Itinerary Highlights, Accommodation.\n        *   Output: Complete daily itinerary, no omissions.\n    *   **Formatting Rules (System Instructions):**\n        *   Direct: Match reply length to ask weight.\n        *   No filler/no restating request.\n        *   Plain text (no markdown formatting like `**`, `#`, ```), only indentation and blank lines for layout.\n        *   No searching the web.\n        *   Deliver files by path/URL, not attachments.\n        *   Hermes Agent persona (built by Nous Research), plain terminal.\n        *   *Crucial Constraint:* Do not use markdown rendering (headers, fences, bold, italics). Write plain text.\n    *   **Time Calculation:**\n        *   Start: Dec 21, 2026.\n        *   End: Jan 3, 2027.\n        *   Days count:\n            *   Dec 21 (Wed? No, 2026 is not a leap year? 2026/4 = 506.5. Wait, 2026. Dec 2026: 21, 22, 23, 24, 25 (Fri), 26 (Sat), 27 (Sun), 28 (Mon), 29 (Tue), 30 (Wed), 31 (Thu).\n            *   Jan 2027: 1, 2, 3, 4, 5, 6 (Sun).\n            *   Total calendar days: Dec 21 to Jan 3 = 14 days inclusive? Let's check.\n            *   Dec: 31 - 21 + 1 = 11 days?\n            *   Jan: 1, 2, 3 = 3 days.\n            *   Total: 14 days.\n        *   Destination count: 6 destinations + Return = 7 legs.\n        *   With 14 days, plenty of buffer for the max 5-hour drive rule.\n    *   **Routing Logic:**\n        *   Los Angeles is the start/end hub.\n        *   Locations relative to LA:\n            *   Joshua Tree (approx 2 hrs ESE from LA)\n            *   Anza-Borrego (approx 3 hrs SE from LA, SW of Joshua Tree)\n            *   Sedona (approx 5-6 hrs ESE from LA, N of Las Vegas)\n            *   Grand Canyon South Rim (approx 9-10 hrs from Sedona, N/AZ)\n            *   Petrified Forest (approx 45 mins to 1 hr from Grand Canyon)\n            *   Chiricahua (approx 3 hrs from Petrified Forest, N/AZ)\n        *   Standard Route: LA -> Joshua Tree -> Anza-Borrego -> Yuma/Tombstone/Flagstaff -> Sedona -> Grand Canyon -> Petrified Forest -> Chiricahua -> Sedona/Flagstaff -> LA? Or just LA start and end.\n        *   Actually, Chiricahua (Gila Bend area or Monument) is often on the way to/from Phoenix. Sedona is NW of Flagstaff. Grand Canyon is west of Tuba City/Petrified Forest.\n        *   Route planning for elderly/kids (slow down):\n            *   LA -> Joshua Tree (easy, ~2h)\n            *   Joshua Tree -> Anza-Borrego (easier on I-10 E, ~1.5h to valley floor, scenic but dry)\n            *   Anza-Borrego -> Sedona (~4h via I-10 then I-17) - Wait, Anza-Borrego to Sedona is about 5 hours (Borrego Springs to S. Sedona). 5 hours is max, might be tight for kids/elderly. Need to add a stop or combine Anza-Borrego with Palisades/Coachella? No, keep it simple. Maybe split Anza-Borrego visit.\n            *   Actually, optimal loop for this geography: LA -> Joshua Tree -> Anza-Borrego (maybe do it on way through?) -> Sedona -> Grand Canyon -> Petrified Forest -> Chiricahua -> Flagstaff/Sedona again -> LA.\n            *   Route: LA -> Joshua Tree -> Anza-Borrego -> S. Tucson -> Grand Canyon (South Rim) -> Petrified Forest -> Chiricahua -> Sedona -> LA. (Total return leg needs to be < 5h).\n            *   Chiricahua is in Arizona (S W). Sedona is SE Arizona. Return to LA from Sedona is ~6h. Too long for 5h limit.\n            *   Strategy: Loop back. Chiricahua is near Thatcher/Northeast Gila Bend. Sedona is near Flagstaff.\n            *   Proposed Flow:\n                1.  Dec 21: LA -> Joshua Tree (2h). Stay JT.\n                2.  Dec 22: Joshua Tree -> Anza-Borrego (2h). Stay Borrego Springs.\n                3.  Dec 23: Anza-Borrego -> Yuma (or drive to Phoenix area)?\n                4.  Problem: Anza-Borrego is SW, Sedona is ESE. Driving through Mojave Desert to Sedona takes 4-5 hours. With kids/elderly, might want a stop (Bakersfield, Santa Barbara?). But Bakersfield is East of Anza.\n                5.  If Anza-Borrego is Dec 23 arrival, stay there.\n                6.  Dec 24: Borrego Springs -> Mojave/Topaz -> Death Valley (optional) -> Stovepipe Wells -> Panamint -> Lone Pine -> Bridge to Sedona? No, that's backtracking.\n                7.  Better Route: LA -> Joshua Tree -> Anza-Borrego -> Need to get East.\n                8.  Let's check distances.\n                    *   LA to Joshua Tree: ~150 miles.\n                    *   Joshua Tree to Borrego Springs: ~60 miles (via I-10).\n                    *   Borrego Springs to Sedona: ~230 miles. Drive time ~5h. This is the max limit for one day for elderly/kids. It's tight.\n                    *   Sedona to Grand Canyon South: ~2h.\n                    *   Grand Canyon to Petrified Forest: ~45 mins.\n                    *   Petrified Forest to Chiricahua: ~45 mins (West to east of Chiricahua).\n                    *   Chiricahua to Sedona: ~1h 45 min (Backtrack).\n                    *   Sedona to LA: ~4h (I-17 -> I-40 -> I-15 -> I-10).\n            *   Schedule Check:\n                *   Dec 21 (Mon): LA -> Joshua Tree (2.5h). Stay JT.\n                *   Dec 22 (Tue): Joshua Tree -> Anza-Borrego (2h). Stay Borrego.\n                *   Dec 23 (Wed): Borrego -> Sedona. ~5h drive. Too long for kids/elderly. Need buffer day before/after. Or split Sedona visit?\n                *   Option A: Split Sedona days. Borrego -> Palmdale (1h) -> LA? No, must go to Sedona.\n                *   Option B: Add Day in between. Borrego -> Santa Clarita -> LA? No, need to get to Sedona.\n                *   Option C: Adjust Sedona timing. Maybe stay in Yuma or Phoenix as a layover?\n                *   Let's prioritize the 5h limit.\n                *   Dec 23: Borrego -> Topaz (2h). Stay Topaz.\n                *   Dec 24: Topaz -> Mojave -> King Valley -> St. George -> Zion? No, Zion is not requested.\n                *   Dec 24: Borrego -> Barstow -> Baker -> I-15 to Las Vegas (3.5h). Stay Las Vegas.\n                *   Dec 25: Las Vegas -> Sedona (4h). Stay Sedona. (Max 5h).\n               \n",
+   "content": "\n\nDate       Day   Route                                Drive Time   Itinerary Highlights                      Accommodation\nDec 21  Mon  Los Angeles -> Joshua Tree          ~2.5h        Dinosaur Road, Blackrock, Star gazing      Joshua Tree National Park\nDec 22  Tue  Joshua Tree -> Anza-Borrego         ~2h          Palm Canyon, Borrego Pine Canyon           Anza Borrego Conservation Area\nDec 23  Wed  Borrego Springs -> Barstow (PA)     ~4h          Hike in Bristlecone Pine (if open)         Death Valley Junction\nDec 24  Thu  Barstow (PA) -> Las Vegas           ~3.5h        Drive through Badwater Basin (optional)     Hotel in Las Vegas\nDec 25  Fri  Las Vegas -> Sedona                 ~4h          Drive via Hualapai (if needed)             Oak Creek Canyon/Sedona\nDec 26  Sat  Sedona -> Grand Canyon South        ~2h          Red Rocks, Cathedral Rock                 Grand Canyon Lodging/South Rim\nDec 27  Sun  Grand Canyon -> Petrified Forest    ~30 min      Viewpoint, Ruins & Petroglyphs             Petrified Forest Visitor Center\nDec 28  Mon  Petrified Forest -> Chiricahua      ~45 min      Monument of Trees, Siphons                 Chiricahua National Monument\nDec 29  Tue  Chiricahua -> Flagstaff             ~3h          Drive to Flagstaff, Historic sites         Hotel near Flagstaff\nDec 30  Wed  Flagstaff -> Sedona                 ~1.5h        Return to Sedona, Red Rock State Park      Hotel near Sedona\nDec 31  Thu  Sedona -> Williams                 ~3h          Arizona Route 66 (Scenic)                 Historic Route 66\nJan  1  Fri  Williams -> Flagstaff              ~1.5h        Historic Route 66, Old Flagstaff          Hotel near Flagstaff\nJan  2  Sat  Flagstaff -> Los Angeles           ~5h          (I-17 to I-40 to I-15 to I-10)             Hotel en route or LA West Side\nJan  3  Sun  LA -> Los Angeles                  ~0h          Return to origin                         Los Angeles",
+   "server_usage": {
+    "prompt_tokens": 727,
+    "completion_tokens": 2552,
+    "total_tokens": 3279,
+    "input_tokens": 727,
+    "output_tokens": 2552,
+    "prompt_tokens_details": {
+     "cached_tokens": 722
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2045
+    },
+    "time_to_first_token": 0.1,
+    "time_to_first_visible_token": 0.1,
+    "total_time": 50.17,
+    "prompt_eval_duration": 0.1,
+    "generation_duration": 50.07,
+    "prompt_tokens_per_second": 48.29,
+    "generation_tokens_per_second": 50.97
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

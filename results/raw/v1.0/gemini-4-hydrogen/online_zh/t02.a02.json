@@ -1,0 +1,159 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemini-4-hydrogen__online_zh__t02__a02",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemini-4-hydrogen",
+  "name": "Gemini 4 Hydrogen",
+  "role": "cloud",
+  "server": {
+   "kind": "openai",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "keychain": "llm-bench-gemini"
+  },
+  "served_model": "gemini-4-hydrogen",
+  "engine": "Google AI Studio, free tier",
+  "order": 20,
+  "repo": null,
+  "draft": null,
+  "omlx_settings": {},
+  "overrides": {
+   "extra_body": {
+    "google": {
+     "thinking_config": {
+      "thinking_budget": 2048
+     }
+    }
+   }
+  },
+  "drop": [
+   "top_k",
+   "thinking_budget",
+   "reasoning_effort"
+  ]
+ },
+ "group": "online_zh",
+ "trial": 2,
+ "attempt": 2,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_online.txt",
+ "prompt_sha256": "877864ffc8d65739ca0b6f4df857f2d8f5050053b21e3e8937a421a3367886d4",
+ "system_prompt_sha256": "9ae1ca956e4cb9074db1d1fa7f9eb66102b6d8c767a885b03c29881d6ff74276",
+ "tools_offered": [
+  "web_extract",
+  "web_search"
+ ],
+ "generation": {
+  "model": "gemini-4-hydrogen",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 6144,
+  "extra_body": {
+   "google": {
+    "thinking_config": {
+     "thinking_budget": 2048
+    }
+   }
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T08:10:17.108+00:00",
+ "finished_at": "2026-12-17T08:11:11.940+00:00",
+ "agent_duration_s": 54.68952974997228,
+ "model_duration_s": 23.345111583941616,
+ "answer": "以下为您规划的 2026 年 12 月 21 日至 2027 年 1 月 2 日美西冬季自驾行程（共 13 天，比最晚期限 1 月 3 日提前一天返回，留出缓冲）。路线按逆时针环线安排，每天车程均控制在 4.5 小时以内，并在 Sedona 和 Grand Canyon 各安排了一整天休整，适合老人与小孩。\n\n注：Chiricahua 已于 2026 年 10 月正式升级为国家公园，园内无餐饮加油站且无接驳车，需自驾游览并在 Willcox 补给。\n\n日期       | 星期 | 出发地 -> 目的地                   | 大致车程  | 主要安排                                                                 | 住宿地点\n-----------|------|------------------------------------|-----------|--------------------------------------------------------------------------|------------------\n2026/12/21 | 周一 | 洛杉矶 -> Joshua Tree              | 约 2.5 小时 | 上午出发，下午进入约书亚树国家公园游览 Keys View、Skull Rock 等平坦景点  | Twentynine Palms\n2026/12/22 | 周二 | Joshua Tree -> Anza-Borrego        | 约 2.5 小时 | 上午前往安沙波利哥沙漠州立公园，下午参观访客中心及 Borrego Springs 金属雕塑 | Borrego Springs\n2026/12/23 | 周三 | Anza-Borrego -> Yuma               | 约 2 小时   | 上午在公园内走平坦短步道，午后出发前往亚利桑那州边境城市 Yuma 休整       | Yuma\n2026/12/24 | 周四 | Yuma -> Tucson                     | 约 3.5 小时 | 上午沿着 I-8/I-10 东行，下午抵达图森，可顺路游览 Saguaro 国家公园西区    | Tucson\n2026/12/25 | 周五 | Tucson -> Chiricahua -> Willcox    | 约 2.5 小时 | 上午前往奇里卡瓦，沿 Bonita Canyon Drive 自驾至 Massai Point 观景，宿小镇 | Willcox\n2026/12/26 | 周六 | Willcox -> Show Low                | 约 3.5 小时 | 轻松赶路日，向北穿过山地森林前往避暑/冬季小镇 Show Low 休息              | Show Low\n2026/12/27 | 周日 | Show Low -> Petrified Forest -> Holbrook | 约 3 小时 | 上午从南门进入石化林国家公园，自驾穿行彩绘沙漠观景台，傍晚抵达 Holbrook  | Holbrook\n2026/12/28 | 周一 | Holbrook -> Sedona                 | 约 2 小时   | 上午沿 I-40 西行转南下抵达塞多纳，下午逛红岩小镇及 Airport Mesa 看日落   | Sedona\n2026/12/29 | 周二 | Sedona 全天休整                    | 园内短途  | 不赶路，带老人小孩逛 Tlaquepaque 艺术村、圣十字教堂及 Bell Rock 平缓步道 | Sedona\n2026/12/30 | 周三 | Sedona -> Grand Canyon South Rim   | 约 2 小时   | 经风景优美的 Oak Creek Canyon 北上，下午进入大峡谷南缘看日落             | Tusayan (南门外)\n2026/12/31 | 周四 | Grand Canyon 全天游览              | 园内短途  | 乘坐免费接驳车游览南缘各主要观景点（Mather Point 等），在峡谷区轻松跨年  | Tusayan (南门外)\n2027/01/01 | 周五 | Grand Canyon -> Laughlin           | 约 3 小时   | 上午告别大峡谷，沿 I-40 西行至科罗拉多河畔的 Laughlin 休息               | Laughlin\n2027/01/02 | 周六 | Laughlin -> 洛杉矶                 | 约 4.5 小时 | 上午出发沿 I-40 / I-15 返回洛杉矶，下午顺利结束行程                      | 洛杉矶 (结束)\n\n冬季出行提示：\n1. 温差较大：Joshua Tree、Anza-Borrego 和 Tucson 白天较温暖，但 Grand Canyon（海拔约 2100 米）、Show Low 和 Sedona 冬季早晚温度常在零下且可能有积雪或结冰，需为老人小孩备好防风羽绒服和防滑鞋。\n2. 提前预订：12 月底为圣诞及元旦假期，Tusayan（大峡谷南门外）和 Sedona 的住宿建议尽早预订。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T08:10:41.272+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 7.276074957975652,
+   "first_content_s": null,
+   "total_s": 7.2854644999606535,
+   "prompt_tokens": 2323,
+   "output_tokens": 715,
+   "cached_tokens": null,
+   "reasoning_tokens": 590,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"drive time Anza Borrego to Yuma AZ\",\"limit\":3}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":3,\"query\":\"drive time Yuma AZ to Tucson AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"drive time Tucson to Chiricahua National Monument\",\"limit\":3}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":3,\"query\":\"drive time Chiricahua National Monument to Petrified Forest National Park\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 125,
+    "prompt_tokens": 2323,
+    "total_tokens": 3038
+   }
+  },
+  {
+   "index": 1,
+   "started_at": "2026-12-17T08:10:51.900+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 11.812318291980773,
+   "first_content_s": 11.812318291980773,
+   "total_s": 16.059647083980963,
+   "prompt_tokens": 8390,
+   "output_tokens": 2385,
+   "cached_tokens": null,
+   "reasoning_tokens": 1289,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "以下为您规划的 2026 年 12 月 21 日至 2027 年 1 月 2 日美西冬季自驾行程（共 13 天，比最晚期限 1 月 3 日提前一天返回，留出缓冲）。路线按逆时针环线安排，每天车程均控制在 4.5 小时以内，并在 Sedona 和 Grand Canyon 各安排了一整天休整，适合老人与小孩。\n\n注：Chiricahua 已于 2026 年 10 月正式升级为国家公园，园内无餐饮加油站且无接驳车，需自驾游览并在 Willcox 补给。\n\n日期       | 星期 | 出发地 -> 目的地                   | 大致车程  | 主要安排                                                                 | 住宿地点\n-----------|------|------------------------------------|-----------|--------------------------------------------------------------------------|------------------\n2026/12/21 | 周一 | 洛杉矶 -> Joshua Tree              | 约 2.5 小时 | 上午出发，下午进入约书亚树国家公园游览 Keys View、Skull Rock 等平坦景点  | Twentynine Palms\n2026/12/22 | 周二 | Joshua Tree -> Anza-Borrego        | 约 2.5 小时 | 上午前往安沙波利哥沙漠州立公园，下午参观访客中心及 Borrego Springs 金属雕塑 | Borrego Springs\n2026/12/23 | 周三 | Anza-Borrego -> Yuma               | 约 2 小时   | 上午在公园内走平坦短步道，午后出发前往亚利桑那州边境城市 Yuma 休整       | Yuma\n2026/12/24 | 周四 | Yuma -> Tucson                     | 约 3.5 小时 | 上午沿着 I-8/I-10 东行，下午抵达图森，可顺路游览 Saguaro 国家公园西区    | Tucson\n2026/12/25 | 周五 | Tucson -> Chiricahua -> Willcox    | 约 2.5 小时 | 上午前往奇里卡瓦，沿 Bonita Canyon Drive 自驾至 Massai Point 观景，宿小镇 | Willcox\n2026/12/26 | 周六 | Willcox -> Show Low                | 约 3.5 小时 | 轻松赶路日，向北穿过山地森林前往避暑/冬季小镇 Show Low 休息              | Show Low\n2026/12/27 | 周日 | Show Low -> Petrified Forest -> Holbrook | 约 3 小时 | 上午从南门进入石化林国家公园，自驾穿行彩绘沙漠观景台，傍晚抵达 Holbrook  | Holbrook\n2026/12/28 | 周一 | Holbrook -> Sedona                 | 约 2 小时   | 上午沿 I-40 西行转南下抵达塞多纳，下午逛红岩小镇及 Airport Mesa 看日落   | Sedona\n2026/12/29 | 周二 | Sedona 全天休整                    | 园内短途  | 不赶路，带老人小孩逛 Tlaquepaque 艺术村、圣十字教堂及 Bell Rock 平缓步道 | Sedona\n2026/12/30 | 周三 | Sedona -> Grand Canyon South Rim   | 约 2 小时   | 经风景优美的 Oak Creek Canyon 北上，下午进入大峡谷南缘看日落             | Tusayan (南门外)\n2026/12/31 | 周四 | Grand Canyon 全天游览              | 园内短途  | 乘坐免费接驳车游览南缘各主要观景点（Mather Point 等），在峡谷区轻松跨年  | Tusayan (南门外)\n2027/01/01 | 周五 | Grand Canyon -> Laughlin           | 约 3 小时   | 上午告别大峡谷，沿 I-40 西行至科罗拉多河畔的 Laughlin 休息               | Laughlin\n2027/01/02 | 周六 | Laughlin -> 洛杉矶                 | 约 4.5 小时 | 上午出发沿 I-40 / I-15 返回洛杉矶，下午顺利结束行程                      | 洛杉矶 (结束)\n\n冬季出行提示：\n1. 温差较大：Joshua Tree、Anza-Borrego 和 Tucson 白天较温暖，但 Grand Canyon（海拔约 2100 米）、Show Low 和 Sedona 冬季早晚温度常在零下且可能有积雪或结冰，需为老人小孩备好防风羽绒服和防滑鞋。\n2. 提前预订：12 月底为圣诞及元旦假期，Tusayan（大峡谷南门外）和 Sedona 的住宿建议尽早预订。",
+   "server_usage": {
+    "completion_tokens": 1096,
+    "prompt_tokens": 8390,
+    "total_tokens": 10775
+   }
+  }
+ ],
+ "tool_result_sha256": [
+  "66c0afda405a184b6092e8e732bb0b09f2bbb49d25268576f82b4eaf42b94012",
+  "a45271149250f2878d55fdf4115ec916a368bba69fcc6385ba1454e6a73bc97f",
+  "7c9c51224e7cdfea5915bf84de1c28b31634a1b27ad02ecb6cb2e94379c264c9",
+  "98add01346d4cf0306b55f55a88246ed5b0e6482f7f2e2838980e06d7dbf8b39"
+ ]
+}

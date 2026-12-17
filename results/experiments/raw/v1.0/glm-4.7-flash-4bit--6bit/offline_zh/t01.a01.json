@@ -1,0 +1,118 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__glm-4.7-flash-4bit--6bit__offline_zh__t01__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "glm-4.7-flash-4bit--6bit",
+  "name": "GLM-4.7-Flash 4-bit (6bit)",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "GLM-4.7-Flash-MLX-6bit",
+  "engine": "oMLX native + F16 [variant: 6bit]",
+  "order": 7,
+  "repo": "lmstudio-community/GLM-4.7-Flash-MLX-4bit",
+  "draft": null,
+  "omlx_settings": {
+   "activation_fp16_enabled": true
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 1,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "GLM-4.7-Flash-MLX-6bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "GLM-4.7-Flash-MLX-6bit"
+  ],
+  "engine": "native",
+  "model_memory_bytes": 24423268504
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T05:20:20.907+00:00",
+ "finished_at": "2026-12-17T05:22:04.595+00:00",
+ "agent_duration_s": 103.45924041699618,
+ "model_duration_s": 74.7557077499805,
+ "answer": "日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\n--- | --- | --- | --- | --- | ---\n2026/12/21 | 周一 | 洛杉矶 → Joshua Tree | 2小时 | 入园游览 Barker Dam，感受巨型岩石地貌，适应荒漠气候 | Joshua Tree (Yucca Valley或Twentynine Palms)\n2026/12/22 | 周二 | Joshua Tree → Anza-Borrego | 2小时 | 驾车进入 Anza-Borrego Desert State Park，欣赏仙人掌、干涸河床与山地风光 | Anza-Borrego (Spencer's或Pine Valley附近)\n2026/12/23 | 周三 | Anza-Borrego → Parker, AZ | 4小时 | 向东穿越荒漠抵达亚利桑那州，经 Yuma 渡口前往 Parker，途中检查车辆状况，调整作息 | Parker, AZ\n2026/12/24 | 周四 | Parker, AZ → Sedona | 2小时 | 抵达 Sedona，游览 Red Rock State Park，欣赏红岩与溪流的色彩对比 | Sedona (酒店需提前预订)\n2026/12/25 | 周五 | Sedona | 本地 | 乘坐 Sky Gondola (如果开放/允许) 或徒步至 Devil’s Bridge (易行步道)，参观 Chapel of the Holy Cross，市区轻松步行 | Sedona\n2026/12/26 | 周六 | Sedona → Grand Canyon (南缘) | 2.5小时 | 抵达 Grand Canyon National Park，游览 Mather Point 与 Yavapai 观景点，乘坐园区巴士环游 | Grand Canyon Village 或 Tusayan\n2026/12/27 | 周日 | Grand Canyon → Petrified Forest | 2.5小时 | 离开大峡谷，向东沿 AZ-64 向下，转入 I-40 东行至 Petrified Forest，参观水晶谷与彩绘沙漠 | Petrified Forest (Holbrook附近或公园内)\n2026/12/28 | 周一 | Petrified Forest → Chiricahua | 3.5小时 | 继续向东至 Tucson (2小时) 后折向南至 Willcox，进入 Chiricahua National Monument，游览 Massai Point 和 Echo Canyon | Willcox 或 Chiricahua (Rustler Park露营区或Chiricahua Museum附近)\n2026/12/29 | 周二 | Chiricahua | 本地 | 环游 Chiricahua，参观平衡岩与洞穴，前往 Kachi Kawa Trail 短途徒步，享受静谧高原森林 | Willcox 或 Tucson\n2026/12/30 | 周三 | Chiricahua → Yuma, AZ | 4.5小时 | 穿越亚利桑那腹地南缘，沿 I-8 西行返回加利福尼亚，傍晚抵达 Yuma 休息 | Yuma, AZ\n2026/12/31 | 周四 | Yuma → 洛杉矶 | 4小时 | 全程高速，途中可选择在 Barstow 或 Apple Valley 停留补给，傍晚抵达洛杉矶结束行程 | 洛杉矶",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T05:20:45.765+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 1.5549453749554232,
+   "first_content_s": 55.21487524994882,
+   "total_s": 74.7557077499805,
+   "prompt_tokens": 686,
+   "output_tokens": 2767,
+   "cached_tokens": 0,
+   "reasoning_tokens": 2047,
+   "output_tokens_per_s": 37.80015276103266,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "\n用户想要一次自驾游行程规划。\n限制条件如下：\n1.  **出发地：** 洛杉矶。\n2.  **出发日期：** 2026 年 12 月 21 日（周一）。\n3.  **返程日期：** 2027 年 1 月 3 日。\n4.  **同行人员：** 老人和小孩（需要轻松的行程，每天的开车时间 <= 5 小时）。\n5.  **必去之地：** Joshua Tree、Anza-Borrego、Sedona、Grand Canyon、Petrified Forest、Chiricahua（顺序由我决定，最后回到洛杉矶）。\n6.  **格式：** 表格，列：日期、星期、出发地 -> 目的地、大致车程、主要安排、住宿地点。\n7.  **约束：** 直接在回复中输出，不搜索，不写文件。\n\n**行程逻辑与路线规划：**\n\n*   **总行程：** 13 天（12 月 21 日至 1 月 3 日）。\n*   **必去之地：**\n    *   Joshua Tree (JTree)\n    *   Anza-Borrego Desert State Park (ABSP)\n    *   Sedona\n    *   Grand Canyon (South Rim 是标准的，对老人/小孩较友好)\n    *   Petrified Forest National Park (Petrified Forest)\n    *   Chiricahua National Monument (Chiricahua)\n\n*   **按地理分组：**\n    *   洛杉矶 -> 东北向：JTree -> Anza-Borrego -> 荒漠 -> 亚利桑那州边缘。\n    *   亚利桑那州东南部：Sedona -> Grand Canyon -> Petrified Forest -> Chiricahua -> 美国边境附近，或南向前往墨西哥/加州。\n    *   通往返回的路径：从 Chiricahua/亚利桑那州东南部返回洛杉矶。\n    *   *更正：* Chiricahua 在亚利桑那州东南部（靠近墨西哥）。Sedona 和 Grand Canyon 在其西北方。Petrified Forest 在 Grand Canyon 东南方。\n    *   *建议顺序（从洛杉矶出发）：* 洛杉矶 -> JTree -> Anza-Borrego -> 沙漠（继续东向或转向北？不，继续东向去亚利桑那）。 -> Sedona -> Grand Canyon -> Petrified Forest -> Chiricahua -> （回程） -> 洛杉矶。\n\n*   **详细行程安排（考虑“每天 <= 5 小时车程”的限制）：**\n\n    *   **第 1 天（12 月 21 日 - 周一）：洛杉矶 -> Joshua Tree**\n        *   距离：约 130 英里（2 小时）。\n        *   热门景点：公园入口，也许徒步一个短途步道，例如 Barker Dam。\n        *   住宿：Joshua Tree (Yucca Valley, Twentynine Palms)。\n\n    *   **第 2 天（12 月 22 日 - 周二）：Joshua Tree -> Anza-Borrego**\n        *   距离：约 130 英里（2 小时）。\n        *   热门景点：Anza-Borrego Desert State Park。风景驾驶，寻找仙人掌花（如果在 12 月，也许开花少但还可以），Slot Canyon（如果有时间）或 Vallecito 道路。\n        *   住宿：Anza-Borrego 境内（Spencer's 或 Borrego Springs）或开回去（太远？）。留在里面或附近。\n\n    *   **第 3 天（12 月 23 日 - 周三）：Anza-Borrego -> Sedona**\n        *   距离：约 5 小时 30 分钟。*等等，限制是 5 小时。*\n        *   让我们拆分这一段或换一个小站点。\n        *   替代方案：Anza-Borrego -> 莫哈韦沙漠（Kingman？太远）。\n        *   让我们试着去更近的地方。也许从 Anza-Borrego 去 **Parker** 或接近 **Palm Springs**。但用户想要 Sedona。\n        *   原定路线：Anza-Borrego -> 费利普斯堡 -> 金曼 -> 比弗溪 -> 沃马克 -> 谢伊谷 -> 西萨诸塞街 -> 塞多纳。\n        *   如果我严格遵守 5 小时的限制，12 月 23 日我不能从 Anza-Borrego 直奔 Sedona。\n        *   我需要在两者之间找一个休息站。\n        *   目标：**Parker, AZ** 或 **Lake Havasu City**。或者 **Palm Springs / Indio** 然后去 **Kingman**？\n        *   让我们选择 **Parker, AZ**。大约 4 小时。\n        *   12 月 23 日：Anza-Borrego -> Parker, AZ。\n        *   住宿：Parker, AZ。\n\n    *   **第 4 天（12 月 24 日 - 周四）：Parker, AZ -> Sedona**\n        *   距离：约 2 小时。\n        *   热门景点：抵达 Sedona，红岩步道，Devil's Bridge（短途），午餐。\n        *   住宿：Sedona（住宿需求量大，也许要预订）。\n\n    *   **第 5 天（12 月 25 日 - 周五）：Sedona**\n        *   距离：本地驾车。\n        *   热门景点：Bell Rock, Church of the Holy Cross, Vortexes（也许太强烈？选风景路线），Cottonwood 或 Sedona 本地的轻松徒步。\n        *   住宿：Sedona。\n\n    *   **第 6 天（12 月 26 日 - 周六）：Sedona -> Grand Canyon South Rim**\n        *   距离：约 2.5 小时。\n        *   热门景点：车程风景优美，入口，Mather Point, Yavapai Geology Museum，也许坐游览车。\n        *   住宿：Grand Canyon Village（或南部入口附近的 Tusayan）。\n\n    *   **第 7 天（12 月 27 日 - 周日）：Grand Canyon -> Petrified Forest**\n        *   距离：约 2.5 - 3 小时。\n        *   热门景点：离开 Grand Canyon，沿着 AZ-64 向东去 Flagstaff。左转进入高速公路前往 Petroglyph 荒漠。\n        *   住宿：Petrified Forest 境内（Painted Desert Inn 或 Holbrook 附近）或 Flagstaff（如果想要城市便利）。住在公园内体验更佳。\n\n    *   **第 8 天（12 月 28 日 - 周一）：Petrified Forest -> Chiricahua**\n        *   距离：约 3.5 小时。\n        *   热门景点：开车向东去 Tucson（约 2 小时）。然后左转去 Willcox。进入 Chiricahua。Massai Point, Echo Canyon, Balanced Rock。\n        *   住宿：Chiricahua 或 Willcox。\n\n    *   **第 9 天（12 月 29 日 - 周二）：Chiricahua**\n        *   距离：本地驾车。\n        *   热门景点：Sugarloaf Mountain（短途/陡峭？可能太费劲。Rim Rock Drive 较好），Koch Raptor Center，洞穴。\n        *   住宿：Willcox 或 Tucson。\n\n    *   **第 10 天（12 月 30 日 - 周三）：Chiricahua -> 回洛杉矶**\n        *   距离：约 9 小时。*太长了。*\n        *   我需要再增加一个晚上。\n        *   12 月 30 日去哪里？\n        *   也许去 **Tucson**（3 小时）？\n        *   然后第 11 天再出发。\n        *   让我们调整一下。\n        *   12 月 29 日：Chiricahua -> Tucson（3 小时）。\n        *   住宿：Tucson。\n\n    *   **第 10 天（12 月 30 日 - 周三）：Tucson -> 回洛杉矶**\n        *   距离：约 8-9 小时。*仍然太长。*\n        *   Tucson -> Phoenix -> 马里昂/贝克 -> 洛杉矶是标准的。\n        *   有休息站吗？**Yuma**？从 Tucson 开到 Yuma 约 4-5 小时。从 Yuma 到洛杉矶大约是另一段 4-5 小时的路程。\n        *   让我们试一下 Tucson -> Yuma。\n        *   距离：约 4.5 小时。\n        *   住宿：Yuma, AZ。\n\n    *   **第 11 天（12 月 31 日 - 周四）：Yuma -> 洛杉矶**\n        *   距离：约 4 小时。\n        *   �",
+   "content": "日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\n--- | --- | --- | --- | --- | ---\n2026/12/21 | 周一 | 洛杉矶 → Joshua Tree | 2小时 | 入园游览 Barker Dam，感受巨型岩石地貌，适应荒漠气候 | Joshua Tree (Yucca Valley或Twentynine Palms)\n2026/12/22 | 周二 | Joshua Tree → Anza-Borrego | 2小时 | 驾车进入 Anza-Borrego Desert State Park，欣赏仙人掌、干涸河床与山地风光 | Anza-Borrego (Spencer's或Pine Valley附近)\n2026/12/23 | 周三 | Anza-Borrego → Parker, AZ | 4小时 | 向东穿越荒漠抵达亚利桑那州，经 Yuma 渡口前往 Parker，途中检查车辆状况，调整作息 | Parker, AZ\n2026/12/24 | 周四 | Parker, AZ → Sedona | 2小时 | 抵达 Sedona，游览 Red Rock State Park，欣赏红岩与溪流的色彩对比 | Sedona (酒店需提前预订)\n2026/12/25 | 周五 | Sedona | 本地 | 乘坐 Sky Gondola (如果开放/允许) 或徒步至 Devil’s Bridge (易行步道)，参观 Chapel of the Holy Cross，市区轻松步行 | Sedona\n2026/12/26 | 周六 | Sedona → Grand Canyon (南缘) | 2.5小时 | 抵达 Grand Canyon National Park，游览 Mather Point 与 Yavapai 观景点，乘坐园区巴士环游 | Grand Canyon Village 或 Tusayan\n2026/12/27 | 周日 | Grand Canyon → Petrified Forest | 2.5小时 | 离开大峡谷，向东沿 AZ-64 向下，转入 I-40 东行至 Petrified Forest，参观水晶谷与彩绘沙漠 | Petrified Forest (Holbrook附近或公园内)\n2026/12/28 | 周一 | Petrified Forest → Chiricahua | 3.5小时 | 继续向东至 Tucson (2小时) 后折向南至 Willcox，进入 Chiricahua National Monument，游览 Massai Point 和 Echo Canyon | Willcox 或 Chiricahua (Rustler Park露营区或Chiricahua Museum附近)\n2026/12/29 | 周二 | Chiricahua | 本地 | 环游 Chiricahua，参观平衡岩与洞穴，前往 Kachi Kawa Trail 短途徒步，享受静谧高原森林 | Willcox 或 Tucson\n2026/12/30 | 周三 | Chiricahua → Yuma, AZ | 4.5小时 | 穿越亚利桑那腹地南缘，沿 I-8 西行返回加利福尼亚，傍晚抵达 Yuma 休息 | Yuma, AZ\n2026/12/31 | 周四 | Yuma → 洛杉矶 | 4小时 | 全程高速，途中可选择在 Barstow 或 Apple Valley 停留补给，傍晚抵达洛杉矶结束行程 | 洛杉矶",
+   "server_usage": {
+    "prompt_tokens": 686,
+    "completion_tokens": 2767,
+    "total_tokens": 3453,
+    "input_tokens": 686,
+    "output_tokens": 2767,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2047
+    },
+    "time_to_first_token": 1.53,
+    "time_to_first_visible_token": 1.53,
+    "total_time": 74.73,
+    "prompt_eval_duration": 1.53,
+    "generation_duration": 73.2,
+    "prompt_tokens_per_second": 447.88,
+    "generation_tokens_per_second": 37.8
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

@@ -1,0 +1,14 @@
+# Not in v1.0: the native engine writes corrupted output for this build (three failed pilots).
+# Runs on the native engine: Splash only takes Flint as GGUF, and oMLX has no draft support for it.
+# F16 is off: with it on, the output is corrupted ("!!!!").
+# The variant is made by scripts/make_flint_variant.py so that the thinking limit applies.
+id: flint-4bit
+name: Flint v1.1 4-bit
+order: 4
+role: local
+server: default
+served_model: flint-v1.1-MLX-4bit-think
+repo: lmstudio-community/flint-v1.1-MLX-4bit
+engine: oMLX native, no draft, no F16
+omlx_settings:
+  activation_fp16_enabled: false

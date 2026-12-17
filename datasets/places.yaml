@@ -1,0 +1,92 @@
+# Places a plan may name. `query` is geocoded by OpenStreetMap Nominatim (see datasets/places.json);
+# coordinates are never typed in by hand. `required: true` marks the six requested destinations.
+los_angeles: {query: "Los Angeles City Hall, Los Angeles, California", aliases: [洛杉矶, Los Angeles, LA, L.A., 洛城, 洛杉矶市区, LAX]}
+joshua_tree: {required: true, query: "Joshua Tree, San Bernardino County, California", aliases: [乔书树, Joshua Tree National Park, Joshua Tree, 约书亚树国家公园, 约书亚树, 乔舒亚树, 约书亚, JTNP, JT, J. Tree, Joshua]}
+anza_borrego: {required: true, query: "Borrego Springs, California", aliases: [安扎-波德戈, 波德戈, 波雷戈斯普林斯, 波雷戈, AB, Anza-Borrega, 安扎-博拉戈, 博拉戈, 博里戈, 博里格, 鲍尔戈, 博雷格, 博里格斯普林斯, 博里戈斯普林斯, 鲍尔戈峡谷, 安沙波烈哥, 博雷戈斯普林斯, Anza-Borrego Desert State Park, Anza-Borrego, Anza Borrego, 安扎-博雷戈, 安沙波利哥, 安萨-博雷戈, 安萨博雷戈, 安扎博雷戈, Borrego Springs, 博雷戈斯普林斯, 博雷戈泉, 博雷戈, Borrego]}
+sedona: {required: true, query: "Sedona, Arizona", aliases: [Sedona, 塞多纳, 圣多娜, 赛多纳, 瑟多纳]}
+grand_canyon: {required: true, query: "Grand Canyon Village, Arizona", aliases: [Grand C., Grand Canyon National Park, Grand Canyon South Rim, Grand Canyon Village, Grand Canyon, 大峡谷国家公园, 大峡谷南缘, 大峡谷南沿, 大峡谷村, 大峡谷, South Rim, 南缘, GC]}
+petrified_forest: {required: true, query: "Painted Desert Visitor Center, Arizona", aliases: [玉化石国家公园, 水晶洞化石森林国家公园, 佩特里法化林, Petrified Forest National Park, Petrified Forest, 石化森林国家公园, 石化林国家公园, 石化森林, 石化林, 化石森林, 化石林, 硅化木国家公园, 硅化木, Painted Desert, PEFO, PF, Petrified]}
+chiricahua: {required: true, query: "Chiricahua National Monument Visitor Center, Arizona", fallback: "Chiricahua National Monument, Arizona", aliases: [丘里奎瓦, 基里基华, Chir, 奇里卡, 契里卡, 奇里卡胡阿, 奇里卡胡, Chiricahua National Monument, Chiricahua, 奇里卡华, 奇里卡瓦国家纪念地, 奇里卡瓦, 奇里卡胡瓦, 奇瓦瓦国家纪念碑, 契里卡瓦]}
+twentynine_palms: {query: "Twentynine Palms, California", aliases: [Twentynine Palms, 29 Palms, 二十九棕榈村, 二十九棕榈, 二十九棕榈镇, 特温蒂奈恩帕姆斯]}
+yucca_valley: {query: "Yucca Valley, California", aliases: [Yucca Valley, 尤卡谷, 尤卡山谷]}
+palm_springs: {query: "Palm Springs, California", aliases: [PS, Palm Springs, 棕榈泉, 棕榈温泉]}
+palm_desert: {query: "Palm Desert, California", aliases: [Palm Desert, 棕榈沙漠, 棕榈沙漠市]}
+indio: {query: "Indio, California", aliases: [印地奥, Indio, 印第奥, 印地欧, 因迪奥]}
+coachella: {query: "Coachella, California", aliases: [Coachella, 科切拉]}
+san_diego: {query: "San Diego, California", aliases: [San Diego, 圣地亚哥, 圣迭戈]}
+julian: {query: "Julian, San Diego County, California", aliases: [Julian, 朱利安]}
+temecula: {query: "Temecula, California", aliases: [Temecula, 特曼库拉, 蒂梅丘拉]}
+riverside: {query: "Riverside, California", aliases: [Riverside, 河滨市, 里弗赛德]}
+san_bernardino: {query: "San Bernardino City Hall, San Bernardino, California", fallback: "Downtown San Bernardino, California", aliases: [San Bernardino, 圣贝纳迪诺]}
+ontario_ca: {query: "Ontario, California", aliases: [Ontario, 安大略市]}
+barstow: {query: "Barstow, California", aliases: [Barstow, 巴斯托]}
+needles: {query: "Needles, California", aliases: [Needles, 尼德尔斯]}
+blythe: {query: "Blythe, California", aliases: [布雷, Blythe, 布莱斯]}
+el_centro: {query: "El Centro, California", aliases: [El Centro, 埃尔森特罗]}
+brawley: {query: "Brawley, California", aliases: [Brawley, 布劳利]}
+victorville: {query: "Victorville, California", aliases: [Victorville, 维克多维尔]}
+yuma: {query: "Yuma, Arizona", aliases: [优玛, Yuma, 尤马, 育马]}
+gila_bend: {query: "Gila Bend, Arizona", aliases: [吉拉本德, Gila Bend, 希拉本德]}
+quartzsite: {query: "Quartzsite, Arizona", aliases: [夸茨里特, 奎茨赛特, 夸茨派, Quartzsite, 夸茨赛特]}
+parker: {query: "Parker, Arizona", aliases: [Parker, 帕克]}
+lake_havasu: {query: "Lake Havasu City, Arizona", aliases: [Lake Havasu City, Lake Havasu, 哈瓦苏湖城, 哈瓦苏湖]}
+kingman: {query: "Kingman, Arizona", aliases: [Kingman, 金曼]}
+bullhead_city: {query: "Bullhead City, Arizona", aliases: [Bullhead City, 布尔黑德城]}
+laughlin: {query: "Laughlin, Nevada", aliases: [Laughlin, 拉芙林, 劳克林]}
+las_vegas: {query: "Las Vegas, Nevada", aliases: [Las Vegas, 拉斯维加斯, 赌城]}
+williams: {query: "Williams, Arizona", aliases: [威廉斯, Williams, 威廉姆斯]}
+flagstaff: {query: "Flagstaff, Arizona", aliases: [Flag, Flagstaff, 弗拉格斯塔夫, 旗杆镇, 旗杆市]}
+tusayan: {query: "Tusayan, Arizona", aliases: [Tusayan, 图萨扬]}
+cameron: {query: "Cameron, Arizona", aliases: [Cameron, 卡梅伦]}
+page: {query: "Page, Arizona", aliases: [Page, 佩吉, Page AZ, "Page, AZ"]}
+winslow: {query: "Winslow, Arizona", aliases: [Winslow, 温斯洛]}
+holbrook: {query: "Holbrook, Arizona", aliases: [霍洛布克, Holbrook, 霍尔布鲁克, 霍布鲁克]}
+st_johns: {query: "St. Johns, Arizona", aliases: [St. Johns, St Johns, 圣约翰斯]}
+springerville: {query: "Springerville, Arizona", aliases: [Springerville, Eagar, 斯普林格维尔]}
+show_low: {query: "Show Low, Arizona", aliases: [Show Low, 肖洛, 秀洛]}
+pinetop: {query: "Pinetop-Lakeside, Arizona", aliases: [Pinetop-Lakeside, Pinetop, 派恩托普]}
+payson: {query: "Payson, Arizona", aliases: [Payson, 佩森]}
+globe: {query: "Globe, Arizona", aliases: [Globe, 格洛布]}
+safford: {query: "Safford, Arizona", aliases: [塞福德, 萨菲德, Safford, 萨福德]}
+clifton: {query: "Clifton, Arizona", aliases: [Clifton, 克利夫顿]}
+willcox: {query: "Willcox, Arizona", aliases: [Willcox, Wilcox, Willicox, Willcows, 威尔科克斯, 威尔考克斯]}
+benson: {query: "Benson, Arizona", aliases: [Benson, 本森]}
+bisbee: {query: "Bisbee, Arizona", aliases: [Bisbee, 比斯比]}
+tombstone: {query: "Tombstone, Arizona", aliases: [Tombstone, 墓碑镇, 汤姆斯通]}
+douglas: {query: "Douglas, Arizona", aliases: [Douglas, 道格拉斯]}
+sierra_vista: {query: "Sierra Vista, Arizona", aliases: [Sierra Vista, 谢拉维斯塔]}
+tucson: {query: "Tucson, Arizona", aliases: [Tucson, 图森, 土桑]}
+casa_grande: {query: "Casa Grande, Arizona", aliases: [Casa Grande, 卡萨格兰德]}
+phoenix: {query: "Phoenix, Arizona", aliases: [PHX, Phoenix, 凤凰城, 菲尼克斯]}
+scottsdale: {query: "Scottsdale, Arizona", aliases: [Scottsdale, 斯科茨代尔]}
+tempe: {query: "Tempe, Arizona", aliases: [坦普, Tempe, 坦佩]}
+mesa: {query: "Mesa, Arizona", aliases: ["Mesa, AZ", 梅萨]}
+prescott: {query: "Prescott, Arizona", aliases: [Prescott, 普雷斯科特]}
+cottonwood: {query: "Cottonwood, Arizona", aliases: [Cottonwood, 科顿伍德]}
+camp_verde: {query: "Camp Verde, Arizona", aliases: [Camp Verde, 坎普维德]}
+wickenburg: {query: "Wickenburg, Arizona", aliases: [Wickenburg, 威肯堡]}
+lordsburg: {query: "Lordsburg, New Mexico", aliases: [Lordsburg, 洛兹堡]}
+gallup: {query: "Gallup, New Mexico", aliases: [Gallup, 盖洛普]}
+el_paso: {query: "El Paso, Texas", aliases: [El Paso, 埃尔帕索]}
+salton_city: {query: "Salton City, California", aliases: [索尔顿, Salton City, 索尔顿城, 索尔顿海, 索尔顿湖, Salton Sea]}
+santa_barbara: {query: "Santa Barbara, California", aliases: [Santa Barbara, 圣巴巴拉]}
+oxnard: {query: "Oxnard, California", aliases: [Oxnard, 奥克斯纳德]}
+san_luis_obispo: {query: "San Luis Obispo City Hall, California", fallback: "Palm Street, San Luis Obispo, California", aliases: [San Luis Obispo, 圣路易斯奥比斯波]}
+bakersfield: {query: "Bakersfield, California", aliases: [Bakersfield, 贝克斯菲尔德]}
+baker: {query: "Baker, San Bernardino County, California", aliases: [Baker]}
+bishop: {query: "Bishop, California", aliases: [Bishop]}
+imperial: {query: "Imperial City Hall, Imperial, California", fallback: "Imperial Avenue, Imperial, California", aliases: ["Imperial, CA", 因皮里尔]}
+san_jacinto: {query: "San Jacinto, California", aliases: [San Jacinto, 圣哈辛托]}
+chandler: {query: "Chandler, Arizona", aliases: [Chandler, 钱德勒]}
+queen_creek: {query: "Queen Creek, Arizona", aliases: [Queen Creek, 女王溪]}
+apache_junction: {query: "Apache Junction, Arizona", aliases: [Apache Junction, 阿帕奇章克申]}
+jerome: {query: "Jerome, Arizona", aliases: [Jerome, 杰罗姆]}
+seligman: {query: "Seligman, Arizona", aliases: [Seligman, 塞利格曼]}
+oatman: {query: "Oatman, Arizona", aliases: [Oatman, 奥特曼]}
+san_simon: {query: "San Simon, Arizona", aliases: [San Simon]}
+springdale: {query: "Springdale, Utah", aliases: [Springdale, Zion National Park, Zion, 锡安]}
+albuquerque: {query: "Albuquerque, New Mexico", aliases: [Albuquerque, 阿尔伯克基]}
+santa_fe: {query: "Santa Fe, New Mexico", aliases: [Santa Fe, 圣菲, 圣达菲]}
+las_cruces: {query: "Las Cruces, New Mexico", aliases: [Las Cruces, 拉斯克鲁塞斯]}
+taos: {query: "Taos, New Mexico", aliases: [Taos, 陶斯]}
+silver_city: {query: "Silver City, New Mexico", aliases: [Silver City, 银城]}

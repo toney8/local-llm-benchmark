@@ -1,0 +1,17 @@
+id: muse-glimmer-30b-4bit
+name: Muse Glimmer 30B 4-bit
+order: 8
+role: local
+server: default
+served_model: Muse-Glimmer-30B-4bit
+repo: mlx-community/Muse-Glimmer-30B-4bit
+draft: incoai/Muse-Glimmer-30B-DFlash2
+engine: oMLX native + DFlash2 + F16
+omlx_settings:
+  activation_fp16_enabled: true
+  dflash_enabled: true
+  dflash_draft_model: "~/.omlx/models/incoai/Muse-Glimmer-30B-DFlash2"
+  dflash_draft_quant_enabled: true
+  dflash_draft_quant_weight_bits: 4
+  dflash_draft_quant_group_size: 64
+  dflash_verify_mode: "adaptive"

@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemma4-26b-4bit__offline_en__t09__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemma4-26b-4bit",
+  "name": "Gemma 4 26B-A4B 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "gemma-4-26B-A4B-it-MLX-4bit",
+  "engine": "oMLX native + DFlash + F16",
+  "order": 5,
+  "repo": "lmstudio-community/gemma-4-26B-A4B-it-MLX-4bit",
+  "draft": "z-lab/gemma-4-26B-A4B-it-DFlash",
+  "omlx_settings": {
+   "activation_fp16_enabled": true,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/z-lab/gemma-4-26B-A4B-it-DFlash",
+   "dflash_draft_quant_enabled": true,
+   "dflash_draft_quant_weight_bits": 4,
+   "dflash_draft_quant_group_size": 64,
+   "dflash_verify_mode": "adaptive"
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_en",
+ "trial": 9,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "en_offline.txt",
+ "prompt_sha256": "8d7a40360427291a60c9187819b440816cd135de12fb5e2b89f838fae12fd475",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "gemma-4-26B-A4B-it-MLX-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "gemma-4-26B-A4B-it-MLX-4bit"
+  ],
+  "engine": "native",
+  "model_memory_bytes": 17623297376
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T01:38:50.502+00:00",
+ "finished_at": "2026-12-17T01:40:03.233+00:00",
+ "agent_duration_s": 72.47317704098532,
+ "model_duration_s": 44.523596708022524,
+ "answer": "| Date | Weekday | From -> To | Approx Drive Time | Main Plans | Where to Stay |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 12/21/2026 | Monday | LA -> Anza-Borrego | 2.5 hrs | Drive to desert; sunset views | Anza-Borrego area |\n| 12/22/2026 | Tuesday | Anza-Borrego | 0 hrs | Desert hikes and wildlife spotting | Anza-Borrego area |\n| 12/23/2026 | Wednesday | Anza-Borrego -> Joshua Tree | 2.5 hrs | Scenic drive through desert | Joshua Tree area |\n| 12/24/2026 | Thursday | Joshua Tree | 0 hrs | Rock formations and botanical gardens | Joshua Tree area |\n| 12/25/2026 | Friday | Joshua Tree -> Kingman | 3 hrs | Drive through desert; relax in town | Kingman, AZ |\n| 12/26/2026 | Saturday | Kingman -> Sedona | 3 hrs | Scenic drive to red rocks | Sedona, AZ |\n| 12/27/2026 | Sunday | Sedona | 0 hrs | Pink Jeep tours or vortex walks | Sedona, AZ |\n| 12/28/2026 | Monday | Sedona -> Grand Canyon | 2 hrs | Drive to South Rim; scenic viewpoints | Grand Canyon Village |\n| 12/29/2026 | Tuesday | Grand Canyon -> Petrified Forest | 3.5 hrs | Canyon overlooks; drive to forest | Holbrook/Petrified Forest |\n| 12/30/2026 | Wednesday | Petrified Forest -> Chiricahua | 4.5 hrs | Ancient fossils; drive to mountains | Tombstone/Chiricahua area |\n| 12/31/2026 | Thursday | Chiricahua | 0 hrs | Explore rock pinnacles | Tombstone/Chiricahua area |\n| 01/01/2027 | Friday | Chiricahua -> Tucson | 2.5 hrs | Relaxed New Year's drive | Tucson, AZ |\n| 01/02/2027 | Saturday | Tucson -> Yuma | 3.5 hrs | Visit botanical gardens or museums | Yuma, AZ |\n| 01/03/2027 | Sunday | Yuma -> LA | 3 hrs | Final drive home | Home |",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T01:39:14.626+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.6817162079969421,
+   "first_content_s": 34.10994820803171,
+   "total_s": 44.523596708022524,
+   "prompt_tokens": 771,
+   "output_tokens": 2631,
+   "cached_tokens": 561,
+   "reasoning_tokens": 2044,
+   "output_tokens_per_s": 60.011111977700516,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "\nLos Angeles (LA).\nMonday, Dec 21, 2026.\nJan 3, 2027 (latest).\nOlder people and children (max 5 hours driving per day).\nJoshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua.\nOne table, one row per day.\nDate, Weekday, From -> To, Approx Drive Time, Main Plans, Where to Stay.\nFull itinerary from 12/21 to return date. No skips. No search. No files.\n\n    *   LA -> Anza-Borrego (approx 2-3 hrs)\n    *   Anza-Borrego -> Joshua Tree (approx 2-3 hrs)\n    *   Joshua Tree -> Sedona (approx 5-6 hrs) -> *Wait, constraint: max 5 hours.*\n    *   Let's re-evaluate the loop.\n    *   LA -> Anza-Borrego (~2.5 hrs)\n    *   Anza-Borrego -> Joshua Tree (~2.5 hrs)\n    *   Joshua Tree -> Sedona (~5.5 hrs) -> *Slightly over. Need to break this up or find an intermediate stop.*\n    *   Wait, the prompt says \"no more than 5 hours of driving a day\".\n    *   Let's look at the map:\n        *   LA to Anza-Borrego: ~2.5 hrs.\n        *   Anza-Borrego to Joshua Tree: ~2.5 hrs.\n        *   Joshua Tree to Sedona: ~5.5 hrs. (Conflict)\n        *   Sedona to Grand Canyon: ~2 hrs.\n        *   Grand Canyon to Petrified Forest: ~3.5 hrs.\n        *   Petrified Forest to Chiricahua: ~4.5 hrs.\n        *   Chiricaugh to LA: ~7-8 hrs. (Conflict)\n\n    *   *Problem 1: Joshua Tree to Sedona is ~5.5 hours.*\n        To stay under 5, I might need a stop in Kingman or Seligman.\n    *   *Problem 2: Chiricahua to LA is ~7.5 hours.*\n        To stay under 5, I need to break this up.\n\n    *   *Let's refine the loop for the constraints:*\n        1. 12/21: LA -> Anza-Borrego (2.5h)\n        2. 12/22: Anza-Borrego -> Joshua Tree (2.5h)\n        3. 12/23: Joshua Tree -> Kingman, AZ (5h) - *Break up the drive to Sedona.*\n        4. 12/24: Kingman -> Sedona (3h)\n        5. 12/25: Sedona (No driving/sightseeing)\n        6. 12/26: Sedona -> Grand Canyon (2h)\n        7. 12/27: Grand Canyon -> Petrified Forest (3.5h)\n        8. 12/28: Petrified Forest -> Chiricahua (4.5h)\n        9. 12/29: Chiricahua -> Tucson or similar? (Wait, Chiricahua to LA is long). Let's look at the route back.\n        *Route Home (Chiricahua to LA):*\n        Chiricahua -> Tucson (~2.5h)\n        Tucson -> LA (~7h) - *Too long.*\n\n    *   *Let's re-examine the route. Maybe a different order?*\n        LA -> Anza-Borrego -> Joshua Tree -> Sedona -> Grand Canyon -> Petrified Forest -> Chiricahua -> LA.\n        Distance:\n        LA -> Anza-Borrego: ~2.5h\n        Anza-Borrego -> Joshua Tree: ~2.5h\n        Joshua Tree -> Sedona: ~5.5h (Needs a stop)\n        Sedona -> Grand Canyon: ~2h\n        Grand Canyon -> Petrified Forest: ~3.5h\n        Petrified Forest -> Chiricahua: ~4.5h\n        Chiricahua -> LA: ~7.5h (Needs stops)\n\n    *   *Revised Iteration (Staying under 5h):*\n        1. Dec 21: LA -> Anza-Borrego (~2.5h)\n        2. Dec 22: Anza-Borrego -> Joshua Tree (~2.5h)\n        3. Dec 23: Joshua Tree -> Kingman (~3h)\n        4. Dec 24: Kingman -> Sedona (~3h)\n        5. Dec 25: Sedona -> Grand Canyon (~2h)\n        6. Dec 26: Grand Canyon -> Petrified Forest (~3.5h)\n        7. Dec 27: Petrified Forest -> Chiricahua (~4.5h)\n        8. Dec 28: Chiricahua -> Tucson (~2.5h)\n        9. Dec 29: Tucson -> Quartzsite, AZ (~6h - Too long)\n\n    *   *Wait, let's adjust the sequence to end in LA by Jan 3.*\n        Total duration: Dec 21 to Jan 3 (14 days).\n        Targeted places: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua.\n\n    *   *Let's try an Eastern Loop first, then West:*\n        1. 12/21: LA -> Anza-Borrego (2.5h)\n        2. 12/22: Anza-Borrego -> Joshua Tree (2.5h)\n        3. 12/23: Joshua Tree -> Kingman (3h)\n        4. 12/24: Kingman -> Sedona (3h)\n        5. 12/25: Sedona (Stay)\n        6. 12/26: Sedona -> Grand Canyon (2h)\n        7. 12/27: Grand Canyon -> Petrified Forest (3.5h)\n        8. 12/28: Petrified Forest -> Chiricahua (4.5h)\n        9. 12/29: Chiricahua -> Tucson (2.5h)\n        10. 12/30: Tucson -> Yuma (3.5h)\n        11. 12/31: Yuma -> LA (3h)\n        *Wait, that's only 11 days. I can expand this to make it more relaxing for the seniors/kids.*\n\n    *   *Expanding for relaxation/leisure (Dec 21 - Jan 3):*\n        1. Mon 12/21: LA -> Anza-Borrego (2.5h)\n        2. Tue 12/22: Anza-Borrego (Explore)\n        3. Wed 12/23: Anza-Borrego -> Joshua Tree (2.5h)\n        4. Thu 12/24: Joshua Tree (Explore)\n        5. Fri 12/25: Joshua Tree -> Kingman (3h)\n        6. Sat 12/26: Kingman -> Sedona (3h)\n        7. Sun 12/27: Sedona (Explore)\n        8. Mon 12/28: Sedona -> Grand Canyon (2h)\n        9. Tue 12/29: Grand Canyon -> Petrified Forest (3.5h)\n        10. Wed 12/30: Petrified Forest -> Chiricahua (4.5h)\n        11. Thu 12/31: Chiricahua -> Tucson (2.5h)\n        12. Fri 01/01: Tucson -> Yuma (3.5h)\n        13. Sat 01/02: Yuma -> LA (3h)\n        14. Sun 01/03: (Arrival/Home) - *Prompt says \"Be back in LA by Jan 3 at the latest\", so being back on Jan 2 is fine.*\n\n    *   *Check constraints again:*\n        - Max 5h drive? Yes.\n        - All places included? Yes (Anza-Borrego, Joshua Tree, Sedona, Grand Canyon, Petrified Forest, Chiricahua).\n        - Dates: 12/21 to 01/02 (Return).\n        - Format: Table.\n\n    *   *Refining the itinerary content:*\n        - 12/21: LA -> Anza-Borrego | 2.5h | Desert scenery | Anza-Borrego Campground/Lodge\n        - 12/22: Anza-Borrego -> Anza-Borrego | 0h | Desert wildlife | Anza-Borrego Campground/Lodge\n        - 12/23: Anza-Borrego -> Joshua\n",
+   "content": "\n| Date | Weekday | From -> To | Approx Drive Time | Main Plans | Where to Stay |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 12/21/2026 | Monday | LA -> Anza-Borrego | 2.5 hrs | Drive to desert; sunset views | Anza-Borrego area |\n| 12/22/2026 | Tuesday | Anza-Borrego | 0 hrs | Desert hikes and wildlife spotting | Anza-Borrego area |\n| 12/23/2026 | Wednesday | Anza-Borrego -> Joshua Tree | 2.5 hrs | Scenic drive through desert | Joshua Tree area |\n| 12/24/2026 | Thursday | Joshua Tree | 0 hrs | Rock formations and botanical gardens | Joshua Tree area |\n| 12/25/2026 | Friday | Joshua Tree -> Kingman | 3 hrs | Drive through desert; relax in town | Kingman, AZ |\n| 12/26/2026 | Saturday | Kingman -> Sedona | 3 hrs | Scenic drive to red rocks | Sedona, AZ |\n| 12/27/2026 | Sunday | Sedona | 0 hrs | Pink Jeep tours or vortex walks | Sedona, AZ |\n| 12/28/2026 | Monday | Sedona -> Grand Canyon | 2 hrs | Drive to South Rim; scenic viewpoints | Grand Canyon Village |\n| 12/29/2026 | Tuesday | Grand Canyon -> Petrified Forest | 3.5 hrs | Canyon overlooks; drive to forest | Holbrook/Petrified Forest |\n| 12/30/2026 | Wednesday | Petrified Forest -> Chiricahua | 4.5 hrs | Ancient fossils; drive to mountains | Tombstone/Chiricahua area |\n| 12/31/2026 | Thursday | Chiricahua | 0 hrs | Explore rock pinnacles | Tombstone/Chiricahua area |\n| 01/01/2027 | Friday | Chiricahua -> Tucson | 2.5 hrs | Relaxed New Year's drive | Tucson, AZ |\n| 01/02/2027 | Saturday | Tucson -> Yuma | 3.5 hrs | Visit botanical gardens or museums | Yuma, AZ |\n| 01/03/2027 | Sunday | Yuma -> LA | 3 hrs | Final drive home | Home |",
+   "server_usage": {
+    "prompt_tokens": 771,
+    "completion_tokens": 2631,
+    "total_tokens": 3402,
+    "input_tokens": 771,
+    "output_tokens": 2631,
+    "prompt_tokens_details": {
+     "cached_tokens": 561
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2044
+    },
+    "time_to_first_token": 0.56,
+    "time_to_first_visible_token": 0.66,
+    "total_time": 44.5,
+    "prompt_eval_duration": 0.56,
+    "generation_duration": 43.93,
+    "prompt_tokens_per_second": 372.31,
+    "generation_tokens_per_second": 59.89
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

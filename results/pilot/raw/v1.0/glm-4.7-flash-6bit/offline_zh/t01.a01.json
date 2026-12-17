@@ -1,0 +1,118 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__glm-4.7-flash-6bit__offline_zh__t01__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "glm-4.7-flash-6bit",
+  "name": "GLM-4.7-Flash 6-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "GLM-4.7-Flash-MLX-6bit",
+  "engine": "oMLX native + F16",
+  "order": 7,
+  "repo": "lmstudio-community/GLM-4.7-Flash-MLX-6bit",
+  "draft": null,
+  "omlx_settings": {
+   "activation_fp16_enabled": true
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 1,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "GLM-4.7-Flash-MLX-6bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "GLM-4.7-Flash-MLX-6bit"
+  ],
+  "engine": "native",
+  "model_memory_bytes": 24415961168
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T05:50:40.377+00:00",
+ "finished_at": "2026-12-17T05:52:20.597+00:00",
+ "agent_duration_s": 99.8833963330253,
+ "model_duration_s": 71.44208133401116,
+ "answer": "Date | Day | Departure → Destination | Drive Time | Main Activities | Accommodation\n--- | --- | --- | --- | --- | ---\nDec 21, 2026 | Mon | Los Angeles → Joshua Tree | 2h 30m | Arrival, check-in, sunset at Keys View | Joshua Tree\nDec 22, 2026 | Tue | Joshua Tree → Anza-Borrego State Park | 1h 30m | Drive through the park, Palm Oasis, Sky Mountain Nature Center | Anza-Borrego State Park\nDec 23, 2026 | Wed | Anza-Borrego → Palm Springs | 1h 45m | Morning drive in park, shopping/food in Palm Springs | Palm Springs\nDec 24, 2026 | Thu | Palm Springs → Sedona | 4h 45m | Red Rock Scenic Byway, Cathedral Rock hike | Sedona\nDec 25, 2026 | Fri | Sedona → Grand Canyon South Rim | 2h 10m | Christmas morning hike, Mather Point, Desert View Watchtower | South Rim Hotel\nDec 26, 2026 | Sat | Grand Canyon → Williams/Flagstaff | 2h 20m | Drive around rim, El Tovar, explore historic Williams | Williams\nDec 27, 2026 | Sun | Williams → Petrified Forest National Park | 2h 45m | Painted Desert, Puerco Pueblo, Crystal Forest drive | Holbrook/Painted Desert\nDec 28, 2026 | Mon | Petrified Forest → Chiricahua National Monument | 3h 15m | Rock formations, echo picnic area, hiking the massifs | Chiricahua NM\nDec 29, 2026 | Tue | Chiricahua → Tucson | 1h 30m | Explore Tucson Old Town, relax | Tucson\nDec 30, 2026 | Wed | Tucson → Phoenix | 2h 30m | Visit Desert Botanical Garden (optional) or shopping | Phoenix\nDec 31, 2026 | Thu | Phoenix → Indio (near LA) | 4h 30m | Drive along I-10 East, New Year’s Eve celebration in Indio | Indio\nJan 01, 2027 | Fri | Indio → Los Angeles | 2h 30m | Arrival, settle in | Los Angeles\nJan 02, 2027 | Sat | Los Angeles | - | Leisure day, family time, explore local LA spots | Los Angeles\nJan 03, 2027 | Sun | Los Angeles | - | Final departure, return home | Los Angeles",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T05:51:05.048+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 1.4638144999626093,
+   "first_content_s": 55.8572591249831,
+   "total_s": 71.44208133401116,
+   "prompt_tokens": 686,
+   "output_tokens": 2612,
+   "cached_tokens": 0,
+   "reasoning_tokens": 2047,
+   "output_tokens_per_s": 37.32587442032943,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "\n1.  **分析请求：**\n    *   **角色：** Hermes Agent（直接，匹配长度，无填充，无重述，无元评论，仅陈述事实）。\n    *   **任务：** 规划自驾行程。\n    *   **起点/终点：** 洛杉矶 -> 12/21 周一 -> 洛杉矶 -> 最晚 1/3。\n    *   **同行人员：** 老人和小孩（限制：每天最多 5 小时车程）。\n    *   **目的地（按顺序）：** Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua（我需要决定顺序以优化路线/时间）。\n    *   **格式：** 表格：日期，星期，出发地 -> 目的地，车程，主要安排，住宿地点。\n    *   **约束：** 不要搜索，不要写文件，每一天都要列出来（12/21 到抵达洛杉矶）。\n\n2.  **路线规划逻辑：**\n    *   总天数：从 12 月 21 日到 1 月 3 日。14 天。\n    *   目的地：Joshua Tree (JT) -> Anza-Borrego Desert (ABD) -> Sedona -> Grand Canyon (GC) -> Petrified Forest (PF) -> Chiricahua。\n    *   *优化顺序：*\n        *   开始：JT（南加州）。\n        *   向东：ABD（沙漠）。\n        *   向北：Sedona/Flagstaff/GC。\n        *   向东：PF -> Chiricahua（亚利桑那州东南部/新墨西哥州边境）。\n        *   从 Chiricahua 出发：需要回到洛杉矶。直接向西走是最短的路线。\n        *   距离检查：对于老人/小孩来说，5 小时的驾驶时间大约是 300-350 英里（假设最高时速 60-65 英里/小时）。\n    *   *起草路线：*\n        *   12/21 (Mon)：LA -> Joshua Tree。（约 2.5-3 小时）。好。\n        *   12/22 (Tue)：JT -> Anza-Borrego State Park。（约 1.5 - 2 小时）。好。\n        *   12/23 (Wed)：ABD -> Palm Springs/San Diego/或者直接去 Sedona？从沙漠到 Sedona 的车程很长（6-7 小时）。\n            *   *替代方案：* ABD -> Tucson -> Sedona？不，那太长了。ABD -> Palm Springs（停留一晚）-> 12/23 走 ABD -> Phoenix -> Sedona？\n            *   让我们看看 ABD 到 Sedona 的距离。约 400 英里。\n            *   如果我们想在那里呆 1 天，也许在 ABD 多留一天？不，需要覆盖目的地。\n            *   让我们试着在 12/23 从 ABD 到 Phoenix/Sedona 的路途顺畅一点。\n            *   12/23：ABD -> Phoenix（约 3.5 小时）。\n            *   12/24：Phoenix -> Sedona（约 2.5 小时）。抵达。好。\n        *   12/25 (Fri)：Sedona (Christmas Day)。短途驾驶或停留。Phoenix 回来？还是开车去 GC。GC 约 2 小时。\n        *   12/26 (Sat)：Sedona -> GC South Rim（约 2 小时）。\n        *   12/27 (Sun)：GC -> Williams/Flagstaff。\n        *   12/28 (Mon)：Williams -> Petrified Forest（约 2.5 - 3 小时）。\n        *   12/29 (Tue)：Petrified Forest -> Chiricahua（约 3-3.5 小时）。\n        *   12/30 (Wed)：Chiricahua（停留）。\n        *   12/31 (Thu)：Chiricahua -> 回洛杉矶。\n            *   路线：El Paso -> Phoenix -> LA？或者 Tucson -> Phoenix -> LA？\n            *   El Paso 到 Phoenix 很远（5.5 小时）。Phoenix 到 LA 很远（5.5 小时）。\n            *   等等，Chiricahua 在 Tucson 东南部。\n            *   从 Chiricahua 到洛杉矶的最直接路线通常涉及走 I-10 -> Phoenix -> I-15 -> LA。或者 Tucson -> Phoenix。\n            *   让我们看看 12/31 的距离。Chiricahua -> Tucson -> Phoenix -> LA。\n            *   Chiricahua 到 Phoenix：约 4.5 小时。Phoenix 到 LA：约 5.5 小时。太累了。\n            *   也许更早离开 Chiricahua？\n        *   重新评估时间表。\n            *   需要在 1 月 3 日之前回到洛杉矶。\n            *   12/21-22：JT, ABD（2 天）。\n            *   12/23-24：去 Sedona（2 天）。\n            *   12/25-27：Grand Canyon（3 天）。\n            *   12/28-29：Petrified Forest -> Chiricahua（2 天）。\n            *   12/30-31：返回。\n    *   *优化 12/31：* 既然我们 1 月 1 日、2 日、3 日都在洛杉矶，我们可以轻松地开得很远。\n    *   *调整：* 让 12/31 从 Chiricahua 开到拉斯维加斯？还是 Tucson？\n    *   让我们计算从 Chiricahua 到洛杉矶的距离。约 550 英里。\n    *   如果我开车 12/31 从 Chiricahua 到洛杉矶，那是不可能的（太远）。\n    *   我必须在 12/30 或 12/31 停在中间。\n    *   目的地：Chiricahua。最后目的地：洛杉矶。\n    *   中转点：Tucson（太近），Phoenix（合适），或者拉斯维加斯（太远/太贵）。\n    *   让我们试着 12/30 从 Chiricahua 到 Tucson？太近了。\n    *   让我们试着 12/30 从 Chiricahua 到 Phoenix。\n        *   Chiricahua -> Tucson -> Phoenix。约 4.5 小时。\n        *   12/31：Phoenix -> LA。约 5.5 小时。仍然很高。\n    *   也许在 12/30 停在 El Paso？不，太远。\n    *   也许在 12/29 停在 Tucson？Chiricahua 到 Tucson 很近。12/29 前一天住在那里。\n        *   12/28：Petrified Forest -> Chiricahua。（好）。\n        *   12/29：Chiricahua -> Tucson。（约 1 小时）。\n        *   12/30：Tucson -> Phoenix。（约 2.5 小时）。\n        *   12/31：Phoenix -> LA。（约 5.5 小时）。还是太高。\n    *   看来 Phoenix -> LA 是单日驾驶的主要障碍（5.5 小时）。\n    *   也许从 Chandler/San Bernardino 出发？不，通常要进 Phoenix 高速公路。\n    *   *替代方案：* 停在加州的 Blythe 或 Indio？从 Tucson 往北走很无聊。\n    *   *替代方案：* 从 Tucson 停在内华达州靠近 Las Vegas 附近？约 4.5 小时。\n    *   让我们试着尽早离开 Tucson。\n    *   12/29：Chiricahua -> Tucson（短暂停留，也许睡在内华达州边界附近？）。不，那太匆忙了。\n    *   让我们坚持把 Phoenix 作为最后的中转站，但承认 Phoenix -> LA 是 5.5 小时。\n    *   等等，1 月 1 日、2 日、3 日是洛杉矶。\n    *   12/31：Phoenix -> Indio/Blythe（约 4.5 - 5 小时）。然后 1/1 在 Indio 睡觉。1/2 -> LA。\n    *   Phoenix 到 Indio：约 4.5 小时。\n    *   Indio 到 LA：约 2.5 - 3 小时。\n    *   这是一个很好的拆分。\n    *   *修订后的结尾：*\n        *   12/28：Petrified Forest -> Chiricahua。\n        *   12/29：Chiricahua -> Tucson（或 Phoenix？让我们停在 Tucson 睡觉）。\n        *   12/30：Tucson -> Phoenix。（好）。\n        *   12/31：Phoenix -> Indio/Mead Valley（约 4.5 小时）。\n        *   1/1：Indio -> LA（约 3 小时）。\n        *   1/2, 1/3：洛杉矶。\n\n    *   *路线检查：*\n        *   LA -> JT：2.5 小时。\n        *   JT -> ABD：1.5 小",
+   "content": "Date | Day | Departure → Destination | Drive Time | Main Activities | Accommodation\n--- | --- | --- | --- | --- | ---\nDec 21, 2026 | Mon | Los Angeles → Joshua Tree | 2h 30m | Arrival, check-in, sunset at Keys View | Joshua Tree\nDec 22, 2026 | Tue | Joshua Tree → Anza-Borrego State Park | 1h 30m | Drive through the park, Palm Oasis, Sky Mountain Nature Center | Anza-Borrego State Park\nDec 23, 2026 | Wed | Anza-Borrego → Palm Springs | 1h 45m | Morning drive in park, shopping/food in Palm Springs | Palm Springs\nDec 24, 2026 | Thu | Palm Springs → Sedona | 4h 45m | Red Rock Scenic Byway, Cathedral Rock hike | Sedona\nDec 25, 2026 | Fri | Sedona → Grand Canyon South Rim | 2h 10m | Christmas morning hike, Mather Point, Desert View Watchtower | South Rim Hotel\nDec 26, 2026 | Sat | Grand Canyon → Williams/Flagstaff | 2h 20m | Drive around rim, El Tovar, explore historic Williams | Williams\nDec 27, 2026 | Sun | Williams → Petrified Forest National Park | 2h 45m | Painted Desert, Puerco Pueblo, Crystal Forest drive | Holbrook/Painted Desert\nDec 28, 2026 | Mon | Petrified Forest → Chiricahua National Monument | 3h 15m | Rock formations, echo picnic area, hiking the massifs | Chiricahua NM\nDec 29, 2026 | Tue | Chiricahua → Tucson | 1h 30m | Explore Tucson Old Town, relax | Tucson\nDec 30, 2026 | Wed | Tucson → Phoenix | 2h 30m | Visit Desert Botanical Garden (optional) or shopping | Phoenix\nDec 31, 2026 | Thu | Phoenix → Indio (near LA) | 4h 30m | Drive along I-10 East, New Year’s Eve celebration in Indio | Indio\nJan 01, 2027 | Fri | Indio → Los Angeles | 2h 30m | Arrival, settle in | Los Angeles\nJan 02, 2027 | Sat | Los Angeles | - | Leisure day, family time, explore local LA spots | Los Angeles\nJan 03, 2027 | Sun | Los Angeles | - | Final departure, return home | Los Angeles",
+   "server_usage": {
+    "prompt_tokens": 686,
+    "completion_tokens": 2612,
+    "total_tokens": 3298,
+    "input_tokens": 686,
+    "output_tokens": 2612,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2047
+    },
+    "time_to_first_token": 1.44,
+    "time_to_first_visible_token": 1.44,
+    "total_time": 71.41,
+    "prompt_eval_duration": 1.44,
+    "generation_duration": 69.97,
+    "prompt_tokens_per_second": 476.69,
+    "generation_tokens_per_second": 37.33
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

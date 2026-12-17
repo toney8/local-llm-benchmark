@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__qwen4-35b-4bit__offline_en__t07__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "qwen4-35b-4bit",
+  "name": "Qwen4-35B-A3B 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Qwen4-35B-A3B-MLX-4bit",
+  "engine": "Splash + DFlash2",
+  "order": 1,
+  "repo": "lmstudio-community/Qwen4-35B-A3B-MLX-4bit",
+  "draft": "RadixArk/Qwen4-35B-A3B-Dflash2",
+  "omlx_settings": {},
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_en",
+ "trial": 7,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "en_offline.txt",
+ "prompt_sha256": "8d7a40360427291a60c9187819b440816cd135de12fb5e2b89f838fae12fd475",
+ "system_prompt_sha256": "c3425bba6baae2e64701942f5784961c1abed17f8d7b40383c4e5680eef64718",
+ "tools_offered": [],
+ "generation": {
+  "model": "Qwen4-35B-A3B-MLX-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Qwen4-35B-A3B-MLX-4bit"
+  ],
+  "engine": "splash",
+  "model_memory_bytes": 24764475040
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-16T21:38:00.906+00:00",
+ "finished_at": "2026-12-16T21:39:05.870+00:00",
+ "agent_duration_s": 64.6440252919565,
+ "model_duration_s": 37.592119042004924,
+ "answer": "Planning note: I assumed \"back in LA by Jan 3\" means you need to be home on Jan 3, so the table runs 12/21 through 1/3, with the final day being the drive back and the \"date\" column always showing the day's actual date.\nPlain-text table, one row per day, 12/21–1/3. I kept daily driving under 5 hours, and built the route clockwise: desert parks → southeast Arizona → Phoenix/Scottsdale → Sedona → Grand Canyon → back via Barstow.\n\nDate | Weekday | From → To | Approximate drive time | Main plans | Where to stay\n12/21/2026 | Monday | Los Angeles → Joshua Tree | 2 hr 15 min | Easy first day, grocery/snack run, arrive late afternoon, gentle walk on Keys View Loop | Joshua Tree / Twentynine Palms\n12/22/2026 | Tuesday | Joshua Tree → Anza-Borrego | 3 hr 15 min | Morning Cholla Cactus Garden, hidden valley, scorpion tree, relaxed desert afternoon | Borrego Springs\n12/23/2026 | Wednesday | Anza-Borrego → Tucson | 4 hr 30 min | Scenic loop to Salt Lake Lodge or Santa Rosa Valley, then drive to Tucson; casual dinner | Tucson\n12/24/2026 | Thursday | Tucson → Chiricahua → Tucson | 3 hr 30 min total | Christmas Eve in Chiricahua National Monument: MOR Park loop, Balanced Rock, quiet holiday walk, return to Tucson | Tucson\n12/25/2026 | Friday | Tucson → Phoenix/Scottsdale | 2 hr | Slower holiday morning, drive to Phoenix, family-friendly Camelback Mountain or Pinnacle Peak overlook, relaxed dinner | Phoenix / Scottsdale\n12/26/2026 | Saturday | Phoenix/Scottsdale → Sedona | 2 hr | Red Rock Scenic Byway, Slide Mountain or Dry Creek viewpoint with an easy stop; early check-in | Sedona\n12/27/2026 | Sunday | Sedona | 1 hr 30 min total | Jeep Track to Bell Rock, Court of the Dead / Tower Canyon overlook, gentle Cathedral Rock area walk, relaxed afternoon | Sedona\n12/28/2026 | Monday | Sedona → Grand Canyon South Rim | 3 hr 45 min | Drive via Prescott and Flagstaff, afternoon desert view walk at Hermit Road or Watchtower | Valle, AZ\n12/29/2026 | Tuesday | Grand Canyon South Rim → Petrified Forest | 3 hr 30 min | Morning Rim Trail or Hermit Rest, then drive to Petrified Forest; evening log walk | Gallup, NM\n12/29/2026 | Tuesday | Gallup → Grand Canyon South Rim | 3 hr 45 min | Alternate return option if preferred: shorter morning at the park, then long afternoon drive north; early bedtime | Williams, AZ\n12/30/2026 | Wednesday | Grand Canyon / Williams → Oatman → Barstow | 4 hr 30 min | Historic Route 66 day, relaxed short stops at Seligman and Oatman, easy evening in Barstow | Barstow\n12/31/2026 | Thursday | Barstow → Joshua Tree | 2 hr 45 min | Relaxed desert morning, short walk or scenic drive, early New Year’s Eve dinner | Joshua Tree / Twentynine Palms\n1/1/2027 | Friday | Joshua Tree → Anza-Borrego | 3 hr 15 min | Slow holiday morning, loop through Borrego Desert natural history displays, easy afternoon | Borrego Springs\n1/2/2027 | Saturday | Borrego Springs → Joshua Tree | 3 hr 15 min | Return through the high desert, picnic or rest stop, relaxed late afternoon | Joshua Tree / Twentynine Palms\n1/3/2027 | Sunday | Joshua Tree → Los Angeles | 2 hr 15 min | Easy final morning, pack up, scenic last drive back to Los Angeles | Home / Los Angeles\n\nThis keeps every day’s driving between 1 hr 30 min and 4 hr 30 min, with no single day above the 5-hour limit.",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-16T21:38:24.172+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.12655725004151464,
+   "first_content_s": 24.078203625045717,
+   "total_s": 37.592119042004924,
+   "prompt_tokens": 762,
+   "output_tokens": 3025,
+   "cached_tokens": 736,
+   "reasoning_tokens": 2047,
+   "output_tokens_per_s": 80.74081517306597,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "The user wants a road trip itinerary, day by day, from Dec 21, 2026 to Jan 3, 2027 (back in LA by Jan 3 at latest). They want a single table, one row per day, columns: date, weekday, from → to, approximate drive time, main plans, where to stay. List every day from 12/21 to the day back in LA.\n\nTerminal, plain text, markdown does NOT render. Hmm. They said \"one table\" — in a plain terminal, a markdown table would render as literal characters. But they explicitly asked for a table format. I should probably use a fixed-width aligned text table since markdown doesn't render. That's the safest — a plain-text aligned table.\n\nLet me plan the route.\n\nConstraints:\n- Leave LA Monday Dec 21, 2026\n- Back in LA by Jan 3, 2027 (latest). So return day should be on or before Jan 3. Jan 3, 2027 is a Sunday. Let me verify days of week.\n\nDecember 2026: Dec 1, 2026 is a Tuesday. Let me verify. 2026: Jan 1, 2026 is a Thursday. Let me compute. 2025: Jan 1, 2025 was a Wednesday. 2026: 2025 has 365 days, so Jan 1, 2026 = Wednesday + 1 = Thursday. Yes, Jan 1, 2026 is Thursday.\n\nDec 21, 2026: Days from Jan 1 to Dec 21 = 364 days (day 355 of the year is Dec 21: Jan 31, Feb 28 (2026 not leap), Mar 31, Apr 30, May 31, Jun 30, Jul 31, Aug 31, Sep 30, Oct 31, Nov 30 = 31+28+31+30+31+30+31+31+30+31+30 = 334. So Dec 21 is day 334+21 = 355. Jan 1 = day 1 = Thursday. Day number mod 7: day 1 = Thursday. 355 mod 7 = 355 - 350 = 5. Day 1 → Thursday, day 8 → Thursday. So day number ≡ 1 mod 7 → Thursday. 355 ≡ 5 mod 7 (since 350 = 50*7). So days ≡ 5 mod 7 → ... day 5 is: 1=Thu, 2=Fri, 3=Sat, 4=Sun, 5=Mon. So day 355 = Monday. Good — Dec 21, 2026 is a Monday. That matches the user's \"Leave Los Angeles on Monday, December 21, 2026.\"\n\nSo:\n- Dec 21 = Monday\n- Dec 22 Tue\n- Dec 23 Wed\n- Dec 24 Thu (Christmas Eve)\n- Dec 25 Fri (Christmas)\n- Dec 26 Sat\n- Dec 27 Sun\n- Dec 28 Mon\n- Dec 29 Tue\n- Dec 30 Wed\n- Dec 31 Thu (New Year's Eve)\n- Jan 1, 2027 = Fri\n- Jan 2, 2027 = Sat\n- Jan 3, 2027 = Sun\n\nThat's 14 days: Dec 21 – Jan 3. 13 nights if returning Jan 3, or 14 days traveling.\n\nNow the route. Places: Joshua Tree (CA, near LA), Anza-Borrego (CA, near San Diego), Sedona (AZ), Grand Canyon (AZ), Petrified Forest (AZ), Chiricahua (AZ, near Tucson/Willcox).\n\nLogical loop: LA → Joshua Tree → Anza-Borrego → (through San Diego/El Centro, Yuma area) → wait, better: LA → Joshua Tree → Anza-Borrego → then south/east to Phoenix/Tucson area → Chiricahua → Sedona → Grand Canyon → Petrified Forest → back? Hmm, let's think about geography to minimize backtracking.\n\nThe six stops: Joshua Tree (east of LA), Anza-Borrego (southeast CA, near Salton Sea/Colorado River), Sedona, Grand Canyon (South Rim), Petrified Forest, Chiricahua (southeast AZ, near Willcox/Bowie).\n\nA sensible loop: LA → Joshua Tree → Anza-Borrego → Tucson/Chiricahua → (Sedona) → Petrified Forest → Grand Canyon → back to LA. Hmm, but that has backtracking.\n\nBetter loop: LA → Joshua Tree → Anza-Borrego → Phoenix → Chiricahua (southeast AZ) → back to Tucson → Sedona → Grand Canyon → Williams/route 66 → back to LA via Needles? Actually classic: Grand Canyon → Kingman → Route 66 → LA.\n\nAlternative: LA → Joshua Tree → Anza-Borrego → Yuma → Phoenix → Sedona → Grand Canyon (South Rim) → back down? Petrified Forest and Chiricahua are in southeastern AZ.\n\nLet me think: southeastern Arizona (Chiricahua, Tucson, Petrified Forest on I-40) then Phoenix then Sedona then Grand Canyon then back to LA via Kingman/Barstow, or via Needles/Twentypalm Springs.\n\nOption A (clockwise loop):\n- Day 1 (Mon 12/21): LA → Joshua Tree (2h15). Stay in Joshua Tree/Two Trees area (there's no lodging in park; nearby towns: Joshua Tree town, Twentynine Palms, or Yucca Valley).\n- Day 2 (Tue 12/22): Joshua Tree → Anza-Borrego (about 2h). Stay in Borrego Springs.\n- Day 3 (Wed 12/23): Anza-Borrego → Tucson area? That's about 4h30 (Anza-Borrego to Tucson ~ 270 mi, ~4h15). Or Anza-Borrego → Phoenix (4h45). Hmm.\n\nBetter to break it: Anza-Borrego → Phoenix (~4h30, 275 mi). Or Anza-Borrego → Tucson.\n\nActually, consider: LA → Joshua Tree → Anza-Borrego → Phoenix → Chiricahua (Tombstone/Willcox) → Tucson → Sedona → Grand Canyon → Williams → Kingman → LA.\n\nHmm, but Chiricahua is a detour southeast. Let's structure:\n\nLeg 1: LA → Joshua Tree (2h15)\nLeg 2: Joshua Tree → Anza-Borrego (2h)\nLeg 3: Anza-Borrego → Tucson (4h15) or Chiricahua area (~5h). Anza-Borrego to Willcox is roughly 330 mi, ~5h. Too much maybe. Anza-Borrego → Tucson ~ 260 mi, 4h.\nLeg 4: Tucson → Chiricahua (1h15 to Chiricahua from Tucson). Stay in Willcox or Pearce or Bed and Breakfast Breakfast (ha, \"Bed and Breakfast, AZ\" — funny town). Or stay in Tombstone.\nLeg 5: Chiricahua → Sedona (long: ~4h30? Chiricahua to Sedona via Tucson–Phoenix–Prescott, ~350 mi, ~5h15). Hmm, too much.\n\nAlternative order: LA → Joshua Tree → Anza-Borrego → Tucson → Chiricahua → back west... that's a lot of backtracking.\n\nLet me reconsider. Maybe: LA → Joshua Tree → Anza-Borrego → Phoenix/Scottsdale (4h30) → Sedona (1h30) → Grand Canyon South Rim (~3h45) → ... then back east to Petrified Forest? That's 3h30 from GC to Flagstaff... no, Flagstaff to Petrified Forest is ~3h30 (230 mi via I-40). Then Petrified Forest → Chiricahua is ~4h30 (Willcox/Tombstone area, ~270 mi from Petrified Forest via Safford? Actually Petrified Forest to Willcox: via US-188 to I-40? Let me think. Petrified Forest (Hot Spots, NC) is on I-40 near the New Mexico border. To Willcox AZ, you'd go west on I-40 to Tucson? No—Willcox is on I-40? No, Willcox is on US-181/SR-181 between Tucson and Safford, parallel to I-40. Distance Petrified Forest to",
+   "content": "Planning note: I assumed \"back in LA by Jan 3\" means you need to be home on Jan 3, so the table runs 12/21 through 1/3, with the final day being the drive back and the \"date\" column always showing the day's actual date.\nPlain-text table, one row per day, 12/21–1/3. I kept daily driving under 5 hours, and built the route clockwise: desert parks → southeast Arizona → Phoenix/Scottsdale → Sedona → Grand Canyon → back via Barstow.\n\nDate | Weekday | From → To | Approximate drive time | Main plans | Where to stay\n12/21/2026 | Monday | Los Angeles → Joshua Tree | 2 hr 15 min | Easy first day, grocery/snack run, arrive late afternoon, gentle walk on Keys View Loop | Joshua Tree / Twentynine Palms\n12/22/2026 | Tuesday | Joshua Tree → Anza-Borrego | 3 hr 15 min | Morning Cholla Cactus Garden, hidden valley, scorpion tree, relaxed desert afternoon | Borrego Springs\n12/23/2026 | Wednesday | Anza-Borrego → Tucson | 4 hr 30 min | Scenic loop to Salt Lake Lodge or Santa Rosa Valley, then drive to Tucson; casual dinner | Tucson\n12/24/2026 | Thursday | Tucson → Chiricahua → Tucson | 3 hr 30 min total | Christmas Eve in Chiricahua National Monument: MOR Park loop, Balanced Rock, quiet holiday walk, return to Tucson | Tucson\n12/25/2026 | Friday | Tucson → Phoenix/Scottsdale | 2 hr | Slower holiday morning, drive to Phoenix, family-friendly Camelback Mountain or Pinnacle Peak overlook, relaxed dinner | Phoenix / Scottsdale\n12/26/2026 | Saturday | Phoenix/Scottsdale → Sedona | 2 hr | Red Rock Scenic Byway, Slide Mountain or Dry Creek viewpoint with an easy stop; early check-in | Sedona\n12/27/2026 | Sunday | Sedona | 1 hr 30 min total | Jeep Track to Bell Rock, Court of the Dead / Tower Canyon overlook, gentle Cathedral Rock area walk, relaxed afternoon | Sedona\n12/28/2026 | Monday | Sedona → Grand Canyon South Rim | 3 hr 45 min | Drive via Prescott and Flagstaff, afternoon desert view walk at Hermit Road or Watchtower | Valle, AZ\n12/29/2026 | Tuesday | Grand Canyon South Rim → Petrified Forest | 3 hr 30 min | Morning Rim Trail or Hermit Rest, then drive to Petrified Forest; evening log walk | Gallup, NM\n12/29/2026 | Tuesday | Gallup → Grand Canyon South Rim | 3 hr 45 min | Alternate return option if preferred: shorter morning at the park, then long afternoon drive north; early bedtime | Williams, AZ\n12/30/2026 | Wednesday | Grand Canyon / Williams → Oatman → Barstow | 4 hr 30 min | Historic Route 66 day, relaxed short stops at Seligman and Oatman, easy evening in Barstow | Barstow\n12/31/2026 | Thursday | Barstow → Joshua Tree | 2 hr 45 min | Relaxed desert morning, short walk or scenic drive, early New Year’s Eve dinner | Joshua Tree / Twentynine Palms\n1/1/2027 | Friday | Joshua Tree → Anza-Borrego | 3 hr 15 min | Slow holiday morning, loop through Borrego Desert natural history displays, easy afternoon | Borrego Springs\n1/2/2027 | Saturday | Borrego Springs → Joshua Tree | 3 hr 15 min | Return through the high desert, picnic or rest stop, relaxed late afternoon | Joshua Tree / Twentynine Palms\n1/3/2027 | Sunday | Joshua Tree → Los Angeles | 2 hr 15 min | Easy final morning, pack up, scenic last drive back to Los Angeles | Home / Los Angeles\n\nThis keeps every day’s driving between 1 hr 30 min and 4 hr 30 min, with no single day above the 5-hour limit.",
+   "server_usage": {
+    "prompt_tokens": 762,
+    "completion_tokens": 3025,
+    "total_tokens": 3787,
+    "input_tokens": 762,
+    "output_tokens": 3025,
+    "prompt_tokens_details": {
+     "cached_tokens": 736
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2047
+    },
+    "time_to_first_token": 0.11,
+    "time_to_first_visible_token": 0.11,
+    "total_time": 37.57,
+    "prompt_eval_duration": 0.11,
+    "generation_duration": 37.46,
+    "prompt_tokens_per_second": 243.33,
+    "generation_tokens_per_second": 80.75
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

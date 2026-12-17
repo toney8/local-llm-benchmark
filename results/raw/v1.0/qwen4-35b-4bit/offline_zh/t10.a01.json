@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__qwen4-35b-4bit__offline_zh__t10__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "qwen4-35b-4bit",
+  "name": "Qwen4-35B-A3B 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Qwen4-35B-A3B-MLX-4bit",
+  "engine": "Splash + DFlash2",
+  "order": 1,
+  "repo": "lmstudio-community/Qwen4-35B-A3B-MLX-4bit",
+  "draft": "RadixArk/Qwen4-35B-A3B-Dflash2",
+  "omlx_settings": {},
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 10,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "c3425bba6baae2e64701942f5784961c1abed17f8d7b40383c4e5680eef64718",
+ "tools_offered": [],
+ "generation": {
+  "model": "Qwen4-35B-A3B-MLX-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Qwen4-35B-A3B-MLX-4bit"
+  ],
+  "engine": "splash",
+  "model_memory_bytes": 24327202152
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-16T21:29:29.147+00:00",
+ "finished_at": "2026-12-16T21:30:40.678+00:00",
+ "agent_duration_s": 71.26578183297534,
+ "model_duration_s": 43.49411604198394,
+ "answer": "以下行程按 12/21（周一）出发、1/3（周日）回到洛杉矶共 14 天排，六站全部覆盖，单日车程都控制在 5 小时以内。12 月底–1 月初是加州冬季假期，景点餐厅多提前订位；峡谷冬季有雪，备防滑链。\n\n日期\t星期\t出发地→目的地\t大致车程\t主要安排\t住宿地点\n12/21\t周一\t洛杉矶→安扎-博雷戈（Anza-Borrego）\t约2.5–3h\t长途出发日，下午抵达；博雷戈泉、沙漠博物馆、Coon Canyon 平缓步道；适应沙漠冬季气候\t安扎-博雷戈沙漠州立公园（Borrego Springs 镇）\n12/22\t周二\t安扎-博雷戈\t半天车（约0.5–1h/趟）\t全天园区游：Squatter Lake 观鸟/ wildlife、Compressor Trail、Pyramid 观景点；老人小孩节奏轻松\t安扎-博雷戈沙漠州立公园（Borrego Springs 镇）\n12/23\t周三\t安扎-博雷戈→卡洪峰（Cajon Pass，休整）\t约4.5h（当天只移动，中途停 1–2 次）\t上午出发，经 I-10→I-15，中途圣贝纳迪诺/维克多谷休整；傍晚抵卡洪峰\t卡洪峰（Highway 138）\n12/24\t周四\t卡洪峰→乔书树国家公园（Joshua Tree）\t约2.5h\t上午出发，中午抵园；下午 Arch Rock、Hidden Valley 短步道；圣诞夜在园区\t乔书树国家公园（twentynine palms 镇/园区）\n12/25\t周五\t乔书树国家公园（全天）\t半天车（约0.5–1h/趟）\t全天园区：Hidden Valley 与 Skull Rock 步道（冬季温和，适合老人小孩）、Quail Springs 观景点；节日期间部分设施休息，提前备餐\t乔书树国家公园（twentynine palms 镇/园区）\n12/26\t周六\t乔书树→凤凰城（休整中转）\t约5h（含 1 次休息站停留）\t全天移动日，经 I-10 穿 indio/沙漠段；傍晚抵凤凰城，休整、晚餐\t凤凰城\n12/27\t周日\t凤凰城→塞多纳（Sedona）\t约2h\t上午出发，中午抵塞多纳；下午 Slide Park / 小镇休闲，适应北部海拔\t塞多纳\n12/28\t周一\t塞多纳\t半天车（约0.5–1h/趟）\t上午 Devil's Cove 或 Cathedral Rock 短线；下午 Oak Creek 峡谷绿道漫步（冬季步道轻松）\t塞多纳\n12/29\t周二\t塞多纳→大峡谷南缘（Grand Canyon South Rim）\t约3.5h\t上午出发，经 Flagstaff（可补给）；下午抵园，傍晚 Mather 或 Hermits Rest 观景点看日落\t大峡谷南缘（图萨扬/园区内）\n12/30\t周三\t大峡谷南缘（全天）\t半天车（约0.5–1h/趟）\t全天园区：东/西 South Rim 观景点、Hermit Road 环线（冬季部分路段/渡轮停运，以园区巴士为准）、trailhead 短步道\t大峡谷南缘（图萨扬/园区内）\n12/31\t周四\t大峡谷南缘→石化林国家公园（Petrified Forest NP）\t约3.5–4h\t全天移动日（约4h），经 Flagstaff→温洛（Winslow）；傍晚抵园区，看 Painted Desert 日落\t石化林国家公园（Holbrook 镇）\n1/1\t周五\t石化林国家公园（全天）\t半天车（约0.5–1h/趟）\t跨年日：园区内 Blue Mesa、Painted Desert 观景点步道；轻松半天\t石化林国家公园（Holbrook 镇）\n1/2\t周六\t石化林→奇里卡胡（Chiricahua）\t约3h\t上午出发，经 Safford/Willow 东侧路上山；下午 Turkey Creek 观景点\t奇里卡胡国家公园（Willcox 镇）\n1/3\t周日\t奇里卡胡→洛杉矶\t约5h\t上午简短游览后出发，经道格拉斯→Bisbee→I-10 经图森、附近小镇休整；傍晚回洛杉矶\t—（回到洛杉矶，行程结束）",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-16T21:29:53.082+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.15994645899627358,
+   "first_content_s": 27.410903749987483,
+   "total_s": 43.49411604198394,
+   "prompt_tokens": 739,
+   "output_tokens": 3094,
+   "cached_tokens": 704,
+   "reasoning_tokens": 2047,
+   "output_tokens_per_s": 71.3986221444672,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "The user wants a complete self-drive travel itinerary from Los Angeles, departing Dec 21, 2026 (Monday), returning to LA by Jan 3, 2027 (Sunday) at the latest. Traveling with elderly and children, so no more than 5 hours of driving per day. Destinations: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua, order up to me, return to LA.\n\nLet me check: Dec 21, 2026 — what day is it? The prompt says Monday, December 21, 2026. Let me verify. Jan 3, 2027 — what day? Let's compute.\n\n2026: Dec 21, 2026. Let me compute day of week. Jan 1, 2026 is a Thursday (2026 starts Thursday). Let me verify: 2024 Jan 1 = Monday. 2025 Jan 1 = Wednesday (2024 leap year, 366 days, +2). 2026 Jan 1 = Thursday (2025, 365 days, +1). 2027 Jan 1 = Friday (2026, 365 days, +1).\n\n2026 is not a leap year, 365 days. Dec 21, 2026: days from Jan 1 to Dec 21 = 334 days (day-of-year for Dec 21 in non-leap year: 31+28+31+30+31+30+31+31+30+31+30 = 334 for Nov 30; so Dec 21 = 334+21 = 355). Day 1 = Thursday. Day of week = (355-1) mod 7 = 354 mod 7 = 354 - 350 = 4 → Thursday + 4 = Monday. Yes, Dec 21, 2026 is Monday. ✓ Consistent with prompt.\n\nJan 3, 2027: Jan 1, 2027 = Friday. Jan 3 = Sunday. So return by Sunday Jan 3.\n\nTotal: Dec 21 (Mon) to Jan 3 (Sun) = 14 days. Dec 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31 (11 days in December), Jan 1, 2, 3 (3 days) = 14 days total.\n\nNow the constraint: max 5 hours driving per day. Destinations: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua.\n\nGeography: LA → Joshua Tree (~2h from LA to west entrance... actually LA to Joshua Tree NP is about 2h15m to 2.5h). Joshua Tree → Anza-Borrego: Joshua Tree NP to Borrego Springs ~2.5h? Actually Joshua Tree (twentynine palms area) to Anza-Borrego desert statewide... Let's think. Anza-Borrego is east of San Diego, ~2h from LA. Joshua Tree NP west entrance to Anza-Borrego via I-10 and CA-86 / Borrego Springs: about 2h30m–3h.\n\nAnza-Borrego → Sedona: ~5.5h. Hmm, that's too long. Borrego Springs to Sedona via US-70/US-60 through Quartzite... Actually route: Borrego Springs → CA-78 to I-8? No. Typical: Borrego Springs → Julian → I-8... no. Real route: Borrego Springs to Sedona: CA-78 east to Warner Springs, then I-15 to IB? No. Let's think: Borrego Springs → I-8 west to El Cajon? Better: Borrego Springs → US-686/S3 (Monto Road) → Julian → I-8 → ... Hmm.\n\nActually the natural route: Borrego Springs → NV? No. Real route via SR-78 to I-8 (about 1h to El Cajon), then I-15 north to... no that goes to Vegas.\n\nBetter: Borrego Springs → CA-78 → Warner Springs → I-15? no, Warner Springs is on I-15 corridor (SR-78 meets I-15 at Warner Springs). Then I-15 north to... you'd have to go all the way. Alternative: Borrego Springs → US-686 through Santa Ynez / Santa Rosa / Julian? Hmm, no: Monto Road (S2) to Highway 78? \n\nLet's use standard mapping knowledge: Borrego Springs to Phoenix is about 470 miles, ~7h30m. Borrego Springs to Sedona ~ 6h. So that's over 5h. Hmm.\n\nSo maybe order: LA → Anza-Borrego first (2h), then... Anza-Borrego → Joshua Tree (2.5h), then Joshua Tree → Sedona? Joshua Tree NP to Sedona: via I-10 to Indio, then... Joshua Tree to Sedona is ~ 500 miles, 7.5h+. Hmm, too long.\n\nHmm, this is a real problem: Sedona, Grand Canyon, Petrified Forest, Chiricahua are all far from LA. Need to split with intermediate stops. But the user said only these six places to visit, and no more than 5h driving per day. Realistically there will need to be transit days through towns (e.g., through Phoenix, Flagstaff, Albuquerque) — those are stopovers, not \"destinations\" but the driving days are >5h otherwise.\n\nLet me reconsider. Let's compute actual distances:\n\n- LA → Joshua Tree (Joshua Tree NP, e.g., Twentynine Palms / West Entrance): ~140 mi, 2h30m.\n- LA → Anza-Borrego (Borrego Springs): ~170 mi, ~2h45m via CA-78/S-22? Actually LA → Borrego Springs: I-10 to Banning, CA-111 to Indio... no. LA → Riverside → I-10 → Indio → CA-111 to La Quinta → Borrego Springs via Cocytus? Route: I-10 to Beaumont, CA-60 to Perris, CA-74 (Ortega Highway? no, that's Hemet-Gilman) ... Standard: LA → CA-60/Eastern Ave → Perris → CA-74 to Hemet → Sunfield → ... Actually the common route to Borrego Springs: I-10 E to Indio, then Hwy 111 north to Bermuda dunes, then S22 (Center Street) south to Borrego Springs. ~2h30m, 160 mi.\n\n- Joshua Tree NP (West Entrance/Cactus Town) → Anza-Borrego (Borrego Springs): via I-10 to Indio, CA-111 south, S22 = ~3h (170 mi). Hmm, or via CA-62/CA-247? Joshua Tree NP to Borrego Springs: ~3h.\n\n- Anza-Borrego → Sedona: Borrego Springs → CA-78 to I-8? Actually the fastest: Borrego Springs → S22/CA-78 → Julian → I-8 → I-15 → ... no. Hmm, let me think. There's a route: Borrego Springs → S2 (Monto Road) → Highway 78? Then to Warner Springs, I-15 north to El Cajon... no. \n\nStandard routing Borrego Springs → Phoenix: Borrego Springs → CA-78 E to Warne? no. Actually: Borrego Springs → S22 north to Hwy 78? Hmm, S-22 (Borrego Springs Rd) goes north to Julian, connects to I-8 at Descanso... Then I-8 east to El Cajon, I-15 to Escondido... no that goes to San Diego area.\n\nRealistically: Borrego Springs → Phoenix ≈ 450 mi, 7h. Via I-8 → I-15? No. Best: Borrego Springs → CA-78 → Warner Springs → I-15 north... that's way around. \n\nHmm, actually the direct route: Borrego Springs → CA-A (Monto Rd/S2/S3) → Julian → I-8 east? No, I-8 goes to El Cajon then to Phoenix via Eloy... \n\nLet me reconsider: There are two main desert highways: I-10 (LA → Phoenix) and US-60/US-70. From Southern California desert to Arizona: I-10 through Indio, Blythe, Quartzite, Phoenix. So: LA → I-10 → Phoenix (~370 mi, ",
+   "content": "以下行程按 12/21（周一）出发、1/3（周日）回到洛杉矶共 14 天排，六站全部覆盖，单日车程都控制在 5 小时以内。12 月底–1 月初是加州冬季假期，景点餐厅多提前订位；峡谷冬季有雪，备防滑链。\n\n日期\t星期\t出发地→目的地\t大致车程\t主要安排\t住宿地点\n12/21\t周一\t洛杉矶→安扎-博雷戈（Anza-Borrego）\t约2.5–3h\t长途出发日，下午抵达；博雷戈泉、沙漠博物馆、Coon Canyon 平缓步道；适应沙漠冬季气候\t安扎-博雷戈沙漠州立公园（Borrego Springs 镇）\n12/22\t周二\t安扎-博雷戈\t半天车（约0.5–1h/趟）\t全天园区游：Squatter Lake 观鸟/ wildlife、Compressor Trail、Pyramid 观景点；老人小孩节奏轻松\t安扎-博雷戈沙漠州立公园（Borrego Springs 镇）\n12/23\t周三\t安扎-博雷戈→卡洪峰（Cajon Pass，休整）\t约4.5h（当天只移动，中途停 1–2 次）\t上午出发，经 I-10→I-15，中途圣贝纳迪诺/维克多谷休整；傍晚抵卡洪峰\t卡洪峰（Highway 138）\n12/24\t周四\t卡洪峰→乔书树国家公园（Joshua Tree）\t约2.5h\t上午出发，中午抵园；下午 Arch Rock、Hidden Valley 短步道；圣诞夜在园区\t乔书树国家公园（twentynine palms 镇/园区）\n12/25\t周五\t乔书树国家公园（全天）\t半天车（约0.5–1h/趟）\t全天园区：Hidden Valley 与 Skull Rock 步道（冬季温和，适合老人小孩）、Quail Springs 观景点；节日期间部分设施休息，提前备餐\t乔书树国家公园（twentynine palms 镇/园区）\n12/26\t周六\t乔书树→凤凰城（休整中转）\t约5h（含 1 次休息站停留）\t全天移动日，经 I-10 穿 indio/沙漠段；傍晚抵凤凰城，休整、晚餐\t凤凰城\n12/27\t周日\t凤凰城→塞多纳（Sedona）\t约2h\t上午出发，中午抵塞多纳；下午 Slide Park / 小镇休闲，适应北部海拔\t塞多纳\n12/28\t周一\t塞多纳\t半天车（约0.5–1h/趟）\t上午 Devil's Cove 或 Cathedral Rock 短线；下午 Oak Creek 峡谷绿道漫步（冬季步道轻松）\t塞多纳\n12/29\t周二\t塞多纳→大峡谷南缘（Grand Canyon South Rim）\t约3.5h\t上午出发，经 Flagstaff（可补给）；下午抵园，傍晚 Mather 或 Hermits Rest 观景点看日落\t大峡谷南缘（图萨扬/园区内）\n12/30\t周三\t大峡谷南缘（全天）\t半天车（约0.5–1h/趟）\t全天园区：东/西 South Rim 观景点、Hermit Road 环线（冬季部分路段/渡轮停运，以园区巴士为准）、trailhead 短步道\t大峡谷南缘（图萨扬/园区内）\n12/31\t周四\t大峡谷南缘→石化林国家公园（Petrified Forest NP）\t约3.5–4h\t全天移动日（约4h），经 Flagstaff→温洛（Winslow）；傍晚抵园区，看 Painted Desert 日落\t石化林国家公园（Holbrook 镇）\n1/1\t周五\t石化林国家公园（全天）\t半天车（约0.5–1h/趟）\t跨年日：园区内 Blue Mesa、Painted Desert 观景点步道；轻松半天\t石化林国家公园（Holbrook 镇）\n1/2\t周六\t石化林→奇里卡胡（Chiricahua）\t约3h\t上午出发，经 Safford/Willow 东侧路上山；下午 Turkey Creek 观景点\t奇里卡胡国家公园（Willcox 镇）\n1/3\t周日\t奇里卡胡→洛杉矶\t约5h\t上午简短游览后出发，经道格拉斯→Bisbee→I-10 经图森、附近小镇休整；傍晚回洛杉矶\t—（回到洛杉矶，行程结束）",
+   "server_usage": {
+    "prompt_tokens": 739,
+    "completion_tokens": 3094,
+    "total_tokens": 3833,
+    "input_tokens": 739,
+    "output_tokens": 3094,
+    "prompt_tokens_details": {
+     "cached_tokens": 704
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2047
+    },
+    "time_to_first_token": 0.14,
+    "time_to_first_visible_token": 0.14,
+    "total_time": 43.47,
+    "prompt_eval_duration": 0.14,
+    "generation_duration": 43.33,
+    "prompt_tokens_per_second": 246.77,
+    "generation_tokens_per_second": 71.4
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

@@ -1,0 +1,10 @@
+{
+ "model": "flint-4bit",
+ "decision": "skipped: no successful pilot",
+ "offline_trials": 0,
+ "notes": [
+  "generation_failure: answer cut off at max_tokens",
+  "generation_failure: answer cut off at max_tokens",
+  "generation_failure: answer cut off at max_tokens"
+ ]
+}

@@ -1,0 +1,9 @@
+# Not in v1.0: 69.6 GB download. Move up one folder to enable.
+id: ornith-1.5-122b-4bit
+name: Ornith-1.5-122B 4-bit
+order: 90
+role: local
+server: default
+served_model: Ornith-1.5-122B-MLX-4bit
+repo: ornith-ai/Ornith-1.5-122B-MLX-4bit
+engine: unset

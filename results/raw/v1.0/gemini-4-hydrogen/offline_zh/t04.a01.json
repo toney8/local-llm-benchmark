@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemini-4-hydrogen__offline_zh__t04__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemini-4-hydrogen",
+  "name": "Gemini 4 Hydrogen",
+  "role": "cloud",
+  "server": {
+   "kind": "openai",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "keychain": "llm-bench-gemini"
+  },
+  "served_model": "gemini-4-hydrogen",
+  "engine": "Google AI Studio, free tier",
+  "order": 20,
+  "repo": null,
+  "draft": null,
+  "omlx_settings": {},
+  "overrides": {
+   "extra_body": {
+    "google": {
+     "thinking_config": {
+      "thinking_budget": 2048
+     }
+    }
+   }
+  },
+  "drop": [
+   "top_k",
+   "thinking_budget",
+   "reasoning_effort"
+  ]
+ },
+ "group": "offline_zh",
+ "trial": 4,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "gemini-4-hydrogen",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 6144,
+  "extra_body": {
+   "google": {
+    "thinking_config": {
+     "thinking_budget": 2048
+    }
+   }
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T04:19:00.392+00:00",
+ "finished_at": "2026-12-17T04:19:43.175+00:00",
+ "agent_duration_s": 42.583247625036165,
+ "model_duration_s": 12.113655833993107,
+ "answer": "日期       | 星期 | 出发地→目的地                     | 大致车程  | 主要安排                                           | 住宿地点\n-----------|------|-----------------------------------|-----------|----------------------------------------------------|------------------\n2026/12/21 | 周一 | 洛杉矶 → 约书亚树 (Joshua Tree)   | 2.5-3小时 | 上午出发，下午游览约书亚树国家公园西侧及Keys View  | Twentynine Palms\n2026/12/22 | 周二 | 约书亚树 → 安沙波雷戈(Anza-Borrego)| 2.5小时  | 上午约书亚树东侧轻松步道，下午前往沙漠州立公园看日落 | Borrego Springs\n2026/12/23 | 周三 | 安沙波雷戈 → 尤马 (Yuma)          | 2.5小时   | 上午看沙漠金属雕塑与棕榈绿洲，下午开往亚利桑那中转  | Yuma\n2026/12/24 | 周四 | 尤马 → 图森 (Tucson)              | 3.5小时   | 上午出发，下午轻松游览图森市区或仙人掌国家公园观景  | Tucson\n2026/12/25 | 周五 | 图森 → 奇里卡华 → 威尔科克斯      | 2.5-3小时 | 游览Chiricahua国家纪念区奇石群，傍晚入住附近小镇   | Willcox\n2026/12/26 | 周六 | 威尔科克斯 → 化石林(Holbrook)     | 4-4.5小时 | 沿途欣赏亚利桑那荒漠风光，下午抵达化石林周边休整   | Holbrook\n2026/12/27 | 周日 | 化石林 → 塞多纳 (Sedona)          | 2-2.5小时 | 上午游览化石林国家公园与彩绘沙漠，下午前往塞多纳   | Sedona\n2026/12/28 | 周一 | 塞多纳全天                        | 1小时内   | 游览红岩观景点、圣十字教堂及适合老人小孩的平缓步道 | Sedona\n2026/12/29 | 周二 | 塞多纳 → 大峡谷南缘(Grand Canyon) | 2小时     | 上午出发，下午游览大峡谷南缘观景点并看峡谷日落     | Tusayan / 园内\n2026/12/30 | 周三 | 大峡谷南缘全天                    | 1小时内   | 沿Desert View Drive自驾观景，轻松漫步边缘步道      | Tusayan / 园内\n2026/12/31 | 周四 | 大峡谷南缘 → 金曼 (Kingman)       | 2.5小时   | 上午离开峡谷，走66号公路路段，下午抵达金曼轻松跨年 | Kingman\n2027/01/01 | 周五 | 金曼 → 巴斯托 (Barstow)           | 3小时     | 沿I-40向西返回加州，中途休息，下午抵达巴斯托休整   | Barstow\n2027/01/02 | 周六 | 巴斯托 → 洛杉矶                   | 2小时     | 上午出发返回洛杉矶，结束行程                       | 洛杉矶(家中)",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T04:19:26.979+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 12.083435666980222,
+   "first_content_s": 12.083435666980222,
+   "total_s": 12.113655833993107,
+   "prompt_tokens": 761,
+   "output_tokens": 1867,
+   "cached_tokens": null,
+   "reasoning_tokens": 1075,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "日期       | 星期 | 出发地→目的地                     | 大致车程  | 主要安排                                           | 住宿地点\n-----------|------|-----------------------------------|-----------|----------------------------------------------------|------------------\n2026/12/21 | 周一 | 洛杉矶 → 约书亚树 (Joshua Tree)   | 2.5-3小时 | 上午出发，下午游览约书亚树国家公园西侧及Keys View  | Twentynine Palms\n2026/12/22 | 周二 | 约书亚树 → 安沙波雷戈(Anza-Borrego)| 2.5小时  | 上午约书亚树东侧轻松步道，下午前往沙漠州立公园看日落 | Borrego Springs\n2026/12/23 | 周三 | 安沙波雷戈 → 尤马 (Yuma)          | 2.5小时   | 上午看沙漠金属雕塑与棕榈绿洲，下午开往亚利桑那中转  | Yuma\n2026/12/24 | 周四 | 尤马 → 图森 (Tucson)              | 3.5小时   | 上午出发，下午轻松游览图森市区或仙人掌国家公园观景  | Tucson\n2026/12/25 | 周五 | 图森 → 奇里卡华 → 威尔科克斯      | 2.5-3小时 | 游览Chiricahua国家纪念区奇石群，傍晚入住附近小镇   | Willcox\n2026/12/26 | 周六 | 威尔科克斯 → 化石林(Holbrook)     | 4-4.5小时 | 沿途欣赏亚利桑那荒漠风光，下午抵达化石林周边休整   | Holbrook\n2026/12/27 | 周日 | 化石林 → 塞多纳 (Sedona)          | 2-2.5小时 | 上午游览化石林国家公园与彩绘沙漠，下午前往塞多纳   | Sedona\n2026/12/28 | 周一 | 塞多纳全天                        | 1小时内   | 游览红岩观景点、圣十字教堂及适合老人小孩的平缓步道 | Sedona\n2026/12/29 | 周二 | 塞多纳 → 大峡谷南缘(Grand Canyon) | 2小时     | 上午出发，下午游览大峡谷南缘观景点并看峡谷日落     | Tusayan / 园内\n2026/12/30 | 周三 | 大峡谷南缘全天                    | 1小时内   | 沿Desert View Drive自驾观景，轻松漫步边缘步道      | Tusayan / 园内\n2026/12/31 | 周四 | 大峡谷南缘 → 金曼 (Kingman)       | 2.5小时   | 上午离开峡谷，走66号公路路段，下午抵达金曼轻松跨年 | Kingman\n2027/01/01 | 周五 | 金曼 → 巴斯托 (Barstow)           | 3小时     | 沿I-40向西返回加州，中途休息，下午抵达巴斯托休整   | Barstow\n2027/01/02 | 周六 | 巴斯托 → 洛杉矶                   | 2小时     | 上午出发返回洛杉矶，结束行程                       | 洛杉矶(家中)",
+   "server_usage": {
+    "completion_tokens": 792,
+    "prompt_tokens": 761,
+    "total_tokens": 2628
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

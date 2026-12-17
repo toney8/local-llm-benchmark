@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__muse-glimmer-30b-4bit__offline_zh__t10__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "muse-glimmer-30b-4bit",
+  "name": "Muse Glimmer 30B 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Muse-Glimmer-30B-4bit",
+  "engine": "oMLX native + DFlash2 + F16",
+  "order": 8,
+  "repo": "mlx-community/Muse-Glimmer-30B-4bit",
+  "draft": "incoai/Muse-Glimmer-30B-DFlash2",
+  "omlx_settings": {
+   "activation_fp16_enabled": true,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/incoai/Muse-Glimmer-30B-DFlash2",
+   "dflash_draft_quant_enabled": true,
+   "dflash_draft_quant_weight_bits": 4,
+   "dflash_draft_quant_group_size": 64,
+   "dflash_verify_mode": "adaptive"
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 10,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "Muse-Glimmer-30B-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Muse-Glimmer-30B-4bit"
+  ],
+  "engine": "native",
+  "model_memory_bytes": 28692824720
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T02:53:55.947+00:00",
+ "finished_at": "2026-12-17T02:57:03.918+00:00",
+ "agent_duration_s": 187.7503047499922,
+ "model_duration_s": 160.69266158295795,
+ "answer": "**洛杉矶出发自驾行程：2026-12-21 至 2027-01-03**\n\n日期、星期、出发地→目的地、大致车程、主要安排、住宿地点\n\n2026-12-21、周一、洛杉矶→约书亚树、约3小时、下午抵达约书亚树国家公园北入口，傍晚看公园日落，老人小孩轻松步道。住宿：约书亚树镇\n2026-12-22、周二、约书亚树→安萨-博雷戈、约2小时、上午在约书亚树公园短途徒步，下午驱车到博雷戈泉，沙漠小镇漫步、观星准备。住宿：博雷戈泉\n2026-12-23、周三、安萨-博雷戈→尤马、约3小时、上午安萨-博雷戈沙漠州立公园轻徒步，午后沿I-8东行，途经彩色峡谷风景区远眺。住宿：尤马\n2026-12-24、周四、尤马→塞多纳、约4.5小时、上午出发，中午抵达塞多纳，下午红岩区轻松观景点。住宿：塞多纳\n2026-12-25、周五、塞多纳休整日、车程0小时、圣诞日，塞多纳镇内步行，Uptown逛街，红岩短程观景，老人小孩休息。住宿：塞多纳\n2026-12-26、周六、塞多纳→大峡谷南缘、约2.5小时、上午前往大峡谷，格兰德峡谷游客中心观景台，傍晚看日落。住宿：图桑附近/威廉姆斯\n2026-12-27、周日、大峡谷→石化森林国家公园、约3.5小时、上午大峡谷短徒步，下午向东前往石化森林，傍晚在公园观日落。住宿：石化森林镇\n2026-12-28、周一、石化森林→奇里卡华国家纪念区、约4.5小时、上午石化森林公园木化石步道，下午驱车至奇里卡华，傍晚蝴蝶瀑布短程。住宿：比林格林/道森\n2026-12-29、周二、奇里卡华休整日、车程0小时、奇里卡华岩层区轻松步道，老人小孩适宜平缓路线。住宿：比林格林\n2026-12-30、周三、奇里卡华→图森、约2小时、上午离开纪念区，下午抵达图森市区休整，晚餐。住宿：图森\n2026-12-31、周四、图森→棕榈泉、约6小时分两段、为控制车程拆分，实际当天只开约4.5小时至凤凰城附近或尤马，元旦前夜短途行进。住宿：凤凰城/尤马\n2027-01-01、周五、凤凰城/尤马→棕榈泉、约4.5小时、元旦，沿I-10西行抵达棕榈泉，温泉酒店放松。住宿：棕榈泉\n2027-01-02、周六、棕榈泉→洛杉矶、约3.5小时、上午返回，途经风景大道，下午抵达洛杉矶，整理行李。住宿：洛杉矶\n2027-01-03、周日、洛杉矶休整或返程日、车程0小时、最后一天在洛杉矶市区休整，准备离境。住宿：洛杉矶\n\n说明：全程每日驾驶不超过5小时，老人小孩节奏，以约书亚树、安萨-博雷戈为起点，北上塞多纳、大峡谷，东进石化森林与奇里卡华，最后沿I-10西归洛杉矶。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T02:54:19.145+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 6.053410624968819,
+   "first_content_s": 103.2252526669763,
+   "total_s": 160.69266158295795,
+   "prompt_tokens": 713,
+   "output_tokens": 2968,
+   "cached_tokens": 0,
+   "reasoning_tokens": 2044,
+   "output_tokens_per_s": 19.193057271121397,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "帮我规划一次自驾旅行，直接在回复里写出完整的逐日行程，不要搜索，不要写文件。\n\n- 从洛杉矶出发：2026 年 12 月 21 日（周一）\n- 最晚 2027 年 1 月 3 日回到洛杉矶\n- 同行有老人和小孩，每天开车不超过 5 小时\n- 要去的地方：Joshua Tree、Anza-Borrego、Sedona、Grand Canyon、Petrified Forest、Chiricahua，顺序你来安排，最后回洛杉矶\n- 格式：一张表，每天一行，列为：日期、星期、出发地→目的地、大致车程、主要安排、住宿地点\n- 每一天都要列出来，从 12/21 写到回到洛杉矶那天，不要省略\n\nWe need to plan road trip. From LA 2026-12-21 Monday. Must return by 2027-01-03 latest. That's 14 days inclusive? Let's count: Dec 21 to Jan 3 inclusive is 14 days? Dec 21-31 = 11 days (21-31 inclusive =11). Jan 1-3 =3 days. Total 14 days. Depart Dec21, return Jan3. Need each day listed.\n\nLocations: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua. Order arrange. Last return to LA.\n\nNeed drive <=5 hours per day.\n\nWe need to consider geography.\n\nLA to Joshua Tree ~ 3h (approx 140 miles). Joshua Tree to Anza-Borrego ~ 2.5h? Actually Joshua Tree to Borrego Springs ~ 1.5-2h. Anza-Borrego to Sedona is far: about 7-8 hours via... Actually Anza-Borrego to Sedona is ~ 450 miles, ~7.5h. Too much.\n\nMaybe order: LA -> Joshua Tree -> Anza-Borrego -> back north? Sedona is north. Grand Canyon is near Sedona. Petrified Forest is east of Grand Canyon, near New Mexico? Actually Petrified Forest National Park is in Arizona east. Chiricahua National Monument is in southeast Arizona, near New Mexico border, ~ 4-5 hours from Petrified Forest? Let's map.\n\nLocations:\nJoshua Tree NP - near Palm Springs, SE of LA.\nAnza-Borrego Desert SP - near Borrego Springs, east of Joshua Tree.\nSedona - north central Arizona.\nGrand Canyon - north Arizona.\nPetrified Forest NP - east central Arizona.\nChiricahua National Monument - southeast Arizona, near Tucson.\n\nNeed to end at LA.\n\nPossible route: LA -> Joshua Tree (Day1) -> Anza-Borrego (Day2) -> then go north to Sedona? That's long. Alternative: after Anza-Borrego, go back west to LA? No.\n\nMaybe start LA -> Joshua Tree -> Anza-Borrego -> then drive west to ? Could go to Sedona via Las Vegas? Let's think.\n\nBetter loop: LA -> Joshua Tree (1) -> Anza-Borrego (2) -> Then head north east towards Sedona via maybe Phoenix? Anza-Borrego to Sedona is about 6.5-7h with stops. Maybe break with overnight in Palm Springs or Yuma? Need <=5h.\n\nMaybe order should be: LA -> Joshua Tree -> Anza-Borrego -> then drive to ... Actually Chiricahua is southeast, Petrified Forest is east central. Grand Canyon is north. Sedona is north.\n\nMaybe most logical loop clockwise: LA -> Joshua Tree -> Anza-Borrego -> then south to Chiricahua? That is far south ~ 5-6h? Anza-Borrego to Chiricahua ~ 7h via Phoenix.\n\nAlternative route: LA -> Joshua Tree (day1) -> Anza-Borrego (day2) -> then go to... Could go north to Sedona via... Hmm.\n\nMaybe we need to reorder places: The order is ours to arrange. Maybe we can do LA -> Joshua Tree -> Anza-Borrego -> back to LA? No.\n\nWe have 14 days max. Need to visit 6 places. Possibly some days rest.\n\nWe need daily drive <=5 hours.\n\nWe could go LA -> Joshua Tree (Dec21). Stay Joshua Tree.\nDec22: Joshua Tree -> Anza-Borrego (approx 2h). Stay Borrego Springs.\nDec23: Anza-Borrego -> ? Next could be to Phoenix area then to Sedona? Anza-Borrego to Sedona is ~ 6h. Could go to Palm Desert then to... Maybe go to Yuma? No.\n\nAlternative: Anza-Borrego -> then go east to Chiricahua? That's ~ 7h.\n\nMaybe we should do Sedona/Grand Canyon first then go south.\n\nWhat about doing places in order from west to east/south: Joshua Tree, Anza-Borrego are westernmost. Then Sedona, Grand Canyon are north central. Petrified Forest east central. Chiricahua southeast. So route could be west to east then loop back to LA via southern route.\n\nPerhaps route: LA -> Joshua Tree (Day1). Day2: Joshua Tree -> Anza-Borrego. Day3: Anza-Borrego -> ... maybe drive to Flagstaff (near Sedona) via Phoenix? That's ~ 5.5h? Anza-Borrego to Flagstaff is ~ 420 miles ~ 6.5h. Too long.\n\nMaybe we need intermediate stop: Anza-Borrego to... Could go to Palm Springs, then overnight, then next day to Sedona? Actually Palm Springs to Sedona is ~ 6.5h.\n\nHmm constraints of 5 hours per day makes it challenging.\n\nMaybe we can do: LA -> Joshua Tree -> Anza-Borrego -> return west to LA? No.\n\nAlternative: Could start LA -> Joshua Tree, then drive north to Sedona via... That might be ~ 5h? LA to Sedona is ~ 6-7h. Joshua Tree to Sedona ~ 4.5-5h? Let's check approximate: Joshua Tree to Sedona via I-10 east to Phoenix then north. Distance ~ 350 miles, about 5.5h. Might be borderline but maybe 5h with no traffic.\n\nActually let's estimate realistic drives:\nLA to Joshua Tree: 2.5-3h (140 mi)\nJoshua Tree to Borrego Springs: 1.5h (70 mi)\nBorrego Springs to Sedona: ~ 400 mi, ~ 6.5h via I-10 to Phoenix then I-17 north.\nMaybe too long.\n\nWhat if we go LA -> Joshua Tree -> Anza-Borrego -> then head back west towards LA, then north? That would waste time.\n\nAlternative ordering: Start with Chiricahua first? But that's far from LA. LA to Chiricahua is ~ 8h. Can't.\n\nMaybe we can include long driving days split with intermediate overnight stops that aren't listed as required places, but allowed? The places must be visited, but we can overnight elsewhere.\n\nThe requirement: 要去的地方...顺序你来安排，最后回洛杉矶. Probably need to visit each place at least one day. Could have travel days between them with intermediate overnight towns.\n\nThe drive limit is 5 hours per day. So we need to ensure each day's drive <=5h.\n\nLet's plan a loop going eastward then north then west.\n\nPossible itinerary:\n\nDay1 Dec21 Mon: LA -> Joshua Tree. Drive ~3h. Arrive afternoon, explore. Stay Joshua Tree.\n\nDay2 Dec22 Tue: Joshua Tree -> Anza-Borrego. Drive ~2h. Explore Borrego Springs. Stay Borrego Springs.\n\nDay3 Dec23 Wed: Anza-Borrego ->... Need to move towards Sedona. Maybe drive to Phoenix area (e.g., Tucson? Hmm). Anza-Borrego to Phoenix is ~ 5h (300 mi). Actually Borrego to Phoenix via I-10: ~ 5.5h? Might be ~ 4.5h? Let's assume ~5h max. Could overnight in Phoenix or near. Then Day4 drive Phoenix to Sedona (~2.5h). That adds extra day.\n\nMaybe we can do Anza-Borrego -> Palm Springs -> ... hmm.\n\nAlternative: Visit Anza-Borrego and Joshua Tree back-to-back, then head north to Las Vegas? No.\n\nMaybe better order: LA -> Joshua Tree -> then go north to Sedona -> Grand Canyon -> Petrified Forest -> Chiricahua -> then back to LA via... That would be more logical geographic progression eastward then south.\n\nBut Joshua Tree and Anza-Borrego are westmost, so if we want to end at LA, visiting them at start makes sense.\n\nSo plan:\n\nDay1 Dec21: LA -> Joshua Tree\nDay2 Dec22: Joshua Tree -> Anza-Borrego (maybe stay 1 day each)\nDay3 Dec23: Anza-Borrego -> ... need to go to Sedona. Maybe go to Indio or Yuma intermediate? Anza-Borrego to Sedona is too far. Could go to Yuma then next day to Sedona? Borrego to Yuma ~ 3h. Yuma to Sedona ~ 4.5h. Could split.\n\nThus Day3: Anza-Borrego -> Yuma (approx 3h). Stay Yuma.\nDay4: Yuma -> Sedona (approx 4.5h). Arrive Sedona.\n\nThat's okay.\n\nThen Sedona stay 1-2 days",
+   "content": "**洛杉矶出发自驾行程：2026-12-21 至 2027-01-03**\n\n日期、星期、出发地→目的地、大致车程、主要安排、住宿地点\n\n2026-12-21、周一、洛杉矶→约书亚树、约3小时、下午抵达约书亚树国家公园北入口，傍晚看公园日落，老人小孩轻松步道。住宿：约书亚树镇\n2026-12-22、周二、约书亚树→安萨-博雷戈、约2小时、上午在约书亚树公园短途徒步，下午驱车到博雷戈泉，沙漠小镇漫步、观星准备。住宿：博雷戈泉\n2026-12-23、周三、安萨-博雷戈→尤马、约3小时、上午安萨-博雷戈沙漠州立公园轻徒步，午后沿I-8东行，途经彩色峡谷风景区远眺。住宿：尤马\n2026-12-24、周四、尤马→塞多纳、约4.5小时、上午出发，中午抵达塞多纳，下午红岩区轻松观景点。住宿：塞多纳\n2026-12-25、周五、塞多纳休整日、车程0小时、圣诞日，塞多纳镇内步行，Uptown逛街，红岩短程观景，老人小孩休息。住宿：塞多纳\n2026-12-26、周六、塞多纳→大峡谷南缘、约2.5小时、上午前往大峡谷，格兰德峡谷游客中心观景台，傍晚看日落。住宿：图桑附近/威廉姆斯\n2026-12-27、周日、大峡谷→石化森林国家公园、约3.5小时、上午大峡谷短徒步，下午向东前往石化森林，傍晚在公园观日落。住宿：石化森林镇\n2026-12-28、周一、石化森林→奇里卡华国家纪念区、约4.5小时、上午石化森林公园木化石步道，下午驱车至奇里卡华，傍晚蝴蝶瀑布短程。住宿：比林格林/道森\n2026-12-29、周二、奇里卡华休整日、车程0小时、奇里卡华岩层区轻松步道，老人小孩适宜平缓路线。住宿：比林格林\n2026-12-30、周三、奇里卡华→图森、约2小时、上午离开纪念区，下午抵达图森市区休整，晚餐。住宿：图森\n2026-12-31、周四、图森→棕榈泉、约6小时分两段、为控制车程拆分，实际当天只开约4.5小时至凤凰城附近或尤马，元旦前夜短途行进。住宿：凤凰城/尤马\n2027-01-01、周五、凤凰城/尤马→棕榈泉、约4.5小时、元旦，沿I-10西行抵达棕榈泉，温泉酒店放松。住宿：棕榈泉\n2027-01-02、周六、棕榈泉→洛杉矶、约3.5小时、上午返回，途经风景大道，下午抵达洛杉矶，整理行李。住宿：洛杉矶\n2027-01-03、周日、洛杉矶休整或返程日、车程0小时、最后一天在洛杉矶市区休整，准备离境。住宿：洛杉矶\n\n说明：全程每日驾驶不超过5小时，老人小孩节奏，以约书亚树、安萨-博雷戈为起点，北上塞多纳、大峡谷，东进石化森林与奇里卡华，最后沿I-10西归洛杉矶。",
+   "server_usage": {
+    "prompt_tokens": 713,
+    "completion_tokens": 2968,
+    "total_tokens": 3681,
+    "input_tokens": 713,
+    "output_tokens": 2968,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2044
+    },
+    "time_to_first_token": 5.53,
+    "time_to_first_visible_token": 6.03,
+    "total_time": 160.66,
+    "prompt_eval_duration": 5.53,
+    "generation_duration": 155.14,
+    "prompt_tokens_per_second": 129.0,
+    "generation_tokens_per_second": 19.13
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

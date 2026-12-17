@@ -1,0 +1,9 @@
+id: qwen4-35b-4bit
+name: Qwen4-35B-A3B 4-bit
+order: 1
+role: local
+server: default
+served_model: Qwen4-35B-A3B-MLX-4bit
+repo: lmstudio-community/Qwen4-35B-A3B-MLX-4bit
+draft: RadixArk/Qwen4-35B-A3B-Dflash2
+engine: Splash + DFlash2

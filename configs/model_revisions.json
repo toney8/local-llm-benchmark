@@ -1,0 +1,58 @@
+{
+ "incoai/Flint-DFlash2": {
+  "bytes": 805431737,
+  "revision": "39b0a7f7a12a14461b9eac8d90a9fcec24168889"
+ },
+ "incoai/Inkling-2-Mini-DFlash2": {
+  "bytes": 990278829,
+  "revision": "4f9088ea66c21f2b99ed657d1941c306b03e84d2"
+ },
+ "incoai/Muse-Glimmer-30B-DFlash2": {
+  "bytes": 5544624060,
+  "revision": "8336acb8dc9b8bf9c25f12d7785ee6df26703119"
+ },
+ "lmstudio-community/GLM-4.7-Flash-MLX-4bit": {
+  "bytes": 16872854715,
+  "revision": "a122231a36d90f7325a0f692e26197dadcd5ab9f"
+ },
+ "lmstudio-community/GLM-4.7-Flash-MLX-6bit": {
+  "bytes": 24357131483,
+  "revision": "28387239288ecde2acd4096526d6a67b3ff388f2"
+ },
+ "lmstudio-community/Inkling-2-Mini-MLX-4bit": {
+  "bytes": 17292386884,
+  "revision": "af9152e595415dd13dce300f88fcadbc845fb659"
+ },
+ "lmstudio-community/flint-v1.1-GGUF:flint-v1.1-Q4_K_M.gguf": {
+  "bytes": 24166841216,
+  "revision": "52dd9873544efac6c31477dd9ba939205754ec8b"
+ },
+ "lmstudio-community/flint-v1.1-MLX-4bit": {
+  "bytes": 22426221994,
+  "revision": "3caa1549fe22810fdacc23335c88ad222ffb23e8"
+ },
+ "lmstudio-community/gemma-4-26B-A4B-it-MLX-4bit": {
+  "bytes": 15641261763,
+  "revision": "79290e197d238113e50abe4cbd4731b65288f88e"
+ },
+ "mlx-community/Muse-Glimmer-30B-4bit": {
+  "bytes": 19443248945,
+  "revision": "3e7677d7a40d348a3daba263a2b1c0aa41910710"
+ },
+ "mlx-community/Qwen3.5-9B-MLX-4bit": {
+  "bytes": 5977074591,
+  "revision": "938d8919941c6e7efd3c7150eff7fe9d12afa631"
+ },
+ "unsloth/GLM-4.7-Flash-GGUF:GLM-4.7-Flash-UD-Q4_K_XL.gguf": {
+  "bytes": 17520169312,
+  "revision": "0d32489ecb9db6d2a4fc93bd27ef01519f95474d"
+ },
+ "z-lab/Qwen3.5-9B-DFlash": {
+  "bytes": 2584231063,
+  "revision": "5fc3b3d474760f18c516db87d84c37edbfd3ede6"
+ },
+ "z-lab/gemma-4-26B-A4B-it-DFlash": {
+  "bytes": 859796538,
+  "revision": "77d4202772dfe50b2396ec7bac9cfffc7b9e7057"
+ }
+}

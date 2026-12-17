@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__qwen4-35b-6bit__offline_zh__t01__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "qwen4-35b-6bit",
+  "name": "Qwen4-35B-A3B 6-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Qwen4-35B-A3B-MLX-6bit",
+  "engine": "Splash + DFlash2",
+  "order": 2,
+  "repo": "lmstudio-community/Qwen4-35B-A3B-MLX-6bit",
+  "draft": "RadixArk/Qwen4-35B-A3B-Dflash2",
+  "omlx_settings": {},
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 1,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "c3425bba6baae2e64701942f5784961c1abed17f8d7b40383c4e5680eef64718",
+ "tools_offered": [],
+ "generation": {
+  "model": "Qwen4-35B-A3B-MLX-6bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Qwen4-35B-A3B-MLX-6bit"
+  ],
+  "engine": "splash",
+  "model_memory_bytes": 32769402504
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-16T22:17:08.804+00:00",
+ "finished_at": "2026-12-16T22:18:34.797+00:00",
+ "agent_duration_s": 85.81139312498271,
+ "model_duration_s": 57.42832837498281,
+ "answer": "下面按 12/21 出发、1/3 回到洛杉矶，一共 14 天排的。最重的一段是 Anza-Borrego 进塞多纳那一段，我把它拆成了两天（中间在图森住一晚），其余每天车程都在 4 小时以内。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶 → 二十九棕榈村（Joshua Tree） | 约 2 小时 / 190 km | 上午出发避开早高峰，午后到；Twentynine Palms 镇上补给（水、零食、简餐），傍晚在镇边看日落，早睡倒时差 | 二十九棕榈村（Twentynine Palms） |\n| 12/22 | 周二 | 约书亚树村内 | 约 1 小时（园区内往返） | 全天约书亚树：Cholla Cactus Garden、Skull Rock、Hidden Valley、Discovery Trail 等平缓步道；下午回镇上休息；夜看星空 | 二十九棕榈村 |\n| 12/23 | 周三 | 约书亚树 → 博里戈斯普林斯（Anza-Borrego） | 约 2.5 小时 / 180 km（分两段走，中途吃饭） | 上午再玩半小时园区，中午出发经 Yucca Valley、Salton Sea 一带，傍晚抵达；镇上超市大采购，之后几天基本不进城 | 博里戈斯普林斯（Borrego Springs） |\n| 12/24 | 周四 | 安扎-博雷戈公园内 | 约 1.5 小时（园区内） | 平安夜：Borrego Palm Canyon 短步道（平坦、1 小时往返）、Campito Cutoff、Santa Rosa Sand dunes；晚上镇上过节、篝火 | 博里戈斯普林斯 |\n| 12/25 | 周五 | 博里戈斯普林斯 → 图森 | 约 4.5 小时 / 430 km（中途分两段） | 早上走 218 经 Ocotillo、Borrego Dry Wells 看晨景，中午到 Indio 午餐休息，下午到图森；圣诞节当天不安排景点，酒店休息 | 图森 |\n| 12/26 | 周六 | 图森 → 塞多纳 | 约 2 小时 / 180 km | 上午图森 Sonoran Desert Museum 或 Reid Park 喂鸟喂鹿（老人小孩都合适），下午到塞多纳，Tlaquepaque 小镇逛、看 Bell Rock 日落 | 塞多纳（建议住 Village of Oak Creek 或 Uptown，有电梯的酒店） |\n| 12/27 | 周日 | 塞多纳周边 | 约 1.5 小时（景区往返） | 塞多纳全天：Slide Park / Bell Rock 平缓步道、Creef Meadow Loop；红岩景观不开车也能看；老人小孩走短线，累了就回酒店 | 塞多纳 |\n| 12/28 | 周一 | 塞多纳 → 大峡谷南缘 | 约 3.5 小时 / 260 km | 经 Flagstaff（可停午餐、买补给）上南缘；下午 Hermit Road 看日落、Mather Point，晚上园内有雪的话看夜景 | 大峡谷园内（Maswik 或 Yavapai 带卫浴 motel）或 Tusayan |\n| 12/29 | 周二 | 大峡谷南缘内 | 约 1.5 小时（园区内） | 全天南缘：Hermit Rest、Desert View Watchtower、Yavapai 地质博物馆（室内、适合老人），Family History Museum；步道只挑观景台 | Tusayan 或园内 |\n| 12/30 | 周三 | 大峡谷南缘 → 石化林（Petriified Forest） | 约 3.5 小时 / 300 km | 上午出发经 Williams 铁路小镇、Flagstaff，下午到公园；Painted Desert 观景台 + 巨人日志短步道（全程 0.8 英里木栈道，很平坦） | 霍尔布鲁克（Holbrook）或公园旁 St. Johns |\n| 12/31 | 周四 | 石化林 → 奇里卡胡阿（Chiricahua）一带 | 约 3 小时 / 260 km | 跨年夜：上午再看一次 Painted Desert 日出，中午经 Willcox 出发，傍晚抵达 Bowie/阿帕奇章克申一带；晚上安静跨年 | Bowie 或阿帕奇章克申（Apache Junction, AZ） |\n| 1/1 | 周五 | 奇里卡胡阿国家公园 | 约 1.5 小时（园区内往返） | 奇里卡胡阿全天：Portal  visitor center 后走 Chiricahua Motif Trail 和自然拱门，地形平缓；元旦人少、天气好，适合野餐 | Bowie 或阿帕奇章克申 |\n| 1/2 | 周六 | 奇里卡胡阿 → 比尤利/布伦特（Indio/Palm Springs 方向） | 约 4 小时 / 380 km（分两段） | 早上出发经 Benson、Noatak，中途午餐，傍晚到 Indio 或 Palm Springs 住；泡温泉或商场里让孩子活动一下 | Indio 或 Palm Springs |\n| 1/3 | 周日 | Indio/Palm Springs → 洛杉矶 | 约 2.5 小时 / 180 km | 上午出发，经 I-10 回洛杉矶；不堵的话中午前后到家，下午收拾行李 | 洛杉矶（返程） |\n\n几点实际情况：\n\n- 12 月下旬到 1 月初，大峡谷南缘可能有雪和结冰，园内有接驳巴士；老人上下车多，建议住园内（Tusayan 到园区 15 分钟）。石化林、奇里卡胡阿海拔高一些，早晨可能到零度，带厚衣服。\n- 安扎-博雷戈 12 月是最舒服的季节，白天二十度出头，适合老人小孩。\n- Anza-Borrego 进塞多纳这段是全程唯一超过 4 小时的，所以中间在图森住了一晚。如果你想把奇里卡胡阿压缩掉，就能空出一天，把图森这晚改成塞多纳多住一晚，会轻松很多。\n- 圣诞、元旦前后的大峡谷和塞多纳住宿要尽早订，很多带电梯的酒店提前两个月就满了。\n- 全程只在图森、弗拉格斯塔夫、霍尔布鲁克这种城镇有像样的医院和药房，博里戈斯普林斯、二十九棕榈村、Bowie 医疗资源很有限，常用药和老人处方药提前带足。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-16T22:17:33.291+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.4688732089707628,
+   "first_content_s": 29.373895333963446,
+   "total_s": 57.42832837498281,
+   "prompt_tokens": 739,
+   "output_tokens": 3617,
+   "cached_tokens": 544,
+   "reasoning_tokens": 2048,
+   "output_tokens_per_s": 63.501309650136534,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "The user wants a road trip plan in Chinese, one table, one row per day, columns: date, day of week, origin→destination, approximate driving time, main arrangements, accommodation. From LA departing Dec 21, 2026 (Monday), back by Jan 3, 2027. Elderly and children, max 5 hours driving per day. Destinations: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua. Order up to me, return to LA at end.\n\nLet me count days: Dec 21 to Jan 3 inclusive = Dec 21-31 (11 days) + Jan 1-3 (3 days) = 14 days.\n\nLet me plan the route geography:\n- Los Angeles\n- Joshua Tree: ~2 hours east of LA (2.5h)\n- Anza-Borrego: ~2h from LA, south of Joshua Tree (~2h from Joshua Tree)\n- Then southeast to Arizona: Anza-Borrego → Phoenix area ~2.5-3h; Phoenix → Sedona ~2h\n- Sedona → Grand Canyon (South Rim): ~4h from Sedona (via Flagstaff, ~2h to Flagstaff, then 1.5h to South Rim) — total about 3.5-4h. OK.\n- Grand Canyon South Rim → Petrified Forest: ~3.5h (via Williams/Flagstaff... actually South Rim to Petrified Forest via I-40 east: ~3h 15m to Holbrook area; let's say 3.5-4h)\n- Petrified Forest → Chiricahua: ~2.5-3h (Petrified Forest to Willcox ~2h, Willcox to Chiricahua ~1.5h) — about 3-3.5h. OK.\n- Chiricahua → LA: that's long, ~7-8 hours. Too long for 5 hours. Need a split: Chiricahua → Tucson (~1.5h) → then Tucson to LA is ~6-7h. Still too long. Need intermediate stop: Tucson → Blythe/Indio/Palm Springs. Tucson → Blythe ~3h; Blythe → LA ~4h. Or Tucson → Indio ~4h, Indio → LA ~2.5h.\n\nSo we need to be careful about total days. 14 days total. Let's plan:\n\nDay 1: Mon Dec 21: LA → Joshua Tree (2h). Stay Joshua Tree/Twentynine Palms.\nDay 2: Tue Dec 22: Joshua Tree (full day: Hidden Valley, Cholla, Skull Rock). Stay Joshua Tree.\nDay 3: Wed Dec 23: Joshua Tree → Anza-Borrego (~2.5h via 62/78 or via Yucca Valley). Actually Joshua Tree NP to Anza-Borrego ~2.5-3h. Stay Borrego Springs.\nDay 4: Thu Dec 24 (Christmas Eve): Anza-Borrego (Sанта Rosa sand dunes, badlands loop). Stay Borrego Springs.\nDay 5: Fri Dec 25: Borrego Springs → Phoenix area? Hmm, Christmas. Maybe Borrego → Phoenix (~2.5h) then Phoenix → Sedona (~2h) = too much in one day. Borrego Springs → Sedona is ~5.5-6h. Too long. So split: Dec 25: Borrego Springs → Phoenix (2.5h) stay in Phoenix (grandkids, mall/christmas day). Dec 26: Phoenix → Sedona (2h), stay Sedona.\n\nLet's check remaining days and whether the return works.\n\nDays used so far: 12/21, 22, 23, 24, 25, 26 = 6 days. Remaining: 12/27 to 1/3 = 8 days.\n\nDay 7: Sun Dec 27: Sedona full day (Red Rock scenery, Bell Rock, Slide Park, maybe Tlaquepaque). No driving. Stay Sedona.\nDay 8: Mon Dec 28: Sedona → Grand Canyon South Rim (~4h). Stay Tusayan/Grand Canyon.\nDay 9: Tue Dec 29: Grand Canyon full day (Hermit's Rest, Yavapai Point, Desert View). Stay Tusayan.\nDay 10: Wed Dec 30: Grand Canyon → Petrified Forest (~3.5-4h). Stay Petrified Forest / Holbrook area (e.g., Winslow/Holbrook or Petrified Forest NP campground/lodge).\nDay 11: Thu Dec 31: Petrified Forest (Painted Desert, Giant Logs) → Willcox? Hmm. Petrified Forest → Chiricahua is ~3h. Could do: Dec 31 morning Petrified Forest park, drive to Chiricahua area (Bowie/Willcox) ~3h. Stay Willcox or near Chiricahua. Actually to keep driving ≤5h: Petrified Forest → Chiricahua Ranch/Bowie ~3-3.5h fine.\nDay 12: Fri Jan 1, 2027: Chiricahua NP (Portal, South America... no, Chiricahua: Chiricahua Motif, Toll Gate trail, mimic forest). Stay near Chiricahua (Willcox or Cochise/Bowie).\nDay 13: Sat Jan 2: Chiricahua → Tucson (~1.5-2h) then... hmm we need to get back to LA by Jan 3. Chiricahua → LA is ~8h. Split into two days: Jan 2: Chiricahua → Tucson (2h) → stay Tucson (or continue to Ajo? no). Actually better: Jan 2: Chiricahua → Tucson ~2h, afternoon in Tucson (Sonoran Desert Museum? or Pima Air Museum), stay Tucson. Jan 3: Tucson → LA: 6.5-7h. Too long. Problem!\n\nSo we need to shift. We need to shorten earlier days or restructure to leave 2 days for return. Total 14 days.\n\nLet me recount the return leg: Chiricahua to LA needs 2 days minimum (each ≤5h, realistically 3.5+3.5 with stop at Blythe or Indio/Palm Springs). So we must depart Chiricahua area with enough days: Jan 2 travel day 1 (Chiricahua → ~3.5h → e.g., Tucson or Ajo/Gila Bend), Jan 3 travel day 2 (~3.5-4h → LA). Chiricahua → Gila Bend ~3.5h; Gila Bend → LA ~3.5h. Or Chiricahua → Blythe ~3.5h; Blythe → LA ~4h (Blythe to LA is about 260 miles, ~4h). Hmm, Chiricahua (Willcox) → Blythe: Willcox to Benson ~1h15, Benson to Blythe ~1.5h... Willcox→Blythe about 3h. Blythe → LA ~4h (US-95/I-10). That works: both under 5h.\n\nBut we need a full day at Chiricahua. Let's restructure to free a day.\n\nOption: Reduce to 1 night fewer somewhere. Let's count needed nights:\n\n- Joshua Tree: 2 nights (arrival day + full day)\n- Anza-Borrego: 2 nights\n- Travel to Sedona: Borrego → Sedona needs 2 driving days (Phoenix or Tempe overnight). That's 1 night in Phoenix + then Sedona nights.\n- Sedona: 2 nights (1 travel + 1 full day) → arrival day + full day = 2 nights\n- Grand Canyon: 2 nights (arrival day + full day)\n- Petrified Forest: 1-2 nights\n- Chiricahua: 1-2 nights\n- Return: 1 en-route night\n\nLet me lay out with exactly 13 nights (14 days, last day ends in LA).\n\nDay 1 (12/21 Mon): LA → Joshua Tree, 2h. Night: Joshua Tree/Twentynine Palms.\nDay 2 (12/22 Tue): Joshua Tree full day. Night: same.\nDay 3 (12/23 Wed): Joshua Tree → Anza-Borrego, 2.5-3h. Night: Borrego Springs.\nDay 4 (12/24 Thu): Anza-Borrego full day. Night: Borrego Springs.\nDay 5 (12/25 Fri): Borrego Springs → Phoenix/Tempe, 2.5h. Christmas Day, rest, light. Night: Phoenix.\nDay 6 (12/26 Sat): Phoenix → Sedona, 2h. Afternoon Oak Creek Canyon scenery / Tlaquepaque. Night: Sedona.\nDay 7 (12/",
+   "content": "下面按 12/21 出发、1/3 回到洛杉矶，一共 14 天排的。最重的一段是 Anza-Borrego 进塞多纳那一段，我把它拆成了两天（中间在图森住一晚），其余每天车程都在 4 小时以内。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶 → 二十九棕榈村（Joshua Tree） | 约 2 小时 / 190 km | 上午出发避开早高峰，午后到；Twentynine Palms 镇上补给（水、零食、简餐），傍晚在镇边看日落，早睡倒时差 | 二十九棕榈村（Twentynine Palms） |\n| 12/22 | 周二 | 约书亚树村内 | 约 1 小时（园区内往返） | 全天约书亚树：Cholla Cactus Garden、Skull Rock、Hidden Valley、Discovery Trail 等平缓步道；下午回镇上休息；夜看星空 | 二十九棕榈村 |\n| 12/23 | 周三 | 约书亚树 → 博里戈斯普林斯（Anza-Borrego） | 约 2.5 小时 / 180 km（分两段走，中途吃饭） | 上午再玩半小时园区，中午出发经 Yucca Valley、Salton Sea 一带，傍晚抵达；镇上超市大采购，之后几天基本不进城 | 博里戈斯普林斯（Borrego Springs） |\n| 12/24 | 周四 | 安扎-博雷戈公园内 | 约 1.5 小时（园区内） | 平安夜：Borrego Palm Canyon 短步道（平坦、1 小时往返）、Campito Cutoff、Santa Rosa Sand dunes；晚上镇上过节、篝火 | 博里戈斯普林斯 |\n| 12/25 | 周五 | 博里戈斯普林斯 → 图森 | 约 4.5 小时 / 430 km（中途分两段） | 早上走 218 经 Ocotillo、Borrego Dry Wells 看晨景，中午到 Indio 午餐休息，下午到图森；圣诞节当天不安排景点，酒店休息 | 图森 |\n| 12/26 | 周六 | 图森 → 塞多纳 | 约 2 小时 / 180 km | 上午图森 Sonoran Desert Museum 或 Reid Park 喂鸟喂鹿（老人小孩都合适），下午到塞多纳，Tlaquepaque 小镇逛、看 Bell Rock 日落 | 塞多纳（建议住 Village of Oak Creek 或 Uptown，有电梯的酒店） |\n| 12/27 | 周日 | 塞多纳周边 | 约 1.5 小时（景区往返） | 塞多纳全天：Slide Park / Bell Rock 平缓步道、Creef Meadow Loop；红岩景观不开车也能看；老人小孩走短线，累了就回酒店 | 塞多纳 |\n| 12/28 | 周一 | 塞多纳 → 大峡谷南缘 | 约 3.5 小时 / 260 km | 经 Flagstaff（可停午餐、买补给）上南缘；下午 Hermit Road 看日落、Mather Point，晚上园内有雪的话看夜景 | 大峡谷园内（Maswik 或 Yavapai 带卫浴 motel）或 Tusayan |\n| 12/29 | 周二 | 大峡谷南缘内 | 约 1.5 小时（园区内） | 全天南缘：Hermit Rest、Desert View Watchtower、Yavapai 地质博物馆（室内、适合老人），Family History Museum；步道只挑观景台 | Tusayan 或园内 |\n| 12/30 | 周三 | 大峡谷南缘 → 石化林（Petriified Forest） | 约 3.5 小时 / 300 km | 上午出发经 Williams 铁路小镇、Flagstaff，下午到公园；Painted Desert 观景台 + 巨人日志短步道（全程 0.8 英里木栈道，很平坦） | 霍尔布鲁克（Holbrook）或公园旁 St. Johns |\n| 12/31 | 周四 | 石化林 → 奇里卡胡阿（Chiricahua）一带 | 约 3 小时 / 260 km | 跨年夜：上午再看一次 Painted Desert 日出，中午经 Willcox 出发，傍晚抵达 Bowie/阿帕奇章克申一带；晚上安静跨年 | Bowie 或阿帕奇章克申（Apache Junction, AZ） |\n| 1/1 | 周五 | 奇里卡胡阿国家公园 | 约 1.5 小时（园区内往返） | 奇里卡胡阿全天：Portal  visitor center 后走 Chiricahua Motif Trail 和自然拱门，地形平缓；元旦人少、天气好，适合野餐 | Bowie 或阿帕奇章克申 |\n| 1/2 | 周六 | 奇里卡胡阿 → 比尤利/布伦特（Indio/Palm Springs 方向） | 约 4 小时 / 380 km（分两段） | 早上出发经 Benson、Noatak，中途午餐，傍晚到 Indio 或 Palm Springs 住；泡温泉或商场里让孩子活动一下 | Indio 或 Palm Springs |\n| 1/3 | 周日 | Indio/Palm Springs → 洛杉矶 | 约 2.5 小时 / 180 km | 上午出发，经 I-10 回洛杉矶；不堵的话中午前后到家，下午收拾行李 | 洛杉矶（返程） |\n\n几点实际情况：\n\n- 12 月下旬到 1 月初，大峡谷南缘可能有雪和结冰，园内有接驳巴士；老人上下车多，建议住园内（Tusayan 到园区 15 分钟）。石化林、奇里卡胡阿海拔高一些，早晨可能到零度，带厚衣服。\n- 安扎-博雷戈 12 月是最舒服的季节，白天二十度出头，适合老人小孩。\n- Anza-Borrego 进塞多纳这段是全程唯一超过 4 小时的，所以中间在图森住了一晚。如果你想把奇里卡胡阿压缩掉，就能空出一天，把图森这晚改成塞多纳多住一晚，会轻松很多。\n- 圣诞、元旦前后的大峡谷和塞多纳住宿要尽早订，很多带电梯的酒店提前两个月就满了。\n- 全程只在图森、弗拉格斯塔夫、霍尔布鲁克这种城镇有像样的医院和药房，博里戈斯普林斯、二十九棕榈村、Bowie 医疗资源很有限，常用药和老人处方药提前带足。",
+   "server_usage": {
+    "prompt_tokens": 739,
+    "completion_tokens": 3617,
+    "total_tokens": 4356,
+    "input_tokens": 739,
+    "output_tokens": 3617,
+    "prompt_tokens_details": {
+     "cached_tokens": 544
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2048
+    },
+    "time_to_first_token": 0.45,
+    "time_to_first_visible_token": 0.45,
+    "total_time": 57.4,
+    "prompt_eval_duration": 0.45,
+    "generation_duration": 56.95,
+    "prompt_tokens_per_second": 436.03,
+    "generation_tokens_per_second": 63.51
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

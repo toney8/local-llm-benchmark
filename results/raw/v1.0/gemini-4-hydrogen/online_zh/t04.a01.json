@@ -1,0 +1,197 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemini-4-hydrogen__online_zh__t04__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemini-4-hydrogen",
+  "name": "Gemini 4 Hydrogen",
+  "role": "cloud",
+  "server": {
+   "kind": "openai",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "keychain": "llm-bench-gemini"
+  },
+  "served_model": "gemini-4-hydrogen",
+  "engine": "Google AI Studio, free tier",
+  "order": 20,
+  "repo": null,
+  "draft": null,
+  "omlx_settings": {},
+  "overrides": {
+   "extra_body": {
+    "google": {
+     "thinking_config": {
+      "thinking_budget": 2048
+     }
+    }
+   }
+  },
+  "drop": [
+   "top_k",
+   "thinking_budget",
+   "reasoning_effort"
+  ]
+ },
+ "group": "online_zh",
+ "trial": 4,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_online.txt",
+ "prompt_sha256": "877864ffc8d65739ca0b6f4df857f2d8f5050053b21e3e8937a421a3367886d4",
+ "system_prompt_sha256": "9ae1ca956e4cb9074db1d1fa7f9eb66102b6d8c767a885b03c29881d6ff74276",
+ "tools_offered": [
+  "web_extract",
+  "web_search"
+ ],
+ "generation": {
+  "model": "gemini-4-hydrogen",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 6144,
+  "extra_body": {
+   "google": {
+    "thinking_config": {
+     "thinking_budget": 2048
+    }
+   }
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T06:26:27.439+00:00",
+ "finished_at": "2026-12-17T06:27:51.597+00:00",
+ "agent_duration_s": 83.95788679196266,
+ "model_duration_s": 49.04846750001889,
+ "answer": "以下为 2026 年 12 月 21 日至 2027 年 1 月 3 日（共 14 天）的完整自驾行程。路线按顺时针环线安排，每天车程均控制在 3.5 小时以内，适合老人和小孩节奏。\n\n日期       | 星期 | 出发地 → 目的地                     | 大致车程 | 主要安排                                                   | 住宿地点\n-----------+------+-------------------------------------+----------+------------------------------------------------------------+------------------\n12/21      | 周一 | 洛杉矶 → Anza-Borrego               | 约 3 小时 | 上午出发，下午抵达 Borrego Springs，看金属雕塑、visitor center 轻松散步 | Borrego Springs\n12/22      | 周二 | Anza-Borrego → Joshua Tree          | 约 2.5 小时 | 上午可去 Palm Canyon 短途步道（或直接出发），下午进约书亚树西门看 Keys View 日落 | Twentynine Palms / Joshua Tree\n12/23      | 周三 | Joshua Tree → Kingman               | 约 3.5 小时 | 上午游览约书亚树（Skull Rock",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T06:26:53.543+00:00",
+   "http_status": 503,
+   "error": "[{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]",
+   "finish_reason": null,
+   "ttft_s": null,
+   "first_content_s": null,
+   "total_s": 6.594869041990023,
+   "prompt_tokens": null,
+   "output_tokens": null,
+   "cached_tokens": null,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {}
+  },
+  {
+   "index": 1,
+   "started_at": "2026-12-17T06:27:00.208+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 15.492566792003345,
+   "first_content_s": null,
+   "total_s": 15.643536625022534,
+   "prompt_tokens": 2323,
+   "output_tokens": 565,
+   "cached_tokens": null,
+   "reasoning_tokens": 461,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":3,\"query\":\"\\\"Petrified Forest\\\" to \\\"Chiricahua National Monument\\\" driving time hours\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":3,\"query\":\"\\\"Chiricahua National Monument\\\" to Tucson driving time hours\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":3,\"query\":\"\\\"Joshua Tree\\\" to \\\"Sedona\\\" driving time hours\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 104,
+    "prompt_tokens": 2323,
+    "total_tokens": 2888
+   }
+  },
+  {
+   "index": 2,
+   "started_at": "2026-12-17T06:27:17.872+00:00",
+   "http_status": 503,
+   "error": "[{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]",
+   "finish_reason": null,
+   "ttft_s": null,
+   "first_content_s": null,
+   "total_s": 8.247562916018069,
+   "prompt_tokens": null,
+   "output_tokens": null,
+   "cached_tokens": null,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {}
+  },
+  {
+   "index": 3,
+   "started_at": "2026-12-17T06:27:29.057+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": null,
+   "ttft_s": 17.491581333975773,
+   "first_content_s": 17.491581333975773,
+   "total_s": 18.56249891698826,
+   "prompt_tokens": 6455,
+   "output_tokens": 1494,
+   "cached_tokens": 2129,
+   "reasoning_tokens": 1233,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "以下为 2026 年 12 月 21 日至 2027 年 1 月 3 日（共 14 天）的完整自驾行程。路线按顺时针环线安排，每天车程均控制在 3.5 小时以内，适合老人和小孩节奏。\n\n日期       | 星期 | 出发地 → 目的地                     | 大致车程 | 主要安排                                                   | 住宿地点\n-----------+------+-------------------------------------+----------+------------------------------------------------------------+------------------\n12/21      | 周一 | 洛杉矶 → Anza-Borrego               | 约 3 小时 | 上午出发，下午抵达 Borrego Springs，看金属雕塑、visitor center 轻松散步 | Borrego Springs\n12/22      | 周二 | Anza-Borrego → Joshua Tree          | 约 2.5 小时 | 上午可去 Palm Canyon 短途步道（或直接出发），下午进约书亚树西门看 Keys View 日落 | Twentynine Palms / Joshua Tree\n12/23      | 周三 | Joshua Tree → Kingman               | 约 3.5 小时 | 上午游览约书亚树（Skull Rock",
+   "server_usage": {
+    "completion_tokens": 261,
+    "prompt_tokens": 6455,
+    "prompt_tokens_details": {
+     "cached_tokens": 2129
+    },
+    "total_tokens": 7949
+   }
+  }
+ ],
+ "tool_result_sha256": [
+  "8e07de229917af061cab5c674a3de100669ddf341f4be56054c9f474271e954b",
+  "a8c7afe9d8c17cdec5b83a57cec9e9fb772543ced6f3cc76bbb3213a96c63545",
+  "e1b25849b042ce22a43f05ca35db8ab3daee477c770ac16f83bb67262118386a"
+ ]
+}

@@ -1,0 +1,14 @@
+# Scoring standard v1.0. Locked before the formal runs; any change needs a new benchmark version.
+version: "1.0"
+trip:
+  start_date: 2026-12-21
+  latest_return: 2027-01-03
+  max_drive_minutes: 300
+tolerance_minutes: 30          # level 3: claimed vs reference time, per driving day
+long_drive_minutes: 240        # "long" driving days are also reported separately
+borderline:                    # re-checked with the Google Routes API
+  drive_minutes: [270, 330]
+  error_minutes: [15, 45]
+discontinuity_minutes: 45      # unexplained jump between one day's end and the next day's start
+closed_days:
+  petrified_forest: [2026-12-25]

@@ -1,0 +1,9 @@
+# Not in v1.0: 59.9 GB download; loads at about 50 GB. Move up one folder to enable.
+id: qwen4-35b-8bit
+name: Qwen4-35B-A3B 8-bit
+order: 90
+role: local
+server: default
+served_model: Qwen4-35B-A3B-MLX-8bit
+repo: lmstudio-community/Qwen4-35B-A3B-MLX-8bit
+engine: unset

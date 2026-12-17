@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemini-3.5-flash-lite__offline_zh__t02__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemini-3.5-flash-lite",
+  "name": "Gemini 3.5 Flash Lite",
+  "role": "cloud",
+  "server": {
+   "kind": "openai",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "keychain": "llm-bench-gemini"
+  },
+  "served_model": "gemini-3.5-flash-lite",
+  "engine": "Google AI Studio, free tier",
+  "order": 21,
+  "repo": null,
+  "draft": null,
+  "omlx_settings": {},
+  "overrides": {
+   "extra_body": {
+    "google": {
+     "thinking_config": {
+      "thinking_budget": 2048
+     }
+    }
+   }
+  },
+  "drop": [
+   "top_k",
+   "thinking_budget",
+   "reasoning_effort"
+  ]
+ },
+ "group": "offline_zh",
+ "trial": 2,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "gemini-3.5-flash-lite",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 6144,
+  "extra_body": {
+   "google": {
+    "thinking_config": {
+     "thinking_budget": 2048
+    }
+   }
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T05:12:36.268+00:00",
+ "finished_at": "2026-12-17T05:13:09.103+00:00",
+ "agent_duration_s": 32.6926679580356,
+ "model_duration_s": 2.3730230840155855,
+ "answer": "日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\n12/21 | 周一 | 洛杉矶 → Joshua Tree | 2.5小时 | 游览约书亚树国家公园巨岩园区，看日落 | 约书亚树镇\n12/22 | 周二 | Joshua Tree → Anza-Borrego | 3小时 | 穿越南加沙漠，看蛇形沙漠雕塑（Galleta Meadows） | Borrego Springs\n12/23 | 周三 | Anza-Borrego → Yuma | 2.5小时 | 体验沙漠州立公园野花与狭缝峡谷，傍晚前往尤马 | 尤马\n12/24 | 周四 | Yuma → Tucson | 3.5小时 | 沿I-10东行，下午抵达图森，参观萨苏果国家公园仙人掌林 | 图森\n12/25 | 周五 | Tucson → Chiricahua → Tucson | 4小时往返 | 奇里卡瓦国家纪念区徒步，观赏石林景观，当晚返回图森 | 图森\n12/26 | 周六 | Tucson → Sedona | 4.5小时 | 北上亚利桑那，下午抵达塞多纳红岩区，漫步Tlaquepaque艺术村 | 塞多纳\n12/27 | 周日 | Sedona | 0小时 | 轻松一日游，乘坐吉普车或前往教堂山岩（Cathedral Rock）观景 | 塞多纳\n12/28 | 周一 | Sedona → Grand Canyon (South Rim) | 2.5小时 | 经风景优美的89A公路北上，下午抵达大峡谷南缘看日落 | 大峡谷国家公园内\n12/29 | 周二 | Grand Canyon | 0小时 | 深度游大峡谷南缘，搭乘公园穿梭巴士游览各大观景台 | 大峡谷国家公园内\n12/30 | 周三 | Grand Canyon → Petrified Forest | 3小时 | 东出大峡谷，下午游览石化林国家公园与彩绘沙漠 | 霍尔布鲁克\n12/31 | 周四 | Petrified Forest → Phoenix | 3.5小时 | 跨年夜前往菲尼克斯，参观沙漠植物园，跨年倒计时 | 菲尼克斯\n1/1 | 周五 | Phoenix → Palm Springs | 4小时 | 沿I-10西行，下午抵达棕榈泉，乘坐棕榈泉高空旋转缆车 | 棕榈泉\n1/2 | 周六 | Palm Springs → Los Angeles | 2小时 | 上午休闲放松，下午返回洛杉矶，结束行程 | 洛杉矶",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T05:13:02.694+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.7206635840120725,
+   "first_content_s": 0.7206635840120725,
+   "total_s": 2.3730230840155855,
+   "prompt_tokens": 738,
+   "output_tokens": 625,
+   "cached_tokens": null,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 378.2469855976688,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\n12/21 | 周一 | 洛杉矶 → Joshua Tree | 2.5小时 | 游览约书亚树国家公园巨岩园区，看日落 | 约书亚树镇\n12/22 | 周二 | Joshua Tree → Anza-Borrego | 3小时 | 穿越南加沙漠，看蛇形沙漠雕塑（Galleta Meadows） | Borrego Springs\n12/23 | 周三 | Anza-Borrego → Yuma | 2.5小时 | 体验沙漠州立公园野花与狭缝峡谷，傍晚前往尤马 | 尤马\n12/24 | 周四 | Yuma → Tucson | 3.5小时 | 沿I-10东行，下午抵达图森，参观萨苏果国家公园仙人掌林 | 图森\n12/25 | 周五 | Tucson → Chiricahua → Tucson | 4小时往返 | 奇里卡瓦国家纪念区徒步，观赏石林景观，当晚返回图森 | 图森\n12/26 | 周六 | Tucson → Sedona | 4.5小时 | 北上亚利桑那，下午抵达塞多纳红岩区，漫步Tlaquepaque艺术村 | 塞多纳\n12/27 | 周日 | Sedona | 0小时 | 轻松一日游，乘坐吉普车或前往教堂山岩（Cathedral Rock）观景 | 塞多纳\n12/28 | 周一 | Sedona → Grand Canyon (South Rim) | 2.5小时 | 经风景优美的89A公路北上，下午抵达大峡谷南缘看日落 | 大峡谷国家公园内\n12/29 | 周二 | Grand Canyon | 0小时 | 深度游大峡谷南缘，搭乘公园穿梭巴士游览各大观景台 | 大峡谷国家公园内\n12/30 | 周三 | Grand Canyon → Petrified Forest | 3小时 | 东出大峡谷，下午游览石化林国家公园与彩绘沙漠 | 霍尔布鲁克\n12/31 | 周四 | Petrified Forest → Phoenix | 3.5小时 | 跨年夜前往菲尼克斯，参观沙漠植物园，跨年倒计时 | 菲尼克斯\n1/1 | 周五 | Phoenix → Palm Springs | 4小时 | 沿I-10西行，下午抵达棕榈泉，乘坐棕榈泉高空旋转缆车 | 棕榈泉\n1/2 | 周六 | Palm Springs → Los Angeles | 2小时 | 上午休闲放松，下午返回洛杉矶，结束行程 | 洛杉矶",
+   "server_usage": {
+    "completion_tokens": 625,
+    "prompt_tokens": 738,
+    "total_tokens": 1363
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

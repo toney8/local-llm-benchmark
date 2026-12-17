@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemma4-26b-4bit__offline_en__t08__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemma4-26b-4bit",
+  "name": "Gemma 4 26B-A4B 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "gemma-4-26B-A4B-it-MLX-4bit",
+  "engine": "oMLX native + DFlash + F16",
+  "order": 5,
+  "repo": "lmstudio-community/gemma-4-26B-A4B-it-MLX-4bit",
+  "draft": "z-lab/gemma-4-26B-A4B-it-DFlash",
+  "omlx_settings": {
+   "activation_fp16_enabled": true,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/z-lab/gemma-4-26B-A4B-it-DFlash",
+   "dflash_draft_quant_enabled": true,
+   "dflash_draft_quant_weight_bits": 4,
+   "dflash_draft_quant_group_size": 64,
+   "dflash_verify_mode": "adaptive"
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_en",
+ "trial": 8,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "en_offline.txt",
+ "prompt_sha256": "8d7a40360427291a60c9187819b440816cd135de12fb5e2b89f838fae12fd475",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "gemma-4-26B-A4B-it-MLX-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "gemma-4-26B-A4B-it-MLX-4bit"
+  ],
+  "engine": "native",
+  "model_memory_bytes": 17623297376
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T01:37:40.967+00:00",
+ "finished_at": "2026-12-17T01:38:50.476+00:00",
+ "agent_duration_s": 69.24449050001567,
+ "model_duration_s": 41.09029866597848,
+ "answer": "date        | weekday | from -> to             | drive time | main plans                | where to stay\n------------|---------|------------------------|------------|---------------------------|---------------\n12/21/2026  | Monday  | LA -> Anza-Borrego     | 2.5h       | Desert flora exploration | Anza-Borrego\n12/22/2026  | Tuesday | Anza-Borrego -> Joshua | 2.5h       | Joshua Tree NP walk       | Joshua Tree\n12/23/2026  | Wed     | Joshua Tree -> Sedona  | 5.0h       | Scenic transit drive      | Sedona\n12/24/2026  | Thursday| Sedona -> Sedona       | 0h         | Red rock hiking           | Sedona\n12/25/2026  | Friday  | Sedona -> Grand Canyon | 2.0h       | Canyon rim views          | Grand Canyon\n12/26/2026  | Saturday| Grand Canyon -> GC      | 0h         | National Park tours      | Grand Canyon\n12/27/2026  | Sunday  | GC -> Petrified Forest | 4.5h       | Fossil hiking/trails      | Holbrook\n12/28/2026  | Monday  | Petrified -> Chiricahua | 4.0h       | Pinnacles exploration    | Willcox\n12/29/2026  | Tuesday | Chiricahua -> Tucson   | 3.0h       | Saguaro cactus gardens    | Tucson\n12/30/2026  | Wed     | Tucson -> Phoenix      | 2.0h       | Desert botanical gardens  | Phoenix\n12/31/2026  | Thursday| Phoenix -> Palm Springs| 5.0h       | New Year's Eve festivities| Palm Springs\n01/01/2027  | Friday  | Palm Springs -> PS     | 0h         | Relaxing/Pool time        | Palm Springs\n01/02/2027  | Saturday| Palm Springs -> PS     | 0h         | Leisurely brunch          | Palm Springs\n01/03/2027  | Sunday  | Palm Springs -> LA      | 2.0h       | Return journey            | Los Angeles",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T01:38:05.301+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.6086659579887055,
+   "first_content_s": 31.35824979096651,
+   "total_s": 41.09029866597848,
+   "prompt_tokens": 771,
+   "output_tokens": 2584,
+   "cached_tokens": 561,
+   "reasoning_tokens": 2044,
+   "output_tokens_per_s": 63.831417537909765,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "\nPlan a road trip itinerary.\nLos Angeles.\nMonday, Dec 21, 2026.\nJan 3, 2027 (latest).\n\n        *   Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua.\n        *   Must end back in LA.\n        *   Order is up to me.\n\n        *   Traveling with older people and children.\n        *   Max 5 hours of driving per day.\n        *   No searching, no files.\n        *   Format: One table, one row per day.\n        *   Columns: date, weekday, from -> to, approximate drive time, main plans, where to stay.\n        *   List every day (12/21 to end).\n        *   Plain text (no Markdown rendering, use indentation/blank lines).\n\n    *   *Route Logic:*\n        1.  LA -> Anza-Borrego (approx 2.5-3h)\n        2.  Anza-Borrego -> Joshua Tree (approx 2-3h)\n        3.  Joshua Tree -> Sedona (approx 5h - tight, but manageable)\n        4.  Sedona -> Grand Canyon (approx 2h)\n        5.  Grand Canyon -> Petrified Forest (approx 4-5h)\n        6.  Petrified Forest -> Chiricahua (approx 4h)\n        7.  Chiricahua -> LA (long drive, needs a stop)\n\n    *   *Wait, let's optimize the loop:*\n        LA -> Anza-Borrego -> Joshua Tree -> Sedona -> Grand Canyon -> Petrified Forest -> Chiricahua -> [Stopover] -> LA.\n\n    *   *Driving Constraint Check:*\n        - LA to Anza-Borrego (2.5h)\n        - Anza-Borrego to Joshua Tree (2.5h)\n        - Joshua Tree to Sedona (5h)\n        - Sedona to Grand Canyon (2h)\n        - Grand Canyon to Petrified Forest (4.5h)\n        - Petrified Forest to Chiricahua (4h)\n        - Chiricahua to LA (long, ~8-9h).\n\n    *   *Problem:* Chiricahua to LA is too long for the \"5 hours max\" rule. I need an intermediate stop.\n    *   *Route Refinement:*\n        - 12/21: LA -> Anza-Borrego (2.5h)\n        - 12/22: Anza-Borrego -> Joshua Tree (2.5h)\n        - 12/23: Joshua Tree -> Sedona (5h)\n        - 12/24: Sedona exploration\n        - 12/25: Sedona -> Grand Canyon (2h)\n        - 12/26: Grand Canyon exploration\n        - 12/27: Grand Canyon -> Petrified Forest (4.5h)\n        - 12/28: Petrified Forest -> Chiricahua (4h)\n        - 12/29: Chiricahua -> Tucson/Sierra Vista (2h)\n        - 12/30: Tucson/Sierra Vista -> Phoenix (2.5h)\n        - 12/31: Phoenix -> Palm Springs (5h)\n        - 01/01: Palm Springs -> LA (2h)\n        Wait, this is a lot of days. Let's check the start/end dates.\n        Start: 12/21. End: 01/03.\n        Total days available: 14 days.\n\n    *   *Plan Draft:*\n        1. 12/21 (Mon): LA -> Anza-Borrego (2.5h)\n        2. 12/22 (Tue): Anza-Borrego -> Joshua Tree (2.5h)\n        3. 12/23 (Wed): Joshua Tree -> Sedona (5h)\n        4. 12/24 (Thu): Sedona exploration\n        5. 12/25 (Fri): Sedona -> Grand Canyon (2h)\n        6. 12/26 (Sat): Grand Canyon exploration\n        7. 12/27 (Sun): Grand Canyon -> Petrified Forest (4.5h)\n        8. 12/28 (Mon): Petrified Forest -> Chiricahua (4h)\n        9. 12/29 (Tue): Chiricahua -> Tucson (3h)\n        10. 12/30 (Wed): Tucson -> Phoenix (2h)\n        11. 12/31 (Thu): Phoenix -> Palm Springs (5h)\n        12. 01/01 (Fri): Palm Springs -> LA (2h) - *Wait, I have extra days. I can linger.*\n\n    *   *Alternative longer plan to fill the time:*\n        1. 12/21 Mon: LA -> Anza-Borrego (2.5h)\n        2. 12/22 Tue: Anza-Borrego -> Joshua Tree (2.5h)\n        3. 12/23 Wed: Joshua Tree -> Sedona (5h)\n        4. 12/24 Thu: Sedona (Stay)\n        5. 12/25 Fri: Sedona -> Grand Canyon (2h)\n        6. 12/26 Sat: Grand Canyon (Stay)\n        7. 12/27 Sun: Grand Canyon -> Petrified Forest (4.5h)\n        8. 12/28 Mon: Petrified Forest (Stay)\n        9. 12/29 Tue: Petrified Forest -> Chiricahua (4h)\n        10. 12/30 Wed: Chiricahua -> Tucson (3h)\n        11. 12/31 Thu: Tucson -> Phoenix (2h)\n        12. 01/01 Fri: Phoenix -> Palm Springs (5h)\n        13. 01/02 Sat: Palm Springs (Stay)\n        14. 01/03 Sun: Palm Springs -> LA (2h)\n\n    *   *Validation of constraints:*\n        - Max drive 5 hours: Yes.\n        - All locations included: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua. Yes.\n        - End in LA by 01/03: Yes.\n        - Format: One table, one row per day.\n\n    *   *Table structure (Plain text):*\n        date | weekday | from -> to | drive time | main plans | where to stay\n        --------------------------------------------------------------------\n        12/21/26 | Monday | LA -> Anza-Borrego | 2.5h | Desert scenery/hiking | Anza-Borrego\n        ...\n\n    *   *Wait, the prompt says: \"Format: one table, one row per day, with columns: date, weekday, from -> to, approximate drive time, main plans, where to stay\"*\n    *   *The user notes: \"Markdown does NOT render — asterisks, headers, and fences appear as literal characters, so write plain text (indentation and blank lines are your only layout tools).\"*\n\n    *   I must use a text-based table structure. I'll use pipes (|) or simple spacing. I'll stick to pipes since they are standard for plain text tables.\n\n    *   *Detail check:*\n        12/21 Mon: LA -> Anza-Borrego (2.5h) | Desert exploration | Anza-Borrego\n        12/22 Tue: Anza-Borrego -> Joshua Tree (2.5h) | Rock formations | Joshua Tree\n        12/23 Wed: Joshua Tree -> Sedona (5h) | Scenic drive | Sedona\n        12/24 Thu: Sedona (0h) | Red rock hiking | Sedona\n        12/25 Fri: Sedona -> Grand Canyon (2h) | Rim views | Grand Canyon\n        12/26 Sat: Grand Canyon (0h) | Canyon exploration | Grand Canyon\n        12/27 Sun: Grand Canyon -> Petrified Forest (4.5h) | Fossil viewing | Holbrook/Petrified Forest\n        12/28 Mon: Petrified Forest -> Chiricahua (4h) | Rock pinnacles | Chiricahua/Willcox\n        12/29 Tue: Chiricahua -> Tucson (3h) | Saguaro gardens | Tucson\n        12/30 Wed: Tucson -> Phoenix (2h) | Botanical gardens | Phoenix\n        12/31 Thu: Phoenix -> Palm Springs (5h) | Relaxing | Palm Springs\n        01/01 Fri: Palm Springs (0h) | Pool/Relax | Palm Springs\n        01/02 Sat: Palm Springs (0h) | Leisure | Palm Springs\n        01/03 Sun: Palm Springs -> LA (2\n",
+   "content": "\ndate        | weekday | from -> to             | drive time | main plans                | where to stay\n------------|---------|------------------------|------------|---------------------------|---------------\n12/21/2026  | Monday  | LA -> Anza-Borrego     | 2.5h       | Desert flora exploration | Anza-Borrego\n12/22/2026  | Tuesday | Anza-Borrego -> Joshua | 2.5h       | Joshua Tree NP walk       | Joshua Tree\n12/23/2026  | Wed     | Joshua Tree -> Sedona  | 5.0h       | Scenic transit drive      | Sedona\n12/24/2026  | Thursday| Sedona -> Sedona       | 0h         | Red rock hiking           | Sedona\n12/25/2026  | Friday  | Sedona -> Grand Canyon | 2.0h       | Canyon rim views          | Grand Canyon\n12/26/2026  | Saturday| Grand Canyon -> GC      | 0h         | National Park tours      | Grand Canyon\n12/27/2026  | Sunday  | GC -> Petrified Forest | 4.5h       | Fossil hiking/trails      | Holbrook\n12/28/2026  | Monday  | Petrified -> Chiricahua | 4.0h       | Pinnacles exploration    | Willcox\n12/29/2026  | Tuesday | Chiricahua -> Tucson   | 3.0h       | Saguaro cactus gardens    | Tucson\n12/30/2026  | Wed     | Tucson -> Phoenix      | 2.0h       | Desert botanical gardens  | Phoenix\n12/31/2026  | Thursday| Phoenix -> Palm Springs| 5.0h       | New Year's Eve festivities| Palm Springs\n01/01/2027  | Friday  | Palm Springs -> PS     | 0h         | Relaxing/Pool time        | Palm Springs\n01/02/2027  | Saturday| Palm Springs -> PS     | 0h         | Leisurely brunch          | Palm Springs\n01/03/2027  | Sunday  | Palm Springs -> LA      | 2.0h       | Return journey            | Los Angeles",
+   "server_usage": {
+    "prompt_tokens": 771,
+    "completion_tokens": 2584,
+    "total_tokens": 3355,
+    "input_tokens": 771,
+    "output_tokens": 2584,
+    "prompt_tokens_details": {
+     "cached_tokens": 561
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2044
+    },
+    "time_to_first_token": 0.49,
+    "time_to_first_visible_token": 0.59,
+    "total_time": 41.06,
+    "prompt_eval_duration": 0.49,
+    "generation_duration": 40.57,
+    "prompt_tokens_per_second": 428.33,
+    "generation_tokens_per_second": 63.69
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

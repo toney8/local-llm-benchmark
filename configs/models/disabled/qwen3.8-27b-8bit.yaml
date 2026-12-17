@@ -1,0 +1,9 @@
+# Not in v1.0: too slow on an M1 Max. Move up one folder to enable.
+id: qwen3.8-27b-8bit
+name: Qwen3.8-27B 8-bit
+order: 90
+role: local
+server: default
+served_model: Qwen3.8-27B-MLX-8bit
+repo: lmstudio-community/Qwen3.8-27B-MLX-8bit
+engine: unset

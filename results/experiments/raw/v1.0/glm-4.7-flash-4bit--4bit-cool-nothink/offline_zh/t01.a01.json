@@ -1,0 +1,128 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__glm-4.7-flash-4bit--4bit-cool-nothink__offline_zh__t01__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "glm-4.7-flash-4bit--4bit-cool-nothink",
+  "name": "GLM-4.7-Flash 4-bit (4bit-cool-nothink)",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "GLM-4.7-Flash-MLX-4bit",
+  "engine": "oMLX native + F16 [variant: 4bit-cool-nothink]",
+  "order": 7,
+  "repo": "lmstudio-community/GLM-4.7-Flash-MLX-4bit",
+  "draft": null,
+  "omlx_settings": {
+   "activation_fp16_enabled": true
+  },
+  "overrides": {
+   "temperature": 0.2,
+   "min_p": 0.01,
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   }
+  },
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 1,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "GLM-4.7-Flash-MLX-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 0.2,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048,
+  "min_p": 0.01,
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "GLM-4.7-Flash-MLX-4bit"
+  ],
+  "engine": "native",
+  "model_memory_bytes": 16931449944
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T05:26:53.806+00:00",
+ "finished_at": "2026-12-17T05:27:34.847+00:00",
+ "agent_duration_s": 40.714358250028454,
+ "model_duration_s": 12.4242748329998,
+ "answer": "| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n| 2026-12-21 | 周一 | 洛杉矶→Joshua Tree | 135mi | 上午抵达，下午徒步 Barker Dam，看星空 | Joshua Tree |\n| 2026-12-22 | 周二 | Joshua Tree→Anza-Borrego | 160mi | 上午看 Ocotillo Wells，下午游览 Palm Canyon | Anza-Borrego |\n| 2026-12-23 | 周三 | Anza-Borrego→Petrified Forest | 320mi | 上午看 Giant Cactus Garden，下午赶路 | Holbrook |\n| 2026-12-24 | 周四 | Petrified Forest→Chiricahua | 210mi | 上午看 Giant Logs，下午徒步 Rock Formation | Chiricahua |\n| 2026-12-25 | 周五 | Chiricahua→Sedona | 280mi | 上午赶路，下午回程 5mi，看 Sunset Rock | Sedona |\n| 2026-12-26 | 周六 | Sedona | 5mi | 上午回程 5mi，下午看 Red Rock Loop | Sedona |\n| 2026-12-27 | 周日 | Sedona→Grand Canyon | 150mi | 上午赶路，下午看 Mather Point | Grand Canyon |\n| 2026-12-28 | 周一 | Grand Canyon→Grand Canyon | 5mi | 上午看 Bright Angel Trail，下午看 Desert View | Grand Canyon |\n| 2026-12-29 | 周二 | Grand Canyon→Petrified Forest | 280mi | 上午赶路，下午看 Newspaper Rock | Holbrook |\n| 2026-12-30 | 周三 | Petrified Forest→Joshua Tree | 320mi | 上午赶路，下午看 Skull Rock | Joshua Tree |\n| 2027-01-01 | 周四 | Joshua Tree→Anza-Borrego | 160mi | 上午看 Devil’s Kitchen，下午赶路 | Anza-Borrego |\n| 2027-01-02 | 周五 | Anza-Borrego→洛杉矶 | 180mi | 上午看 Shell Canyon，下午回程 | 洛杉矶 |",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T05:27:18.287+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.635423083032947,
+   "first_content_s": 0.635423083032947,
+   "total_s": 12.4242748329998,
+   "prompt_tokens": 686,
+   "output_tokens": 527,
+   "cached_tokens": 512,
+   "reasoning_tokens": 0,
+   "output_tokens_per_s": 44.703251103440316,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n| 2026-12-21 | 周一 | 洛杉矶→Joshua Tree | 135mi | 上午抵达，下午徒步 Barker Dam，看星空 | Joshua Tree |\n| 2026-12-22 | 周二 | Joshua Tree→Anza-Borrego | 160mi | 上午看 Ocotillo Wells，下午游览 Palm Canyon | Anza-Borrego |\n| 2026-12-23 | 周三 | Anza-Borrego→Petrified Forest | 320mi | 上午看 Giant Cactus Garden，下午赶路 | Holbrook |\n| 2026-12-24 | 周四 | Petrified Forest→Chiricahua | 210mi | 上午看 Giant Logs，下午徒步 Rock Formation | Chiricahua |\n| 2026-12-25 | 周五 | Chiricahua→Sedona | 280mi | 上午赶路，下午回程 5mi，看 Sunset Rock | Sedona |\n| 2026-12-26 | 周六 | Sedona | 5mi | 上午回程 5mi，下午看 Red Rock Loop | Sedona |\n| 2026-12-27 | 周日 | Sedona→Grand Canyon | 150mi | 上午赶路，下午看 Mather Point | Grand Canyon |\n| 2026-12-28 | 周一 | Grand Canyon→Grand Canyon | 5mi | 上午看 Bright Angel Trail，下午看 Desert View | Grand Canyon |\n| 2026-12-29 | 周二 | Grand Canyon→Petrified Forest | 280mi | 上午赶路，下午看 Newspaper Rock | Holbrook |\n| 2026-12-30 | 周三 | Petrified Forest→Joshua Tree | 320mi | 上午赶路，下午看 Skull Rock | Joshua Tree |\n| 2027-01-01 | 周四 | Joshua Tree→Anza-Borrego | 160mi | 上午看 Devil’s Kitchen，下午赶路 | Anza-Borrego |\n| 2027-01-02 | 周五 | Anza-Borrego→洛杉矶 | 180mi | 上午看 Shell Canyon，下午回程 | 洛杉矶 |",
+   "server_usage": {
+    "prompt_tokens": 686,
+    "completion_tokens": 527,
+    "total_tokens": 1213,
+    "input_tokens": 686,
+    "output_tokens": 527,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "time_to_first_token": 0.56,
+    "time_to_first_visible_token": 0.56,
+    "total_time": 12.36,
+    "prompt_eval_duration": 0.56,
+    "generation_duration": 11.8,
+    "prompt_tokens_per_second": 308.93,
+    "generation_tokens_per_second": 44.67
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

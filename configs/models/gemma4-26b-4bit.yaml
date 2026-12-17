@@ -1,0 +1,17 @@
+id: gemma4-26b-4bit
+name: Gemma 4 26B-A4B 4-bit
+order: 5
+role: local
+server: default
+served_model: gemma-4-26B-A4B-it-MLX-4bit
+repo: lmstudio-community/gemma-4-26B-A4B-it-MLX-4bit
+draft: z-lab/gemma-4-26B-A4B-it-DFlash
+engine: oMLX native + DFlash + F16
+omlx_settings:
+  activation_fp16_enabled: true
+  dflash_enabled: true
+  dflash_draft_model: "~/.omlx/models/z-lab/gemma-4-26B-A4B-it-DFlash"
+  dflash_draft_quant_enabled: true
+  dflash_draft_quant_weight_bits: 4
+  dflash_draft_quant_group_size: 64
+  dflash_verify_mode: "adaptive"

@@ -1,0 +1,17 @@
+{
+ "model": "flint-q4km",
+ "decision": "full",
+ "offline_trials": 10,
+ "duration_s": 32.55942766700173,
+ "parsed_days": 11,
+ "level1": "pass",
+ "unknown_places": [],
+ "reasoning_tokens": 2048,
+ "thinking_budget_kept": true,
+ "engine": "splash",
+ "output_tokens_per_s": 88.85004055434393,
+ "tools_offered": [],
+ "notes": [
+  "success: answered"
+ ]
+}

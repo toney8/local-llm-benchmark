@@ -1,0 +1,17 @@
+{
+ "model": "glm-4.7-flash-6bit",
+ "decision": "full",
+ "offline_trials": 10,
+ "duration_s": 71.44208133401116,
+ "parsed_days": 14,
+ "level1": "pass",
+ "unknown_places": [],
+ "reasoning_tokens": 2047,
+ "thinking_budget_kept": true,
+ "engine": "native",
+ "output_tokens_per_s": 37.32587442032943,
+ "tools_offered": [],
+ "notes": [
+  "success: answered"
+ ]
+}

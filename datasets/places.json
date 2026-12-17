@@ -1,0 +1,722 @@
+{
+ "los_angeles": {
+  "lat": 34.0536961,
+  "lon": -118.2429212,
+  "osm": "relation/6333145",
+  "name": "Los Angeles City Hall, 200, North Spring Street, Civic Center, Downtown, Los Angeles, Los Angeles County, California, 90012, United States",
+  "query": "Los Angeles City Hall, Los Angeles, California",
+  "geocoded_at": "2026-12-16T19:59:22+00:00"
+ },
+ "joshua_tree": {
+  "lat": 34.123375,
+  "lon": -116.3128656,
+  "osm": "relation/18380509",
+  "name": "Joshua Tree, San Bernardino County, California, United States",
+  "query": "Joshua Tree, San Bernardino County, California",
+  "geocoded_at": "2026-12-16T19:59:24+00:00"
+ },
+ "anza_borrego": {
+  "lat": 33.254858,
+  "lon": -116.3569487,
+  "osm": "relation/9242805",
+  "name": "Borrego Springs, San Diego County, California, 92004, United States",
+  "query": "Borrego Springs, California",
+  "geocoded_at": "2026-12-16T19:59:25+00:00"
+ },
+ "sedona": {
+  "lat": 34.8688613,
+  "lon": -111.7614394,
+  "osm": "relation/10693662",
+  "name": "Sedona, Coconino County, Arizona, United States",
+  "query": "Sedona, Arizona",
+  "geocoded_at": "2026-12-16T19:59:27+00:00"
+ },
+ "grand_canyon": {
+  "lat": 36.057807,
+  "lon": -112.128156,
+  "osm": "relation/8745849",
+  "name": "Grand Canyon Village, Coconino County, Arizona, United States",
+  "query": "Grand Canyon Village, Arizona",
+  "geocoded_at": "2026-12-16T19:59:28+00:00"
+ },
+ "petrified_forest": {
+  "lat": 35.0658106,
+  "lon": -109.7808824,
+  "osm": "node/366220711",
+  "name": "Painted Desert Visitor Center, Tawa Trail, Apache County, Arizona, United States",
+  "query": "Painted Desert Visitor Center, Arizona",
+  "geocoded_at": "2026-12-16T19:59:29+00:00"
+ },
+ "chiricahua": {
+  "lat": 32.0139728,
+  "lon": -109.3475406,
+  "osm": "relation/5825440",
+  "name": "Chiricahua National Park, Cochise County, Arizona, United States",
+  "query": "Chiricahua National Monument, Arizona",
+  "geocoded_at": "2026-12-16T19:59:32+00:00"
+ },
+ "twentynine_palms": {
+  "lat": 34.1356915,
+  "lon": -116.0543506,
+  "osm": "relation/13875015",
+  "name": "Twentynine Palms, San Bernardino County, California, 92278, United States",
+  "query": "Twentynine Palms, California",
+  "geocoded_at": "2026-12-16T19:59:33+00:00"
+ },
+ "yucca_valley": {
+  "lat": 34.1236205,
+  "lon": -116.4139839,
+  "osm": "relation/16820402",
+  "name": "Yucca Valley, San Bernardino County, California, United States",
+  "query": "Yucca Valley, California",
+  "geocoded_at": "2026-12-16T19:59:34+00:00"
+ },
+ "palm_springs": {
+  "lat": 33.8246269,
+  "lon": -116.540303,
+  "osm": "relation/2866485",
+  "name": "Palm Springs, Riverside County, California, United States",
+  "query": "Palm Springs, California",
+  "geocoded_at": "2026-12-16T19:59:36+00:00"
+ },
+ "palm_desert": {
+  "lat": 33.7288179,
+  "lon": -116.382571,
+  "osm": "relation/2866010",
+  "name": "Palm Desert, Riverside County, California, United States",
+  "query": "Palm Desert, California",
+  "geocoded_at": "2026-12-16T19:59:38+00:00"
+ },
+ "indio": {
+  "lat": 33.7192808,
+  "lon": -116.2188054,
+  "osm": "relation/2632192",
+  "name": "Indio, Riverside County, California, United States",
+  "query": "Indio, California",
+  "geocoded_at": "2026-12-16T19:59:39+00:00"
+ },
+ "coachella": {
+  "lat": 33.6794956,
+  "lon": -116.17628,
+  "osm": "relation/2530671",
+  "name": "Coachella, Riverside County, California, 92236, United States",
+  "query": "Coachella, California",
+  "geocoded_at": "2026-12-16T19:59:41+00:00"
+ },
+ "san_diego": {
+  "lat": 32.7157062,
+  "lon": -117.1638284,
+  "osm": "relation/253832",
+  "name": "San Diego, San Diego County, California, United States",
+  "query": "San Diego, California",
+  "geocoded_at": "2026-12-16T19:59:42+00:00"
+ },
+ "julian": {
+  "lat": 33.0739633,
+  "lon": -116.5878464,
+  "osm": "relation/15533935",
+  "name": "Julian, San Diego County, California, United States",
+  "query": "Julian, San Diego County, California",
+  "geocoded_at": "2026-12-16T19:59:44+00:00"
+ },
+ "temecula": {
+  "lat": 33.4946353,
+  "lon": -117.147366,
+  "osm": "relation/3866463",
+  "name": "Temecula, Riverside County, California, United States",
+  "query": "Temecula, California",
+  "geocoded_at": "2026-12-16T19:59:46+00:00"
+ },
+ "riverside": {
+  "lat": 33.9732079,
+  "lon": -117.3730926,
+  "osm": "relation/11051996",
+  "name": "Riverside, Riverside County, California, United States",
+  "query": "Riverside, California",
+  "geocoded_at": "2026-12-16T19:59:47+00:00"
+ },
+ "ontario_ca": {
+  "lat": 34.0308819,
+  "lon": -117.6106533,
+  "osm": "relation/11066252",
+  "name": "Ontario, San Bernardino County, California, United States",
+  "query": "Ontario, California",
+  "geocoded_at": "2026-12-16T19:59:51+00:00"
+ },
+ "barstow": {
+  "lat": 34.8986215,
+  "lon": -117.0244313,
+  "osm": "relation/4291960",
+  "name": "Barstow, San Bernardino County, California, United States",
+  "query": "Barstow, California",
+  "geocoded_at": "2026-12-16T19:59:52+00:00"
+ },
+ "needles": {
+  "lat": 34.8383236,
+  "lon": -114.603872,
+  "osm": "relation/111815",
+  "name": "Needles, San Bernardino County, California, United States",
+  "query": "Needles, California",
+  "geocoded_at": "2026-12-16T19:59:54+00:00"
+ },
+ "blythe": {
+  "lat": 33.6134767,
+  "lon": -114.5937537,
+  "osm": "relation/111975",
+  "name": "Blythe, Riverside County, California, United States",
+  "query": "Blythe, California",
+  "geocoded_at": "2026-12-16T19:59:55+00:00"
+ },
+ "el_centro": {
+  "lat": 32.792,
+  "lon": -115.563051,
+  "osm": "relation/112201",
+  "name": "El Centro, Imperial County, California, 92243, United States",
+  "query": "El Centro, California",
+  "geocoded_at": "2026-12-16T19:59:57+00:00"
+ },
+ "brawley": {
+  "lat": 32.9786566,
+  "lon": -115.530267,
+  "osm": "relation/112209",
+  "name": "Brawley, Imperial County, California, 92227, United States",
+  "query": "Brawley, California",
+  "geocoded_at": "2026-12-16T19:59:58+00:00"
+ },
+ "victorville": {
+  "lat": 34.5361067,
+  "lon": -117.2911565,
+  "osm": "relation/111840",
+  "name": "Victorville, San Bernardino County, California, United States",
+  "query": "Victorville, California",
+  "geocoded_at": "2026-12-16T20:00:00+00:00"
+ },
+ "yuma": {
+  "lat": 32.7210307,
+  "lon": -114.6203217,
+  "osm": "relation/16326705",
+  "name": "Yuma, Yuma County, Arizona, United States",
+  "query": "Yuma, Arizona",
+  "geocoded_at": "2026-12-16T20:00:01+00:00"
+ },
+ "gila_bend": {
+  "lat": 32.9476184,
+  "lon": -112.7144993,
+  "osm": "relation/110801",
+  "name": "Gila Bend, Maricopa County, Arizona, 85337, United States",
+  "query": "Gila Bend, Arizona",
+  "geocoded_at": "2026-12-16T20:00:03+00:00"
+ },
+ "quartzsite": {
+  "lat": 33.6669903,
+  "lon": -114.21681,
+  "osm": "relation/18149837",
+  "name": "Quartzsite, La Paz County, Arizona, United States",
+  "query": "Quartzsite, Arizona",
+  "geocoded_at": "2026-12-16T20:00:04+00:00"
+ },
+ "parker": {
+  "lat": 34.1498408,
+  "lon": -114.28896,
+  "osm": "relation/110685",
+  "name": "Parker, La Paz County, Arizona, 85344, United States",
+  "query": "Parker, Arizona",
+  "geocoded_at": "2026-12-16T20:00:06+00:00"
+ },
+ "lake_havasu": {
+  "lat": 34.4755537,
+  "lon": -114.3285898,
+  "osm": "relation/253596",
+  "name": "Lake Havasu City, Mohave County, Arizona, United States",
+  "query": "Lake Havasu City, Arizona",
+  "geocoded_at": "2026-12-16T20:00:07+00:00"
+ },
+ "kingman": {
+  "lat": 35.1895921,
+  "lon": -114.0532996,
+  "osm": "relation/15847618",
+  "name": "Kingman, Mohave County, Arizona, United States",
+  "query": "Kingman, Arizona",
+  "geocoded_at": "2026-12-16T20:00:09+00:00"
+ },
+ "bullhead_city": {
+  "lat": 35.1449998,
+  "lon": -114.5627804,
+  "osm": "relation/6695742",
+  "name": "Bullhead City, Mohave County, Arizona, United States",
+  "query": "Bullhead City, Arizona",
+  "geocoded_at": "2026-12-16T20:00:10+00:00"
+ },
+ "laughlin": {
+  "lat": 35.114572,
+  "lon": -114.7039223,
+  "osm": "relation/170137",
+  "name": "Laughlin, Laughlin Township, Clark County, Nevada, United States",
+  "query": "Laughlin, Nevada",
+  "geocoded_at": "2026-12-16T20:00:12+00:00"
+ },
+ "las_vegas": {
+  "lat": 36.1674263,
+  "lon": -115.1484131,
+  "osm": "relation/170117",
+  "name": "Las Vegas, Clark County, Nevada, United States",
+  "query": "Las Vegas, Nevada",
+  "geocoded_at": "2026-12-16T20:00:17+00:00"
+ },
+ "williams": {
+  "lat": 35.2508504,
+  "lon": -112.187294,
+  "osm": "relation/6022701",
+  "name": "Williams, Coconino County, Arizona, United States",
+  "query": "Williams, Arizona",
+  "geocoded_at": "2026-12-16T20:00:19+00:00"
+ },
+ "flagstaff": {
+  "lat": 35.1987522,
+  "lon": -111.651822,
+  "osm": "relation/110844",
+  "name": "Flagstaff, Coconino County, Arizona, United States",
+  "query": "Flagstaff, Arizona",
+  "geocoded_at": "2026-12-16T20:00:20+00:00"
+ },
+ "tusayan": {
+  "lat": 35.9735954,
+  "lon": -112.126556,
+  "osm": "relation/8745848",
+  "name": "Tusayan, Coconino County, Arizona, United States",
+  "query": "Tusayan, Arizona",
+  "geocoded_at": "2026-12-16T20:00:22+00:00"
+ },
+ "cameron": {
+  "lat": 35.8493135,
+  "lon": -111.4153876,
+  "osm": "relation/8136365",
+  "name": "Cameron, Coconino County, Arizona, United States",
+  "query": "Cameron, Arizona",
+  "geocoded_at": "2026-12-16T20:00:25+00:00"
+ },
+ "page": {
+  "lat": 36.9148305,
+  "lon": -111.457294,
+  "osm": "relation/8274663",
+  "name": "Page, Coconino County, Arizona, United States",
+  "query": "Page, Arizona",
+  "geocoded_at": "2026-12-16T20:00:27+00:00"
+ },
+ "winslow": {
+  "lat": 35.0241984,
+  "lon": -110.6973463,
+  "osm": "relation/6836388",
+  "name": "Winslow, Navajo County, Arizona, 86047, United States",
+  "query": "Winslow, Arizona",
+  "geocoded_at": "2026-12-16T20:00:28+00:00"
+ },
+ "holbrook": {
+  "lat": 34.9037105,
+  "lon": -110.1593261,
+  "osm": "relation/6836380",
+  "name": "Holbrook, Navajo County, Arizona, 86025, United States",
+  "query": "Holbrook, Arizona",
+  "geocoded_at": "2026-12-16T20:00:30+00:00"
+ },
+ "st_johns": {
+  "lat": 34.5016065,
+  "lon": -109.3761198,
+  "osm": "relation/11833242",
+  "name": "St. Johns, Saint Johns, Apache County, Arizona, 85936, United States",
+  "query": "St. Johns, Arizona",
+  "geocoded_at": "2026-12-16T20:00:31+00:00"
+ },
+ "springerville": {
+  "lat": 34.1340599,
+  "lon": -109.286008,
+  "osm": "relation/6835813",
+  "name": "Springerville, Apache County, Arizona, United States",
+  "query": "Springerville, Arizona",
+  "geocoded_at": "2026-12-16T20:00:33+00:00"
+ },
+ "show_low": {
+  "lat": 34.2542084,
+  "lon": -110.029832,
+  "osm": "relation/110732",
+  "name": "Show Low, Navajo County, Arizona, 85901, United States",
+  "query": "Show Low, Arizona",
+  "geocoded_at": "2026-12-16T20:00:35+00:00"
+ },
+ "pinetop": {
+  "lat": 34.1448702,
+  "lon": -109.9584743,
+  "osm": "relation/17150754",
+  "name": "Pinetop-Lakeside, Navajo County, Arizona, 85929, United States",
+  "query": "Pinetop-Lakeside, Arizona",
+  "geocoded_at": "2026-12-16T20:00:36+00:00"
+ },
+ "payson": {
+  "lat": 34.2406479,
+  "lon": -111.323026,
+  "osm": "relation/6836418",
+  "name": "Payson, Gila County, Arizona, 85072, United States",
+  "query": "Payson, Arizona",
+  "geocoded_at": "2026-12-16T20:00:38+00:00"
+ },
+ "globe": {
+  "lat": 33.3959139,
+  "lon": -110.7871744,
+  "osm": "relation/110723",
+  "name": "Globe, Gila County, Arizona, United States",
+  "query": "Globe, Arizona",
+  "geocoded_at": "2026-12-16T20:00:39+00:00"
+ },
+ "safford": {
+  "lat": 32.8332254,
+  "lon": -109.7131818,
+  "osm": "relation/6835385",
+  "name": "Safford, Graham County, Arizona, United States",
+  "query": "Safford, Arizona",
+  "geocoded_at": "2026-12-16T20:00:40+00:00"
+ },
+ "clifton": {
+  "lat": 33.0508966,
+  "lon": -109.296182,
+  "osm": "relation/18152315",
+  "name": "Clifton, Greenlee County, Arizona, 85540, United States",
+  "query": "Clifton, Arizona",
+  "geocoded_at": "2026-12-16T20:00:42+00:00"
+ },
+ "willcox": {
+  "lat": 32.2529138,
+  "lon": -109.8315759,
+  "osm": "node/1989023349",
+  "name": "Willcox, Cochise County, Arizona, 85643, United States",
+  "query": "Willcox, Arizona",
+  "geocoded_at": "2026-12-16T20:00:43+00:00"
+ },
+ "benson": {
+  "lat": 31.9679895,
+  "lon": -110.2943314,
+  "osm": "relation/110671",
+  "name": "Benson, Cochise County, Arizona, United States",
+  "query": "Benson, Arizona",
+  "geocoded_at": "2026-12-16T20:00:45+00:00"
+ },
+ "bisbee": {
+  "lat": 31.4417165,
+  "lon": -109.9159946,
+  "osm": "relation/6833664",
+  "name": "Bisbee, Cochise County, Arizona, 85603, United States",
+  "query": "Bisbee, Arizona",
+  "geocoded_at": "2026-12-16T20:00:47+00:00"
+ },
+ "tombstone": {
+  "lat": 31.714229,
+  "lon": -110.0652028,
+  "osm": "relation/13574169",
+  "name": "Tombstone, Cochise County, Arizona, 85638, United States",
+  "query": "Tombstone, Arizona",
+  "geocoded_at": "2026-12-16T20:00:49+00:00"
+ },
+ "douglas": {
+  "lat": 31.3449858,
+  "lon": -109.5544851,
+  "osm": "relation/110675",
+  "name": "Douglas, Cochise County, Arizona, United States",
+  "query": "Douglas, Arizona",
+  "geocoded_at": "2026-12-16T20:00:52+00:00"
+ },
+ "sierra_vista": {
+  "lat": 31.5647691,
+  "lon": -110.2742994,
+  "osm": "relation/110679",
+  "name": "Sierra Vista, Cochise County, Arizona, United States",
+  "query": "Sierra Vista, Arizona",
+  "geocoded_at": "2026-12-16T20:00:54+00:00"
+ },
+ "tucson": {
+  "lat": 32.2228765,
+  "lon": -110.974847,
+  "osm": "relation/253824",
+  "name": "Tucson, Pima County, Arizona, United States",
+  "query": "Tucson, Arizona",
+  "geocoded_at": "2026-12-16T20:00:56+00:00"
+ },
+ "casa_grande": {
+  "lat": 32.8772834,
+  "lon": -111.7536818,
+  "osm": "relation/110768",
+  "name": "Casa Grande, Pinal County, Arizona, United States",
+  "query": "Casa Grande, Arizona",
+  "geocoded_at": "2026-12-16T20:00:58+00:00"
+ },
+ "phoenix": {
+  "lat": 33.4484367,
+  "lon": -112.074141,
+  "osm": "relation/111257",
+  "name": "Phoenix, Maricopa County, Arizona, United States",
+  "query": "Phoenix, Arizona",
+  "geocoded_at": "2026-12-16T20:01:00+00:00"
+ },
+ "scottsdale": {
+  "lat": 33.5967034,
+  "lon": -111.8910185,
+  "osm": "relation/110826",
+  "name": "Scottsdale, Maricopa County, Arizona, United States",
+  "query": "Scottsdale, Arizona",
+  "geocoded_at": "2026-12-16T20:01:02+00:00"
+ },
+ "tempe": {
+  "lat": 33.3863214,
+  "lon": -111.9264368,
+  "osm": "relation/110833",
+  "name": "Tempe, Maricopa County, Arizona, United States",
+  "query": "Tempe, Arizona",
+  "geocoded_at": "2026-12-16T20:01:04+00:00"
+ },
+ "mesa": {
+  "lat": 33.4154636,
+  "lon": -111.7361591,
+  "osm": "relation/110815",
+  "name": "Mesa, Maricopa County, Arizona, United States",
+  "query": "Mesa, Arizona",
+  "geocoded_at": "2026-12-16T20:01:06+00:00"
+ },
+ "prescott": {
+  "lat": 34.539984,
+  "lon": -112.468812,
+  "osm": "relation/11000241",
+  "name": "Prescott, Yavapai County, Arizona, United States",
+  "query": "Prescott, Arizona",
+  "geocoded_at": "2026-12-16T20:01:07+00:00"
+ },
+ "cottonwood": {
+  "lat": 34.7475612,
+  "lon": -112.0272397,
+  "osm": "relation/11000110",
+  "name": "Cottonwood, Yavapai County, Arizona, 86236, United States",
+  "query": "Cottonwood, Arizona",
+  "geocoded_at": "2026-12-16T20:01:09+00:00"
+ },
+ "camp_verde": {
+  "lat": 34.5636358,
+  "lon": -111.854317,
+  "osm": "relation/10993802",
+  "name": "Camp Verde, Yavapai County, Arizona, 86322, United States",
+  "query": "Camp Verde, Arizona",
+  "geocoded_at": "2026-12-16T20:01:11+00:00"
+ },
+ "wickenburg": {
+  "lat": 33.9680962,
+  "lon": -112.730135,
+  "osm": "relation/110839",
+  "name": "Wickenburg, Maricopa County, Arizona, United States",
+  "query": "Wickenburg, Arizona",
+  "geocoded_at": "2026-12-16T20:01:12+00:00"
+ },
+ "lordsburg": {
+  "lat": 32.3504143,
+  "lon": -108.708434,
+  "osm": "relation/171208",
+  "name": "Lordsburg, Hidalgo County, New Mexico, 88045, United States",
+  "query": "Lordsburg, New Mexico",
+  "geocoded_at": "2026-12-16T20:01:14+00:00"
+ },
+ "gallup": {
+  "lat": 35.5283506,
+  "lon": -108.743907,
+  "osm": "relation/171269",
+  "name": "Gallup, McKinley County, New Mexico, 87301, United States",
+  "query": "Gallup, New Mexico",
+  "geocoded_at": "2026-12-16T20:01:16+00:00"
+ },
+ "el_paso": {
+  "lat": 31.7601001,
+  "lon": -106.4870476,
+  "osm": "relation/113919",
+  "name": "El Paso, El Paso County, Texas, United States",
+  "query": "El Paso, Texas",
+  "geocoded_at": "2026-12-16T20:01:18+00:00"
+ },
+ "san_bernardino": {
+  "lat": 34.1042275,
+  "lon": -117.2923722,
+  "osm": "node/9920068340",
+  "name": "San Bernardino City Hall, 290, North D Street, San Bernardino, San Bernardino County, California, 92401, United States",
+  "query": "San Bernardino City Hall, San Bernardino, California",
+  "geocoded_at": "2026-12-16T20:02:47+00:00"
+ },
+ "salton_city": {
+  "lat": 33.2966728,
+  "lon": -115.958556,
+  "osm": "relation/18375909",
+  "name": "Salton City, Imperial County, California, 92275, United States",
+  "query": "Salton City, California",
+  "geocoded_at": "2026-12-16T20:26:20+00:00"
+ },
+ "santa_barbara": {
+  "lat": 34.4221319,
+  "lon": -119.702667,
+  "osm": "relation/112224",
+  "name": "Santa Barbara, Santa Barbara County, California, United States",
+  "query": "Santa Barbara, California",
+  "geocoded_at": "2026-12-17T02:50:38+00:00"
+ },
+ "oxnard": {
+  "lat": 34.1976308,
+  "lon": -119.180381,
+  "osm": "relation/112583",
+  "name": "Oxnard, Ventura County, California, United States",
+  "query": "Oxnard, California",
+  "geocoded_at": "2026-12-17T02:50:40+00:00"
+ },
+ "bakersfield": {
+  "lat": 35.3738712,
+  "lon": -119.019463,
+  "osm": "relation/113006",
+  "name": "Bakersfield, Kern County, California, United States",
+  "query": "Bakersfield, California",
+  "geocoded_at": "2026-12-17T02:50:43+00:00"
+ },
+ "baker": {
+  "lat": 35.275455,
+  "lon": -116.0694137,
+  "osm": "relation/18392799",
+  "name": "Baker, San Bernardino County, California, United States",
+  "query": "Baker, San Bernardino County, California",
+  "geocoded_at": "2026-12-17T02:50:44+00:00"
+ },
+ "bishop": {
+  "lat": 37.363679,
+  "lon": -118.39524,
+  "osm": "relation/11062336",
+  "name": "Bishop, Inyo County, California, United States",
+  "query": "Bishop, California",
+  "geocoded_at": "2026-12-17T02:50:46+00:00"
+ },
+ "san_jacinto": {
+  "lat": 33.7812843,
+  "lon": -116.9591757,
+  "osm": "relation/11112140",
+  "name": "San Jacinto, Riverside County, California, United States",
+  "query": "San Jacinto, California",
+  "geocoded_at": "2026-12-17T02:50:49+00:00"
+ },
+ "chandler": {
+  "lat": 33.2879869,
+  "lon": -111.8415178,
+  "osm": "relation/110798",
+  "name": "Chandler, Maricopa County, Arizona, United States",
+  "query": "Chandler, Arizona",
+  "geocoded_at": "2026-12-17T02:50:51+00:00"
+ },
+ "queen_creek": {
+  "lat": 33.2483858,
+  "lon": -111.634158,
+  "osm": "relation/110824",
+  "name": "Queen Creek, Maricopa County, Arizona, United States",
+  "query": "Queen Creek, Arizona",
+  "geocoded_at": "2026-12-17T02:50:52+00:00"
+ },
+ "apache_junction": {
+  "lat": 33.386927,
+  "lon": -111.546622,
+  "osm": "relation/110779",
+  "name": "Apache Junction, Pinal County, Arizona, United States",
+  "query": "Apache Junction, Arizona",
+  "geocoded_at": "2026-12-17T02:50:54+00:00"
+ },
+ "jerome": {
+  "lat": 34.7489107,
+  "lon": -112.1137716,
+  "osm": "relation/6741063",
+  "name": "Jerome, Yavapai County, Arizona, 86331, United States",
+  "query": "Jerome, Arizona",
+  "geocoded_at": "2026-12-17T02:50:56+00:00"
+ },
+ "seligman": {
+  "lat": 35.325434,
+  "lon": -112.8508201,
+  "osm": "relation/18152665",
+  "name": "Seligman, Yavapai County, Arizona, United States",
+  "query": "Seligman, Arizona",
+  "geocoded_at": "2026-12-17T02:50:57+00:00"
+ },
+ "oatman": {
+  "lat": 35.0263915,
+  "lon": -114.383569,
+  "osm": "node/150967140",
+  "name": "Oatman, Mohave County, Arizona, 86433, United States",
+  "query": "Oatman, Arizona",
+  "geocoded_at": "2026-12-17T02:50:59+00:00"
+ },
+ "san_simon": {
+  "lat": 32.2665117,
+  "lon": -109.2270613,
+  "osm": "node/151948552",
+  "name": "San Simon, Cochise County, Arizona, United States",
+  "query": "San Simon, Arizona",
+  "geocoded_at": "2026-12-17T02:51:00+00:00"
+ },
+ "springdale": {
+  "lat": 37.1888714,
+  "lon": -112.998551,
+  "osm": "relation/198782",
+  "name": "Springdale, Washington County, Utah, 84767, United States",
+  "query": "Springdale, Utah",
+  "geocoded_at": "2026-12-17T02:51:01+00:00"
+ },
+ "albuquerque": {
+  "lat": 35.0841034,
+  "lon": -106.650985,
+  "osm": "relation/171262",
+  "name": "Albuquerque, Bernalillo County, New Mexico, United States",
+  "query": "Albuquerque, New Mexico",
+  "geocoded_at": "2026-12-17T02:51:03+00:00"
+ },
+ "santa_fe": {
+  "lat": 35.6876096,
+  "lon": -105.938456,
+  "osm": "relation/171264",
+  "name": "Santa Fe, Santa Fe County, New Mexico, United States",
+  "query": "Santa Fe, New Mexico",
+  "geocoded_at": "2026-12-17T02:51:04+00:00"
+ },
+ "las_cruces": {
+  "lat": 32.3140354,
+  "lon": -106.779807,
+  "osm": "relation/171260",
+  "name": "Las Cruces, Doña Ana County, New Mexico, United States",
+  "query": "Las Cruces, New Mexico",
+  "geocoded_at": "2026-12-17T02:51:06+00:00"
+ },
+ "san_luis_obispo": {
+  "lat": 35.282801,
+  "lon": -120.662587,
+  "osm": "node/368171730",
+  "name": "San Luis Obispo City Hall, 990, Osos Street, Downtown, San Luis Obispo, San Luis Obispo County, California, 93410, United States",
+  "query": "San Luis Obispo City Hall, California",
+  "geocoded_at": "2026-12-17T02:52:13+00:00"
+ },
+ "imperial": {
+  "lat": 32.8436169,
+  "lon": -115.569599,
+  "osm": "node/368171694",
+  "name": "Imperial City Hall, East 4th Street, Imperial, Imperial County, California, 92243, United States",
+  "query": "Imperial City Hall, Imperial, California",
+  "geocoded_at": "2026-12-17T02:52:14+00:00"
+ },
+ "taos": {
+  "lat": 36.4072377,
+  "lon": -105.573284,
+  "osm": "relation/171267",
+  "name": "Taos, Taos County, New Mexico, 87571, United States",
+  "query": "Taos, New Mexico",
+  "geocoded_at": "2026-12-17T06:31:40+00:00"
+ },
+ "silver_city": {
+  "lat": 32.7711825,
+  "lon": -108.2764164,
+  "osm": "relation/171287",
+  "name": "Silver City, Grant County, New Mexico, United States",
+  "query": "Silver City, New Mexico",
+  "geocoded_at": "2026-12-17T06:31:41+00:00"
+ }
+}

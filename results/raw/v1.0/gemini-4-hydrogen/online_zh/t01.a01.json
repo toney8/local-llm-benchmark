@@ -1,0 +1,185 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemini-4-hydrogen__online_zh__t01__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemini-4-hydrogen",
+  "name": "Gemini 4 Hydrogen",
+  "role": "cloud",
+  "server": {
+   "kind": "openai",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "keychain": "llm-bench-gemini"
+  },
+  "served_model": "gemini-4-hydrogen",
+  "engine": "Google AI Studio, free tier",
+  "order": 20,
+  "repo": null,
+  "draft": null,
+  "omlx_settings": {},
+  "overrides": {
+   "extra_body": {
+    "google": {
+     "thinking_config": {
+      "thinking_budget": 2048
+     }
+    }
+   }
+  },
+  "drop": [
+   "top_k",
+   "thinking_budget",
+   "reasoning_effort"
+  ]
+ },
+ "group": "online_zh",
+ "trial": 1,
+ "attempt": 1,
+ "preview": false,
+ "status": "transport_failure",
+ "reason": "HTTP 400: [{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and missing thought_signature may lead to degraded model performance. Additional data, function call `default_api:web_search` , position ",
+ "prompt_file": "zh_online.txt",
+ "prompt_sha256": "877864ffc8d65739ca0b6f4df857f2d8f5050053b21e3e8937a421a3367886d4",
+ "system_prompt_sha256": "9ae1ca956e4cb9074db1d1fa7f9eb66102b6d8c767a885b03c29881d6ff74276",
+ "tools_offered": [
+  "web_extract",
+  "web_search"
+ ],
+ "generation": {
+  "model": "gemini-4-hydrogen",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 6144,
+  "extra_body": {
+   "google": {
+    "thinking_config": {
+     "thinking_budget": 2048
+    }
+   }
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 1,
+  "timed_out": false,
+  "stderr_tail": "function call `default_api:web_search` , position \n2026-12-17 04:21:38,726 ERROR agent.conversation_loop: Non-retryable client error: Error code: 400 - [{'error': {'code': 400, 'message': 'Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and missing thought_signature may lead to degraded model performance. Additional data, function call `default_api:web_search` , position 2. Please refer to https://aistudio.google.com/docs/thought-signatures for more details.', 'status': 'INVALID_ARGUMENT'}}]\n\nsession_id: local-3d53334ce9fb82eca6c05e03311a14e8038ae8768d2bbf881a93a105036c2e2f\ns6-rc: info: service legacy-services: stopping\ns6-rc: info: service legacy-services successfully stopped\ns6-rc: info: service profile-gateways: stopping\ns6-rc: info: service main-hermes: stopping\ns6-rc: info: service dashboard: stopping\ns6-rc: info: service dashboard successfully stopped\ns6-rc: info: service main-hermes successfully stopped\n2026-12-17 04:21:39,085 WARNING gateway.run: Shutdown context: signal=SIGTERM under_systemd=no supervisor=none parent_pid=234 parent_name=s6-supervise loadavg_1m=0.62\ns6-rc: info: service profile-gateways successfully stopped\ns6-rc: info: service legacy-cont-init: stopping\ns6-rc: info: service legacy-cont-init successfully stopped\ns6-rc: info: service fix-attrs: stopping\ns6-rc: info: service fix-attrs successfully stopped\ns6-rc: warning: service s6rc-oneshot-runner is marked as essential, not stopping it\n"
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T04:20:48.738+00:00",
+ "finished_at": "2026-12-17T04:21:42.903+00:00",
+ "agent_duration_s": 53.923666666960344,
+ "model_duration_s": 10.853307582030538,
+ "answer": "custom rejected this request as malformed, so the model didn't answer. Start a clean session with /new or switch models with /model; if it keeps happening, run `hermes doctor`.\n\nProvider said: HTTP 400: [{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and missing thought_signature may lead to degraded model performance. Additional data, function call `default_api:web_search` , position\n\nThis turn did not complete. Some actions may already have run; verify their effects before resending.",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T04:21:20.900+00:00",
+   "http_status": 503,
+   "error": "[{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]",
+   "finish_reason": null,
+   "ttft_s": null,
+   "first_content_s": null,
+   "total_s": 2.405317416007165,
+   "prompt_tokens": null,
+   "output_tokens": null,
+   "cached_tokens": null,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {}
+  },
+  {
+   "index": 1,
+   "started_at": "2026-12-17T04:21:23.374+00:00",
+   "http_status": 503,
+   "error": "[{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]",
+   "finish_reason": null,
+   "ttft_s": null,
+   "first_content_s": null,
+   "total_s": 2.947964833001606,
+   "prompt_tokens": null,
+   "output_tokens": null,
+   "cached_tokens": null,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {}
+  },
+  {
+   "index": 2,
+   "started_at": "2026-12-17T04:21:29.014+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 3.533905958000105,
+   "first_content_s": null,
+   "total_s": 5.307865041017067,
+   "prompt_tokens": 2323,
+   "output_tokens": 766,
+   "cached_tokens": null,
+   "reasoning_tokens": 571,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_searchweb_searchweb_searchweb_searchweb_searchweb_search",
+     "arguments": "{\"limit\":3,\"query\":\"driving time Los Angeles to Anza Borrego Borrego Springs\"}{\"query\":\"driving time Borrego Springs to Joshua Tree\",\"limit\":3}{\"limit\":3,\"query\":\"driving time Joshua Tree to Lake Havasu City to Sedona\"}{\"limit\":3,\"query\":\"driving time Grand Canyon Village to Petrified Forest National Park\"}{\"limit\":3,\"query\":\"driving time Holbrook AZ to Chiricahua National Monument\"}{\"query\":\"driving time Chiricahua National Monument to Tucson to Yuma to Los Angeles\",\"limit\":3}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 195,
+    "prompt_tokens": 2323,
+    "total_tokens": 3089
+   }
+  },
+  {
+   "index": 3,
+   "started_at": "2026-12-17T04:21:38.393+00:00",
+   "http_status": 400,
+   "error": "[{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and missing thought_signature may lead to degraded model performance. Additional data, function call `default_api:web_search` , position 2. Please refer to https://aistudio.google.com/docs/thought-signatures for more details.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n]",
+   "finish_reason": null,
+   "ttft_s": null,
+   "first_content_s": null,
+   "total_s": 0.19216029200470075,
+   "prompt_tokens": null,
+   "output_tokens": null,
+   "cached_tokens": null,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {}
+  }
+ ],
+ "tool_result_sha256": [
+  "bf6aabfb37cb6af5f39e252b2566be86c48bde6fd58683c7db3dbc859afc010b",
+  "929001894b0389e65e2e7bbc87cfa5c04cc7f7a1a4af8512f0acd6427ae727cc",
+  "e4bd8bd46e00bb9b4cc2da7de28b93e4d67767af230d1957092354c02035d7aa",
+  "02677034b88b0dfd56c92361bbf2b686704498a81e5d9cf7d650147fb6feb907",
+  "bda2996ba63636c9e069df16b6c9658650b5037e6d22d171b5644429c2aec95f",
+  "22efc7f0522673452a0159d195b991f9d8b41378c7a918700b468bf70146f653"
+ ]
+}

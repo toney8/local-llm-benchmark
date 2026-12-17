@@ -1,0 +1,19 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "decision": "full",
+ "offline_trials": 5,
+ "duration_s": 6.3503687079646625,
+ "parsed_days": 14,
+ "level1": "fail",
+ "unknown_places": [
+  "安沙波烈哥"
+ ],
+ "reasoning_tokens": null,
+ "thinking_budget_kept": null,
+ "engine": null,
+ "output_tokens_per_s": 373.0304659974425,
+ "tools_offered": [],
+ "notes": [
+  "success: answered"
+ ]
+}

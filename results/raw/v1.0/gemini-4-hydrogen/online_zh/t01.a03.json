@@ -1,0 +1,204 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemini-4-hydrogen__online_zh__t01__a03",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemini-4-hydrogen",
+  "name": "Gemini 4 Hydrogen",
+  "role": "cloud",
+  "server": {
+   "kind": "openai",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "keychain": "llm-bench-gemini"
+  },
+  "served_model": "gemini-4-hydrogen",
+  "engine": "Google AI Studio, free tier",
+  "order": 20,
+  "repo": null,
+  "draft": null,
+  "omlx_settings": {},
+  "overrides": {
+   "extra_body": {
+    "google": {
+     "thinking_config": {
+      "thinking_budget": 2048
+     }
+    }
+   }
+  },
+  "drop": [
+   "top_k",
+   "thinking_budget",
+   "reasoning_effort"
+  ]
+ },
+ "group": "online_zh",
+ "trial": 1,
+ "attempt": 3,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_online.txt",
+ "prompt_sha256": "877864ffc8d65739ca0b6f4df857f2d8f5050053b21e3e8937a421a3367886d4",
+ "system_prompt_sha256": "9ae1ca956e4cb9074db1d1fa7f9eb66102b6d8c767a885b03c29881d6ff74276",
+ "tools_offered": [
+  "web_extract",
+  "web_search"
+ ],
+ "generation": {
+  "model": "gemini-4-hydrogen",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 6144,
+  "extra_body": {
+   "google": {
+    "thinking_config": {
+     "thinking_budget": 2048
+    }
+   }
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T06:22:24.046+00:00",
+ "finished_at": "2026-12-17T06:24:38.400+00:00",
+ "agent_duration_s": 133.9972536249552,
+ "model_duration_s": 100.58119904098567,
+ "answer": "以下为您规划的 2026/12/21 - 2027/01/03 美西与亚利桑那环线自驾行程。全线为顺时针/逆时针结合的闭环（LA -> Joshua Tree -> Anza-Borrego -> Chiricahua -> Petrified Forest -> Grand Canyon -> Sedona -> LA），不走回头路，且将较长的山路与返程路段拆分，确保每天车程控制在 1 至 4 小时以内，适合老人和小孩。\n\n日期        星期  出发地 → 目的地                     大致车程    主要安排                                                      住宿地点\n--------------------------------------------------------------------------------------------------------------------------------------------------\n2026/12/21  周一  Los Angeles → Joshua Tree           约 2.5 小时 下午进 Joshua Tree 国家公园西门，逛仙人掌花园、Keys View 看日落   Twentynine Palms / Joshua Tree\n2026/12/22  周二  Joshua Tree → Borrego Springs       约 2.5 小时 上午可顺道逛 Palm Springs，下午抵达 Anza-Borrego 看沙漠巨型金属雕塑 Borrego Springs\n2026/12/23  周三  Borrego Springs → Yuma              约 2.5 小时 上午游览 Anza-Borrego 游客中心与平缓步道，下午前往 Yuma 休息       Yuma, AZ\n2026/12/24  周四  Yuma → Tucson                       约 3.5 小时 下午抵达图森，游览 Saguaro 国家公园西区（巨人柱仙人掌），平安夜晚餐 Tucson, AZ\n2026/12/25  周五  Tucson → Willcox (Chiricahua)       约 2 小时   游览 Chiricahua 国家保护区，走 Bonita Canyon 景观公路与 Massai Point Willcox, AZ\n2026/12/26  周六  Willcox → Show Low                  约 3.5 小时 走 US-191/US-60 经 Salt River Canyon 观景台休息，抵达松林小镇放松   Show Low, AZ\n2026/12/27  周日  Show Low → Holbrook (Petrified Forest) 约 1 小时 游览石化林国家公园（Crystal Forest、Blue Mesa、彩绘沙漠）及 66 号公路 Holbrook / Winslow, AZ\n2026/12/28  周一  Holbrook → Grand Canyon South Rim   约 2.5 小时 经 Flagstaff 抵达大峡谷南缘，下午沿 Desert View Drive 看观景台与日落 Grand Canyon Village / Tusayan\n2026/12/29  周二  Grand Canyon South Rim（全天）      园区短途    上午看日出、走平坦的 Rim Trail（推车/老人友好），下午游客中心轻松游览 Grand Canyon Village / Tusayan\n2026/12/30  周三  Grand Canyon → Sedona               约 2 小时   走 Oak Creek Canyon 景观公路（AZ-89A）到 Sedona，逛 Tlaquepaque 艺术村 Sedona, AZ\n2026/12/31  周四  Sedona（全天）                      本地 <1小时 上午走红岩景观公路、Bell Rock 散步、圣十字教堂，晚上在 Sedona 跨年  Sedona, AZ\n2027/01/01  周五  Sedona → Needles                    约 3.5-4小时 经 66 号公路怀旧小镇（Seligman / Kingman）打卡，傍晚抵达加州边境小镇  Needles, CA\n2027/01/02  周六  Needles → Barstow                   约 2.5 小时 沿 I-40 轻松西行，下午在 Barstow 奥特莱斯购物或酒店休息              Barstow, CA\n2027/01/03  周日  Barstow → Los Angeles               约 2 小时   上午出发，中午前后回到洛杉矶，避开周日下午返程高峰                   回到洛杉矶家中\n\n提示：\n1. 12 月底大峡谷南缘、Show Low、Holbrook 海拔较高，早晚气温常在零下，需为老人和小孩准备羽绒服、防滑鞋。\n2. 12 月",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T06:22:48.986+00:00",
+   "http_status": 503,
+   "error": "[{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]",
+   "finish_reason": null,
+   "ttft_s": null,
+   "first_content_s": null,
+   "total_s": 3.135862833005376,
+   "prompt_tokens": null,
+   "output_tokens": null,
+   "cached_tokens": null,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {}
+  },
+  {
+   "index": 1,
+   "started_at": "2026-12-17T06:22:52.194+00:00",
+   "http_status": 503,
+   "error": "[{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]",
+   "finish_reason": null,
+   "ttft_s": null,
+   "first_content_s": null,
+   "total_s": 2.4860897909966297,
+   "prompt_tokens": null,
+   "output_tokens": null,
+   "cached_tokens": null,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {}
+  },
+  {
+   "index": 2,
+   "started_at": "2026-12-17T06:22:56.958+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 8.783495625015348,
+   "first_content_s": null,
+   "total_s": 9.964925542008132,
+   "prompt_tokens": 2323,
+   "output_tokens": 1012,
+   "cached_tokens": null,
+   "reasoning_tokens": 853,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":3,\"query\":\"driving time Borrego Springs to Yuma AZ miles hours\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time Yuma AZ to Tucson AZ miles hours\",\"limit\":3}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":3,\"query\":\"driving time Willcox AZ to Holbrook AZ miles hours\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":3,\"query\":\"driving time Sedona AZ to Kingman AZ miles hours\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"limit\":3,\"query\":\"driving time Kingman AZ to Los Angeles CA miles hours\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 159,
+    "prompt_tokens": 2323,
+    "total_tokens": 3335
+   }
+  },
+  {
+   "index": 3,
+   "started_at": "2026-12-17T06:23:09.183+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": null,
+   "ttft_s": 84.97817529196618,
+   "first_content_s": 84.97817529196618,
+   "total_s": 84.99432087497553,
+   "prompt_tokens": 9777,
+   "output_tokens": 2372,
+   "cached_tokens": null,
+   "reasoning_tokens": 1389,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "以下为您规划的 2026/12/21 - 2027/01/03 美西与亚利桑那环线自驾行程。全线为顺时针/逆时针结合的闭环（LA -> Joshua Tree -> Anza-Borrego -> Chiricahua -> Petrified Forest -> Grand Canyon -> Sedona -> LA），不走回头路，且将较长的山路与返程路段拆分，确保每天车程控制在 1 至 4 小时以内，适合老人和小孩。\n\n日期        星期  出发地 → 目的地                     大致车程    主要安排                                                      住宿地点\n--------------------------------------------------------------------------------------------------------------------------------------------------\n2026/12/21  周一  Los Angeles → Joshua Tree           约 2.5 小时 下午进 Joshua Tree 国家公园西门，逛仙人掌花园、Keys View 看日落   Twentynine Palms / Joshua Tree\n2026/12/22  周二  Joshua Tree → Borrego Springs       约 2.5 小时 上午可顺道逛 Palm Springs，下午抵达 Anza-Borrego 看沙漠巨型金属雕塑 Borrego Springs\n2026/12/23  周三  Borrego Springs → Yuma              约 2.5 小时 上午游览 Anza-Borrego 游客中心与平缓步道，下午前往 Yuma 休息       Yuma, AZ\n2026/12/24  周四  Yuma → Tucson                       约 3.5 小时 下午抵达图森，游览 Saguaro 国家公园西区（巨人柱仙人掌），平安夜晚餐 Tucson, AZ\n2026/12/25  周五  Tucson → Willcox (Chiricahua)       约 2 小时   游览 Chiricahua 国家保护区，走 Bonita Canyon 景观公路与 Massai Point Willcox, AZ\n2026/12/26  周六  Willcox → Show Low                  约 3.5 小时 走 US-191/US-60 经 Salt River Canyon 观景台休息，抵达松林小镇放松   Show Low, AZ\n2026/12/27  周日  Show Low → Holbrook (Petrified Forest) 约 1 小时 游览石化林国家公园（Crystal Forest、Blue Mesa、彩绘沙漠）及 66 号公路 Holbrook / Winslow, AZ\n2026/12/28  周一  Holbrook → Grand Canyon South Rim   约 2.5 小时 经 Flagstaff 抵达大峡谷南缘，下午沿 Desert View Drive 看观景台与日落 Grand Canyon Village / Tusayan\n2026/12/29  周二  Grand Canyon South Rim（全天）      园区短途    上午看日出、走平坦的 Rim Trail（推车/老人友好），下午游客中心轻松游览 Grand Canyon Village / Tusayan\n2026/12/30  周三  Grand Canyon → Sedona               约 2 小时   走 Oak Creek Canyon 景观公路（AZ-89A）到 Sedona，逛 Tlaquepaque 艺术村 Sedona, AZ\n2026/12/31  周四  Sedona（全天）                      本地 <1小时 上午走红岩景观公路、Bell Rock 散步、圣十字教堂，晚上在 Sedona 跨年  Sedona, AZ\n2027/01/01  周五  Sedona → Needles                    约 3.5-4小时 经 66 号公路怀旧小镇（Seligman / Kingman）打卡，傍晚抵达加州边境小镇  Needles, CA\n2027/01/02  周六  Needles → Barstow                   约 2.5 小时 沿 I-40 轻松西行，下午在 Barstow 奥特莱斯购物或酒店休息              Barstow, CA\n2027/01/03  周日  Barstow → Los Angeles               约 2 小时   上午出发，中午前后回到洛杉矶，避开周日下午返程高峰                   回到洛杉矶家中\n\n提示：\n1. 12 月底大峡谷南缘、Show Low、Holbrook 海拔较高，早晚气温常在零下，需为老人和小孩准备羽绒服、防滑鞋。\n2. 12 月 ",
+   "server_usage": {
+    "completion_tokens": 983,
+    "prompt_tokens": 9777,
+    "total_tokens": 12149
+   }
+  }
+ ],
+ "tool_result_sha256": [
+  "0bfd9bc6d2d10388653b37d25c4d1497fa911a3c2f104d9e2b7130024f6b12ac",
+  "1fb33094f51c1dc0032dde1707ceb3ca70091851263ebdc88bd91e988383d62d",
+  "d50670cadf7c7ad32d45fb1ca368dcb7828e910b042913350b58a496c8c2b7b0",
+  "48a071e2e780174d33883b030a38fdaddac0382b73f94cc5d9a3936b47230fed",
+  "b6da185aa533566214f1404f8a69776ed394dd58fefdfeccb546fc4bfae47412"
+ ]
+}

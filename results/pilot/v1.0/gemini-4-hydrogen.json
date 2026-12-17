@@ -1,0 +1,17 @@
+{
+ "model": "gemini-4-hydrogen",
+ "decision": "full",
+ "offline_trials": 5,
+ "duration_s": 10.02322745899437,
+ "parsed_days": 11,
+ "level1": "pass",
+ "unknown_places": [],
+ "reasoning_tokens": null,
+ "thinking_budget_kept": null,
+ "engine": null,
+ "output_tokens_per_s": 294.4045869259864,
+ "tools_offered": [],
+ "notes": [
+  "success: answered"
+ ]
+}

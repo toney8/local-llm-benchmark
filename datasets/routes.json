@@ -1,0 +1,2849 @@
+{
+ "legs": {
+  "albuquerque>santa_fe": {
+   "destination": "santa_fe",
+   "km": 103.4,
+   "minutes": 65.2,
+   "origin": "albuquerque",
+   "queried_at": "2026-12-17T02:51:09+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "albuquerque>willcox": {
+   "destination": "willcox",
+   "km": 590.7,
+   "minutes": 344.9,
+   "origin": "albuquerque",
+   "queried_at": "2026-12-17T06:55:48+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>barstow": {
+   "destination": "barstow",
+   "km": 298.5,
+   "minutes": 218.8,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-17T02:07:42+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>chiricahua": {
+   "destination": "chiricahua",
+   "km": 780.7,
+   "minutes": 487.9,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-16T20:03:53+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>gila_bend": {
+   "destination": "gila_bend",
+   "km": 393.3,
+   "minutes": 245.7,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-17T02:51:15+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>grand_canyon": {
+   "destination": "grand_canyon",
+   "km": 693.3,
+   "minutes": 473.1,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-16T20:03:51+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>joshua_tree": {
+   "destination": "joshua_tree",
+   "km": 187.2,
+   "minutes": 147.1,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-16T20:03:49+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>julian": {
+   "destination": "julian",
+   "km": 47.6,
+   "minutes": 44.9,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-16T20:04:42+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>kingman": {
+   "destination": "kingman",
+   "km": 473.5,
+   "minutes": 312.0,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-17T05:20:19+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>los_angeles": {
+   "destination": "los_angeles",
+   "km": 246.7,
+   "minutes": 187.3,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-16T20:03:48+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>needles": {
+   "destination": "needles",
+   "km": 389.5,
+   "minutes": 264.6,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-17T02:25:48+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>palm_springs": {
+   "destination": "palm_springs",
+   "km": 142.2,
+   "minutes": 114.5,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-16T20:04:52+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>parker": {
+   "destination": "parker",
+   "km": 327.3,
+   "minutes": 222.4,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-17T05:22:17+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>petrified_forest": {
+   "destination": "petrified_forest",
+   "km": 875.8,
+   "minutes": 519.8,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-16T20:03:52+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>phoenix": {
+   "destination": "phoenix",
+   "km": 476.8,
+   "minutes": 300.5,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-16T20:04:28+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>quartzsite": {
+   "destination": "quartzsite",
+   "km": 271.1,
+   "minutes": 186.1,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-16T21:07:10+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>salton_city": {
+   "destination": "salton_city",
+   "km": 45.1,
+   "minutes": 48.8,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-16T21:48:06+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>santa_fe": {
+   "destination": "santa_fe",
+   "km": 1307.2,
+   "minutes": 758.2,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-17T06:31:47+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>sedona": {
+   "destination": "sedona",
+   "km": 645.3,
+   "minutes": 395.4,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-16T20:03:50+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>tucson": {
+   "destination": "tucson",
+   "km": 588.5,
+   "minutes": 354.0,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-16T20:04:27+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>williams": {
+   "destination": "williams",
+   "km": 598.1,
+   "minutes": 404.8,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-17T06:25:23+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "anza_borrego>yuma": {
+   "destination": "yuma",
+   "km": 206.6,
+   "minutes": 145.4,
+   "origin": "anza_borrego",
+   "queried_at": "2026-12-17T00:02:54+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "apache_junction>tucson": {
+   "destination": "tucson",
+   "km": 206.7,
+   "minutes": 116.4,
+   "origin": "apache_junction",
+   "queried_at": "2026-12-17T02:51:47+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "baker>joshua_tree": {
+   "destination": "joshua_tree",
+   "km": 238.4,
+   "minutes": 178.7,
+   "origin": "baker",
+   "queried_at": "2026-12-17T02:51:20+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "bakersfield>las_vegas": {
+   "destination": "las_vegas",
+   "km": 459.1,
+   "minutes": 282.0,
+   "origin": "bakersfield",
+   "queried_at": "2026-12-17T02:51:23+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "bakersfield>los_angeles": {
+   "destination": "los_angeles",
+   "km": 179.8,
+   "minutes": 112.9,
+   "origin": "bakersfield",
+   "queried_at": "2026-12-17T02:51:24+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "barstow>joshua_tree": {
+   "destination": "joshua_tree",
+   "km": 135.9,
+   "minutes": 114.9,
+   "origin": "barstow",
+   "queried_at": "2026-12-16T21:47:35+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "barstow>las_vegas": {
+   "destination": "las_vegas",
+   "km": 250.8,
+   "minutes": 153.2,
+   "origin": "barstow",
+   "queried_at": "2026-12-17T02:07:43+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "barstow>los_angeles": {
+   "destination": "los_angeles",
+   "km": 184.8,
+   "minutes": 115.3,
+   "origin": "barstow",
+   "queried_at": "2026-12-16T20:54:16+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "bishop>los_angeles": {
+   "destination": "los_angeles",
+   "km": 429.2,
+   "minutes": 270.5,
+   "origin": "bishop",
+   "queried_at": "2026-12-17T02:51:30+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "blythe>los_angeles": {
+   "destination": "los_angeles",
+   "km": 361.2,
+   "minutes": 223.9,
+   "origin": "blythe",
+   "queried_at": "2026-12-16T21:47:37+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chandler>sedona": {
+   "destination": "sedona",
+   "km": 225.9,
+   "minutes": 130.6,
+   "origin": "chandler",
+   "queried_at": "2026-12-17T02:51:34+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>anza_borrego": {
+   "destination": "anza_borrego",
+   "km": 780.9,
+   "minutes": 488.4,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-16T20:04:17+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>barstow": {
+   "destination": "barstow",
+   "km": 975.1,
+   "minutes": 601.7,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-16T20:04:23+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>flagstaff": {
+   "destination": "flagstaff",
+   "km": 607.3,
+   "minutes": 365.5,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-17T00:02:27+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>globe": {
+   "destination": "globe",
+   "km": 259.4,
+   "minutes": 190.7,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-17T02:25:56+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>grand_canyon": {
+   "destination": "grand_canyon",
+   "km": 743.3,
+   "minutes": 455.5,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-16T20:04:19+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>holbrook": {
+   "destination": "holbrook",
+   "km": 471.5,
+   "minutes": 327.1,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-17T02:07:13+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>imperial": {
+   "destination": "imperial",
+   "km": 677.1,
+   "minutes": 411.2,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-17T02:52:19+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>indio": {
+   "destination": "indio",
+   "km": 770.7,
+   "minutes": 464.7,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-16T21:32:53+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>joshua_tree": {
+   "destination": "joshua_tree",
+   "km": 856.9,
+   "minutes": 526.4,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-16T20:04:16+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>las_vegas": {
+   "destination": "las_vegas",
+   "km": 863.0,
+   "minutes": 545.1,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-17T00:02:39+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>los_angeles": {
+   "destination": "los_angeles",
+   "km": 974.6,
+   "minutes": 588.4,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-16T20:04:15+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>palm_springs": {
+   "destination": "palm_springs",
+   "km": 811.9,
+   "minutes": 493.8,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-16T20:25:46+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>petrified_forest": {
+   "destination": "petrified_forest",
+   "km": 513.7,
+   "minutes": 354.0,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-16T20:04:20+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>phoenix": {
+   "destination": "phoenix",
+   "km": 375.0,
+   "minutes": 239.0,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-16T20:34:51+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>safford": {
+   "destination": "safford",
+   "km": 134.6,
+   "minutes": 110.2,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-17T02:51:44+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>san_diego": {
+   "destination": "san_diego",
+   "km": 849.5,
+   "minutes": 513.2,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-17T06:31:09+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>san_luis_obispo": {
+   "destination": "san_luis_obispo",
+   "km": 1320.1,
+   "minutes": 801.6,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-17T06:31:30+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>santa_fe": {
+   "destination": "santa_fe",
+   "km": 700.3,
+   "minutes": 447.3,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-17T06:31:44+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>sedona": {
+   "destination": "sedona",
+   "km": 561.7,
+   "minutes": 342.9,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-16T20:04:18+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>tombstone": {
+   "destination": "tombstone",
+   "km": 107.2,
+   "minutes": 111.9,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-17T00:02:37+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>tucson": {
+   "destination": "tucson",
+   "km": 194.1,
+   "minutes": 138.4,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-16T20:04:51+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>willcox": {
+   "destination": "willcox",
+   "km": 60.3,
+   "minutes": 61.9,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-16T20:04:37+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "chiricahua>yuma": {
+   "destination": "yuma",
+   "km": 576.2,
+   "minutes": 347.6,
+   "origin": "chiricahua",
+   "queried_at": "2026-12-17T00:02:49+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "el_centro>san_diego": {
+   "destination": "san_diego",
+   "km": 183.0,
+   "minutes": 115.6,
+   "origin": "el_centro",
+   "queried_at": "2026-12-17T06:25:14+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "el_paso>chiricahua": {
+   "destination": "chiricahua",
+   "km": 387.4,
+   "minutes": 254.3,
+   "origin": "el_paso",
+   "queried_at": "2026-12-17T06:31:11+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "flagstaff>bishop": {
+   "destination": "bishop",
+   "km": 905.1,
+   "minutes": 540.9,
+   "origin": "flagstaff",
+   "queried_at": "2026-12-17T02:51:29+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "flagstaff>grand_canyon": {
+   "destination": "grand_canyon",
+   "km": 126.8,
+   "minutes": 92.8,
+   "origin": "flagstaff",
+   "queried_at": "2026-12-16T20:11:33+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "flagstaff>holbrook": {
+   "destination": "holbrook",
+   "km": 145.8,
+   "minutes": 83.4,
+   "origin": "flagstaff",
+   "queried_at": "2026-12-16T20:25:43+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "flagstaff>las_vegas": {
+   "destination": "las_vegas",
+   "km": 408.6,
+   "minutes": 240.4,
+   "origin": "flagstaff",
+   "queried_at": "2026-12-17T02:07:40+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "flagstaff>los_angeles": {
+   "destination": "los_angeles",
+   "km": 748.3,
+   "minutes": 436.5,
+   "origin": "flagstaff",
+   "queried_at": "2026-12-17T02:07:46+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "flagstaff>petrified_forest": {
+   "destination": "petrified_forest",
+   "km": 187.1,
+   "minutes": 107.0,
+   "origin": "flagstaff",
+   "queried_at": "2026-12-16T20:04:57+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "flagstaff>phoenix": {
+   "destination": "phoenix",
+   "km": 233.2,
+   "minutes": 132.0,
+   "origin": "flagstaff",
+   "queried_at": "2026-12-17T00:02:36+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "flagstaff>sedona": {
+   "destination": "sedona",
+   "km": 47.2,
+   "minutes": 34.7,
+   "origin": "flagstaff",
+   "queried_at": "2026-12-17T00:02:28+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "flagstaff>williams": {
+   "destination": "williams",
+   "km": 52.5,
+   "minutes": 32.9,
+   "origin": "flagstaff",
+   "queried_at": "2026-12-17T02:25:50+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "flagstaff>winslow": {
+   "destination": "winslow",
+   "km": 92.9,
+   "minutes": 55.1,
+   "origin": "flagstaff",
+   "queried_at": "2026-12-17T02:25:54+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "gallup>grand_canyon": {
+   "destination": "grand_canyon",
+   "km": 438.4,
+   "minutes": 257.2,
+   "origin": "gallup",
+   "queried_at": "2026-12-16T21:47:34+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "gallup>silver_city": {
+   "destination": "silver_city",
+   "km": 434.9,
+   "minutes": 311.3,
+   "origin": "gallup",
+   "queried_at": "2026-12-17T06:31:49+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "gila_bend>sedona": {
+   "destination": "sedona",
+   "km": 280.1,
+   "minutes": 166.2,
+   "origin": "gila_bend",
+   "queried_at": "2026-12-17T02:51:16+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "globe>chiricahua": {
+   "destination": "chiricahua",
+   "km": 259.4,
+   "minutes": 191.8,
+   "origin": "globe",
+   "queried_at": "2026-12-17T06:29:34+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "globe>los_angeles": {
+   "destination": "los_angeles",
+   "km": 740.3,
+   "minutes": 440.0,
+   "origin": "globe",
+   "queried_at": "2026-12-17T02:25:57+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "globe>willcox": {
+   "destination": "willcox",
+   "km": 199.1,
+   "minutes": 130.9,
+   "origin": "globe",
+   "queried_at": "2026-12-17T06:29:35+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>anza_borrego": {
+   "destination": "anza_borrego",
+   "km": 693.0,
+   "minutes": 474.7,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-16T20:04:04+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>chiricahua": {
+   "destination": "chiricahua",
+   "km": 740.8,
+   "minutes": 454.1,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-16T20:04:07+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>flagstaff": {
+   "destination": "flagstaff",
+   "km": 126.8,
+   "minutes": 92.4,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-16T20:04:56+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>holbrook": {
+   "destination": "holbrook",
+   "km": 286.0,
+   "minutes": 174.9,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-16T21:32:11+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>jerome": {
+   "destination": "jerome",
+   "km": 227.3,
+   "minutes": 158.5,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-17T02:51:25+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>joshua_tree": {
+   "destination": "joshua_tree",
+   "km": 614.4,
+   "minutes": 408.4,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-16T20:04:02+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>kingman": {
+   "destination": "kingman",
+   "km": 279.9,
+   "minutes": 170.8,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-17T02:07:34+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>las_vegas": {
+   "destination": "las_vegas",
+   "km": 451.0,
+   "minutes": 278.1,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-16T20:34:52+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>laughlin": {
+   "destination": "laughlin",
+   "km": 351.1,
+   "minutes": 253.5,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-17T08:13:21+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>los_angeles": {
+   "destination": "los_angeles",
+   "km": 790.7,
+   "minutes": 474.1,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-16T20:04:01+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>oatman": {
+   "destination": "oatman",
+   "km": 323.1,
+   "minutes": 209.5,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-17T02:51:36+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>petrified_forest": {
+   "destination": "petrified_forest",
+   "km": 327.3,
+   "minutes": 198.4,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-16T20:04:06+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>phoenix": {
+   "destination": "phoenix",
+   "km": 368.2,
+   "minutes": 221.7,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-17T06:31:12+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>sedona": {
+   "destination": "sedona",
+   "km": 182.3,
+   "minutes": 124.4,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-16T20:04:04+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>seligman": {
+   "destination": "seligman",
+   "km": 161.5,
+   "minutes": 105.9,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-17T02:51:55+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "grand_canyon>williams": {
+   "destination": "williams",
+   "km": 94.9,
+   "minutes": 69.1,
+   "origin": "grand_canyon",
+   "queried_at": "2026-12-16T20:04:32+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "holbrook>albuquerque": {
+   "destination": "albuquerque",
+   "km": 374.2,
+   "minutes": 208.6,
+   "origin": "holbrook",
+   "queried_at": "2026-12-17T02:51:08+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "holbrook>barstow": {
+   "destination": "barstow",
+   "km": 712.9,
+   "minutes": 406.1,
+   "origin": "holbrook",
+   "queried_at": "2026-12-16T20:04:25+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "holbrook>chiricahua": {
+   "destination": "chiricahua",
+   "km": 471.5,
+   "minutes": 328.2,
+   "origin": "holbrook",
+   "queried_at": "2026-12-17T00:02:44+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "holbrook>flagstaff": {
+   "destination": "flagstaff",
+   "km": 145.9,
+   "minutes": 83.5,
+   "origin": "holbrook",
+   "queried_at": "2026-12-17T06:29:36+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "holbrook>globe": {
+   "destination": "globe",
+   "km": 217.0,
+   "minutes": 140.8,
+   "origin": "holbrook",
+   "queried_at": "2026-12-17T06:29:33+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "holbrook>grand_canyon": {
+   "destination": "grand_canyon",
+   "km": 286.0,
+   "minutes": 175.0,
+   "origin": "holbrook",
+   "queried_at": "2026-12-17T02:07:32+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "holbrook>petrified_forest": {
+   "destination": "petrified_forest",
+   "km": 42.5,
+   "minutes": 28.2,
+   "origin": "holbrook",
+   "queried_at": "2026-12-16T20:04:34+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "holbrook>safford": {
+   "destination": "safford",
+   "km": 337.1,
+   "minutes": 217.6,
+   "origin": "holbrook",
+   "queried_at": "2026-12-17T02:51:17+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "holbrook>sedona": {
+   "destination": "sedona",
+   "km": 191.1,
+   "minutes": 113.5,
+   "origin": "holbrook",
+   "queried_at": "2026-12-16T21:47:33+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "holbrook>tucson": {
+   "destination": "tucson",
+   "km": 382.6,
+   "minutes": 254.3,
+   "origin": "holbrook",
+   "queried_at": "2026-12-16T20:25:45+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "holbrook>willcox": {
+   "destination": "willcox",
+   "km": 411.3,
+   "minutes": 267.3,
+   "origin": "holbrook",
+   "queried_at": "2026-12-17T05:20:39+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "holbrook>winslow": {
+   "destination": "winslow",
+   "km": 53.2,
+   "minutes": 32.2,
+   "origin": "holbrook",
+   "queried_at": "2026-12-17T06:55:45+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "imperial>anza_borrego": {
+   "destination": "anza_borrego",
+   "km": 107.1,
+   "minutes": 84.9,
+   "origin": "imperial",
+   "queried_at": "2026-12-17T02:52:22+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "imperial>los_angeles": {
+   "destination": "los_angeles",
+   "km": 336.5,
+   "minutes": 215.5,
+   "origin": "imperial",
+   "queried_at": "2026-12-17T02:52:20+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "imperial>phoenix": {
+   "destination": "phoenix",
+   "km": 401.5,
+   "minutes": 241.2,
+   "origin": "imperial",
+   "queried_at": "2026-12-17T02:52:24+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "indio>anza_borrego": {
+   "destination": "anza_borrego",
+   "km": 100.7,
+   "minutes": 84.7,
+   "origin": "indio",
+   "queried_at": "2026-12-16T20:25:42+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "indio>los_angeles": {
+   "destination": "los_angeles",
+   "km": 206.9,
+   "minutes": 132.9,
+   "origin": "indio",
+   "queried_at": "2026-12-16T21:32:54+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "jerome>flagstaff": {
+   "destination": "flagstaff",
+   "km": 92.5,
+   "minutes": 69.1,
+   "origin": "jerome",
+   "queried_at": "2026-12-17T02:51:26+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>anza_borrego": {
+   "destination": "anza_borrego",
+   "km": 188.2,
+   "minutes": 147.4,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-16T20:03:42+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>chiricahua": {
+   "destination": "chiricahua",
+   "km": 856.8,
+   "minutes": 526.0,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-16T20:03:47+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>flagstaff": {
+   "destination": "flagstaff",
+   "km": 572.0,
+   "minutes": 370.1,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-17T02:25:44+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>grand_canyon": {
+   "destination": "grand_canyon",
+   "km": 614.2,
+   "minutes": 407.7,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-16T20:03:45+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>kingman": {
+   "destination": "kingman",
+   "km": 336.7,
+   "minutes": 240.7,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-16T20:08:45+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>lake_havasu": {
+   "destination": "lake_havasu",
+   "km": 263.8,
+   "minutes": 207.8,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-16T20:04:30+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>los_angeles": {
+   "destination": "los_angeles",
+   "km": 207.4,
+   "minutes": 142.4,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-16T20:03:41+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>palm_desert": {
+   "destination": "palm_desert",
+   "km": 79.2,
+   "minutes": 68.9,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-17T02:25:53+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>palm_springs": {
+   "destination": "palm_springs",
+   "km": 56.7,
+   "minutes": 57.1,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-17T02:49:55+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>parker": {
+   "destination": "parker",
+   "km": 202.5,
+   "minutes": 165.6,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-17T00:02:51+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>petrified_forest": {
+   "destination": "petrified_forest",
+   "km": 770.2,
+   "minutes": 477.5,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-16T20:03:46+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>phoenix": {
+   "destination": "phoenix",
+   "km": 485.2,
+   "minutes": 294.9,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-16T20:04:58+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>san_diego": {
+   "destination": "san_diego",
+   "km": 245.1,
+   "minutes": 172.0,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-17T06:25:18+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>santa_barbara": {
+   "destination": "santa_barbara",
+   "km": 362.2,
+   "minutes": 237.9,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-17T02:51:13+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>sedona": {
+   "destination": "sedona",
+   "km": 625.2,
+   "minutes": 403.5,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-16T20:03:43+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>sierra_vista": {
+   "destination": "sierra_vista",
+   "km": 783.5,
+   "minutes": 463.6,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-17T02:07:35+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>tucson": {
+   "destination": "tucson",
+   "km": 664.6,
+   "minutes": 392.1,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-17T02:07:30+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>twentynine_palms": {
+   "destination": "twentynine_palms",
+   "km": 25.5,
+   "minutes": 22.1,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-16T20:08:42+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "joshua_tree>yucca_valley": {
+   "destination": "yucca_valley",
+   "km": 10.9,
+   "minutes": 10.4,
+   "origin": "joshua_tree",
+   "queried_at": "2026-12-16T21:48:04+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "julian>los_angeles": {
+   "destination": "los_angeles",
+   "km": 224.1,
+   "minutes": 161.4,
+   "origin": "julian",
+   "queried_at": "2026-12-16T20:04:43+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "kingman>barstow": {
+   "destination": "barstow",
+   "km": 331.9,
+   "minutes": 198.3,
+   "origin": "kingman",
+   "queried_at": "2026-12-17T05:20:22+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "kingman>flagstaff": {
+   "destination": "flagstaff",
+   "km": 237.8,
+   "minutes": 132.6,
+   "origin": "kingman",
+   "queried_at": "2026-12-17T02:25:42+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "kingman>grand_canyon": {
+   "destination": "grand_canyon",
+   "km": 280.0,
+   "minutes": 170.2,
+   "origin": "kingman",
+   "queried_at": "2026-12-16T20:04:45+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "kingman>las_vegas": {
+   "destination": "las_vegas",
+   "km": 173.8,
+   "minutes": 109.7,
+   "origin": "kingman",
+   "queried_at": "2026-12-17T02:25:59+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "kingman>los_angeles": {
+   "destination": "los_angeles",
+   "km": 513.5,
+   "minutes": 307.1,
+   "origin": "kingman",
+   "queried_at": "2026-12-17T00:02:34+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "kingman>sedona": {
+   "destination": "sedona",
+   "km": 279.6,
+   "minutes": 159.8,
+   "origin": "kingman",
+   "queried_at": "2026-12-17T02:07:12+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "lake_havasu>grand_canyon": {
+   "destination": "grand_canyon",
+   "km": 374.6,
+   "minutes": 228.2,
+   "origin": "lake_havasu",
+   "queried_at": "2026-12-17T08:13:23+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "lake_havasu>joshua_tree": {
+   "destination": "joshua_tree",
+   "km": 263.9,
+   "minutes": 208.5,
+   "origin": "lake_havasu",
+   "queried_at": "2026-12-17T08:13:20+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "lake_havasu>sedona": {
+   "destination": "sedona",
+   "km": 374.3,
+   "minutes": 217.9,
+   "origin": "lake_havasu",
+   "queried_at": "2026-12-16T20:04:31+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "las_cruces>tucson": {
+   "destination": "tucson",
+   "km": 442.9,
+   "minutes": 247.7,
+   "origin": "las_cruces",
+   "queried_at": "2026-12-17T02:51:12+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "las_vegas>bakersfield": {
+   "destination": "bakersfield",
+   "km": 461.1,
+   "minutes": 282.0,
+   "origin": "las_vegas",
+   "queried_at": "2026-12-17T02:51:22+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "las_vegas>barstow": {
+   "destination": "barstow",
+   "km": 253.6,
+   "minutes": 155.5,
+   "origin": "las_vegas",
+   "queried_at": "2026-12-17T06:25:24+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "las_vegas>grand_canyon": {
+   "destination": "grand_canyon",
+   "km": 451.4,
+   "minutes": 277.3,
+   "origin": "las_vegas",
+   "queried_at": "2026-12-17T06:25:20+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "las_vegas>joshua_tree": {
+   "destination": "joshua_tree",
+   "km": 387.4,
+   "minutes": 264.7,
+   "origin": "las_vegas",
+   "queried_at": "2026-12-16T20:34:54+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "las_vegas>los_angeles": {
+   "destination": "los_angeles",
+   "km": 436.3,
+   "minutes": 264.2,
+   "origin": "las_vegas",
+   "queried_at": "2026-12-16T21:14:57+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "las_vegas>sedona": {
+   "destination": "sedona",
+   "km": 451.0,
+   "minutes": 267.0,
+   "origin": "las_vegas",
+   "queried_at": "2026-12-17T02:07:44+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "laughlin>los_angeles": {
+   "destination": "los_angeles",
+   "km": 442.5,
+   "minutes": 307.1,
+   "origin": "laughlin",
+   "queried_at": "2026-12-17T08:13:22+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "los_angeles>anza_borrego": {
+   "destination": "anza_borrego",
+   "km": 246.9,
+   "minutes": 188.2,
+   "origin": "los_angeles",
+   "queried_at": "2026-12-16T20:03:36+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "los_angeles>chiricahua": {
+   "destination": "chiricahua",
+   "km": 973.6,
+   "minutes": 586.9,
+   "origin": "los_angeles",
+   "queried_at": "2026-12-16T20:03:40+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "los_angeles>grand_canyon": {
+   "destination": "grand_canyon",
+   "km": 790.9,
+   "minutes": 475.0,
+   "origin": "los_angeles",
+   "queried_at": "2026-12-16T20:03:38+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "los_angeles>joshua_tree": {
+   "destination": "joshua_tree",
+   "km": 207.8,
+   "minutes": 142.8,
+   "origin": "los_angeles",
+   "queried_at": "2026-12-16T20:03:35+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "los_angeles>needles": {
+   "destination": "needles",
+   "km": 414.6,
+   "minutes": 253.6,
+   "origin": "los_angeles",
+   "queried_at": "2026-12-17T06:29:31+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "los_angeles>palm_springs": {
+   "destination": "palm_springs",
+   "km": 173.7,
+   "minutes": 116.6,
+   "origin": "los_angeles",
+   "queried_at": "2026-12-16T20:28:57+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "los_angeles>petrified_forest": {
+   "destination": "petrified_forest",
+   "km": 935.5,
+   "minutes": 538.7,
+   "origin": "los_angeles",
+   "queried_at": "2026-12-16T20:03:40+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "los_angeles>san_diego": {
+   "destination": "san_diego",
+   "km": 193.9,
+   "minutes": 122.3,
+   "origin": "los_angeles",
+   "queried_at": "2026-12-17T00:02:51+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "los_angeles>san_jacinto": {
+   "destination": "san_jacinto",
+   "km": 137.5,
+   "minutes": 98.0,
+   "origin": "los_angeles",
+   "queried_at": "2026-12-17T02:51:48+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "los_angeles>sedona": {
+   "destination": "sedona",
+   "km": 770.4,
+   "minutes": 450.8,
+   "origin": "los_angeles",
+   "queried_at": "2026-12-16T20:03:37+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "los_angeles>temecula": {
+   "destination": "temecula",
+   "km": 137.0,
+   "minutes": 89.3,
+   "origin": "los_angeles",
+   "queried_at": "2026-12-16T20:25:39+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "los_angeles>twentynine_palms": {
+   "destination": "twentynine_palms",
+   "km": 230.3,
+   "minutes": 160.1,
+   "origin": "los_angeles",
+   "queried_at": "2026-12-16T20:04:29+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "mesa>sedona": {
+   "destination": "sedona",
+   "km": 227.5,
+   "minutes": 133.1,
+   "origin": "mesa",
+   "queried_at": "2026-12-16T20:18:12+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "needles>barstow": {
+   "destination": "barstow",
+   "km": 233.0,
+   "minutes": 143.7,
+   "origin": "needles",
+   "queried_at": "2026-12-17T06:24:56+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "needles>grand_canyon": {
+   "destination": "grand_canyon",
+   "km": 377.1,
+   "minutes": 224.1,
+   "origin": "needles",
+   "queried_at": "2026-12-17T06:29:32+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "needles>los_angeles": {
+   "destination": "los_angeles",
+   "km": 414.5,
+   "minutes": 252.5,
+   "origin": "needles",
+   "queried_at": "2026-12-17T04:12:26+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "needles>sedona": {
+   "destination": "sedona",
+   "km": 376.8,
+   "minutes": 213.8,
+   "origin": "needles",
+   "queried_at": "2026-12-17T02:25:49+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "oatman>barstow": {
+   "destination": "barstow",
+   "km": 267.5,
+   "minutes": 173.2,
+   "origin": "oatman",
+   "queried_at": "2026-12-17T02:51:37+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "oxnard>los_angeles": {
+   "destination": "los_angeles",
+   "km": 99.5,
+   "minutes": 65.9,
+   "origin": "oxnard",
+   "queried_at": "2026-12-17T02:51:35+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "page>las_vegas": {
+   "destination": "las_vegas",
+   "km": 439.9,
+   "minutes": 268.0,
+   "origin": "page",
+   "queried_at": "2026-12-17T02:51:33+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "palm_springs>indio": {
+   "destination": "indio",
+   "km": 39.8,
+   "minutes": 37.7,
+   "origin": "palm_springs",
+   "queried_at": "2026-12-16T20:25:41+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "palm_springs>joshua_tree": {
+   "destination": "joshua_tree",
+   "km": 56.9,
+   "minutes": 57.9,
+   "origin": "palm_springs",
+   "queried_at": "2026-12-17T02:25:43+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "palm_springs>los_angeles": {
+   "destination": "los_angeles",
+   "km": 173.7,
+   "minutes": 117.0,
+   "origin": "palm_springs",
+   "queried_at": "2026-12-16T20:04:53+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "palm_springs>phoenix": {
+   "destination": "phoenix",
+   "km": 434.9,
+   "minutes": 261.8,
+   "origin": "palm_springs",
+   "queried_at": "2026-12-17T04:12:24+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "palm_springs>salton_city": {
+   "destination": "salton_city",
+   "km": 97.3,
+   "minutes": 75.8,
+   "origin": "palm_springs",
+   "queried_at": "2026-12-16T22:16:45+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "palm_springs>sedona": {
+   "destination": "sedona",
+   "km": 603.4,
+   "minutes": 356.8,
+   "origin": "palm_springs",
+   "queried_at": "2026-12-17T00:02:35+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "palm_springs>tucson": {
+   "destination": "tucson",
+   "km": 614.4,
+   "minutes": 359.0,
+   "origin": "palm_springs",
+   "queried_at": "2026-12-17T00:02:30+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "parker>sedona": {
+   "destination": "sedona",
+   "km": 385.6,
+   "minutes": 241.9,
+   "origin": "parker",
+   "queried_at": "2026-12-17T00:02:53+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "petrified_forest>anza_borrego": {
+   "destination": "anza_borrego",
+   "km": 874.2,
+   "minutes": 518.0,
+   "origin": "petrified_forest",
+   "queried_at": "2026-12-16T20:04:10+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "petrified_forest>chiricahua": {
+   "destination": "chiricahua",
+   "km": 513.6,
+   "minutes": 354.1,
+   "origin": "petrified_forest",
+   "queried_at": "2026-12-16T20:04:13+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "petrified_forest>flagstaff": {
+   "destination": "flagstaff",
+   "km": 186.8,
+   "minutes": 106.3,
+   "origin": "petrified_forest",
+   "queried_at": "2026-12-17T05:20:44+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "petrified_forest>grand_canyon": {
+   "destination": "grand_canyon",
+   "km": 326.9,
+   "minutes": 197.8,
+   "origin": "petrified_forest",
+   "queried_at": "2026-12-16T20:04:12+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "petrified_forest>holbrook": {
+   "destination": "holbrook",
+   "km": 42.4,
+   "minutes": 27.1,
+   "origin": "petrified_forest",
+   "queried_at": "2026-12-16T20:25:44+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "petrified_forest>joshua_tree": {
+   "destination": "joshua_tree",
+   "km": 770.0,
+   "minutes": 477.5,
+   "origin": "petrified_forest",
+   "queried_at": "2026-12-16T20:04:09+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "petrified_forest>kingman": {
+   "destination": "kingman",
+   "km": 424.5,
+   "minutes": 234.3,
+   "origin": "petrified_forest",
+   "queried_at": "2026-12-17T00:02:33+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "petrified_forest>los_angeles": {
+   "destination": "los_angeles",
+   "km": 935.3,
+   "minutes": 537.7,
+   "origin": "petrified_forest",
+   "queried_at": "2026-12-16T20:04:08+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "petrified_forest>phoenix": {
+   "destination": "phoenix",
+   "km": 341.4,
+   "minutes": 225.9,
+   "origin": "petrified_forest",
+   "queried_at": "2026-12-17T02:25:45+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "petrified_forest>safford": {
+   "destination": "safford",
+   "km": 379.1,
+   "minutes": 243.5,
+   "origin": "petrified_forest",
+   "queried_at": "2026-12-16T20:04:35+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "petrified_forest>sedona": {
+   "destination": "sedona",
+   "km": 232.0,
+   "minutes": 136.3,
+   "origin": "petrified_forest",
+   "queried_at": "2026-12-16T20:04:11+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "petrified_forest>show_low": {
+   "destination": "show_low",
+   "km": 118.3,
+   "minutes": 75.3,
+   "origin": "petrified_forest",
+   "queried_at": "2026-12-16T20:04:46+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "petrified_forest>tucson": {
+   "destination": "tucson",
+   "km": 424.6,
+   "minutes": 280.2,
+   "origin": "petrified_forest",
+   "queried_at": "2026-12-16T20:11:34+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "petrified_forest>willcox": {
+   "destination": "willcox",
+   "km": 453.3,
+   "minutes": 293.2,
+   "origin": "petrified_forest",
+   "queried_at": "2026-12-16T22:16:44+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "phoenix>blythe": {
+   "destination": "blythe",
+   "km": 241.4,
+   "minutes": 137.4,
+   "origin": "phoenix",
+   "queried_at": "2026-12-16T21:47:36+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "phoenix>chiricahua": {
+   "destination": "chiricahua",
+   "km": 374.8,
+   "minutes": 238.9,
+   "origin": "phoenix",
+   "queried_at": "2026-12-17T02:25:46+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "phoenix>gallup": {
+   "destination": "gallup",
+   "km": 451.2,
+   "minutes": 288.1,
+   "origin": "phoenix",
+   "queried_at": "2026-12-17T06:31:13+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "phoenix>grand_canyon": {
+   "destination": "grand_canyon",
+   "km": 368.3,
+   "minutes": 221.4,
+   "origin": "phoenix",
+   "queried_at": "2026-12-17T02:07:48+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "phoenix>indio": {
+   "destination": "indio",
+   "km": 396.1,
+   "minutes": 231.6,
+   "origin": "phoenix",
+   "queried_at": "2026-12-17T00:02:57+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "phoenix>joshua_tree": {
+   "destination": "joshua_tree",
+   "km": 482.3,
+   "minutes": 293.3,
+   "origin": "phoenix",
+   "queried_at": "2026-12-17T00:02:46+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "phoenix>kingman": {
+   "destination": "kingman",
+   "km": 316.8,
+   "minutes": 203.7,
+   "origin": "phoenix",
+   "queried_at": "2026-12-17T02:25:58+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "phoenix>las_vegas": {
+   "destination": "las_vegas",
+   "km": 487.9,
+   "minutes": 311.0,
+   "origin": "phoenix",
+   "queried_at": "2026-12-17T06:25:17+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "phoenix>los_angeles": {
+   "destination": "los_angeles",
+   "km": 600.0,
+   "minutes": 355.3,
+   "origin": "phoenix",
+   "queried_at": "2026-12-16T20:05:01+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "phoenix>needles": {
+   "destination": "needles",
+   "km": 368.1,
+   "minutes": 226.3,
+   "origin": "phoenix",
+   "queried_at": "2026-12-17T04:12:25+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "phoenix>palm_springs": {
+   "destination": "palm_springs",
+   "km": 437.4,
+   "minutes": 260.8,
+   "origin": "phoenix",
+   "queried_at": "2026-12-16T21:07:12+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "phoenix>quartzsite": {
+   "destination": "quartzsite",
+   "km": 204.7,
+   "minutes": 116.1,
+   "origin": "phoenix",
+   "queried_at": "2026-12-17T02:51:18+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "phoenix>scottsdale": {
+   "destination": "scottsdale",
+   "km": 38.8,
+   "minutes": 28.4,
+   "origin": "phoenix",
+   "queried_at": "2026-12-17T00:02:47+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "phoenix>sedona": {
+   "destination": "sedona",
+   "km": 186.7,
+   "minutes": 108.9,
+   "origin": "phoenix",
+   "queried_at": "2026-12-16T20:04:55+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "phoenix>tucson": {
+   "destination": "tucson",
+   "km": 182.6,
+   "minutes": 105.0,
+   "origin": "phoenix",
+   "queried_at": "2026-12-16T21:32:16+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "phoenix>yuma": {
+   "destination": "yuma",
+   "km": 298.6,
+   "minutes": 177.9,
+   "origin": "phoenix",
+   "queried_at": "2026-12-17T02:25:40+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "pinetop>holbrook": {
+   "destination": "holbrook",
+   "km": 91.9,
+   "minutes": 60.8,
+   "origin": "pinetop",
+   "queried_at": "2026-12-16T21:47:32+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "quartzsite>los_angeles": {
+   "destination": "los_angeles",
+   "km": 395.9,
+   "minutes": 241.8,
+   "origin": "quartzsite",
+   "queried_at": "2026-12-17T02:07:39+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "quartzsite>sedona": {
+   "destination": "sedona",
+   "km": 375.0,
+   "minutes": 212.7,
+   "origin": "quartzsite",
+   "queried_at": "2026-12-16T21:07:10+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "quartzsite>tucson": {
+   "destination": "tucson",
+   "km": 386.0,
+   "minutes": 214.9,
+   "origin": "quartzsite",
+   "queried_at": "2026-12-16T21:47:27+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "queen_creek>sedona": {
+   "destination": "sedona",
+   "km": 248.7,
+   "minutes": 148.1,
+   "origin": "queen_creek",
+   "queried_at": "2026-12-17T02:51:49+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "safford>chiricahua": {
+   "destination": "chiricahua",
+   "km": 134.6,
+   "minutes": 111.4,
+   "origin": "safford",
+   "queried_at": "2026-12-16T20:04:36+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "safford>show_low": {
+   "destination": "show_low",
+   "km": 260.7,
+   "minutes": 168.0,
+   "origin": "safford",
+   "queried_at": "2026-12-16T21:47:30+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "safford>willcox": {
+   "destination": "willcox",
+   "km": 74.3,
+   "minutes": 50.5,
+   "origin": "safford",
+   "queried_at": "2026-12-16T20:04:48+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "salton_city>anza_borrego": {
+   "destination": "anza_borrego",
+   "km": 45.1,
+   "minutes": 48.9,
+   "origin": "salton_city",
+   "queried_at": "2026-12-17T02:51:42+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "salton_city>imperial": {
+   "destination": "imperial",
+   "km": 76.0,
+   "minutes": 55.2,
+   "origin": "salton_city",
+   "queried_at": "2026-12-17T02:52:23+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "salton_city>los_angeles": {
+   "destination": "los_angeles",
+   "km": 264.2,
+   "minutes": 170.4,
+   "origin": "salton_city",
+   "queried_at": "2026-12-16T20:29:00+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "salton_city>phoenix": {
+   "destination": "phoenix",
+   "km": 448.4,
+   "minutes": 267.2,
+   "origin": "salton_city",
+   "queried_at": "2026-12-16T21:48:07+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "san_diego>anza_borrego": {
+   "destination": "anza_borrego",
+   "km": 146.6,
+   "minutes": 114.0,
+   "origin": "san_diego",
+   "queried_at": "2026-12-16T21:32:13+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "san_diego>imperial": {
+   "destination": "imperial",
+   "km": 189.1,
+   "minutes": 120.3,
+   "origin": "san_diego",
+   "queried_at": "2026-12-17T02:52:21+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "san_diego>las_vegas": {
+   "destination": "las_vegas",
+   "km": 532.5,
+   "minutes": 323.7,
+   "origin": "san_diego",
+   "queried_at": "2026-12-17T06:25:19+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "san_diego>los_angeles": {
+   "destination": "los_angeles",
+   "km": 194.0,
+   "minutes": 121.3,
+   "origin": "san_diego",
+   "queried_at": "2026-12-17T00:02:42+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "san_diego>phoenix": {
+   "destination": "phoenix",
+   "km": 573.6,
+   "minutes": 340.9,
+   "origin": "san_diego",
+   "queried_at": "2026-12-17T06:25:15+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "san_diego>san_luis_obispo": {
+   "destination": "san_luis_obispo",
+   "km": 521.5,
+   "minutes": 322.3,
+   "origin": "san_diego",
+   "queried_at": "2026-12-17T06:25:22+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "san_luis_obispo>los_angeles": {
+   "destination": "los_angeles",
+   "km": 323.4,
+   "minutes": 200.1,
+   "origin": "san_luis_obispo",
+   "queried_at": "2026-12-17T02:52:18+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "san_simon>san_luis_obispo": {
+   "destination": "san_luis_obispo",
+   "km": 1323.8,
+   "minutes": 774.4,
+   "origin": "san_simon",
+   "queried_at": "2026-12-17T02:52:17+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "santa_barbara>los_angeles": {
+   "destination": "los_angeles",
+   "km": 153.2,
+   "minutes": 97.2,
+   "origin": "santa_barbara",
+   "queried_at": "2026-12-17T02:51:14+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "santa_fe>las_cruces": {
+   "destination": "las_cruces",
+   "km": 459.1,
+   "minutes": 258.8,
+   "origin": "santa_fe",
+   "queried_at": "2026-12-17T02:51:10+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "santa_fe>los_angeles": {
+   "destination": "los_angeles",
+   "km": 1367.2,
+   "minutes": 775.8,
+   "origin": "santa_fe",
+   "queried_at": "2026-12-17T02:51:39+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "santa_fe>sedona": {
+   "destination": "sedona",
+   "km": 663.9,
+   "minutes": 374.4,
+   "origin": "santa_fe",
+   "queried_at": "2026-12-17T06:31:48+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "santa_fe>taos": {
+   "destination": "taos",
+   "km": 112.9,
+   "minutes": 77.3,
+   "origin": "santa_fe",
+   "queried_at": "2026-12-17T06:31:45+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "scottsdale>sedona": {
+   "destination": "sedona",
+   "km": 186.4,
+   "minutes": 107.5,
+   "origin": "scottsdale",
+   "queried_at": "2026-12-16T21:47:27+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>anza_borrego": {
+   "destination": "anza_borrego",
+   "km": 644.2,
+   "minutes": 393.5,
+   "origin": "sedona",
+   "queried_at": "2026-12-16T20:03:57+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>blythe": {
+   "destination": "blythe",
+   "km": 410.4,
+   "minutes": 231.2,
+   "origin": "sedona",
+   "queried_at": "2026-12-17T05:20:43+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>chiricahua": {
+   "destination": "chiricahua",
+   "km": 560.5,
+   "minutes": 341.5,
+   "origin": "sedona",
+   "queried_at": "2026-12-16T20:04:00+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>flagstaff": {
+   "destination": "flagstaff",
+   "km": 47.5,
+   "minutes": 35.3,
+   "origin": "sedona",
+   "queried_at": "2026-12-16T20:11:32+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>grand_canyon": {
+   "destination": "grand_canyon",
+   "km": 183.5,
+   "minutes": 125.2,
+   "origin": "sedona",
+   "queried_at": "2026-12-16T20:03:58+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>holbrook": {
+   "destination": "holbrook",
+   "km": 191.1,
+   "minutes": 113.5,
+   "origin": "sedona",
+   "queried_at": "2026-12-17T05:20:42+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>joshua_tree": {
+   "destination": "joshua_tree",
+   "km": 651.3,
+   "minutes": 387.2,
+   "origin": "sedona",
+   "queried_at": "2026-12-16T20:03:56+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>kingman": {
+   "destination": "kingman",
+   "km": 281.1,
+   "minutes": 161.8,
+   "origin": "sedona",
+   "queried_at": "2026-12-17T02:07:33+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>lake_havasu": {
+   "destination": "lake_havasu",
+   "km": 375.7,
+   "minutes": 219.0,
+   "origin": "sedona",
+   "queried_at": "2026-12-17T08:13:19+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>las_vegas": {
+   "destination": "las_vegas",
+   "km": 452.3,
+   "minutes": 269.1,
+   "origin": "sedona",
+   "queried_at": "2026-12-17T02:07:47+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>los_angeles": {
+   "destination": "los_angeles",
+   "km": 769.1,
+   "minutes": 449.2,
+   "origin": "sedona",
+   "queried_at": "2026-12-16T20:03:55+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>needles": {
+   "destination": "needles",
+   "km": 378.0,
+   "minutes": 215.0,
+   "origin": "sedona",
+   "queried_at": "2026-12-17T06:24:55+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>page": {
+   "destination": "page",
+   "km": 263.4,
+   "minutes": 175.0,
+   "origin": "sedona",
+   "queried_at": "2026-12-17T02:51:31+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>palm_springs": {
+   "destination": "palm_springs",
+   "km": 606.4,
+   "minutes": 354.6,
+   "origin": "sedona",
+   "queried_at": "2026-12-17T05:20:21+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>petrified_forest": {
+   "destination": "petrified_forest",
+   "km": 232.3,
+   "minutes": 137.0,
+   "origin": "sedona",
+   "queried_at": "2026-12-16T20:03:59+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>phoenix": {
+   "destination": "phoenix",
+   "km": 187.9,
+   "minutes": 109.1,
+   "origin": "sedona",
+   "queried_at": "2026-12-17T00:02:29+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>tucson": {
+   "destination": "tucson",
+   "km": 368.3,
+   "minutes": 207.5,
+   "origin": "sedona",
+   "queried_at": "2026-12-16T21:48:08+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>williams": {
+   "destination": "williams",
+   "km": 96.1,
+   "minutes": 61.6,
+   "origin": "sedona",
+   "queried_at": "2026-12-16T21:47:25+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sedona>yuma": {
+   "destination": "yuma",
+   "km": 467.6,
+   "minutes": 271.8,
+   "origin": "sedona",
+   "queried_at": "2026-12-17T02:07:41+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "seligman>williams": {
+   "destination": "williams",
+   "km": 66.5,
+   "minutes": 37.9,
+   "origin": "seligman",
+   "queried_at": "2026-12-17T02:51:56+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "show_low>chiricahua": {
+   "destination": "chiricahua",
+   "km": 395.3,
+   "minutes": 278.8,
+   "origin": "show_low",
+   "queried_at": "2026-12-17T06:25:21+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "show_low>holbrook": {
+   "destination": "holbrook",
+   "km": 76.2,
+   "minutes": 49.5,
+   "origin": "show_low",
+   "queried_at": "2026-12-17T06:24:54+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "show_low>petrified_forest": {
+   "destination": "petrified_forest",
+   "km": 118.4,
+   "minutes": 76.4,
+   "origin": "show_low",
+   "queried_at": "2026-12-17T06:24:53+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "show_low>pinetop": {
+   "destination": "pinetop",
+   "km": 15.8,
+   "minutes": 11.5,
+   "origin": "show_low",
+   "queried_at": "2026-12-16T21:47:30+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "show_low>safford": {
+   "destination": "safford",
+   "km": 260.9,
+   "minutes": 168.2,
+   "origin": "show_low",
+   "queried_at": "2026-12-16T20:04:48+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "show_low>willcox": {
+   "destination": "willcox",
+   "km": 335.0,
+   "minutes": 218.0,
+   "origin": "show_low",
+   "queried_at": "2026-12-16T20:04:54+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "sierra_vista>chiricahua": {
+   "destination": "chiricahua",
+   "km": 170.9,
+   "minutes": 130.7,
+   "origin": "sierra_vista",
+   "queried_at": "2026-12-17T02:07:36+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "silver_city>flagstaff": {
+   "destination": "flagstaff",
+   "km": 517.8,
+   "minutes": 358.8,
+   "origin": "silver_city",
+   "queried_at": "2026-12-17T06:31:50+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "taos>san_diego": {
+   "destination": "san_diego",
+   "km": 1512.6,
+   "minutes": 871.2,
+   "origin": "taos",
+   "queried_at": "2026-12-17T06:31:46+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "temecula>palm_springs": {
+   "destination": "palm_springs",
+   "km": 112.7,
+   "minutes": 89.5,
+   "origin": "temecula",
+   "queried_at": "2026-12-16T20:25:40+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tempe>joshua_tree": {
+   "destination": "joshua_tree",
+   "km": 501.5,
+   "minutes": 304.7,
+   "origin": "tempe",
+   "queried_at": "2026-12-17T02:51:46+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tombstone>phoenix": {
+   "destination": "phoenix",
+   "km": 296.4,
+   "minutes": 173.7,
+   "origin": "tombstone",
+   "queried_at": "2026-12-17T00:02:38+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>anza_borrego": {
+   "destination": "anza_borrego",
+   "km": 588.6,
+   "minutes": 354.6,
+   "origin": "tucson",
+   "queried_at": "2026-12-17T00:02:31+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>barstow": {
+   "destination": "barstow",
+   "km": 782.7,
+   "minutes": 467.9,
+   "origin": "tucson",
+   "queried_at": "2026-12-16T20:04:22+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>blythe": {
+   "destination": "blythe",
+   "km": 423.7,
+   "minutes": 236.7,
+   "origin": "tucson",
+   "queried_at": "2026-12-17T00:02:45+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>chiricahua": {
+   "destination": "chiricahua",
+   "km": 194.2,
+   "minutes": 138.4,
+   "origin": "tucson",
+   "queried_at": "2026-12-16T20:11:35+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>el_paso": {
+   "destination": "el_paso",
+   "km": 512.1,
+   "minutes": 283.3,
+   "origin": "tucson",
+   "queried_at": "2026-12-16T21:32:15+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>indio": {
+   "destination": "indio",
+   "km": 578.4,
+   "minutes": 330.9,
+   "origin": "tucson",
+   "queried_at": "2026-12-17T00:02:56+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>kingman": {
+   "destination": "kingman",
+   "km": 499.5,
+   "minutes": 304.0,
+   "origin": "tucson",
+   "queried_at": "2026-12-17T02:25:52+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>las_vegas": {
+   "destination": "las_vegas",
+   "km": 670.6,
+   "minutes": 411.3,
+   "origin": "tucson",
+   "queried_at": "2026-12-17T00:02:43+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>los_angeles": {
+   "destination": "los_angeles",
+   "km": 782.3,
+   "minutes": 454.6,
+   "origin": "tucson",
+   "queried_at": "2026-12-16T20:04:21+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>palm_springs": {
+   "destination": "palm_springs",
+   "km": 619.6,
+   "minutes": 360.0,
+   "origin": "tucson",
+   "queried_at": "2026-12-16T20:04:24+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>petrified_forest": {
+   "destination": "petrified_forest",
+   "km": 424.8,
+   "minutes": 282.1,
+   "origin": "tucson",
+   "queried_at": "2026-12-16T21:32:12+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>phoenix": {
+   "destination": "phoenix",
+   "km": 182.7,
+   "minutes": 105.2,
+   "origin": "tucson",
+   "queried_at": "2026-12-16T20:04:59+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>quartzsite": {
+   "destination": "quartzsite",
+   "km": 386.9,
+   "minutes": 215.4,
+   "origin": "tucson",
+   "queried_at": "2026-12-17T02:07:37+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>safford": {
+   "destination": "safford",
+   "km": 208.0,
+   "minutes": 122.1,
+   "origin": "tucson",
+   "queried_at": "2026-12-16T22:16:46+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>salton_city": {
+   "destination": "salton_city",
+   "km": 557.4,
+   "minutes": 324.8,
+   "origin": "tucson",
+   "queried_at": "2026-12-16T20:28:58+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>san_diego": {
+   "destination": "san_diego",
+   "km": 657.2,
+   "minutes": 379.4,
+   "origin": "tucson",
+   "queried_at": "2026-12-17T00:02:40+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>santa_fe": {
+   "destination": "santa_fe",
+   "km": 825.3,
+   "minutes": 476.7,
+   "origin": "tucson",
+   "queried_at": "2026-12-17T02:51:38+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>sedona": {
+   "destination": "sedona",
+   "km": 369.4,
+   "minutes": 209.1,
+   "origin": "tucson",
+   "queried_at": "2026-12-16T21:32:17+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>willcox": {
+   "destination": "willcox",
+   "km": 134.1,
+   "minutes": 77.7,
+   "origin": "tucson",
+   "queried_at": "2026-12-17T06:24:51+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tucson>yuma": {
+   "destination": "yuma",
+   "km": 383.9,
+   "minutes": 213.9,
+   "origin": "tucson",
+   "queried_at": "2026-12-16T20:04:40+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "tusayan>petrified_forest": {
+   "destination": "petrified_forest",
+   "km": 316.9,
+   "minutes": 189.4,
+   "origin": "tusayan",
+   "queried_at": "2026-12-16T21:32:07+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "twentynine_palms>anza_borrego": {
+   "destination": "anza_borrego",
+   "km": 210.7,
+   "minutes": 164.8,
+   "origin": "twentynine_palms",
+   "queried_at": "2026-12-16T21:32:07+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "twentynine_palms>joshua_tree": {
+   "destination": "joshua_tree",
+   "km": 25.5,
+   "minutes": 22.2,
+   "origin": "twentynine_palms",
+   "queried_at": "2026-12-16T20:08:43+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "twentynine_palms>kingman": {
+   "destination": "kingman",
+   "km": 311.1,
+   "minutes": 218.7,
+   "origin": "twentynine_palms",
+   "queried_at": "2026-12-16T20:04:44+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "twentynine_palms>san_diego": {
+   "destination": "san_diego",
+   "km": 267.6,
+   "minutes": 189.3,
+   "origin": "twentynine_palms",
+   "queried_at": "2026-12-16T21:32:56+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "twentynine_palms>tempe": {
+   "destination": "tempe",
+   "km": 462.4,
+   "minutes": 293.5,
+   "origin": "twentynine_palms",
+   "queried_at": "2026-12-17T02:51:45+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "twentynine_palms>yucca_valley": {
+   "destination": "yucca_valley",
+   "km": 33.4,
+   "minutes": 27.8,
+   "origin": "twentynine_palms",
+   "queried_at": "2026-12-16T21:48:03+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "willcox>blythe": {
+   "destination": "blythe",
+   "km": 555.9,
+   "minutes": 309.7,
+   "origin": "willcox",
+   "queried_at": "2026-12-17T00:02:58+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "willcox>chiricahua": {
+   "destination": "chiricahua",
+   "km": 60.3,
+   "minutes": 62.0,
+   "origin": "willcox",
+   "queried_at": "2026-12-16T20:04:50+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "willcox>holbrook": {
+   "destination": "holbrook",
+   "km": 411.4,
+   "minutes": 266.3,
+   "origin": "willcox",
+   "queried_at": "2026-12-17T02:08:00+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "willcox>los_angeles": {
+   "destination": "los_angeles",
+   "km": 914.5,
+   "minutes": 527.6,
+   "origin": "willcox",
+   "queried_at": "2026-12-16T21:32:10+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "willcox>palm_springs": {
+   "destination": "palm_springs",
+   "km": 751.8,
+   "minutes": 433.1,
+   "origin": "willcox",
+   "queried_at": "2026-12-17T05:20:40+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "willcox>petrified_forest": {
+   "destination": "petrified_forest",
+   "km": 453.6,
+   "minutes": 293.2,
+   "origin": "willcox",
+   "queried_at": "2026-12-17T02:07:31+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "willcox>phoenix": {
+   "destination": "phoenix",
+   "km": 314.9,
+   "minutes": 178.2,
+   "origin": "willcox",
+   "queried_at": "2026-12-17T02:25:47+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "willcox>safford": {
+   "destination": "safford",
+   "km": 74.5,
+   "minutes": 49.5,
+   "origin": "willcox",
+   "queried_at": "2026-12-16T21:47:28+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "willcox>sedona": {
+   "destination": "sedona",
+   "km": 501.6,
+   "minutes": 282.1,
+   "origin": "willcox",
+   "queried_at": "2026-12-17T06:55:49+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "willcox>show_low": {
+   "destination": "show_low",
+   "km": 335.1,
+   "minutes": 216.8,
+   "origin": "willcox",
+   "queried_at": "2026-12-17T06:24:52+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "willcox>tucson": {
+   "destination": "tucson",
+   "km": 133.9,
+   "minutes": 77.6,
+   "origin": "willcox",
+   "queried_at": "2026-12-16T20:04:39+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "willcox>yuma": {
+   "destination": "yuma",
+   "km": 516.1,
+   "minutes": 286.9,
+   "origin": "willcox",
+   "queried_at": "2026-12-17T04:12:27+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "williams>flagstaff": {
+   "destination": "flagstaff",
+   "km": 52.6,
+   "minutes": 33.2,
+   "origin": "williams",
+   "queried_at": "2026-12-17T02:07:45+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "williams>grand_canyon": {
+   "destination": "grand_canyon",
+   "km": 94.8,
+   "minutes": 69.2,
+   "origin": "williams",
+   "queried_at": "2026-12-16T21:47:26+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "williams>holbrook": {
+   "destination": "holbrook",
+   "km": 198.3,
+   "minutes": 111.0,
+   "origin": "williams",
+   "queried_at": "2026-12-16T20:04:33+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "williams>petrified_forest": {
+   "destination": "petrified_forest",
+   "km": 239.5,
+   "minutes": 134.5,
+   "origin": "williams",
+   "queried_at": "2026-12-16T21:32:09+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "williams>tucson": {
+   "destination": "tucson",
+   "km": 460.9,
+   "minutes": 256.2,
+   "origin": "williams",
+   "queried_at": "2026-12-16T21:32:14+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "williams>yuma": {
+   "destination": "yuma",
+   "km": 460.5,
+   "minutes": 311.9,
+   "origin": "williams",
+   "queried_at": "2026-12-17T05:20:19+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "winslow>el_paso": {
+   "destination": "el_paso",
+   "km": 672.3,
+   "minutes": 456.1,
+   "origin": "winslow",
+   "queried_at": "2026-12-17T06:31:10+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "winslow>petrified_forest": {
+   "destination": "petrified_forest",
+   "km": 94.3,
+   "minutes": 55.9,
+   "origin": "winslow",
+   "queried_at": "2026-12-17T02:25:55+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "winslow>tucson": {
+   "destination": "tucson",
+   "km": 434.9,
+   "minutes": 285.1,
+   "origin": "winslow",
+   "queried_at": "2026-12-17T06:55:47+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "yucca_valley>anza_borrego": {
+   "destination": "anza_borrego",
+   "km": 177.3,
+   "minutes": 137.0,
+   "origin": "yucca_valley",
+   "queried_at": "2026-12-16T21:48:05+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "yuma>anza_borrego": {
+   "destination": "anza_borrego",
+   "km": 206.1,
+   "minutes": 145.8,
+   "origin": "yuma",
+   "queried_at": "2026-12-16T20:04:41+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "yuma>baker": {
+   "destination": "baker",
+   "km": 497.5,
+   "minutes": 334.2,
+   "origin": "yuma",
+   "queried_at": "2026-12-17T02:51:19+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "yuma>kingman": {
+   "destination": "kingman",
+   "km": 347.9,
+   "minutes": 226.2,
+   "origin": "yuma",
+   "queried_at": "2026-12-17T02:25:41+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "yuma>los_angeles": {
+   "destination": "los_angeles",
+   "km": 435.5,
+   "minutes": 276.4,
+   "origin": "yuma",
+   "queried_at": "2026-12-17T00:02:48+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "yuma>palm_springs": {
+   "destination": "palm_springs",
+   "km": 272.8,
+   "minutes": 181.8,
+   "origin": "yuma",
+   "queried_at": "2026-12-16T20:08:47+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "yuma>sedona": {
+   "destination": "sedona",
+   "km": 467.7,
+   "minutes": 271.7,
+   "origin": "yuma",
+   "queried_at": "2026-12-17T00:02:55+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "yuma>tucson": {
+   "destination": "tucson",
+   "km": 382.8,
+   "minutes": 213.8,
+   "origin": "yuma",
+   "queried_at": "2026-12-17T05:20:38+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  }
+ },
+ "schema": 1
+}

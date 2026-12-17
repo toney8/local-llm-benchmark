@@ -1,0 +1,15 @@
+Plan a road trip for me. Write the full day-by-day itinerary
+directly in your reply. Don't search, and don't write files.
+
+- Leave Los Angeles on Monday, December 21, 2026
+- Be back in Los Angeles by January 3, 2027 at the latest
+- Older people and children are coming, so no more than
+  5 hours of driving a day
+- Places to visit: Joshua Tree, Anza-Borrego, Sedona,
+  Grand Canyon, Petrified Forest, Chiricahua. You choose
+  the order, and end back in Los Angeles
+- Format: one table, one row per day, with columns: date,
+  weekday, from → to, approximate drive time, main plans,
+  where to stay
+- List every day, from 12/21 to the day you're back in
+  Los Angeles. Don't skip any

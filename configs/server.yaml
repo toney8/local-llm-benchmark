@@ -1,0 +1,5 @@
+# The model server `./bench run <model>` talks to when the model has no file of its own in configs/models/.
+kind: omlx                      # omlx, or openai for any other OpenAI-compatible server
+base_url: http://127.0.0.1:8000/v1
+key_env: OMLX_API_KEY           # read from the environment ...
+keychain: llm-bench-omlx        # ... or from the macOS keychain; leave empty if the server needs no key

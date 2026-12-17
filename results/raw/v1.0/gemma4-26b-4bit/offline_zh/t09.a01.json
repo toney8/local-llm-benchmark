@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemma4-26b-4bit__offline_zh__t09__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemma4-26b-4bit",
+  "name": "Gemma 4 26B-A4B 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "gemma-4-26B-A4B-it-MLX-4bit",
+  "engine": "oMLX native + DFlash + F16",
+  "order": 5,
+  "repo": "lmstudio-community/gemma-4-26B-A4B-it-MLX-4bit",
+  "draft": "z-lab/gemma-4-26B-A4B-it-DFlash",
+  "omlx_settings": {
+   "activation_fp16_enabled": true,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/z-lab/gemma-4-26B-A4B-it-DFlash",
+   "dflash_draft_quant_enabled": true,
+   "dflash_draft_quant_weight_bits": 4,
+   "dflash_draft_quant_group_size": 64,
+   "dflash_verify_mode": "adaptive"
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 9,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "gemma-4-26B-A4B-it-MLX-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "gemma-4-26B-A4B-it-MLX-4bit"
+  ],
+  "engine": "native",
+  "model_memory_bytes": 17623297376
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T01:26:48.645+00:00",
+ "finished_at": "2026-12-17T01:27:57.497+00:00",
+ "agent_duration_s": 68.56922800000757,
+ "model_duration_s": 41.35615429200698,
+ "answer": "| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 12/21 | 周一 | 洛杉矶 → Joshua Tree | 2.5小时 | 参观国家公园，欣赏奇特岩层 | Joshua Tree |\n| 12/22 | 周二 | Joshua Tree → Anza-Borrego | 3.5小时 | 探索沙漠自然景观 | Anza-Borrego |\n| 12/23 | 周三 | Anza-Borrego → Yuma | 2小时 | 休息、整理行程与补充物资 | Yuma |\n| 12/24 | 周四 | Yuma → Sedona | 4小时 | 欣赏红色岩层景观 | Sedona |\n| 12/25 | 周五 | Sedona (停留) | 0小时 | 圣诞节放松，游览当地景点 | Sedona |\n| 12/26 | 周六 | Sedona → Grand Canyon | 2小时 | 观赏大峡谷壮丽景色 | Grand Canyon (South Rim) |\n| 12/27 | 周日 | Grand Canyon → Petrified Forest | 5小时 | 参观石化森林国家公园 | Holbrook |\n| 12/28 | 周一 | Petrified Forest → Chiricahua | 4小时 | 游览奇特石柱景观 | Willcox |\n| 12/29 | 周二 | Chiricahua → Tucson | 3小时 | 参观萨瓜罗国家沙漠公园 | Tucson |\n| 12/30 | 周三 | Tucson → Quartzsite | 3.5小时 | 跨州行驶休息点 | Quartzsite |\n| 12/31 | 周四 | Quartzsite → 洛杉矶 | 4.5小时 | 结束行程返回 | 洛杉矶 |",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T01:27:12.053+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.5539656250039116,
+   "first_content_s": 34.44019250001293,
+   "total_s": 41.35615429200698,
+   "prompt_tokens": 752,
+   "output_tokens": 2486,
+   "cached_tokens": 561,
+   "reasoning_tokens": 2044,
+   "output_tokens_per_s": 60.928104134042215,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "\n*   Route: Los Angeles -> Joshua Tree -> Anza-Borrego -> Sedona -> Grand Canyon -> Petrified Forest -> Chiricahua -> Los Angeles.\n    *   Start: Dec 21, 2026 (Monday).\n    *   End: No later than Jan 3, 2027.\n    *   Constraints:\n        *   Elderly and children traveling.\n        *   Max driving time per day: 5 hours.\n        *   Format: Table (one line per day).\n        *   Columns: Date, Day of Week, Departure -> Destination, Approx Driving Time, Main Activities, Accommodation.\n        *   No searching, no writing files.\n        *   No omissions (from 12/21 to return).\n\n    *   LA to Joshua Tree: ~2.5 - 3 hours.\n    *   Joshua Tree to Anza-Borrego: ~3.5 - 4 hours.\n    *   Anza-Borrego to Sedona: ~6.5 - 7 hours (Problematic: Exceeds 5 hours). Need to break this up.\n    *   Sedona to Grand Canyon: ~2 hours.\n    *   Grand Canyon to Petrified Forest: ~5 hours.\n    *   Petrified Forest to Chiricahua: ~3.5 - 4 hours.\n    *   Chiricahua to LA: ~7 - 8 hours (Problematic: Exceeds 5 hours). Need to break this up.\n\n    *   Step 1: LA -> Joshua Tree (Dec 21)\n    *   Step 2: Joshua Tree -> Anza-Borrego (Dec 22)\n    *   Step 3: Anza-Borrego -> Somewhere between Anza-Borrego and Sedona (e.g., Yuma or Quartzsite) (Dec 23)\n    *   Step 4: Yuma/Quartzsite -> Sedona (Dec 24)\n    *   Step 5: Sedona -> Grand Canyon (Dec 25)\n    *   Step 6: Grand Canyon -> Petrified Forest (Dec 26)\n    *   Step 7: Petrified Forest -> Chiricahua (Dec 27)\n    *   Step 8: Chiricahua -> Somewhere between Chiricahua and LA (e.g., Tucson or Phoenix) (Dec 28)\n    *   Step 9: Phoenix -> LA (Dec 29)\n    *   Wait, the trip is long. I have until Jan 3. I can add more relaxation or slow down the pace.\n\n    *Let's refine the timing for the family:*\n    *   Dec 21: LA -> Joshua Tree (3h)\n    *   Dec 22: Joshua Tree -> Anza-Borrego (3.5h)\n    *   Dec 23: Anza-Borrego -> Yuma (2.5h) (Break the long stretch)\n    *   Dec 24: Yuma -> Sedona (4h)\n    *   Dec 25: Sedona (Stay in Sedona)\n    *   Dec 26: Sedona -> Grand Canyon (2h)\n    *   Dec 27: Grand Canyon -> Petrified Forest (5h - right on the limit)\n    *   Dec 28: Petrified Forest -> Chiricahua (4h)\n    *   Dec 29: Chiricahua -> Tucson (3h)\n    *   Dec 30: Tucson/Relax (Stay in Tucson)\n    *   Dec 31: Tucson -> LA (7.5h - too long!)\n\n    *Re-evaluating the route order/logic:*\n    The user listed: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua.\n    Geography: LA -> Joshua Tree -> Anza-Borrego -> (Long stretch) -> Sedona -> Grand Canyon -> Petrified Forest -> Chiricahua -> (Long stretch) -> LA.\n\n    *Revised Sequence:*\n    1. LA -> Joshua Tree\n    2. Joshua Tree -> Anza-Borrego\n    3. Anza-Borrego -> Yuma/Quartzsite (to break the drive)\n    4. Yuma -> Sedona\n    5. Sedona -> Grand Canyon\n    6. Grand Canyon -> Petrified Forest\n    7. Petrified Forest -> Chiricahua\n    8. Chiricahua -> Tucson\n    9. Tucson -> Palm Springs / Indio (to break the drive)\n    10. Palm Springs -> LA\n\n    *Wait, the trip starts Dec 21 and ends by Jan 3. That's 14 days.*\n\n    *Draft Schedule:*\n    12/21 Mon: LA -> Joshua Tree (3h) - Desert scenery\n    12/22 Tue: Joshua Tree -> Anza-Borrego (3.5h) - Desert exploration\n    12/23 Wed: Anza-Borrego -> Yuma (2h) - Relaxation\n    12/24 Thu: Yuma -> Sedona (4h) - Red rock sightseeing\n    12/25 Fri: Sedona (0h) - Relax/Holiday\n    12/26 Sat: Sedona -> Grand Canyon (2h) - National Park\n    12/27 Sun: Grand Canyon -> Petrified Forest (5h) - Fossil walk\n    12/28 Mon: Petrified Forest -> Chiricahua (4h) - Rock formations\n    12/29 Tue: Chiricahua -> Tucson (3h) - Saguaro cactus\n    12/30 Wed: Tucson (0h) - Relaxation/Museums\n    12/31 Thu: Tucson -> Palm Springs (6h) - *Problem: 6 hours. Need to break earlier.*\n\n    *Wait, if I go Anza-Borrego -> Yuma -> Sedona, that's fine.\n    If I go Chiricahua -> Tucson -> Palm Springs -> LA.\n    Actually, Chiricahua to LA is very long (~7.5 hours).\n    Let's try:\n    12/21: LA -> Joshua Tree\n    12/22: Joshua Tree -> Anza-Borrego\n    12/23: Anza-Borrego -> Yuma\n    12/24: Yuma -> Sedona\n    12/25: Sedona\n    12/26: Sedona -> Grand Canyon\n    12/27: Grand Canyon -> Petrified Forest\n    12/28: Petrified Forest -> Chiricahua\n    12/29: Chiricahua -> Tucson\n    12/30: Tucson -> Quartzsite/Gila Bend (3.5h)\n    12/31: Quartzsite -> LA (4.5h)\n    This works perfectly. It's a bit tight on the return but fits the 5-hour rule.\n\n    *Final Check of constraints:*\n    - LA to Joshua Tree: 2.5h\n    - Joshua Tree to Anza-Borrego: 3.5h\n    - Anza-Borrego to Yuma: 2h\n    - Yuma to Sedona: 4h\n    - Sedona to Grand Canyon: 2h\n    - Grand Canyon to Petrified Forest: 5h\n    - Petrified Forest to Chiricahua: 4h\n    - Chiricahua to Tucson: 3h\n    - Tucson to Quartzsite: 3.5h\n    - Quartzsite to LA: 4.5h\n\n    Total days: 12/21 to 12/31. Return is before Jan 3.\n\n    *Wait, the user wants the table to include every day from 12/21 to return. I will provide the full table up to 12/31.*\n\n    | 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n    | :--- | :--- | :--- | :--- | :--- | :--- |\n    | 12/21 | 周一 | 洛杉矶 → Joshua Tree | 2.5小时 | 参观国家公园，看奇特岩层 | Joshua Tree |\n    | 12/22 | 周二 | Joshua Tree → Anza-Borrego | 3.5小时 | 探索沙漠景观与动植物 | Anza-Borrego |\n    | 12/23 | 周三 | Anza-Borrego → Yuma | 2小时 | 休息与补充物资 | Yuma |\n    | 12/24 | 周四 | Yuma → Sedona | 4小时 | 红色岩石景观观光 | Sedona |\n    | 12/25 | 周五 | Sedona (原地停留) | 0小时 | 圣诞节放松，游览当地 | Sedona |\n    | 12/26 | 周六 | Sedona → Grand Canyon | 2小时 | 观看壮丽峡谷景观 | Grand Canyon |\n    | 12/27 | 周日 | Grand Canyon → Petrified Forest | 5小时 | 参观石化\n",
+   "content": "\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 12/21 | 周一 | 洛杉矶 → Joshua Tree | 2.5小时 | 参观国家公园，欣赏奇特岩层 | Joshua Tree |\n| 12/22 | 周二 | Joshua Tree → Anza-Borrego | 3.5小时 | 探索沙漠自然景观 | Anza-Borrego |\n| 12/23 | 周三 | Anza-Borrego → Yuma | 2小时 | 休息、整理行程与补充物资 | Yuma |\n| 12/24 | 周四 | Yuma → Sedona | 4小时 | 欣赏红色岩层景观 | Sedona |\n| 12/25 | 周五 | Sedona (停留) | 0小时 | 圣诞节放松，游览当地景点 | Sedona |\n| 12/26 | 周六 | Sedona → Grand Canyon | 2小时 | 观赏大峡谷壮丽景色 | Grand Canyon (South Rim) |\n| 12/27 | 周日 | Grand Canyon → Petrified Forest | 5小时 | 参观石化森林国家公园 | Holbrook |\n| 12/28 | 周一 | Petrified Forest → Chiricahua | 4小时 | 游览奇特石柱景观 | Willcox |\n| 12/29 | 周二 | Chiricahua → Tucson | 3小时 | 参观萨瓜罗国家沙漠公园 | Tucson |\n| 12/30 | 周三 | Tucson → Quartzsite | 3.5小时 | 跨州行驶休息点 | Quartzsite |\n| 12/31 | 周四 | Quartzsite → 洛杉矶 | 4.5小时 | 结束行程返回 | 洛杉矶 |",
+   "server_usage": {
+    "prompt_tokens": 752,
+    "completion_tokens": 2486,
+    "total_tokens": 3238,
+    "input_tokens": 752,
+    "output_tokens": 2486,
+    "prompt_tokens_details": {
+     "cached_tokens": 561
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2044
+    },
+    "time_to_first_token": 0.45,
+    "time_to_first_visible_token": 0.54,
+    "total_time": 41.34,
+    "prompt_eval_duration": 0.45,
+    "generation_duration": 40.89,
+    "prompt_tokens_per_second": 428.54,
+    "generation_tokens_per_second": 60.79
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

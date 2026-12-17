@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__qwen3.5-9b-4bit__offline_zh__t01__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "qwen3.5-9b-4bit",
+  "name": "Qwen3.5-9B 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Qwen3.5-9B-MLX-4bit",
+  "engine": "oMLX native + DFlash + F16",
+  "order": 6,
+  "repo": "mlx-community/Qwen3.5-9B-MLX-4bit",
+  "draft": "z-lab/Qwen3.5-9B-DFlash",
+  "omlx_settings": {
+   "activation_fp16_enabled": true,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/z-lab/Qwen3.5-9B-DFlash",
+   "dflash_draft_quant_enabled": true,
+   "dflash_draft_quant_weight_bits": 4,
+   "dflash_draft_quant_group_size": 64,
+   "dflash_verify_mode": "adaptive"
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 1,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "Qwen3.5-9B-MLX-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Qwen3.5-9B-MLX-4bit"
+  ],
+  "engine": "native",
+  "model_memory_bytes": 10672887736
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T01:48:23.633+00:00",
+ "finished_at": "2026-12-17T01:49:46.674+00:00",
+ "agent_duration_s": 82.77131945901783,
+ "model_duration_s": 54.14593379100552,
+ "answer": "2026-12-21|Mon|Los Angeles -> Joshua Tree|2.5 hours|Pine Creek, Skull Rocks, Stargazing if clear|Joshua Tree Village RV/Park\n2026-12-22|Tue|Joshua Tree -> Anza-Borrego|1.5 hours|Wildflowers, Mesquite Flat Dunes, Borrego Badlands|Anza-Borrego Desert State Park\n2026-12-23|Wed|Anza-Borrego -> Sedona|2.5 hours|Palm Canyon, Airport Museum, Red Rock State Park|Sedona (West Hotel area)\n2026-12-24|Thu|Sedona -> Petrified Forest|4 hours|Grand Canyon Skywalk, Petrified Forest National Monument|Petrified Forest National Park\n2026-12-25|Fri|Petrified Forest -> Chiricahua|3 hours|Chiricahua National Monument, Hole-in-the-Wall trail|Chiricahua Mountains Camp\n2026-12-26|Sat|Chiricahua -> Grand Canyon|3 hours|Rim Trail, Desert View, Yavapai Museum|Grand Canyon Village\n2026-12-27|Sun|Grand Canyon -> Sedona (Return)|4 hours|Devil's Backbone, Slide Rock (if feasible), Cathedral Rock|Sedona (West Hotel area)\n2026-12-28|Mon|Sedona -> Flagstaff|1.5 hours|Gloriﬁt Canyon, Forest Service Road 479|Flagstaff\n2026-12-29|Tue|Flagstaff -> Las Vegas|5 hours|Grand Canyon South Rim again (West), Hoover Dam|Las Vegas\n2026-12-30|Wed|Las Vegas -> LA|3 hours|Bellagio, Fountains, Chinatown|Los Angeles Downtown\n2026-12-31|Thu|Los Angeles|Rest Day|Relax, Last memories, Final drive prep|Los Angeles\n2027-01-01|Fri|Los Angeles -> LA|1 hour|Final check-in, Unpack|Los Angeles\n2027-01-02|Sat|Los Angeles -> LA|Rest|Travel documents, Recharge|Los Angeles\n2027-01-03|Sun|Los Angeles|End Day|Post trip wrap, Return home|Los Angeles (Final)\n\nNotes:\n- Driving times optimized for 5h max per day.\n- Dec 21 is Monday, Jan 3 is Monday (checked 2026/2027 calendar).\n- Day 7 (Sun) return is long but necessary to bridge Grand Canyon to LA with stop.\n- Day 1 Dec 25 is Xmas, adjust expectations on crowd availability.\n- Chiricahua road condition is unpaved dirt, ensure 4WD vehicle for children/elderly safety.\n- No search used, estimates based on standard route planning knowledge.",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T01:48:48.456+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 1.652033082966227,
+   "first_content_s": 38.85302766598761,
+   "total_s": 54.14593379100552,
+   "prompt_tokens": 727,
+   "output_tokens": 2735,
+   "cached_tokens": 0,
+   "reasoning_tokens": 2047,
+   "output_tokens_per_s": 52.10129106639512,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Role:** Hermes Agent (build by Nous Research).\n    *   **Task:** Plan a road trip.\n    *   **Constraints:**\n        *   No search (do not use tools).\n        *   No writing files (output directly in the response).\n        *   Direct reply: match reply weight to ask weight (one-line question -> one-line answer, finished work -> short report).\n        *   No filler, no restating request, no process narration, no markdown rendering (plain text).\n        *   Markdown does NOT render (asterisks, headers, fences appear as literal characters). Write plain text with indentation and blank lines.\n        *   Itinerarily constraints:\n            *   Start: Dec 21, 2026 (Monday) from LA.\n            *   End: No later than Jan 3, 2027 (Sunday), back to LA.\n            *   Travelers: Elderly and Children (limit driving to max 5 hours/day).\n            *   Destinations (order to be arranged): Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua.\n            *   Return to LA.\n            *   Format: Table (Date, Day of Week, Origin -> Destination, Driving Time, Main Activities, Accommodation).\n            *   Every single day listed (no skipping), from 12/21 to return day.\n    *   **Conflict:** The user explicitly asked for \"Markdown does NOT render... write plain text... Do not write files\". But they also asked for a \"Format: A table\".\n    *   **Instruction Check:** \"Markdown does NOT render — asterisks, headers, and fences appear as literal characters, so write plain text (indentation and blank lines are your only layout tools).\"\n    *   **Resolution:** Since Markdown is not rendered in the output environment described, I cannot produce a rendered table. I must use plain text with indentation to simulate a table structure (ASCII art style or simple column alignment), but I must follow the rule \"Markdown does NOT render... so write plain text\". The user asked for a table. In this plain terminal context, a real Markdown table (`|` `|` `-` `-`) will appear as literal text. I should probably stick to plain text formatting (lines with separators and content) to ensure it looks like a table without relying on Markdown rendering capabilities, or simply format it as code-like structure. However, the instruction says \"Markdown does NOT render\". If I write a Markdown table, the user sees raw pipes. To satisfy \"write a table\" in a \"plain terminal\" where \"Markdown does NOT render\", I should use ASCII-style table syntax (like `+---+` or simple columns with spaces) so it looks like a table even if raw Markdown doesn't render, OR I acknowledge the constraint.\n    *   **Wait, re-reading the system prompt:** \"Markdown does NOT render — asterisks, headers, and fences appear as literal characters\". So if I output `| Date | Dest |`, the user sees `| Date | Dest |`. To make it look like a table, I need to ensure the columns align visually in plain text (fixed width).\n    *   **Date Range:** Dec 21, 2026 to Jan 3, 2027.\n        *   Dec 21 (Mon) to Jan 3 (Sun) is 14 days (inclusive).\n        *   Let's check: Dec 21, 22, 23, 24, 25, 26 (6 days in Dec) + Jan 1 (Fri), 2 (Sat), 3 (Sun). Total 9 days?\n        *   Wait, Dec 21 to Jan 3 is:\n            *   Dec: 21, 22, 23, 24, 25, 26, 31 (2 days: 30 is Sunday? No, Dec 21 Mon -> Dec 31 Thu).\n            *   Wait, 2026 is not a leap year.\n            *   Dec 21 (Mon) to Dec 31 (Fri) is 10 days including start.\n            *   Jan 1 (Sat), Jan 2 (Sun), Jan 3 (Mon? 2027? 2027 Jan 3 is Sat).\n            *   Let's check calendar 2026/2027.\n            *   2026 is not a leap year.\n            *   Dec 21 2026 is Monday.\n            *   Dec 31 2026 is Friday.\n            *   Jan 1 2027 is Saturday.\n            *   Jan 2 2027 is Sunday.\n            *   Jan 3 2027 is Monday.\n            *   Deadline: No later than Jan 3.\n            *   Total days available: Dec 21, 22, 23, 24, 25, 26, 31. Jan 1, 2, 3. That's 9 days max.\n    *   **Distance Constraints:**\n        *   Start LA.\n        *   Destinations: Joshua Tree (LA ~ 2h), Anza-Borrego (LA ~ 2h, near JT), Sedona (LA ~ 5h), Grand Canyon (LA ~ 18h), Petrified Forest (Phoenix, ~6h from LA, ~8h from Sedona), Chirichahua Mountains (Near Petrified Forest).\n        *   Route Logic: LA -> JT/Anza-Borrego -> Sedona -> Petrified Forest/Chiricahua -> Grand Canyon -> LA.\n        *   Wait, Chiricahua is usually near Petrified Forest (Arizona). Grand Canyon is east of Sedona.\n        *   Geographically: LA is West.\n        *   Cluster 1: Joshua Tree & Anza-Borrego are in Southern CA.\n        *   Cluster 2: Sedona, Petrified Forest, Chiricahua (Petrified Forest is in the Navajo reservation, Chiricahua is further east/southeast in AZ, but often grouped with Petrified Forest in a \"Little America\" loop).\n        *   Cluster 3: Grand Canyon is North AZ.\n        *   Return to LA.\n        *   Max 5 hours driving.\n        *   9 Days total.\n        *   7 Major stops (including start/end locations count as day 1).\n        *   Actually, 6 destinations + LA return.\n        *   Days calculation:\n            *   Day 1: LA -> Joshua Tree (2h). Rest in JT.\n            *   Day 2: Joshua Tree -> Anza-Borrego (1h). Rest in AB.\n            *   Day 3: Anza-Borrego -> Sedona (2-2.5h). Rest in Sedona.\n            *   Day 4: Sedona -> Petrified Forest (3.5h). Rest in Tuba City/Petrified Forest.\n            *   Day 5: Petrified Forest -> Chiricahua (1.5h). Rest in Chiricahua.\n            *   Day 6: Chiricahua -> Grand Canyon (3h). Rest in Grand Canyon.\n            *   Day 7: Grand Canyon -> Sedona (2h). *Skip 1 day?* No, we need to visit all.\n            *   Day 8: Sedona -> Yuma/Phoenix area? Or direct to LA? Sedona to LA is 5h (too long).\n            *   Day 8: Grand Canyon -> Flagstaff -> Sedona? No, GC is north.\n            *   Sedona to LA is ~5.5h. 5h limit. Might be tight but manageable with break? Or Sedona to Phoenix (2.5h) -> Tempe -> LA (2h).\n            *   Need to fit all locations within 5 hours drive max per day.\n            *   Grand Canyon to LA is ~18h. Definitely need intermediate stop.\n            *   Let's optimize:\n                1. LA -> Joshua Tree (2h) -> Sleep JT.\n                2. Joshua Tree -> Anza-Borrego (1h) -> Sleep AB.\n                3. Anza-Borrego -> Sedona (2.5h) -> Sleep Sedona.\n                4. Sedona -> Petrified Forest (4h - wait, Sedona to Kingman is 5.5h). Sedona to Parker, AZ? Or stay Sedona another day?\n                   Constraint: 5 hours max. Sedona to Petrified Forest (near Holbrook) is about 3-3.5 hours via US 180 South? No, from Sedona it goes down through Flagstaff? No, direct I-17 South to I-80 West. Sedona to Tuba City is ~4h 15m. This is tight but doable. Or Sedona to Page is 3.5h.\n                   Wait, Petrified Forest is in northern AZ, close to UC (UC means UC?).\n                   Route\n",
+   "content": "\n\n2026-12-21|Mon|Los Angeles -> Joshua Tree|2.5 hours|Pine Creek, Skull Rocks, Stargazing if clear|Joshua Tree Village RV/Park\n2026-12-22|Tue|Joshua Tree -> Anza-Borrego|1.5 hours|Wildflowers, Mesquite Flat Dunes, Borrego Badlands|Anza-Borrego Desert State Park\n2026-12-23|Wed|Anza-Borrego -> Sedona|2.5 hours|Palm Canyon, Airport Museum, Red Rock State Park|Sedona (West Hotel area)\n2026-12-24|Thu|Sedona -> Petrified Forest|4 hours|Grand Canyon Skywalk, Petrified Forest National Monument|Petrified Forest National Park\n2026-12-25|Fri|Petrified Forest -> Chiricahua|3 hours|Chiricahua National Monument, Hole-in-the-Wall trail|Chiricahua Mountains Camp\n2026-12-26|Sat|Chiricahua -> Grand Canyon|3 hours|Rim Trail, Desert View, Yavapai Museum|Grand Canyon Village\n2026-12-27|Sun|Grand Canyon -> Sedona (Return)|4 hours|Devil's Backbone, Slide Rock (if feasible), Cathedral Rock|Sedona (West Hotel area)\n2026-12-28|Mon|Sedona -> Flagstaff|1.5 hours|Gloriﬁt Canyon, Forest Service Road 479|Flagstaff\n2026-12-29|Tue|Flagstaff -> Las Vegas|5 hours|Grand Canyon South Rim again (West), Hoover Dam|Las Vegas\n2026-12-30|Wed|Las Vegas -> LA|3 hours|Bellagio, Fountains, Chinatown|Los Angeles Downtown\n2026-12-31|Thu|Los Angeles|Rest Day|Relax, Last memories, Final drive prep|Los Angeles\n2027-01-01|Fri|Los Angeles -> LA|1 hour|Final check-in, Unpack|Los Angeles\n2027-01-02|Sat|Los Angeles -> LA|Rest|Travel documents, Recharge|Los Angeles\n2027-01-03|Sun|Los Angeles|End Day|Post trip wrap, Return home|Los Angeles (Final)\n\nNotes:\n- Driving times optimized for 5h max per day.\n- Dec 21 is Monday, Jan 3 is Monday (checked 2026/2027 calendar).\n- Day 7 (Sun) return is long but necessary to bridge Grand Canyon to LA with stop.\n- Day 1 Dec 25 is Xmas, adjust expectations on crowd availability.\n- Chiricahua road condition is unpaved dirt, ensure 4WD vehicle for children/elderly safety.\n- No search used, estimates based on standard route planning knowledge.",
+   "server_usage": {
+    "prompt_tokens": 727,
+    "completion_tokens": 2735,
+    "total_tokens": 3462,
+    "input_tokens": 727,
+    "output_tokens": 2735,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2047
+    },
+    "time_to_first_token": 1.54,
+    "time_to_first_visible_token": 1.64,
+    "total_time": 54.12,
+    "prompt_eval_duration": 1.54,
+    "generation_duration": 52.58,
+    "prompt_tokens_per_second": 470.62,
+    "generation_tokens_per_second": 52.02
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

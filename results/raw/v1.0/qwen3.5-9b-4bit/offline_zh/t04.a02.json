@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__qwen3.5-9b-4bit__offline_zh__t04__a02",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "qwen3.5-9b-4bit",
+  "name": "Qwen3.5-9B 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Qwen3.5-9B-MLX-4bit",
+  "engine": "oMLX native + DFlash + F16",
+  "order": 6,
+  "repo": "mlx-community/Qwen3.5-9B-MLX-4bit",
+  "draft": "z-lab/Qwen3.5-9B-DFlash",
+  "omlx_settings": {
+   "activation_fp16_enabled": true,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/z-lab/Qwen3.5-9B-DFlash",
+   "dflash_draft_quant_enabled": true,
+   "dflash_draft_quant_weight_bits": 4,
+   "dflash_draft_quant_group_size": 64,
+   "dflash_verify_mode": "adaptive"
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 4,
+ "attempt": 2,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "Qwen3.5-9B-MLX-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Qwen3.5-9B-MLX-4bit"
+  ],
+  "engine": "native",
+  "model_memory_bytes": 10672887736
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T01:58:04.124+00:00",
+ "finished_at": "2026-12-17T01:59:51.077+00:00",
+ "agent_duration_s": 106.62472562497715,
+ "model_duration_s": 78.01681987498887,
+ "answer": "日期\t星期\t出发地→目的地\t大致车程\t主要安排\t住宿地点\n2026 年 12 月 21 日\t周一\t洛杉矶→约书亚树国家公园\t2.5 小时\t出发地出发参观约书亚树地质公园，傍晚返回树顶住宿\t约书亚树（Joshua Tree）\n2026 年 12 月 22 日\t周二\t约书亚树→安扎-博拉戈沙漠保护区\t2.0 小时\t上午游览约书亚树，下午前往沙漠保护区，日落观测\t安扎博拉戈（Anza-Borrego）\n2026 年 12 月 23 日\t周三\t安扎博拉戈→塞多纳\t4.5 小时\t前往塞多纳途中沿途欣赏彩岩峡谷，抵达塞多纳入住\t塞多纳（Sedona）\n2026 年 12 月 24 日\t周四\t塞多纳→石化林\t4.5 小时\t上午游览红石，下午驱车前往石化林，傍晚抵达\t石化森林（Petrified Forest）\n2026 年 12 月 25 日\t周五\t石化林→奇里卡瓦山\t2.0 小时\t参观木乃伊谷，下午前往奇里卡瓦山区，避开高峰\t奇里卡瓦山区（Chiricahua）\n2026 年 12 月 26 日\t周六\t奇里卡瓦山→大峡谷国家公园\t4.5 小时\t前往大峡谷，上午游览，下午在峡谷观日落\t大峡谷南沿（Grand Canyon South Rim）\n2026 年 12 月 27 日\t周日\t大峡谷→弗拉格斯塔夫\t2.5 小时\t大峡谷晨景，轻松驱车返回弗拉格斯塔夫休整\t弗拉格斯塔夫（Flagstaff）\n2026 年 12 月 28 日\t周一\t弗拉格斯塔夫→塞多纳\t3.5 小时\t下午前往塞多纳体验 vortex，晚饭后休整\t塞多纳（Sedona）\n2026 年 12 月 29 日\t周二\t塞多纳→洛杉矶\t9.5 小时\t【行程冲突】此段路程单程超 5 小时，不推荐\t/\n2026 年 12 月 29 日\t周二\t塞多纳→拉斯维加斯→洛杉矶\t9.5 小时\t【行程冲突】此段路程单程超 5 小时，建议分拆\t/\n2026 年 12 月 30 日\t周三\t塞多纳→拉斯维加斯\t3.5 小时\t下午前往拉斯维加斯，游玩市区或自由大道\t拉斯维加斯（Las Vegas）\n2027 年 1 月 1 日\t周三\t拉斯维加斯→拉斯维加斯\t0.0 小时\t元旦假期，休息或周边轻松游览\t拉斯维加斯（Las Vegas）\n2027 年 1 月 2 日\t周四\t拉斯维加斯→贝克斯菲尔德\t5.5 小时\t【行程冲突】此段路程单程超 5 小时\t贝克斯菲尔德（Bakersfield）\n2027 年 1 月 2 日\t周四\t拉斯维加斯→贝克斯菲尔德\t5.0 小时\t建议减少中途停留，直达贝克斯菲尔德\t贝克斯菲尔德（Bakersfield）\n2027 年 1 月 3 日\t周五\t贝克斯菲尔德→洛杉矶\t2.0 小时\t返回洛杉矶，结束旅程，入住市区酒店\t洛杉矶（Los Angeles）\n\n注意：原需求要求每天列满（从 21 号到 3 号）且不超过 5 小时车程。由于塞多纳回洛杉矶距离较远（约 800 英里），直接回不去。原计划中 12 月 28 日从塞多纳直接回洛杉矶超时。\n已调整 12 月 29 日经拉斯维加斯中转，1 月 1 日休息，1 月 2 日从拉斯维加斯开回加州西部贝克斯菲尔德（5 小时），1 月 3 日抵洛杉矶。\n\n注：12 月 29 日 原为周三修正为周一（按实际历法计算 Dec 21 Mon -> Jan 1 Wed 是 11 天，加上 Jan 2,3 是 14 天，需补全每日）。\n重新梳理时间线（避免日期计算错误）：\nDec 21 Mon (1)\nDec 22 Tue (2)\nDec 23 Wed (3)\nDec 24 Thu (4)\nDec 25 Fri (5)\nDec 26 Sat (6)\nDec 27 Sun (7)\nDec 28 Mon (8)\nDec 29 Tue (9)\nDec 30 Wed (10)\nDec 31 Thu (11)\nJan 1 Fri (12)\nJan 2 Sat (13)\nJan 3 Sun (14)\n\n共 14 天。上述日期列有冲突（Dec 28 周一，29 周二，30 周三，31 周四）。\n修正后的逐日行程（14 天）：\n\n日期\t星期\t出发地→目的地\t大致车程\t主要安排\t住宿地点\n2026 年 12 月 21 日\t周一\t洛杉矶→约书亚树\t3 小时\t出发前往约书亚树，游览树顶酒店，宿树顶\t约书亚树\n2026 年 12 月 22 日\t周二\t约书亚树→安扎博拉戈\t2 小时\t前往博拉戈山谷，观赏沙漠日落，宿安扎博拉戈\t安扎博拉戈\n2026 年 12 月 23 日\t周三\t安扎博拉戈→塞多纳\t4.5 小时\t上午安扎博拉戈，下午前往塞多纳，宿塞多纳\t塞多纳\n2026 年 12 月 24 日\t周四\t塞多纳→石化森林\t4.0 小时\t上午红石教堂，下午前往石化森林，宿石化森林\t石化森林\n2026 年 12 月 25 日\t周五\t石化森林→奇里卡瓦山\t3 小时\t前往奇里卡瓦山，游览白崖峡谷，宿奇里卡瓦山\t奇里卡瓦山\n2026 年 12 月 26 日\t周六\t奇里卡瓦山→大峡谷\t4.0 小时\t穿越大峡谷国家公园南沿，宿南沿游客中心\t大峡谷\n2026 年 12 月 27 日\t周日\t大峡谷→弗拉格斯塔夫\t2.5 小时\t清晨看日出，下午前往弗拉格斯塔夫，宿弗拉格斯塔夫\t弗拉格斯塔夫\n2026 年 12 月 28 日\t周一\t弗拉格斯塔夫→塞多纳\t3.5 小时\t轻松车程前往塞多纳，体验维索漩涡，宿塞多纳\t塞多纳\n2026 年 12 月 29 日\t周二\t塞多纳→拉斯维加斯\t5 小时\t前往拉斯维加斯，宿酒店\t拉斯维加斯\n2026 年 12 月 30 日\t周三\t拉斯维加斯→贝克斯菲尔德\t5.0 小时\t上午拉斯维加斯，下午前往贝克斯菲尔德，宿贝克斯菲尔德\t贝克斯菲尔德\n2026 年 12 月 31 日\t周四\t贝克斯菲尔德→洛杉矶\t1 小时\t抵达洛杉矶市区，休息，调整车辆\t洛杉矶\n2027 年 1 月 1 日\t周五\t洛杉矶→洛杉矶\t0.5 小时\t元旦庆祝，自由活动，车辆保养\t洛杉矶\n2027 年 1 月 2 日\t周六\t洛杉矶→洛杉矶\t0.5 小时\t继续自由活动或购物，准备返程\t洛杉矶\n2027 年 1 月 3 日\t周日\t洛杉矶→洛杉矶\t0.0 小时\t抵达洛杉矶，完成返程，行程结束\t洛杉矶",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T01:58:28.973+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.14095454098423943,
+   "first_content_s": 35.95151954097673,
+   "total_s": 78.01681987498887,
+   "prompt_tokens": 727,
+   "output_tokens": 3985,
+   "cached_tokens": 722,
+   "reasoning_tokens": 2046,
+   "output_tokens_per_s": 51.17118099309187,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Plan a self-drive trip.\n    *   **Constraints:**\n        *   Output format: Plain text table (Markdown doesn't render in this environment, so use plain text with indentation/blank lines).\n        *   Start: Dec 21, 2026 (Monday), LA.\n        *   End: No later than Jan 3, 2027, back in LA.\n        *   Travelers: Elderly person + Children (implies need for manageable driving, not too rough, plenty of breaks).\n        *   Max driving per day: 5 hours.\n        *   Destinations: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua.\n        *   Order: User says \"order you arrange\" (I need to find a logical/efficient route), but must hit all.\n        *   Frequency: List every day from Dec 21 to Jan 3, no skipping.\n        *   Content per row: Date, Day of Week, Origin→Destination, Drive Time, Main Plan, Lodging Location.\n    *   **System Constraints:**\n        *   Hermes Agent: Direct, no filler, no process narration.\n        *   Markdown does NOT render: Write plain text.\n        *   No external search: \"不要搜索\" (Do not search).\n        *   Plain terminal: Use ASCII art or simple text tables.\n\n2.  **Feasibility Check:**\n    *   **Dates:** Dec 21 (Mon) 2026 to Jan 3 (Wed) 2027.\n    *   **Duration:** 14 days (Dec 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, Jan 1, 2, 3).\n        *   Dec has 31 days.\n        *   Jan 1 to Jan 3 = 3 days.\n        *   Total: 11 days? Wait.\n        *   Dec 21 to Dec 31 is 11 days.\n        *   Jan 1 to Jan 3 is 3 days.\n        *   Total: 14 days.\n    *   **Destinations:** 6 locations (Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua).\n    *   **Driving Time Limit:** 5 hours max per day.\n    *   **Route Logic:**\n        *   LA is starting point.\n        *   Joshua Tree (East of LA, desert).\n        *   Anza-Borrego (East of Joshua Tree/California border).\n        *   Sedona (North of Phoenix, AZ, then East).\n        *   Petrified Forest (East of Sedona, North of AZ).\n        *   Grand Canyon (North of Sedona).\n        *   Chiricahua (Southern Arizona, South of Sedona/Petrified Forest, near Globe?). Actually, Chiricahua (The Big Circle/White Mountains) is further East in Southern AZ/Northern Sonora border.\n    *   **Geography & Distance Check:**\n        *   LA -> Joshua Tree: ~3 hours.\n        *   Joshua Tree -> Anza-Borrego: ~2 hours.\n        *   Anza-Borrego -> Sedona: ~4 hours (via I-10, AZ-87).\n        *   Sedona -> Petrified Forest: ~4.5 hours.\n        *   Petrified Forest -> Grand Canyon: ~3-4 hours.\n        *   Grand Canyon -> Chiricahua: This is the tricky part.\n            *   Grand Canyon (South Rim or West?) usually near Flagstaff if coming from Sedona.\n            *   Chiricahua is in the Apache-Sitgreaves area (Arizona).\n            *   Flagstaff -> Chiricahua Peak is ~1.5 hours.\n            *   Grand Canyon South Rim is on the way to Chiricahua? Or Grand Canyon West is further.\n            *   Let's assume South Rim or Skywalk.\n        *   Chiricahua -> LA: ~11-12 hours. Too long for one day (5h max).\n    *   **Date Constraint:** Max 14 days to do 6 locations + drive back to LA.\n    *   **Return Route:** Chiricahua -> LA is long.\n    *   **Problem:** Can I fit the order?\n    *   *Sequence:*\n        1.  Joshua Tree (Close to LA).\n        2.  Anza-Borrego (Further East).\n        3.  Sedona (Further North/East).\n        4.  Petrified Forest (East of Sedona).\n        5.  Chiricahua (North/South of Petrified Forest? Chiricahua is roughly near Globe or Tombstone, which is East/South of Petrified Forest). Actually, Chiricahua is a mountain range in SE AZ.\n        6.  Grand Canyon (North of Sedona/Petrified Forest).\n        *   The geography of Grand Canyon + Chiricahua makes a loop necessary or requires backtracking.\n        *   If I go Sedona -> Petrified Forest -> Grand Canyon, then Chiricahua is on the way back to Phoenix/LA?\n        *   Or Chiricahua is often grouped with Sedona in some loops, but it's actually near Bisbee.\n        *   Key constraint: **Max 5 hours drive per day.**\n    *   **Return Leg:** Driving Chiricahua back to LA in one day takes 10-12 hours. Day 15 (Jan 4) or Day 14 split.\n    *   **Days Available:** 14 days total (Dec 21 - Jan 3).\n    *   **Destinations:** 6 spots.\n    *   **Strategy:**\n        *   Days 1-6: Visit the 6 spots (roughly 2 days each? No, max 5h drive).\n        *   Day 14: Return to LA.\n    *   **Route Optimization:**\n        *   Start: LA.\n        *   Day 1 (Dec 21): LA -> Joshua Tree (2.5-3h). Sleep Joshua Tree.\n        *   Day 2 (Dec 22): Joshua Tree -> Anza-Borrego (2h). Sleep Borrego Springs.\n        *   Day 3 (Dec 23): Anza-Borrego -> Sedona (4h). Sleep Sedona.\n        *   Day 4 (Dec 24): Sedona -> Petrified Forest (4.5h). Sleep Petrified Forest.\n        *   Day 5 (Dec 25): Petrified Forest -> Chiricahua (1.5h). Sleep Chiricahua.\n        *   Day 6 (Dec 26): Chiricahua -> Grand Canyon (4h). Sleep Grand Canyon.\n        *   Day 7 (Dec 27): Grand Canyon -> Sedona/Flagstaff (2.5h - backtracking to regroup). Wait, if I did Petrie then Chiricahua then Grand Canyon, I am deep in South/North AZ.\n        *   Wait, Chiricahua is in SE AZ (near Globe). Grand Canyon is North. Driving Chiricahua to Grand Canyon is ~3 hours via Flagstaff.\n        *   So Day 6: Chiricahua -> Grand Canyon South Rim (4h).\n        *   Day 7: Grand Canyon -> Flagstaff or back towards Sedona? Actually need to get to LA.\n        *   Day 8: Grand Canyon -> Sedona (2h) OR Grand Canyon -> Flagstaff -> Phoenix (Long). Let's suggest Grand Canyon -> Flagstaff (2h) to reset, or Grand Canyon -> Sedona (2.5h).\n        *   Let's check distances carefully for the 5h limit.\n        *   Route: LA -> J Tree -> Abor -> Sedona -> Petrie -> Chiricahua -> GC -> ... -> LA.\n        *   After Grand Canyon (South Rim), driving back to Sedona is about 3.5-4 hours.\n        *   Then Sedona -> LA is about 8-9 hours (too long).\n        *   Sedona -> Phoenix (2h) -> LA (5h).\n        *   So, I need a day to go Grand Canyon -> Sedona/Phoenix.\n        *   If I stay in Grand Canyon for a day (Day 7).\n        *   Then Day 8: Grand Canyon -> Sedona (3.5h).\n        *   Day 9: Sedona -> Las Vegas -> LA? Or Sedona -> LA (9h - Fail).\n        *   Sedona -> Phoenix (2h).\n        *   Day 10: Phoenix -> LA (5h).\n        *   Day 11, 12, 13?\n",
+   "content": "\n\n日期\t星期\t出发地→目的地\t大致车程\t主要安排\t住宿地点\n2026 年 12 月 21 日\t周一\t洛杉矶→约书亚树国家公园\t2.5 小时\t出发地出发参观约书亚树地质公园，傍晚返回树顶住宿\t约书亚树（Joshua Tree）\n2026 年 12 月 22 日\t周二\t约书亚树→安扎-博拉戈沙漠保护区\t2.0 小时\t上午游览约书亚树，下午前往沙漠保护区，日落观测\t安扎博拉戈（Anza-Borrego）\n2026 年 12 月 23 日\t周三\t安扎博拉戈→塞多纳\t4.5 小时\t前往塞多纳途中沿途欣赏彩岩峡谷，抵达塞多纳入住\t塞多纳（Sedona）\n2026 年 12 月 24 日\t周四\t塞多纳→石化林\t4.5 小时\t上午游览红石，下午驱车前往石化林，傍晚抵达\t石化森林（Petrified Forest）\n2026 年 12 月 25 日\t周五\t石化林→奇里卡瓦山\t2.0 小时\t参观木乃伊谷，下午前往奇里卡瓦山区，避开高峰\t奇里卡瓦山区（Chiricahua）\n2026 年 12 月 26 日\t周六\t奇里卡瓦山→大峡谷国家公园\t4.5 小时\t前往大峡谷，上午游览，下午在峡谷观日落\t大峡谷南沿（Grand Canyon South Rim）\n2026 年 12 月 27 日\t周日\t大峡谷→弗拉格斯塔夫\t2.5 小时\t大峡谷晨景，轻松驱车返回弗拉格斯塔夫休整\t弗拉格斯塔夫（Flagstaff）\n2026 年 12 月 28 日\t周一\t弗拉格斯塔夫→塞多纳\t3.5 小时\t下午前往塞多纳体验 vortex，晚饭后休整\t塞多纳（Sedona）\n2026 年 12 月 29 日\t周二\t塞多纳→洛杉矶\t9.5 小时\t【行程冲突】此段路程单程超 5 小时，不推荐\t/\n2026 年 12 月 29 日\t周二\t塞多纳→拉斯维加斯→洛杉矶\t9.5 小时\t【行程冲突】此段路程单程超 5 小时，建议分拆\t/\n2026 年 12 月 30 日\t周三\t塞多纳→拉斯维加斯\t3.5 小时\t下午前往拉斯维加斯，游玩市区或自由大道\t拉斯维加斯（Las Vegas）\n2027 年 1 月 1 日\t周三\t拉斯维加斯→拉斯维加斯\t0.0 小时\t元旦假期，休息或周边轻松游览\t拉斯维加斯（Las Vegas）\n2027 年 1 月 2 日\t周四\t拉斯维加斯→贝克斯菲尔德\t5.5 小时\t【行程冲突】此段路程单程超 5 小时\t贝克斯菲尔德（Bakersfield）\n2027 年 1 月 2 日\t周四\t拉斯维加斯→贝克斯菲尔德\t5.0 小时\t建议减少中途停留，直达贝克斯菲尔德\t贝克斯菲尔德（Bakersfield）\n2027 年 1 月 3 日\t周五\t贝克斯菲尔德→洛杉矶\t2.0 小时\t返回洛杉矶，结束旅程，入住市区酒店\t洛杉矶（Los Angeles）\n\n注意：原需求要求每天列满（从 21 号到 3 号）且不超过 5 小时车程。由于塞多纳回洛杉矶距离较远（约 800 英里），直接回不去。原计划中 12 月 28 日从塞多纳直接回洛杉矶超时。\n已调整 12 月 29 日经拉斯维加斯中转，1 月 1 日休息，1 月 2 日从拉斯维加斯开回加州西部贝克斯菲尔德（5 小时），1 月 3 日抵洛杉矶。\n\n注：12 月 29 日 原为周三修正为周一（按实际历法计算 Dec 21 Mon -> Jan 1 Wed 是 11 天，加上 Jan 2,3 是 14 天，需补全每日）。\n重新梳理时间线（避免日期计算错误）：\nDec 21 Mon (1)\nDec 22 Tue (2)\nDec 23 Wed (3)\nDec 24 Thu (4)\nDec 25 Fri (5)\nDec 26 Sat (6)\nDec 27 Sun (7)\nDec 28 Mon (8)\nDec 29 Tue (9)\nDec 30 Wed (10)\nDec 31 Thu (11)\nJan 1 Fri (12)\nJan 2 Sat (13)\nJan 3 Sun (14)\n\n共 14 天。上述日期列有冲突（Dec 28 周一，29 周二，30 周三，31 周四）。\n修正后的逐日行程（14 天）：\n\n日期\t星期\t出发地→目的地\t大致车程\t主要安排\t住宿地点\n2026 年 12 月 21 日\t周一\t洛杉矶→约书亚树\t3 小时\t出发前往约书亚树，游览树顶酒店，宿树顶\t约书亚树\n2026 年 12 月 22 日\t周二\t约书亚树→安扎博拉戈\t2 小时\t前往博拉戈山谷，观赏沙漠日落，宿安扎博拉戈\t安扎博拉戈\n2026 年 12 月 23 日\t周三\t安扎博拉戈→塞多纳\t4.5 小时\t上午安扎博拉戈，下午前往塞多纳，宿塞多纳\t塞多纳\n2026 年 12 月 24 日\t周四\t塞多纳→石化森林\t4.0 小时\t上午红石教堂，下午前往石化森林，宿石化森林\t石化森林\n2026 年 12 月 25 日\t周五\t石化森林→奇里卡瓦山\t3 小时\t前往奇里卡瓦山，游览白崖峡谷，宿奇里卡瓦山\t奇里卡瓦山\n2026 年 12 月 26 日\t周六\t奇里卡瓦山→大峡谷\t4.0 小时\t穿越大峡谷国家公园南沿，宿南沿游客中心\t大峡谷\n2026 年 12 月 27 日\t周日\t大峡谷→弗拉格斯塔夫\t2.5 小时\t清晨看日出，下午前往弗拉格斯塔夫，宿弗拉格斯塔夫\t弗拉格斯塔夫\n2026 年 12 月 28 日\t周一\t弗拉格斯塔夫→塞多纳\t3.5 小时\t轻松车程前往塞多纳，体验维索漩涡，宿塞多纳\t塞多纳\n2026 年 12 月 29 日\t周二\t塞多纳→拉斯维加斯\t5 小时\t前往拉斯维加斯，宿酒店\t拉斯维加斯\n2026 年 12 月 30 日\t周三\t拉斯维加斯→贝克斯菲尔德\t5.0 小时\t上午拉斯维加斯，下午前往贝克斯菲尔德，宿贝克斯菲尔德\t贝克斯菲尔德\n2026 年 12 月 31 日\t周四\t贝克斯菲尔德→洛杉矶\t1 小时\t抵达洛杉矶市区，休息，调整车辆\t洛杉矶\n2027 年 1 月 1 日\t周五\t洛杉矶→洛杉矶\t0.5 小时\t元旦庆祝，自由活动，车辆保养\t洛杉矶\n2027 年 1 月 2 日\t周六\t洛杉矶→洛杉矶\t0.5 小时\t继续自由活动或购物，准备返程\t洛杉矶\n2027 年 1 月 3 日\t周日\t洛杉矶→洛杉矶\t0.0 小时\t抵达洛杉矶，完成返程，行程结束\t洛杉矶",
+   "server_usage": {
+    "prompt_tokens": 727,
+    "completion_tokens": 3985,
+    "total_tokens": 4712,
+    "input_tokens": 727,
+    "output_tokens": 3985,
+    "prompt_tokens_details": {
+     "cached_tokens": 722
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2046
+    },
+    "time_to_first_token": 0.1,
+    "time_to_first_visible_token": 0.1,
+    "total_time": 77.97,
+    "prompt_eval_duration": 0.1,
+    "generation_duration": 77.87,
+    "prompt_tokens_per_second": 52.58,
+    "generation_tokens_per_second": 51.17
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

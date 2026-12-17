@@ -1,0 +1,14 @@
+# GGUF build, because Splash cannot load Flint's MLX checkpoints. Same publisher and same chat
+# template as the MLX 4-bit build; some tensors are 6-bit, so it is slightly more precise.
+# Splash finds the draft in the model folder by itself; oMLX's own DFlash switch rejects Flint.
+id: flint-q4km
+name: Flint v1.1 Q4_K_M
+order: 4
+role: local
+server: default
+served_model: flint-v1.1-Q4_K_M
+repo: lmstudio-community/flint-v1.1-GGUF
+draft: incoai/Flint-DFlash2
+engine: Splash + DFlash2 (GGUF)
+omlx_settings:
+  external_engine: "splash"

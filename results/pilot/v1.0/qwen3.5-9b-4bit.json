@@ -1,0 +1,20 @@
+{
+ "model": "qwen3.5-9b-4bit",
+ "decision": "full",
+ "offline_trials": 10,
+ "duration_s": 45.62907854199875,
+ "parsed_days": 14,
+ "level1": "pass",
+ "unknown_places": [
+  "Page",
+  "Zion"
+ ],
+ "reasoning_tokens": 2047,
+ "thinking_budget_kept": true,
+ "engine": "native",
+ "output_tokens_per_s": 58.71509346332433,
+ "tools_offered": [],
+ "notes": [
+  "success: answered"
+ ]
+}

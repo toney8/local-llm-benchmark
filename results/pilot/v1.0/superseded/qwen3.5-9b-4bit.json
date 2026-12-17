@@ -1,0 +1,17 @@
+{
+ "model": "qwen3.5-9b-4bit",
+ "decision": "full",
+ "offline_trials": 10,
+ "duration_s": 153.0974618329783,
+ "parsed_days": 5,
+ "level1": "fail",
+ "unknown_places": [],
+ "reasoning_tokens": 512,
+ "thinking_budget_kept": true,
+ "engine": "native",
+ "output_tokens_per_s": 50.09539499405205,
+ "tools_offered": [],
+ "notes": [
+  "success: answered"
+ ]
+}

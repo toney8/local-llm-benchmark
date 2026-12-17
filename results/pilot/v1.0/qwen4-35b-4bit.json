@@ -1,0 +1,21 @@
+{
+ "model": "qwen4-35b-4bit",
+ "decision": "full",
+ "offline_trials": 10,
+ "duration_s": 56.803585749992635,
+ "parsed_days": 14,
+ "level1": "pass",
+ "unknown_places": [
+  "奇里卡华",
+  "鲍尔戈峡谷"
+ ],
+ "reasoning_tokens": 2048,
+ "thinking_budget_kept": true,
+ "engine": "splash",
+ "output_tokens_per_s": 70.80005190064122,
+ "tools_offered": [],
+ "notes": [
+  "transport_failure: the agent made no model call (exit 1)",
+  "success: answered"
+ ]
+}

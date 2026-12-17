@@ -1,0 +1,28 @@
+version: "1.0"
+hermes:
+  image: nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2
+  release: "v1.0.1 (2026.9.24)"
+  context_length: 131072
+  config:                       # everything not listed keeps the Hermes default
+    compression: {enabled: false}
+    memory: {memory_enabled: false, user_profile_enabled: false}
+    auxiliary: {title_generation: {enabled: false}}
+    agent: {reasoning_effort: medium}
+generation:                     # forced on every request by the proxy
+  temperature: 1.0
+  top_p: 0.95
+  top_k: 20
+  max_tokens: 6144
+  thinking_budget: 2048
+tool_result_tokens: 4096
+groups:
+  offline_zh: {prompt: zh_offline.txt, toolset: context_engine, max_turns: 3, timeout_s: 600, trials: {local: 10, cloud: 5}}
+  offline_en: {prompt: en_offline.txt, toolset: context_engine, max_turns: 3, timeout_s: 600, trials: {local: 10, cloud: 0}, only: [qwen4-35b-4bit, gemma4-26b-4bit]}
+  online_zh: {prompt: zh_online.txt, toolset: web, max_turns: 15, timeout_s: 900, trials: {local: 5, cloud: 5}}
+retries:
+  transport_per_trial: 3
+  extra_generation_per_group: 3
+  interference_per_group: 5
+pilot: {max_attempts: 3, full_trials_under_s: 480, reduced_trials: 5, reduced_under_s: 600}
+min_free_gb: 100
+anchor_model: qwen4-35b-4bit

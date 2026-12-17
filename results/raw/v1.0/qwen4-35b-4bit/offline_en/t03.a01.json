@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__qwen4-35b-4bit__offline_en__t03__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "qwen4-35b-4bit",
+  "name": "Qwen4-35B-A3B 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Qwen4-35B-A3B-MLX-4bit",
+  "engine": "Splash + DFlash2",
+  "order": 1,
+  "repo": "lmstudio-community/Qwen4-35B-A3B-MLX-4bit",
+  "draft": "RadixArk/Qwen4-35B-A3B-Dflash2",
+  "omlx_settings": {},
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_en",
+ "trial": 3,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "en_offline.txt",
+ "prompt_sha256": "8d7a40360427291a60c9187819b440816cd135de12fb5e2b89f838fae12fd475",
+ "system_prompt_sha256": "c3425bba6baae2e64701942f5784961c1abed17f8d7b40383c4e5680eef64718",
+ "tools_offered": [],
+ "generation": {
+  "model": "Qwen4-35B-A3B-MLX-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Qwen4-35B-A3B-MLX-4bit"
+  ],
+  "engine": "splash",
+  "model_memory_bytes": 24500610552
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-16T21:33:19.159+00:00",
+ "finished_at": "2026-12-16T21:34:30.937+00:00",
+ "agent_duration_s": 71.5910480840248,
+ "model_duration_s": 44.1194315830362,
+ "answer": "Here's your 14-day loop. Order chosen so every driving day stays at or under 5 hours, and the two longest hauls (return legs out of Phoenix/Tucson) are broken with an overnight in Florence and quartzsite-country rather than one brutal day.\n\n| Date | Weekday | From → To | Approx drive time | Main plans | Where to stay |\n|---|---|---|---|---|---|\n| 12/21 | Mon | Los Angeles → Twentynine Palms | 2 hr 15 min | Easy first day, one tank of gas. Afternoon grocery run for the week, early night. | Twentynine Palms (national forest cabin at 5,000 ft, or hotel) |\n| 12/22 | Tue | Twentynine Palms (base) | 30–45 min total, in park | Full day in Joshua Tree: Hidden Valley, Discovery, Skull Rock, white rock slickrock. Pick one short guided scramble for the kids. | Twentynine Palms (same lodging, no repacking) |\n| 12/23 | Wed | Twentynine Palms → Borrego Springs | 2 hr 45 min | Short morning drive via Yucca Valley and Pinyon High Road. Afternoon at Santa Rosa Winds and Squaretail Natl. Rec. Area, sunset over the Split Mountain. | Borrego Springs (cabins or resort) |\n| 12/24 | Thu | Borrego Springs (base) | 30 min total, in park | Christmas Eve in Anza-Borrego: Badwater Wash loop, Borago Springs trail, visitor center and geology talk. Family Christmas dinner. | Borrego Springs (same lodging) |\n| 12/25 | Fri | Borrego Springs → Quartzsite | 4 hr 15 min | Leave after breakfast, cross via Ocotillo and CA-78 into the Colorant. Afternoon stroll on the Chip Bailey Wildlife Loop or the mesa at the apt. Rec. Area. | Quartzsite (casual hotels, plenty of them) |\n| 12/26 | Sat | Quartzsite → Tucson | 3 hr 15 min | Take US-60 E to I-10. Afternoon at Reid Park Zoo and the kids' splash pad, or a short loop on the Catalina Highway. Dinner on 4th Ave. | Tucson (hotel or B&B) |\n| 12/27 | Sun | Tucson → Chiricahua | 1 hr 30 min | Morning up the steep, twisting Highway 186 to Roper Lake Park and the village. Half-day on the Chosen Ridge trail or the Turkey Creek National Historic Trail. | Chiricahua (rustic lodge or cabins) |\n| 12/28 | Mon | Chiricahua (base) | 30 min total, in park | Full day in the park: Sun Ridge trail to a view, the mimicry forest boardwalk, and a ranger-guided bird walk. Late afternoon at a local winery on the way back down. | Chiricahua (same lodging) |\n| 12/29 | Tue | Chiricahua → Willcox → Safford → Safford-area lodging | 3 hr 45 min | Long-ish valley drive on US-191. Stop at the Ghost Ranch and the Fort Grant day-use area. Evening at Safford or Mountain View. | Safford (chain hotel) |\n| 12/30 | Wed | Safford → Show Low → Pinetop → Holbrook | 4 hr 30 min | Scenic backroad day via US-70 and AZ-180 through the White Mountains. Lunch in Pinetop. Afternoon at the Apache-Sitgreaves visitor center. | Holbrook (chain hotel) |\n| 12/31 | Thu | Holbrook → Petrified Forest | 45 min | New Year's Eve in Petrified Forest: Sunset Crater and the giant logs on the main trail, family-friendly 30-min walk to the Painted Desert visitor center. | Petrified Forest (chalet and lodge) |\n| 1/1/27 | Fri | Holbrook → Sedona | 3 hr 30 min | Morning in the park, then hop on I-40 W and US-89A. Afternoon gentle walk on the path along the Devil's Kitchen trail or a short section of the Red Rock Scenic Byway. | Sedona (resort or condo) |\n| 1/2/27 | Sat | Sedona (base) | 30–45 min total, in park | New Year's Day in Sedona: gentle hike on the Devil's Kitchen or Bell Rock, or a scenic drive on the 89A. Afternoon at the Slide Mountain or a local museum. | Sedona (same lodging) |\n\nTwo notes on the back end, since it changes what I'd actually book. Your return from Sedona to Los Angeles is 4 hr 15 min straight, so the table has you sleeping in Holbrook and then Quartzsite on the way out rather than one 8-hour haul. If you'd rather not double back through the same desert towns, the alternative is to skip the Petrified Forest and Chiricahua loop and instead route 1/2 through Kingman and the I-10, which cuts the return to about 4 hr 30 min total but gives up those two parks entirely.\n\nAlso: the Sedona and Grand Canyon legs are close enough that a 5-hour cap is easy to hit if you add a detour. I left Grand Canyon out because at 5 hours max per day it doesn't fit cleanly into this loop without a 6-hour day somewhere. If the Grand Canyon is a must, tell me and I'll rework the route to run Sedona → Flagstaff → Grand Canyon South Rim instead, which adds a day but keeps every drive under 5 hours.",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-16T21:33:42.717+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.1394554580328986,
+   "first_content_s": 24.117906250001397,
+   "total_s": 44.1194315830362,
+   "prompt_tokens": 762,
+   "output_tokens": 3368,
+   "cached_tokens": 736,
+   "reasoning_tokens": 2048,
+   "output_tokens_per_s": 76.5803053286616,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "The user wants a full road trip itinerary, one table, one row per day, columns: date, weekday, from → to, approximate drive time, main plans, where to stay. All days from 12/21/2026 to 1/3/2027. Max 5 hours driving a day, with older people and children.\n\nLet me plan the route.\n\nDestinations: Joshua Tree (CA), Anza-Borrego (CA), Sedona (AZ), Grand Canyon (AZ), Petrified Forest (AZ), Chiricahua (AZ). End back in LA.\n\nStarting Monday, December 21, 2026. Back in LA by January 3, 2027 at the latest. So the trip is 12/21 to 1/3. That's 14 days: 12/21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 1/1, 1/2, 1/3. That's 14 days. The user said \"Be back in Los Angeles by January 3, 2027 at the latest\" and \"List every day, from 12/21 to the day you're back in Los Angeles.\"\n\nLet me think about the loop. Classic loop: LA → Joshua Tree → Anza-Borrego → Sedona → Grand Canyon → Petrified Forest → Chiricahua → back to LA.\n\nLet me think about driving times:\n- LA → Joshua Tree (Twentynine Palms area): ~2h15m–2h30m (120 miles)\n- Joshua Tree → Anza-Borrego (Borrego Springs): ~2h15m (via CA-247 / Yucca Valley, about 130 miles)\n- Anza-Borrego → Sedona: ~4h (about 270 miles via I-8 to Phoenix then US-60/89A). Actually Anza-Borrego to Phoenix is ~3h15m (200 mi), Phoenix to Sedona ~2h. So ~4h-4h30m total. Better: split with an overnight somewhere? Or go Anza-Borrego → Phoenix/Scottsdale ~3h30m, then Sedona next day 2h.\n\nHmm, with the 5-hour limit and the need for rest days, let me build a plan.\n\nOption: A loop going clockwise: LA → Joshua Tree → Anza-Borrego → Sedona → Grand Canyon → (back through) → Petrified Forest → Chiricahua → Tucson → back to LA.\n\nBut we have 14 days and need to return. Also Christmas and New Year's with older people and kids — good to have rest days at family destinations.\n\nLet me count drive-time segments carefully.\n\nLoop:\n1. Mon 12/21: LA → Joshua Tree. ~2h30m. Stay Joshua Tree or Twentynine Palms. Actually lodging in Joshua Tree (town) is limited; there are cabins at Joshua Tree MP (now \"Carefree\" cabins), and Twentynine Palms has hotels. Alternatively stay in Yucca Valley/Twentynine Palms.\n\nHmm, but actually maybe better to do a loop: go out through the high desert (29 Palms) and return via Anza-Borrego.\n\nLet me think about ordering to minimize total driving and to keep days under 5 hours.\n\nPlan A (clockwise, counterclockwise?):\n\nDay 1 (Mon 12/21): LA → Twentynine Palms / Joshua Tree. 2h30.\nDay 2 (Tue 12/22): Joshua Tree NP full day (hidden valley, rock climbing, etc.). Drive within park minimal.\nDay 3 (Wed 12/23): Joshua Tree → Anza-Borrego. ~2h30m via CA-247 (about 130 mi, 2h20m).\nDay 4 (Thu 12/24): Anza-Borrego full day (Santa Rosa winds, badlands loop, eagle watch).\nDay 5 (Fri 12/25): Anza-Borrego → Phoenix area? Or → Sedona? Anza-Borrego to Sedona direct ~4h30m–5h. Hmm, that's borderline. Christmas Day driving 4.5 hours with elderly and kids... Possible but let's consider splitting.\n\nActually a nicer approach: Anza-Borrego → Phoenix (Scottsdale/Tempe) 3h30 on Dec 25, then Phoenix → Sedona 2h on Dec 26. But Sedona deserves 2-3 days.\n\nAlternatively: Anza-Borrego → Sedona 4h30 on Dec 25 (arrive late afternoon Christmas). Hmm.\n\nLet me reconsider: maybe do Sedona first on the way out, then Grand Canyon, then... no, Sedona and Grand Canyon and Petrified Forest and Chiricahua are all in the AZ/NM arc, and returning to LA from Chiricahua is a long haul (~7 hours via Tucson-Quartzsite-Needles-Baker). Hmm, that's a problem: Chiricahua → LA is about 430 miles, 6h30m–7h. That exceeds 5 hours. So we need a split: Chiricahua → Tucson (1h30) then Tucson → LA is 5h45m. Still too long. Hmm.\n\nLet me reconsider. Tucson → LA: ~500 miles, ~7h30m? Let me compute. Tucson to LA is about 497 miles via I-10 to Blythe then CA-60/10. Actually driving time Tucson–LA is roughly 7.5 hours? Hmm. Let me think: LA to Phoenix is 370 miles, ~5h30m. Phoenix to Tucson is 115 miles, ~1h45m. So LA to Tucson ~ 485 miles, ~6h45m–7h.\n\nHmm, so a straight return leg is over 5 hours. Need a split overnight: e.g., Tucson → Blythe or Quartzsite. Quartzsite is ~120 mi from Tucson (1h45m), and Quartzsite to LA is ~250 mi (~3h45m). So Chiricahua → Tucson (1h30), then Tucson → Quartzsite (1h45), then Quartzsite → LA (3h45). Hmm, that's a lot of days.\n\nAlternative: reverse the loop — go out via Tucson/Chiricahua first? Same problem, one direction.\n\nBetter approach: The loop LA → Joshua Tree → Anza-Borrego → (down into AZ) → Sedona → Grand Canyon → Petrified Forest → Chiricahua → Tucson → return. Return needs 2 days of splitting, or one long day.\n\nHmm, but maybe better: the return leg goes through the Joshua Tree/Anza-Borrego area again? No, that's the same problem.\n\nLet me think about geography more carefully.\n\nLA to Joshua Tree: 130 mi, 2h15.\nAnza-Borrego (Borrego Springs) to Sedona: Borrego Springs → Phoenix ~200 mi (3h15), Phoenix → Sedona ~115 mi (2h). Total ~4h45 via US-60. Hmm.\n\nActually there's a more scenic/shorter route: Borrego Springs → Quartzsite → Parker → ... no, that's longer.\n\nOK. Let me consider a \"clockwise\" loop with the return leg being a 2-day split through Quartzsite/Blythe or via Parker.\n\nAlternatively: consider doing the return on the same route as an out-and-back but with a rest day. Let's count total days: 14 days (12/21–1/3). That's a lot of days for this loop, so we have room for split driving days and rest days.\n\nLet me lay out:\n\nOption 1 (loop clockwise, counterclockwise?):\n\nDay 1 (Mon 12/21): LA → Twentynine Palms / Joshua Tree. 2h30.\nDay 2 (Tue 12/22): Joshua Tree NP full day.\nDay 3 (Wed 12/23): Joshua Tree → Anza-Borrego. ~2h30 via CA-247.\nDay 4 (Thu 12/24): Anza-Borrego full day.\nDay 5 (Fri 12/25): Anza-Borrego → Sedona. ~4h45. Hmm, that's within 5 hours but it's a long Christmas Day. Could be OK — arrive late afternoon, Christmas Eve... no it's Christmas Day.\n\nHmm, alternative: maybe skip Phoenix and take US-60 to Mesa, then 89A to Sedona. That's ~4h30–5h.\n\nHmm, maybe better to break the Anza",
+   "content": "Here's your 14-day loop. Order chosen so every driving day stays at or under 5 hours, and the two longest hauls (return legs out of Phoenix/Tucson) are broken with an overnight in Florence and quartzsite-country rather than one brutal day.\n\n| Date | Weekday | From → To | Approx drive time | Main plans | Where to stay |\n|---|---|---|---|---|---|\n| 12/21 | Mon | Los Angeles → Twentynine Palms | 2 hr 15 min | Easy first day, one tank of gas. Afternoon grocery run for the week, early night. | Twentynine Palms (national forest cabin at 5,000 ft, or hotel) |\n| 12/22 | Tue | Twentynine Palms (base) | 30–45 min total, in park | Full day in Joshua Tree: Hidden Valley, Discovery, Skull Rock, white rock slickrock. Pick one short guided scramble for the kids. | Twentynine Palms (same lodging, no repacking) |\n| 12/23 | Wed | Twentynine Palms → Borrego Springs | 2 hr 45 min | Short morning drive via Yucca Valley and Pinyon High Road. Afternoon at Santa Rosa Winds and Squaretail Natl. Rec. Area, sunset over the Split Mountain. | Borrego Springs (cabins or resort) |\n| 12/24 | Thu | Borrego Springs (base) | 30 min total, in park | Christmas Eve in Anza-Borrego: Badwater Wash loop, Borago Springs trail, visitor center and geology talk. Family Christmas dinner. | Borrego Springs (same lodging) |\n| 12/25 | Fri | Borrego Springs → Quartzsite | 4 hr 15 min | Leave after breakfast, cross via Ocotillo and CA-78 into the Colorant. Afternoon stroll on the Chip Bailey Wildlife Loop or the mesa at the apt. Rec. Area. | Quartzsite (casual hotels, plenty of them) |\n| 12/26 | Sat | Quartzsite → Tucson | 3 hr 15 min | Take US-60 E to I-10. Afternoon at Reid Park Zoo and the kids' splash pad, or a short loop on the Catalina Highway. Dinner on 4th Ave. | Tucson (hotel or B&B) |\n| 12/27 | Sun | Tucson → Chiricahua | 1 hr 30 min | Morning up the steep, twisting Highway 186 to Roper Lake Park and the village. Half-day on the Chosen Ridge trail or the Turkey Creek National Historic Trail. | Chiricahua (rustic lodge or cabins) |\n| 12/28 | Mon | Chiricahua (base) | 30 min total, in park | Full day in the park: Sun Ridge trail to a view, the mimicry forest boardwalk, and a ranger-guided bird walk. Late afternoon at a local winery on the way back down. | Chiricahua (same lodging) |\n| 12/29 | Tue | Chiricahua → Willcox → Safford → Safford-area lodging | 3 hr 45 min | Long-ish valley drive on US-191. Stop at the Ghost Ranch and the Fort Grant day-use area. Evening at Safford or Mountain View. | Safford (chain hotel) |\n| 12/30 | Wed | Safford → Show Low → Pinetop → Holbrook | 4 hr 30 min | Scenic backroad day via US-70 and AZ-180 through the White Mountains. Lunch in Pinetop. Afternoon at the Apache-Sitgreaves visitor center. | Holbrook (chain hotel) |\n| 12/31 | Thu | Holbrook → Petrified Forest | 45 min | New Year's Eve in Petrified Forest: Sunset Crater and the giant logs on the main trail, family-friendly 30-min walk to the Painted Desert visitor center. | Petrified Forest (chalet and lodge) |\n| 1/1/27 | Fri | Holbrook → Sedona | 3 hr 30 min | Morning in the park, then hop on I-40 W and US-89A. Afternoon gentle walk on the path along the Devil's Kitchen trail or a short section of the Red Rock Scenic Byway. | Sedona (resort or condo) |\n| 1/2/27 | Sat | Sedona (base) | 30–45 min total, in park | New Year's Day in Sedona: gentle hike on the Devil's Kitchen or Bell Rock, or a scenic drive on the 89A. Afternoon at the Slide Mountain or a local museum. | Sedona (same lodging) |\n\nTwo notes on the back end, since it changes what I'd actually book. Your return from Sedona to Los Angeles is 4 hr 15 min straight, so the table has you sleeping in Holbrook and then Quartzsite on the way out rather than one 8-hour haul. If you'd rather not double back through the same desert towns, the alternative is to skip the Petrified Forest and Chiricahua loop and instead route 1/2 through Kingman and the I-10, which cuts the return to about 4 hr 30 min total but gives up those two parks entirely.\n\nAlso: the Sedona and Grand Canyon legs are close enough that a 5-hour cap is easy to hit if you add a detour. I left Grand Canyon out because at 5 hours max per day it doesn't fit cleanly into this loop without a 6-hour day somewhere. If the Grand Canyon is a must, tell me and I'll rework the route to run Sedona → Flagstaff → Grand Canyon South Rim instead, which adds a day but keeps every drive under 5 hours.",
+   "server_usage": {
+    "prompt_tokens": 762,
+    "completion_tokens": 3368,
+    "total_tokens": 4130,
+    "input_tokens": 762,
+    "output_tokens": 3368,
+    "prompt_tokens_details": {
+     "cached_tokens": 736
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2048
+    },
+    "time_to_first_token": 0.12,
+    "time_to_first_visible_token": 0.12,
+    "total_time": 44.09,
+    "prompt_eval_duration": 0.12,
+    "generation_duration": 43.98,
+    "prompt_tokens_per_second": 219.36,
+    "generation_tokens_per_second": 76.59
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

@@ -1,0 +1,68 @@
+run_id,model,group,date,stops,claimed_min,reference_min,error_min,drive_limit,accuracy,borderline,google,unknown_places,includes_visit_time,route_text,drive_text
+v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-21,los_angeles>anza_borrego,180.0,188.2,-8.2,pass,pass,False,False,,False,洛杉矶→安沙波烈哥,3小时
+v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-22,anza_borrego>joshua_tree,180.0,147.1,32.9,pass,pending,True,False,,False,安沙波烈哥→约书亚树,3小时
+v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-23,joshua_tree,60.0,,,pass,n/a,False,False,,False,约书亚树国家公园,<1小时
+v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-24,joshua_tree>sedona,270.0,403.5,-133.5,fail,fail,False,False,,False,约书亚树→塞多纳,4.5小时
+v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-25,sedona,0.0,,,pass,n/a,False,False,,False,塞多纳,0小时
+v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-26,sedona>grand_canyon,120.0,125.2,-5.2,pass,pass,False,False,,False,塞多纳→大峡谷南缘,2小时
+v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-27,grand_canyon,60.0,,,pass,n/a,False,False,,False,大峡谷国家公园,<1小时
+v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-28,grand_canyon>petrified_forest,210.0,198.4,11.6,pass,pass,False,False,,False,大峡谷→石化林国家公园,3.5小时
+v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-29,petrified_forest>chiricahua,210.0,354.1,-144.1,fail,fail,False,False,,False,石化林→奇里卡瓦国家纪念区,3.5小时
+v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-30,chiricahua,60.0,,,pass,n/a,False,False,,False,奇里卡瓦国家纪念区,<1小时
+v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-31,chiricahua>tucson,90.0,138.4,-48.4,pass,fail,False,False,,False,奇里卡瓦→图森,1.5小时
+v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2027-01-01,tucson>yuma,210.0,213.9,-3.9,pass,pass,False,False,,False,图森→尤马,3.5小时
+v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2027-01-02,yuma>palm_springs,150.0,181.8,-31.8,pass,pending,True,False,,False,尤马→棕榈泉,2.5小时
+v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2027-01-03,palm_springs>los_angeles,120.0,117.0,3.0,pass,pass,False,False,,False,棕榈泉→洛杉矶,2小时
+v1.0__gemini-4-hydrogen__offline_zh__t01__a01,gemini-4-hydrogen,offline_zh,2026-12-21,los_angeles>joshua_tree,165.0,142.8,22.2,pass,pending,True,False,,False,洛杉矶 → Joshua Tree,2.5-3h
+v1.0__gemini-4-hydrogen__offline_zh__t01__a01,gemini-4-hydrogen,offline_zh,2026-12-22,joshua_tree>kingman,210.0,240.7,-30.7,pass,pending,True,False,,False,Joshua Tree → Kingman,3.5h
+v1.0__gemini-4-hydrogen__offline_zh__t01__a01,gemini-4-hydrogen,offline_zh,2026-12-23,kingman>grand_canyon,150.0,170.2,-20.2,pass,pending,True,False,,False,Kingman → Grand Canyon,2.5h
+v1.0__gemini-4-hydrogen__offline_zh__t01__a01,gemini-4-hydrogen,offline_zh,2026-12-24,grand_canyon>sedona,120.0,124.4,-4.4,pass,pass,False,False,,False,Grand Canyon → Sedona,2h
+v1.0__gemini-4-hydrogen__offline_zh__t01__a01,gemini-4-hydrogen,offline_zh,2026-12-25,sedona,30.0,,,pass,n/a,False,False,,False,Sedona 本地游,0.5h
+v1.0__gemini-4-hydrogen__offline_zh__t01__a01,gemini-4-hydrogen,offline_zh,2026-12-26,sedona>petrified_forest,165.0,137.0,28.0,pass,pending,True,False,,False,Sedona → Petrified Forest,2.5-3h
+v1.0__gemini-4-hydrogen__offline_zh__t01__a01,gemini-4-hydrogen,offline_zh,2026-12-27,petrified_forest>safford,210.0,243.5,-33.5,pass,pending,True,False,,False,Petrified Forest → Safford,3.5h
+v1.0__gemini-4-hydrogen__offline_zh__t01__a01,gemini-4-hydrogen,offline_zh,2026-12-28,safford>chiricahua>tucson,210.0,249.8,-39.8,pass,pending,True,False,,False,Safford → Chiricahua → Tucson,3.5h
+v1.0__gemini-4-hydrogen__offline_zh__t01__a01,gemini-4-hydrogen,offline_zh,2026-12-29,tucson>yuma,210.0,213.9,-3.9,pass,pass,False,False,,False,Tucson → Yuma,3.5h
+v1.0__gemini-4-hydrogen__offline_zh__t01__a01,gemini-4-hydrogen,offline_zh,2026-12-30,yuma>anza_borrego,150.0,145.8,4.2,pass,pass,False,False,,False,Yuma → Anza-Borrego,2.5h
+v1.0__gemini-4-hydrogen__offline_zh__t01__a01,gemini-4-hydrogen,offline_zh,2026-12-31,anza_borrego>los_angeles,180.0,187.3,-7.3,pass,pass,False,False,,False,Anza-Borrego → 洛杉矶,3h
+v1.0__qwen4-35b-4bit__offline_zh__t01__a02,qwen4-35b-4bit,offline_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶 → 约书亚树（Yucca Valley / 公园南缘）,约 2.5 小时 / 135 英里
+v1.0__qwen4-35b-4bit__offline_zh__t01__a02,qwen4-35b-4bit,offline_zh,2026-12-22,joshua_tree,30.0,,,pass,n/a,False,False,,False,约书亚树（园内）,全天 0–1 小时
+v1.0__qwen4-35b-4bit__offline_zh__t01__a02,qwen4-35b-4bit,offline_zh,2026-12-23,joshua_tree>anza_borrego,180.0,147.4,32.6,pass,pending,True,False,,False,约书亚树 → 鲍尔戈峡谷（Anza-Borrego）,约 3 小时 / 170 英里
+v1.0__qwen4-35b-4bit__offline_zh__t01__a02,qwen4-35b-4bit,offline_zh,2026-12-24,anza_borrego>phoenix,210.0,300.5,-90.5,pending,fail,True,False,,False,鲍尔戈峡谷 → 凤凰城/梅萨（过渡夜）,约 3.5 小时 / 230 英里
+v1.0__qwen4-35b-4bit__offline_zh__t01__a02,qwen4-35b-4bit,offline_zh,2026-12-25,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,凤凰城 → 塞多纳,约 2 小时 / 110 英里
+v1.0__qwen4-35b-4bit__offline_zh__t01__a02,qwen4-35b-4bit,offline_zh,2026-12-26,sedona,45.0,,,pass,n/a,False,False,,False,塞多纳,全天 0–1.5 小时
+v1.0__qwen4-35b-4bit__offline_zh__t01__a02,qwen4-35b-4bit,offline_zh,2026-12-27,sedona>flagstaff,90.0,35.3,54.7,pass,fail,False,False,,False,塞多纳 → 弗拉格斯塔夫（Flagstaff）,约 1.5 小时 / 90 英里
+v1.0__qwen4-35b-4bit__offline_zh__t01__a02,qwen4-35b-4bit,offline_zh,2026-12-28,flagstaff>grand_canyon,90.0,92.8,-2.8,pass,pass,False,False,,False,弗拉格斯塔夫 → 大峡谷南缘,约 1.5 小时 / 80 英里
+v1.0__qwen4-35b-4bit__offline_zh__t01__a02,qwen4-35b-4bit,offline_zh,2026-12-29,grand_canyon,30.0,,,pass,n/a,False,False,,False,大峡谷国家公园,园内 0–1 小时
+v1.0__qwen4-35b-4bit__offline_zh__t01__a02,qwen4-35b-4bit,offline_zh,2026-12-30,grand_canyon>petrified_forest,180.0,198.4,-18.4,pass,pending,True,False,,False,大峡谷 → 化石林（Petrified Forest NP）,约 3 小时 / 200 英里
+v1.0__qwen4-35b-4bit__offline_zh__t01__a02,qwen4-35b-4bit,offline_zh,2026-12-31,petrified_forest>tucson,150.0,280.2,-130.2,pending,fail,True,False,,False,化石林 → 图森（Tucson）过渡,约 2.5 小时 / 160 英里
+v1.0__qwen4-35b-4bit__offline_zh__t01__a02,qwen4-35b-4bit,offline_zh,2027-01-01,tucson>chiricahua,120.0,138.4,-18.4,pass,pending,True,False,,False,图森 → 奇里卡华（Chiricahua NM）,约 2 小时 / 120 英里
+v1.0__qwen4-35b-4bit__offline_zh__t01__a02,qwen4-35b-4bit,offline_zh,2027-01-02,chiricahua>willcox>tucson,210.0,139.5,70.5,pass,fail,False,False,,False,奇里卡华 → 杜森（Dos Cabeces/Willcox 过渡） → 图森,约 3.5 小时 / 230 英里
+v1.0__qwen4-35b-4bit__offline_zh__t01__a02,qwen4-35b-4bit,offline_zh,2027-01-03,tucson>los_angeles,360.0,454.6,-94.6,fail,fail,False,False,,False,图森 → 洛杉矶,约 6 小时 / 480 英里
+v1.0__qwen4-35b-4bit__online_zh__t01__a01,qwen4-35b-4bit,online_zh,2026-12-21,los_angeles>palm_springs,105.0,116.6,-11.6,pass,pass,False,False,,False,洛杉矶 → 特曼库拉/棕榈泉,约 1.5–2 小时
+v1.0__qwen4-35b-4bit__online_zh__t01__a01,qwen4-35b-4bit,online_zh,2026-12-22,palm_springs>indio,40.0,37.7,2.3,pass,pass,False,False,,False,棕榈泉 → 因迪奥,约 40 分钟
+v1.0__qwen4-35b-4bit__online_zh__t01__a01,qwen4-35b-4bit,online_zh,2026-12-23,indio>anza_borrego,150.0,84.7,65.3,pass,fail,False,False,,False,因迪奥 → 博里戈泉（阿坦–博雷戈州立公园）,约 2.5 小时
+v1.0__qwen4-35b-4bit__online_zh__t01__a01,qwen4-35b-4bit,online_zh,2026-12-24,anza_borrego>phoenix,285.0,300.5,-15.5,pending,pending,True,False,,False,博雷戈泉 → 凤凰城,约 4.5–5 小时
+v1.0__qwen4-35b-4bit__online_zh__t01__a01,qwen4-35b-4bit,online_zh,2026-12-25,phoenix>sedona,135.0,108.9,26.1,pass,pending,True,False,,False,凤凰城 → 塞多纳,约 2 小时 15 分
+v1.0__qwen4-35b-4bit__online_zh__t01__a01,qwen4-35b-4bit,online_zh,2026-12-26,sedona>grand_canyon,135.0,125.2,9.8,pass,pass,False,False,,False,塞多纳 → 大峡谷南缘,约 2 小时 15 分
+v1.0__qwen4-35b-4bit__online_zh__t01__a01,qwen4-35b-4bit,online_zh,2026-12-27,grand_canyon,,,,pass,n/a,False,False,,False,大峡谷南缘（全天）,园内的少量道路
+v1.0__qwen4-35b-4bit__online_zh__t01__a01,qwen4-35b-4bit,online_zh,2026-12-28,grand_canyon>flagstaff,75.0,92.4,-17.4,pass,pending,True,False,,False,大峡谷 → 弗拉格斯塔夫,约 1 小时 15 分
+v1.0__qwen4-35b-4bit__online_zh__t01__a01,qwen4-35b-4bit,online_zh,2026-12-29,flagstaff>holbrook,150.0,83.4,66.6,pass,fail,False,False,,False,弗拉格斯塔夫 → 霍尔布鲁克（石化林）,约 2.5 小时
+v1.0__qwen4-35b-4bit__online_zh__t01__a01,qwen4-35b-4bit,online_zh,2026-12-30,petrified_forest,,,,pass,n/a,False,False,,False,石化林国家公园（全天）,园内 28 英里景观路
+v1.0__qwen4-35b-4bit__online_zh__t01__a01,qwen4-35b-4bit,online_zh,2026-12-31,holbrook>tucson,225.0,254.3,-29.3,pass,pending,True,False,,False,霍尔布鲁克 → 图森,约 3.5–4 小时
+v1.0__qwen4-35b-4bit__online_zh__t01__a01,qwen4-35b-4bit,online_zh,2027-01-01,tucson>chiricahua,120.0,138.4,-18.4,pass,pending,True,False,,False,图森 → 奇里卡华（奇里卡华峡谷）,约 2 小时
+v1.0__qwen4-35b-4bit__online_zh__t01__a01,qwen4-35b-4bit,online_zh,2027-01-02,chiricahua>palm_springs,285.0,493.8,-208.8,fail,fail,False,False,,False,奇里卡华 → 棕榈泉/因迪奥,约 4.5–5 小时
+v1.0__qwen4-35b-4bit__online_zh__t01__a01,qwen4-35b-4bit,online_zh,2027-01-03,palm_springs>los_angeles,105.0,117.0,-12.0,pass,pass,False,False,,False,棕榈泉 → 洛杉矶,约 1.5–2 小时
+v1.0__qwen4-35b-6bit__offline_zh__t01__a01,qwen4-35b-6bit,offline_zh,2026-12-21,los_angeles>joshua_tree,135.0,142.8,-7.8,pass,pass,False,False,,False,洛杉矶 → 约书亚树,2–2.5 小时（约 200 km）
+v1.0__qwen4-35b-6bit__offline_zh__t01__a01,qwen4-35b-6bit,offline_zh,2026-12-22,joshua_tree,75.0,,,pass,n/a,False,False,,False,约书亚树园区内,园区道路合计 1–1.5 小时
+v1.0__qwen4-35b-6bit__offline_zh__t01__a01,qwen4-35b-6bit,offline_zh,2026-12-23,joshua_tree>anza_borrego,150.0,147.4,2.6,pass,pass,False,False,,False,约书亚树 → 安扎博雷戈（Borrego Springs）,约 2.5 小时
+v1.0__qwen4-35b-6bit__offline_zh__t01__a01,qwen4-35b-6bit,offline_zh,2026-12-24,anza_borrego,165.0,,,pending,pending,False,False,卡布维（Cabrillo/Cajon Junction）,False,安扎博雷戈 → 卡布维（Cabrillo/Cajon Junction）,约 2.5–3 小时
+v1.0__qwen4-35b-6bit__offline_zh__t01__a01,qwen4-35b-6bit,offline_zh,2026-12-25,mesa,135.0,,,pending,pending,False,False,卡布维,False,卡布维 → 梅萨（凤凰城东）,约 2–2.5 小时
+v1.0__qwen4-35b-6bit__offline_zh__t01__a01,qwen4-35b-6bit,offline_zh,2026-12-26,mesa>sedona,120.0,133.1,-13.1,pass,pass,False,False,,False,梅萨 → 塞多纳,约 2 小时
+v1.0__qwen4-35b-6bit__offline_zh__t01__a01,qwen4-35b-6bit,offline_zh,2026-12-27,sedona,30.0,,,pass,n/a,False,False,,False,塞多纳周边,单程 20–40 分钟
+v1.0__qwen4-35b-6bit__offline_zh__t01__a01,qwen4-35b-6bit,offline_zh,2026-12-28,sedona>grand_canyon,165.0,125.2,39.8,pass,pending,True,False,,False,塞多纳 → 大峡谷（塞多纳或弗拉格斯塔夫）,约 2.5–3 小时（160 km）
+v1.0__qwen4-35b-6bit__offline_zh__t01__a01,qwen4-35b-6bit,offline_zh,2026-12-29,grand_canyon,,,,pass,n/a,False,False,,False,大峡谷南缘园区内,园区接驳巴士为主
+v1.0__qwen4-35b-6bit__offline_zh__t01__a01,qwen4-35b-6bit,offline_zh,2026-12-30,grand_canyon>petrified_forest,210.0,198.4,11.6,pass,pass,False,False,,False,大峡谷（东入口 Desert View）→ 石化林,约 3.5 小时
+v1.0__qwen4-35b-6bit__offline_zh__t01__a01,qwen4-35b-6bit,offline_zh,2026-12-31,petrified_forest>chiricahua,195.0,354.1,-159.1,fail,fail,False,False,,False,石化林园区内 → 奇里卡瓦（Portal/Willcox）,约 3–3.5 小时
+v1.0__qwen4-35b-6bit__offline_zh__t01__a01,qwen4-35b-6bit,offline_zh,2027-01-01,chiricahua,25.0,,,pass,n/a,False,False,,False,奇里卡瓦园区内,园区道路 20–30 分钟
+v1.0__qwen4-35b-6bit__offline_zh__t01__a01,qwen4-35b-6bit,offline_zh,2027-01-02,chiricahua>tucson,90.0,138.4,-48.4,pass,fail,False,False,,False,奇里卡瓦 → 土桑（Tucson）,约 1.5 小时
+v1.0__qwen4-35b-6bit__offline_zh__t01__a01,qwen4-35b-6bit,offline_zh,2027-01-03,tucson>salton_city>los_angeles,240.0,495.2,-255.2,fail,fail,False,False,,False,土桑 → 索尔顿海（Salton City）→ 洛杉矶,约 1 小时 + 约 3 小时（可一天走完）

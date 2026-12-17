@@ -1,0 +1,429 @@
+{
+ "requests": {
+  "2026-12-16": 49,
+  "2026-12-17": 2
+ },
+ "schema": 1,
+ "verdicts": {
+  "anza_borrego>joshua_tree|180": {
+   "checked_at": "2026-12-17T05:46:34+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "anza_borrego>phoenix|240": {
+   "checked_at": "2026-12-17T05:46:36+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "anza_borrego>phoenix|265": {
+   "checked_at": "2026-12-17T05:46:37+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "anza_borrego>phoenix|270": {
+   "checked_at": "2026-12-17T05:46:32+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "anza_borrego>phoenix|276": {
+   "checked_at": "2026-12-17T05:46:31+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "anza_borrego>phoenix|285": {
+   "checked_at": "2026-12-17T05:46:30+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "anza_borrego>quartzsite|210": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "anza_borrego>yuma|120": {
+   "checked_at": "2026-12-17T08:13:33+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "chiricahua>phoenix|210": {
+   "checked_at": "2026-12-17T05:46:32+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "chiricahua>tucson|120": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "grand_canyon>kingman|150": {
+   "checked_at": "2026-12-17T05:46:34+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "grand_canyon>petrified_forest|180": {
+   "checked_at": "2026-12-17T05:46:32+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "grand_canyon>petrified_forest|215": {
+   "checked_at": "2026-12-17T05:46:36+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "grand_canyon>petrified_forest|225": {
+   "checked_at": "2026-12-17T05:46:31+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "grand_canyon>petrified_forest|232": {
+   "checked_at": "2026-12-17T05:46:32+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "holbrook>chiricahua|135": {
+   "checked_at": "2026-12-17T05:46:37+00:00",
+   "over_limit": true,
+   "within_tolerance": false
+  },
+  "holbrook>chiricahua|210": {
+   "checked_at": "2026-12-17T05:46:33+00:00",
+   "over_limit": true,
+   "within_tolerance": false
+  },
+  "holbrook>chiricahua|240": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": true,
+   "within_tolerance": false
+  },
+  "holbrook>chiricahua|255": {
+   "checked_at": "2026-12-17T05:46:37+00:00",
+   "over_limit": true,
+   "within_tolerance": false
+  },
+  "holbrook>chiricahua|290": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": true,
+   "within_tolerance": true
+  },
+  "holbrook>chiricahua|300": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": true,
+   "within_tolerance": true
+  },
+  "holbrook>grand_canyon|210": {
+   "checked_at": "2026-12-17T05:46:34+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "holbrook>petrified_forest>flagstaff|90": {
+   "checked_at": "2026-12-17T05:46:39+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "holbrook>petrified_forest>grand_canyon|210": {
+   "checked_at": "2026-12-17T05:46:39+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "holbrook>petrified_forest|60": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "joshua_tree>anza_borrego|120": {
+   "checked_at": "2026-12-17T05:46:31+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "joshua_tree>anza_borrego|124": {
+   "checked_at": "2026-12-17T05:46:37+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "joshua_tree>anza_borrego|130": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "joshua_tree>anza_borrego|165": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "joshua_tree>anza_borrego|180": {
+   "checked_at": "2026-12-17T05:46:32+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "joshua_tree>kingman|210": {
+   "checked_at": "2026-12-17T05:46:38+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "joshua_tree>los_angeles|180": {
+   "checked_at": "2026-12-17T05:46:36+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "joshua_tree>phoenix|240": {
+   "checked_at": "2026-12-17T05:46:33+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "joshua_tree>phoenix|270": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "kingman>barstow|180": {
+   "checked_at": "2026-12-17T05:46:34+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "kingman>grand_canyon|150": {
+   "checked_at": "2026-12-17T05:46:38+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "kingman>los_angeles|270": {
+   "checked_at": "2026-12-17T05:46:37+00:00",
+   "over_limit": true,
+   "within_tolerance": false
+  },
+  "kingman>sedona|180": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "laughlin>los_angeles|270": {
+   "checked_at": "2026-12-17T08:13:33+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "los_angeles>anza_borrego|150": {
+   "checked_at": "2026-12-17T05:46:34+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "los_angeles>anza_borrego|165": {
+   "checked_at": "2026-12-17T05:46:33+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "los_angeles>anza_borrego|210": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "los_angeles>joshua_tree|120": {
+   "checked_at": "2026-12-17T05:46:30+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "los_angeles>joshua_tree|165": {
+   "checked_at": "2026-12-17T05:46:34+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "los_angeles>joshua_tree|180": {
+   "checked_at": "2026-12-17T05:46:31+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "needles>los_angeles|226": {
+   "checked_at": "2026-12-17T05:46:36+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "petrified_forest>phoenix|210": {
+   "checked_at": "2026-12-17T05:46:33+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "petrified_forest>tucson|240": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "petrified_forest>tucson|255": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "petrified_forest>tucson|270": {
+   "checked_at": "2026-12-17T05:46:36+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "petrified_forest>tucson|278": {
+   "checked_at": "2026-12-17T05:46:36+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "petrified_forest>tucson|279": {
+   "checked_at": "2026-12-17T05:46:32+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "petrified_forest>tucson|285": {
+   "checked_at": "2026-12-17T05:46:32+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "petrified_forest>willcox|270": {
+   "checked_at": "2026-12-17T05:46:36+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "petrified_forest>willcox|285": {
+   "checked_at": "2026-12-17T05:46:31+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "phoenix>indio|195": {
+   "checked_at": "2026-12-17T05:46:38+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "phoenix>joshua_tree|285": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "phoenix>joshua_tree|360": {
+   "checked_at": "2026-12-17T05:46:36+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "phoenix>needles|250": {
+   "checked_at": "2026-12-17T05:46:36+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "phoenix>palm_springs|227": {
+   "checked_at": "2026-12-17T05:46:37+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "phoenix>palm_springs|240": {
+   "checked_at": "2026-12-17T05:46:31+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "phoenix>palm_springs|245": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "phoenix>palm_springs|300": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "phoenix>sedona>grand_canyon|270": {
+   "checked_at": "2026-12-17T05:46:31+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "phoenix>sedona|128": {
+   "checked_at": "2026-12-17T05:46:38+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "quartzsite>sedona|240": {
+   "checked_at": "2026-12-17T05:46:35+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "safford>chiricahua|85": {
+   "checked_at": "2026-12-17T05:46:37+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "sedona>grand_canyon|150": {
+   "checked_at": "2026-12-17T05:46:32+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "sedona>kingman|180": {
+   "checked_at": "2026-12-17T05:46:34+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "tucson>chiricahua>tucson|240": {
+   "checked_at": "2026-12-17T05:46:32+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "tucson>chiricahua>willcox|165": {
+   "checked_at": "2026-12-17T05:46:34+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "tucson>chiricahua>willcox|180": {
+   "checked_at": "2026-12-17T05:46:33+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "tucson>chiricahua|113": {
+   "checked_at": "2026-12-17T05:46:36+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "tucson>chiricahua|120": {
+   "checked_at": "2026-12-17T05:46:32+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "tucson>kingman|360": {
+   "checked_at": "2026-12-17T05:46:37+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "willcox>blythe|240": {
+   "checked_at": "2026-12-17T05:46:38+00:00",
+   "over_limit": true,
+   "within_tolerance": false
+  },
+  "willcox>chiricahua>phoenix|282": {
+   "checked_at": "2026-12-17T05:46:31+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "willcox>petrified_forest|255": {
+   "checked_at": "2026-12-17T05:46:34+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "willcox>petrified_forest|285": {
+   "checked_at": "2026-12-17T05:46:33+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "willcox>phoenix|208": {
+   "checked_at": "2026-12-17T05:46:36+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "willcox>tucson|120": {
+   "checked_at": "2026-12-17T05:46:37+00:00",
+   "over_limit": false,
+   "within_tolerance": false
+  },
+  "willcox>yuma|296": {
+   "checked_at": "2026-12-17T05:46:36+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "yuma>anza_borrego|120": {
+   "checked_at": "2026-12-17T05:46:38+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  },
+  "yuma>los_angeles|250": {
+   "checked_at": "2026-12-17T05:46:37+00:00",
+   "over_limit": false,
+   "within_tolerance": true
+  }
+ }
+}

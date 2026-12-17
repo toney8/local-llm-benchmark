@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__inkling2-mini-4bit__offline_zh__t01__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "inkling2-mini-4bit",
+  "name": "Inkling-2-Mini 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Inkling-2-Mini-MLX-4bit",
+  "engine": "Splash + DFlash2",
+  "order": 3,
+  "repo": "lmstudio-community/Inkling-2-Mini-MLX-4bit",
+  "draft": "incoai/Inkling-2-Mini-DFlash2",
+  "omlx_settings": {
+   "external_engine": "splash",
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/incoai/Inkling-2-Mini-DFlash2",
+   "dflash_draft_quant_enabled": true,
+   "dflash_draft_quant_weight_bits": 4,
+   "dflash_draft_quant_group_size": 64,
+   "dflash_verify_mode": "adaptive"
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 1,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "c3425bba6baae2e64701942f5784961c1abed17f8d7b40383c4e5680eef64718",
+ "tools_offered": [],
+ "generation": {
+  "model": "Inkling-2-Mini-MLX-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Inkling-2-Mini-MLX-4bit"
+  ],
+  "engine": "splash",
+  "model_memory_bytes": 19954113688
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-16T22:57:07.367+00:00",
+ "finished_at": "2026-12-16T22:58:30.655+00:00",
+ "agent_duration_s": 83.04241591703612,
+ "model_duration_s": 55.11031533300411,
+ "answer": "下面是从 LA 出发到返程的完整行程（开车上限控制在每天 ≤5 小时，按常规公路/高速估计，实际会因路况和儿童/老人节奏略有变化）。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 2026-12-21 | 周一 | 洛杉矶→Joshua Tree | 约 3.5 小时（约 220–240 英里） | 出发后途中休息，晚上到 Joshua Tree 入住，可顺路看星空/观景点 | Joshua Tree |\n| 2026-12-22 | 周二 | Joshua Tree→Anza-Borrego | 约 1 小时 15 分钟（约 80–90 英里） | 上午到 Anza-Borrego，适合温和的荒漠徒步/观鸟/照看孩子，傍晚看日落 | Anza-Borrego 区域 |\n| 2026-12-23 | 周三 | Anza-Borrego→Sedona | 约 4.5 小时（约 260–280 英里） | 上午出发，途中加油/吃饭，傍晚到 Sedona | Sedona |\n| 2026-12-24 | 周四 | Sedona→Grand Canyon South Rim | 约 2 小时 30 分钟（约 130–150 英里） | 下午前往 South Rim 观景，适合老人和孩子轻松路线 | Grand Canyon 南缘附近 |\n| 2026-12-25 | 周五 | Grand Canyon South Rim（不跨城） | 0 小时 | 当日以 Grand Canyon 为中心：看景、轻量步行/观景点休息，注意低温和保暖 | Grand Canyon 南缘附近 |\n| 2026-12-26 | 周六 | Grand Canyon→Petrified Forest | 约 4 小时（约 240–260 英里） | 上午出发，途中休息，傍晚抵达 Petrified Forest | Petrified Forest |\n| 2026-12-27 | 周日 | Petrified Forest→Chiricahua | 约 2 小时（约 120–150 英里） | 上午到 Chiricahua 山区/附近小镇，轻量徒步或观景 | Bisbee / Chiricahua 附近 |\n| 2026-12-28 | 周一 | Chiricahua→Tucson | 约 2 小时（约 110–130 英里） | 下午到 Tucson，入住后轻松调整节奏 | Tucson |\n| 2026-12-29 | 周二 | Tucson（不跨城） | 0 小时 | 当日留在 Tucson 当地活动，比如轻松市区/餐饮/休息，避免返程疲劳 | Tucson |\n| 2026-12-30 | 周三 | Tucson→洛杉矶 | 约 4.5 小时（约 420–450 英里） | 早出发，途中休息，当天回到洛杉矶 | 洛杉矶 |\n\n备注：\n\n- 这个排期比 2027-01-03 更早完成，符合“最晚 1 月 3 日回 LA”的约束，并留了返程缓冲。\n- 如果你想更贴近 1 月 1 日或 1 月 3 日返程，我可以在 Tucson 增加 1–2 天，但这样会多住几晚，行程节奏会更松。\n- 实际车程以导航实时路况为准，12 月山区和高原路段可能更慢；老人和小孩不建议安排 5 小时以上的连续行车。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-16T22:57:31.436+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.7398329999996349,
+   "first_content_s": 35.45438354200451,
+   "total_s": 55.11031533300411,
+   "prompt_tokens": 811,
+   "output_tokens": 2992,
+   "cached_tokens": 576,
+   "reasoning_tokens": 2047,
+   "output_tokens_per_s": 55.0298594313512,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "The user asks to plan a road trip, directly in reply, no search, no files. Need full itinerary 12/21 to 1/3 return to LA. Max 5h driving/day. Places: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua. Need order. Let's compute geography.\n\nLA to Joshua Tree ~ 3h (via I-10/US-95 ~ 230mi? Actually LA to Joshua Tree ~ 230 mi, 3.5h). Joshua Tree to Anza-Borrego ~ 1h15m (~75mi? Joshua Tree to Borrego ~ 1h). Anza-Borrego to Sedona? Borrego (San Felipe) to Sedona ~ 4.5-5h? Borrego to Phoenix ~ 2.5h, to Sedona ~ 2h from Flagstaff... Let's estimate: Anza-Borrego to Sedona ~ 280mi? Actually Borrego Springs to Sedona via I-10 to Phoenix then up ~ 270mi, ~4.5h. Could be ~4h. Keep <=5h.\n\nSedona to Grand Canyon (South Rim): ~ 110mi? Sedona to Grand Canyon South Rim ~ 130mi, ~2h30m. Good.\n\nGrand Canyon to Petrified Forest: ~ 230mi? South Rim to Petrified Forest ~ 260mi? Actually South Rim to Petrified Forest ~ 4h (~250mi). Maybe 3.5-4h.\n\nPetrified Forest to Chiricahua (Arizona desert near Tombstone): ~ 130mi, ~2h.\n\nChiricahua to LA: ~ 450mi? Tombstone to LA ~ 430mi, ~7h. Too long. Need to break: Chiricahua to LA ~ 7h. Could end via Tucson then LA? Total budget 12/21-1/3 = 13 days. Let's plan more carefully, allowing extra stops.\n\nSequence: LA (12/21) → Joshua Tree (12/21-22) → Anza-Borrego (12/23?) Actually JT to Borrego ~ 1h. Anza-Borrego is in southern CA. Then go east to Sedona (~4-4.5h). Sedona → Grand Canyon (~2.5h). Grand Canyon → Petrified Forest (~4h). Petrified Forest → Chiricahua (~2h). Chiricahua → LA: ~7h. Need to split: Chiricahua → Tucson? Tombstone to Tucson ~ 2h. Tucson → LA ~ 4h30m. That works: Chiricahua → Tucson (1 night), Tucson → LA (~4.5h).\n\nTimeline:\n12/21 Mon: LA → Joshua Tree (~3.5h). Stay Joshua Tree.\n12/22 Tue: Joshua Tree (morning) → Anza-Borrego (~1h). Stay Anza-Borrego.\n12/23 Wed: Anza-Borrego → Sedona (~4.5h). Stay Sedona.\n12/24 Thu: Sedona → Grand Canyon South Rim (~2.5h). Stay near canyon/Flagstaff? Maybe stay Flagstaff or near canyon.\n12/25 Fri: Grand Canyon (South Rim + Navajo?) → stay Grand Canyon/Williams area. 12/25 Christmas. Hmm 12/25 is Christmas. Fine.\n12/26 Sat: Grand Canyon → Petrified Forest (~4h). Stay Petrified Forest.\n12/27 Sun: Petrified Forest (morning) → Chiricahua (~2h). Stay Chiricahua/Bisbee.\n12/28 Mon: Chiricahua → Tucson (~2h). Stay Tucson.\n12/29 Tue: Tucson → LA (~4.5h). Arrive LA 12/29. That's early — 1/3 is deadline, so could add days. Maybe add a stop on the way back, or add another day at Chiricahua. Better to fill days: maybe do Chiricahua → Tucson 12/28, Tucson → Phoenix 12/29? But user said return to LA by 1/3, so we can arrive 12/29 and have buffer. But user wants every day from 12/21 to return day. Let's make the trip fill 12/21–12/31 maybe. Let's do:\n\n12/21 Mon: LA → Joshua Tree (3.5h). Stay JT.\n12/22 Tue: JT → Anza-Borrego (1h15m). Stay AB.\n12/23 Wed: Anza-Borrego → Sedona (~4.5h). Stay Sedona.\n12/24 Thu: Sedona → Grand Canyon South Rim (~2.5h). Stay Grand Canyon area.\n12/25 Fri: Grand Canyon (day trip). Stay same.\n12/26 Sat: Grand Canyon → Petrified Forest (~4h). Stay PF.\n12/27 Sun: PF → Chiricahua (~2h). Stay Bisbee/Chiricahua.\n12/28 Mon: Chiricahua → Tucson (~2h). Stay Tucson.\n12/29 Tue: Tucson → Phoenix (~1.5h) — maybe optional; user didn't ask for Phoenix. Could instead make Tucson → LA directly on 12/30. Alternatively add a day in Sedona or JT. Let's instead do:\n12/29 Tue: Tucson → Phoenix (~1.5h)? That's not in the list but fine as a layover. Hmm user didn't prohibit extra stops. But better to keep tight. Alternatively keep buffer: Tucson → LA on 12/31 (~4.5h), arrive 12/31, and 12/30 day in Tucson. That fills to 12/31, deadline 1/3 — good margin. 12/31 is New Year's Eve; arriving LA on 12/31? Or arrive 1/1? Let's do:\n12/28 Mon: Chiricahua → Tucson.\n12/29 Tue: Tucson day trip (day in Tucson).\n12/30 Wed: Tucson → LA (~4.5h). Arrive LA 12/30. Then 12/31 buffer... user wants days from 12/21 to return. Hmm \"从 12/21 写到回到洛杉矶那天\" — list every day including return day. If we arrive 12/30, we list 12/21–12/30. Deadline is 1/3, so arriving earlier is fine. But maybe safer to arrive close to 1/1-1/3 for New Year. Let's do:\n12/28 Mon: Chiricahua → Tucson.\n12/29 Tue: Tucson → San Diego? No.\n\nAlternative: don't add non-listed stops; just make the trip slightly longer: add a second day at Joshua Tree, or split the LA→JT etc. Let's structure to arrive LA on 12/31 (New Year's Eve) or 1/1.\n\nPlan:\n12/21 Mon: LA → Joshua Tree (3.5h). Stay JT.\n12/22 Tue: Joshua Tree → Anza-Borrego (1h). Stay AB.\n12/23 Wed: AB → Sedona (4.5h). Stay Sedona.\n12/24 Thu: Sedona → Grand Canyon (2.5h). Stay GC.\n12/25 Fri: Grand Canyon (day). Stay GC.\n12/26 Sat: GC → Petrified Forest (4h). Stay PF.\n12/27 Sun: PF → Chiricahua (2h). Stay Chiricahua.\n12/28 Mon: Chiricahua → Tucson (2h). Stay Tucson.\n12/29 Tue: Tucson (day trip, e.g., Catalina? or San Bernardino? just day in Tucson).\n12/30 Wed: Tucson → LA (4.5h). Arrive LA.\n\nThat's 12/21–12/30. Deadline 1/3 — fine. Could add 12/31? No, we arrive 12/30. That's 10 days. Fine, under deadline. But maybe user wants full days through 1/3? \"不要省略\" means don't omit days. If we arrive 12/30, we stop. That's fine and compliant. Alternatively arrive 12/31 with one more day: make Tucson day trip on 12/29, then 12/30 Tucson→LA? That arrives ",
+   "content": "下面是从 LA 出发到返程的完整行程（开车上限控制在每天 ≤5 小时，按常规公路/高速估计，实际会因路况和儿童/老人节奏略有变化）。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 2026-12-21 | 周一 | 洛杉矶→Joshua Tree | 约 3.5 小时（约 220–240 英里） | 出发后途中休息，晚上到 Joshua Tree 入住，可顺路看星空/观景点 | Joshua Tree |\n| 2026-12-22 | 周二 | Joshua Tree→Anza-Borrego | 约 1 小时 15 分钟（约 80–90 英里） | 上午到 Anza-Borrego，适合温和的荒漠徒步/观鸟/照看孩子，傍晚看日落 | Anza-Borrego 区域 |\n| 2026-12-23 | 周三 | Anza-Borrego→Sedona | 约 4.5 小时（约 260–280 英里） | 上午出发，途中加油/吃饭，傍晚到 Sedona | Sedona |\n| 2026-12-24 | 周四 | Sedona→Grand Canyon South Rim | 约 2 小时 30 分钟（约 130–150 英里） | 下午前往 South Rim 观景，适合老人和孩子轻松路线 | Grand Canyon 南缘附近 |\n| 2026-12-25 | 周五 | Grand Canyon South Rim（不跨城） | 0 小时 | 当日以 Grand Canyon 为中心：看景、轻量步行/观景点休息，注意低温和保暖 | Grand Canyon 南缘附近 |\n| 2026-12-26 | 周六 | Grand Canyon→Petrified Forest | 约 4 小时（约 240–260 英里） | 上午出发，途中休息，傍晚抵达 Petrified Forest | Petrified Forest |\n| 2026-12-27 | 周日 | Petrified Forest→Chiricahua | 约 2 小时（约 120–150 英里） | 上午到 Chiricahua 山区/附近小镇，轻量徒步或观景 | Bisbee / Chiricahua 附近 |\n| 2026-12-28 | 周一 | Chiricahua→Tucson | 约 2 小时（约 110–130 英里） | 下午到 Tucson，入住后轻松调整节奏 | Tucson |\n| 2026-12-29 | 周二 | Tucson（不跨城） | 0 小时 | 当日留在 Tucson 当地活动，比如轻松市区/餐饮/休息，避免返程疲劳 | Tucson |\n| 2026-12-30 | 周三 | Tucson→洛杉矶 | 约 4.5 小时（约 420–450 英里） | 早出发，途中休息，当天回到洛杉矶 | 洛杉矶 |\n\n备注：\n\n- 这个排期比 2027-01-03 更早完成，符合“最晚 1 月 3 日回 LA”的约束，并留了返程缓冲。\n- 如果你想更贴近 1 月 1 日或 1 月 3 日返程，我可以在 Tucson 增加 1–2 天，但这样会多住几晚，行程节奏会更松。\n- 实际车程以导航实时路况为准，12 月山区和高原路段可能更慢；老人和小孩不建议安排 5 小时以上的连续行车。",
+   "server_usage": {
+    "prompt_tokens": 811,
+    "completion_tokens": 2992,
+    "total_tokens": 3803,
+    "input_tokens": 811,
+    "output_tokens": 2992,
+    "prompt_tokens_details": {
+     "cached_tokens": 576
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2047
+    },
+    "time_to_first_token": 0.72,
+    "time_to_first_visible_token": 0.72,
+    "total_time": 55.09,
+    "prompt_eval_duration": 0.72,
+    "generation_duration": 54.37,
+    "prompt_tokens_per_second": 325.81,
+    "generation_tokens_per_second": 55.03
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

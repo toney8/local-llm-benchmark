@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# machine-local state, private hold-out routes, fetched web pages
+/private/
+/results/work/
+/results/pilot/web/
+/results/pilot/work/
+/results/web/
+*.lock.pid
+/results/experiments/work/
+/results/experiments/web/

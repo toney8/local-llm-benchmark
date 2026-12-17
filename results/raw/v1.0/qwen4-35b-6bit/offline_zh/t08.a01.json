@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__qwen4-35b-6bit__offline_zh__t08__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "qwen4-35b-6bit",
+  "name": "Qwen4-35B-A3B 6-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Qwen4-35B-A3B-MLX-6bit",
+  "engine": "Splash + DFlash2",
+  "order": 2,
+  "repo": "lmstudio-community/Qwen4-35B-A3B-MLX-6bit",
+  "draft": "RadixArk/Qwen4-35B-A3B-Dflash2",
+  "omlx_settings": {},
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 8,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "c3425bba6baae2e64701942f5784961c1abed17f8d7b40383c4e5680eef64718",
+ "tools_offered": [],
+ "generation": {
+  "model": "Qwen4-35B-A3B-MLX-6bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Qwen4-35B-A3B-MLX-6bit"
+  ],
+  "engine": "splash",
+  "model_memory_bytes": 33142859616
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-16T22:27:07.884+00:00",
+ "finished_at": "2026-12-16T22:28:34.668+00:00",
+ "agent_duration_s": 86.62350183300441,
+ "model_duration_s": 61.438252834021114,
+ "answer": "行程共 14 天（12/21–1/3），总路线约 2,400–2,600 英里。按顺时针走：沙漠（Joshua Tree → Anza-Borrego）→ 亚利桑那北部（Sedona → Grand Canyon → Petrified Forest）→ 东南角（Chiricahua）→ 经尤马、卡利佐湖回洛杉矶。每天车程都压在 5 小时以内，最长的是 12/24（Petrified Forest → Flagstaff，约 2 小时 20 分）和 1/2（Chiricahua → 帕姆泉，约 5 小时，中途在图森停留吃午饭休息）。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶 → 约书亚树（Joshua Tree NP 西区） | 约 2 小时 15 分（135 英里） | 上午从洛杉矶出发，避开晚高峰；下午到园区后走 Discovery Loop / Hidden Valley，路况平缓、适合老人小孩；早点休息倒时差 | Joshua Tree / Twentynine Palms 一带（建议 Joshua Tree National Park Campground 小木屋或镇上的 motel） |\n| 12/22 | 周二 | 约书亚树（园内） | 约 1 小时（短途） | 全天玩约书亚树：上午 Cholla Cactus Garden + Skull Rock（几乎不用走路）；下午 Arch Rock + Hidden Valley；晚上看星星，12 月底夜空非常通透 | 同上（连住 2 晚，不搬行李） |\n| 12/23 | 周三 | 约书亚树 → 安扎-博雷戈（Anza-Borrego Desert SP） | 约 2 小时（110 英里） | 上午出发，中午前到；下午走 Splasher's Pond / Badlands Loop 这类车看景点；镇上有热水泳池，老人小孩都合适 | Borrego Springs（连住 2 晚） |\n| 12/24 | 周四 | 安扎-博雷戈（园区内） | 约 30 分钟 | 上午 Borrego Palms 观景台（老人几乎不用走）；下午象群山（Elephant Peaks）观景步道或 Sycamore Canyon 走 20 分钟；Santa Rosa 山脚看日落 | Borrego Springs（连住） |\n| 12/25 | 周五 | 安扎-博雷戈 → 亚利桑那 Yuma | 约 2 小时（130 英里） | 走 Salton Sea（Salton City）方向南下，沿途看鸟（冬季是候鸟季，带望远镜）；下午到 Yuma 休息，节日当天找家开门的餐厅吃顿饭 | Yuma（连住 2 晚） |\n| 12/26 | 周六 | Yuma（周边） | 约 1 小时 | 上午 Yuma 农业与历史博物馆 + 圣卡洛斯河边的鸟群（冬季有大量猛禽）；下午去 Old Yuma Museum 或 Cocoa Cactus Garden；节奏放松 | Yuma（连住） |\n| 12/27 | 周日 | Yuma → 塞多纳（Sedona） | 约 4 小时 30 分（300 英里） | 走 I-8 → US-95 → I-10 → Cave Creek 北上；下午到塞多纳后就近走 Red Rock Scenic Loop 和 Airport Mesa 观景台，坐观景不费腿 | Sedona / 北凤凰城一带（连住 2 晚） |\n| 12/28 | 周一 | 塞多纳（园区周边） | 约 1 小时 | 上午 Tlaquepaque 村子逛+拍照（平路、有咖啡店，适合老人）；下午 Bell Rock / Courthouse Butte 观景停车点，或 Cathedral Rock 走 15 分钟就到观景处 | Sedona（连住） |\n| 12/29 | 周二 | 塞多纳 → 大峡谷南缘（Grand Canyon NP） | 约 2 小时 15 分（95 英里，走 AZ-89A） | 上午出发，中午到大峡谷村（Tusayan）；下午走 Hermit Road 的观景点（几乎不用走路），看 Maricopa Point / Hopi Point 日落 | Tusayan 或大峡谷园内（连住 2 晚，园内酒店要早订） |\n| 12/30 | 周三 | 大峡谷（南缘） | 约 1 小时 | 上午 Yaki Point + 南缘观景步道走一段（老人量力，可只在观景台看）；下午去 Des View View 或走 Mather 博物馆 / 礼品店；冬天游客少，人不多 | Tusayan（连住） |\n| 13/31 | 周四 | 大峡谷南缘 → 化石林国家公园（Petrified Forest NP） | 约 2 小时 20 分（150 英里，走 I-40） | 上午出发，中午前到；下午走 Rainforest / Crystal Forest 短环路（全程木板栈道，适合老人小孩）；晚上看落日下的化石林 | Petrified Forest NP 或 I-40 沿线 motel（连住 2 晚） |\n| 1/1/27 | 周五 | 化石林（园区周边） | 约 45 分钟 | 上午继续走 Painted Desert 观景台 + 化石林其他步道；下午休息；元旦当天不赶路，好好休整 | 同上（连住） |\n| 1/2/27 | 周六 | 化石林 → 奇里卡韦（Chiricahua NP） | 约 5 小时（340 英里，中途在图森停留吃午饭） | 走 I-40 → I-17 → I-10 → 图森（午饭+休息 1 小时）→ US-191 北上到 Willard → 奇里卡韦；傍晚进园走 Chiricahua 的节点（老人可只到观景台） | Willard 或 Douglas 一带 motel（连住 2 晚） |\n| 1/3/27 | 周日 | 奇里卡韦 → 洛杉矶（回洛杉矶） | 约 6 小时（470 英里，中途在图森午饭休息 1 小时） | 全天返程；如果前一天太累，可把图森改为住宿点，当天只需 3.5–4 小时（但那样就到不了洛杉矶了，故按直接返家安排） | 洛杉矶（到家） |\n\n几点提醒：\n\n- 最长车程是 12/27（约 4 小时 30 分）和 1/2（约 5 小时）。如果担心老人小孩坐太久，可以把 12/26 的 Yuma 改为凤凰城，把长途拆成 2.5 小时 + 2 小时两天，但那样就得砍掉一个奇里卡韦的整天。\n- 12 月底到 1 月初，大峡谷、化石林、奇里卡韦海拔都在 5,000–7,000 英尺，可能下雪、很冷（夜间可零下）。要带厚衣服、防滑鞋。奇里卡韦 1 月也可能封路，出发前查一下 NP 官网路况。\n- 约书亚树 12 月底昼夜温差大（白天 15°C 上下，夜里可能到 0°C 以下）。\n- Joshua Tree、Anza-Borrego、大峡谷、化石林、奇里卡韦都要门票（美国国家公园年票 $80 也可以，比单买划算，因为你有 5 个国家公园/保护区）。\n- 加油：奇里卡韦到图森之间加油站少，进园前加满油。\n- 回程当天如果累了，可以把图森改为住宿点，第二天只开 4 小时（但那就 1/4 才能到洛杉矶了，所以按直接返家排）。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-16T22:27:29.159+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.1997476250398904,
+   "first_content_s": 30.219654624990653,
+   "total_s": 61.438252834021114,
+   "prompt_tokens": 739,
+   "output_tokens": 3924,
+   "cached_tokens": 704,
+   "reasoning_tokens": 2047,
+   "output_tokens_per_s": 64.07733151893635,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "The user wants a road trip plan. Departure LA Dec 21, 2026 (Monday), return to LA by Jan 3, 2027 at the latest. Companions: elderly and children. Daily driving ≤ 5 hours. Must visit: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua, order up to me, return to LA. Format: one table, one row per day, columns: date, weekday, origin→destination, approximate drive time, main arrangements, lodging. Every day from 12/21 to return day.\n\nLet me count: Dec 21 to Jan 3 = 14 days (Dec 21-31 = 11 days, Jan 1-3 = 3 days). So 14 days.\n\nNow, geography. Must include Arizona high country: Sedona and Chiricahua. Chiricahua (portal, AZ, southeast corner) — in late December/January, Chiricahua is at ~5,000-6,000 ft elevation, quite cold, possibly snow. Hmm, that's a consideration. But user requires it.\n\nKey driving constraint: max 5 hours/day with elderly and kids.\n\nLet's think about distances:\n- LA → Joshua Tree (Joshua Tree National Park): ~2h (2.5h) from LA to west entrance (Cottonwood). Actually LA to Joshua Tree NP ~ 140 miles, ~2.5 hours.\n- Joshua Tree → Anza-Borrego: ~1.5-2 hours (JT to Borrego Springs ~ 100 miles, 2h).\n- Anza-Borrego → Yuma: ~1.5-2 h. Yuma → Sedona? Yuma to Sedona is ~ 320 miles, ~5h. Hmm. Actually Yuma → Phoenix ~ 2.5-3h (280 miles), Phoenix → Sedona ~ 2h. So Yuma → Sedona ~5h. That's at the limit.\n\nAlternative: LA → Anza-Borrego first (~2.5h), then Joshua Tree, then east.\n\nLet's think about the loop. Logical route: LA → Anza-Borrego → Joshua Tree → (then east to Arizona). From Joshua Tree east: to Phoenix ~ 4.5h? Joshua Tree NP to Phoenix: ~ 330 miles via I-10, ~5h. Hmm, borderline. Joshua Tree (Twentynine Palms) → Phoenix ~ 4.5-5h.\n\nActually maybe better: Joshua Tree → Blythe/Quartzsite (2h), then Quartzsite → Sedona (~3.5h)? Quartzsite to Sedona: ~ 260 miles via I-10 to Phoenix then north... Quartzsite → Phoenix ~2.5h, Phoenix → Sedona ~2h = 4.5h. Hmm.\n\nLet's plan order:\n1. LA → Joshua Tree (2.5h) — Dec 21\n2. Joshua Tree (full day) — Dec 22 (or move)\n3. Joshua Tree → Anza-Borrego (2h) — Dec 23\n4. Anza-Borrego full day\n5. Anza-Borrego → ... heading east.\n\nAlternative order to reduce backtracking: LA → Anza-Borrego (2.5h) first, then Anza-Borrego → Joshua Tree (2h), then Joshua Tree → Quartzsite/Blythe (2h) overnight, then Quartzsite → Sedona (4h).\n\nHmm, but Quartzsite in winter is \"snowbird\" season — RV convention. But fine.\n\nThen Sedona → Grand Canyon South Rim: Sedona to GC South Rim ~ 75 miles / 1.5-2h (via AZ-89A and Desert View). Yes ~2h (about 1h50m, 95 miles). Good.\n\nGrand Canyon → Petrified Forest: South Rim → Petrified Forest NP ~ 3.5h? South Rim to Petrified Forest NP (via US-180/Winslow, I-40)... South Rim to Winslow ~ 3h, Winslow to Petrified Forest ~ 45 min. So ~3.5-4h. OK.\n\nPetrified Forest → Chiricahua: Petrified Forest to Chiricahua NP is a long haul. Petrified Forest → Tucson ~ 4.5h? Let me compute: Petrified Forest NP to Flagstaff ~ 2h (125 mi), Flagstaff to Tucson ~ 2h (240 mi)... that's 4h+ to Tucson. Then Tucson to Chiricahua ~ 2.5h (140 mi via US-191 and I-10 to Portal... actually Tucson to Portal ~ 2.5h). So Petrified Forest → Chiricahua total ~6.5h. Too long. Need a stop: Tucson (2 days?) or Benson/Sierra Vista.\n\nPetrified Forest → Tucson: ~4.5h (approximately 300 miles, let me check: Petrified Forest NP (near Holbrook) to Tucson via I-40 to Flagstaff... no. Route: Holbrook → I-40 west to Winslow → US-60/US-191? Actually Holbrook to Tucson: I-40 west to Winslow (40 mi), then US-60 west... Hmm, common route: Holbrook → I-40 → Flagstaff (125 mi) → I-40 → Prescott → I-17 to Phoenix → I-10 to Tucson. That's ~ 380 miles, 5.5h. Too long.\n\nAlternative: Holbrook → US-180/SR-77 to... Actually there's a route: Show Low → ... not good in winter.\n\nBetter: Holbrook → Safford? Route: Holbrook → I-40 east to Winslow? no. Hmm, Holbrook to Safford: US-60 east to Youngtown? Actually SR-60 connects Globe to Youngtown. Holbrook → Globe via SR 60 (57 mi, 1h), Globe → Safford via US-191/US-70 (110 mi, 2h). So Holbrook → Safford ~ 3h. Then Safford → Chiricahua (Portal) ~ 1.5h (Safford to Willard ~1h, Willard to Chiricahua entrance ~40 min... Actually Safford → Portal is about 90 miles, 1.75h). So Petrified Forest → Safford → Chiricahua can be split into two days with a stop in Safford or Dos Cabezas.\n\nAlternatively: Petrified Forest → Tucson over 2 days with stop in... Hmm.\n\nLet me reconsider the whole order to be more efficient. Maybe: LA → Joshua Tree → Anza-Borrego → Yuma/Quartzsite → Phoenix/Sedona → Grand Canyon → Petrified Forest → Chiricahua → back to LA. Chiricahua → LA is ~ 7h (Chiricahua to Tucson 2.5h, Tucson to LA 5h). That's too long, need a split. So from Chiricahua: Chiricahua → Tucson (2.5h), overnight; then Tucson → Ocotillo/Indio/Borrego... Tucson → LA is ~5h (470 miles via I-10). Actually Tucson → LA nonstop is about 5h in good conditions? 470 miles at 70mph = 6.7h + stops. Hmm, realistically 5.5-6h. So split: Tucson → Blythe/Quartzsite (2.5h) then Quartzsite → LA (2.5h). Or Tucson → Indio (~4h?) Tucson to Indio is ~ 330 miles, 4.5h. Then Indio → LA 2h.\n\nAlternatively reverse the loop: do the far-east part first? LA → Chiricahua is 7h, no.\n\nHmm. So loop direction: Which is better, counterclockwise (JT/Anza first, then east, then back through Tucson) or clockwise (Chiricahua first)? Since we can't do 7h, either way we need split days on the long legs. Let's consider clockwise: LA → (split) Quartzsite/Tucson → Chiricahua → Safford → Petrified Forest → Grand Canyon → Sedona → return... then from Sedona back to LA via Joshua Tree/Anza-Borrego, ending with Quartzsite → LA. Hmm, that would place the desert parks at the end, which in January... both fine.\n\nLet's count days: 14 days total. Return must be by Jan 3. Let's plan return on Jan 2 or Jan 3. The user says \"最晚 2027 年 1 月 3 日回到洛杉矶\" — at latest Jan 3. So we should get back on Jan 3 at the latest; ideally plan for Jan 3 arrival (full ",
+   "content": "行程共 14 天（12/21–1/3），总路线约 2,400–2,600 英里。按顺时针走：沙漠（Joshua Tree → Anza-Borrego）→ 亚利桑那北部（Sedona → Grand Canyon → Petrified Forest）→ 东南角（Chiricahua）→ 经尤马、卡利佐湖回洛杉矶。每天车程都压在 5 小时以内，最长的是 12/24（Petrified Forest → Flagstaff，约 2 小时 20 分）和 1/2（Chiricahua → 帕姆泉，约 5 小时，中途在图森停留吃午饭休息）。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶 → 约书亚树（Joshua Tree NP 西区） | 约 2 小时 15 分（135 英里） | 上午从洛杉矶出发，避开晚高峰；下午到园区后走 Discovery Loop / Hidden Valley，路况平缓、适合老人小孩；早点休息倒时差 | Joshua Tree / Twentynine Palms 一带（建议 Joshua Tree National Park Campground 小木屋或镇上的 motel） |\n| 12/22 | 周二 | 约书亚树（园内） | 约 1 小时（短途） | 全天玩约书亚树：上午 Cholla Cactus Garden + Skull Rock（几乎不用走路）；下午 Arch Rock + Hidden Valley；晚上看星星，12 月底夜空非常通透 | 同上（连住 2 晚，不搬行李） |\n| 12/23 | 周三 | 约书亚树 → 安扎-博雷戈（Anza-Borrego Desert SP） | 约 2 小时（110 英里） | 上午出发，中午前到；下午走 Splasher's Pond / Badlands Loop 这类车看景点；镇上有热水泳池，老人小孩都合适 | Borrego Springs（连住 2 晚） |\n| 12/24 | 周四 | 安扎-博雷戈（园区内） | 约 30 分钟 | 上午 Borrego Palms 观景台（老人几乎不用走）；下午象群山（Elephant Peaks）观景步道或 Sycamore Canyon 走 20 分钟；Santa Rosa 山脚看日落 | Borrego Springs（连住） |\n| 12/25 | 周五 | 安扎-博雷戈 → 亚利桑那 Yuma | 约 2 小时（130 英里） | 走 Salton Sea（Salton City）方向南下，沿途看鸟（冬季是候鸟季，带望远镜）；下午到 Yuma 休息，节日当天找家开门的餐厅吃顿饭 | Yuma（连住 2 晚） |\n| 12/26 | 周六 | Yuma（周边） | 约 1 小时 | 上午 Yuma 农业与历史博物馆 + 圣卡洛斯河边的鸟群（冬季有大量猛禽）；下午去 Old Yuma Museum 或 Cocoa Cactus Garden；节奏放松 | Yuma（连住） |\n| 12/27 | 周日 | Yuma → 塞多纳（Sedona） | 约 4 小时 30 分（300 英里） | 走 I-8 → US-95 → I-10 → Cave Creek 北上；下午到塞多纳后就近走 Red Rock Scenic Loop 和 Airport Mesa 观景台，坐观景不费腿 | Sedona / 北凤凰城一带（连住 2 晚） |\n| 12/28 | 周一 | 塞多纳（园区周边） | 约 1 小时 | 上午 Tlaquepaque 村子逛+拍照（平路、有咖啡店，适合老人）；下午 Bell Rock / Courthouse Butte 观景停车点，或 Cathedral Rock 走 15 分钟就到观景处 | Sedona（连住） |\n| 12/29 | 周二 | 塞多纳 → 大峡谷南缘（Grand Canyon NP） | 约 2 小时 15 分（95 英里，走 AZ-89A） | 上午出发，中午到大峡谷村（Tusayan）；下午走 Hermit Road 的观景点（几乎不用走路），看 Maricopa Point / Hopi Point 日落 | Tusayan 或大峡谷园内（连住 2 晚，园内酒店要早订） |\n| 12/30 | 周三 | 大峡谷（南缘） | 约 1 小时 | 上午 Yaki Point + 南缘观景步道走一段（老人量力，可只在观景台看）；下午去 Des View View 或走 Mather 博物馆 / 礼品店；冬天游客少，人不多 | Tusayan（连住） |\n| 13/31 | 周四 | 大峡谷南缘 → 化石林国家公园（Petrified Forest NP） | 约 2 小时 20 分（150 英里，走 I-40） | 上午出发，中午前到；下午走 Rainforest / Crystal Forest 短环路（全程木板栈道，适合老人小孩）；晚上看落日下的化石林 | Petrified Forest NP 或 I-40 沿线 motel（连住 2 晚） |\n| 1/1/27 | 周五 | 化石林（园区周边） | 约 45 分钟 | 上午继续走 Painted Desert 观景台 + 化石林其他步道；下午休息；元旦当天不赶路，好好休整 | 同上（连住） |\n| 1/2/27 | 周六 | 化石林 → 奇里卡韦（Chiricahua NP） | 约 5 小时（340 英里，中途在图森停留吃午饭） | 走 I-40 → I-17 → I-10 → 图森（午饭+休息 1 小时）→ US-191 北上到 Willard → 奇里卡韦；傍晚进园走 Chiricahua 的节点（老人可只到观景台） | Willard 或 Douglas 一带 motel（连住 2 晚） |\n| 1/3/27 | 周日 | 奇里卡韦 → 洛杉矶（回洛杉矶） | 约 6 小时（470 英里，中途在图森午饭休息 1 小时） | 全天返程；如果前一天太累，可把图森改为住宿点，当天只需 3.5–4 小时（但那样就到不了洛杉矶了，故按直接返家安排） | 洛杉矶（到家） |\n\n几点提醒：\n\n- 最长车程是 12/27（约 4 小时 30 分）和 1/2（约 5 小时）。如果担心老人小孩坐太久，可以把 12/26 的 Yuma 改为凤凰城，把长途拆成 2.5 小时 + 2 小时两天，但那样就得砍掉一个奇里卡韦的整天。\n- 12 月底到 1 月初，大峡谷、化石林、奇里卡韦海拔都在 5,000–7,000 英尺，可能下雪、很冷（夜间可零下）。要带厚衣服、防滑鞋。奇里卡韦 1 月也可能封路，出发前查一下 NP 官网路况。\n- 约书亚树 12 月底昼夜温差大（白天 15°C 上下，夜里可能到 0°C 以下）。\n- Joshua Tree、Anza-Borrego、大峡谷、化石林、奇里卡韦都要门票（美国国家公园年票 $80 也可以，比单买划算，因为你有 5 个国家公园/保护区）。\n- 加油：奇里卡韦到图森之间加油站少，进园前加满油。\n- 回程当天如果累了，可以把图森改为住宿点，第二天只开 4 小时（但那就 1/4 才能到洛杉矶了，所以按直接返家排）。",
+   "server_usage": {
+    "prompt_tokens": 739,
+    "completion_tokens": 3924,
+    "total_tokens": 4663,
+    "input_tokens": 739,
+    "output_tokens": 3924,
+    "prompt_tokens_details": {
+     "cached_tokens": 704
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2047
+    },
+    "time_to_first_token": 0.17,
+    "time_to_first_visible_token": 0.17,
+    "total_time": 61.41,
+    "prompt_eval_duration": 0.17,
+    "generation_duration": 61.23,
+    "prompt_tokens_per_second": 201.25,
+    "generation_tokens_per_second": 64.08
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

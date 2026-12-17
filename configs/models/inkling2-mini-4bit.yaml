@@ -1,0 +1,17 @@
+id: inkling2-mini-4bit
+name: Inkling-2-Mini 4-bit
+order: 3
+role: local
+server: default
+served_model: Inkling-2-Mini-MLX-4bit
+repo: lmstudio-community/Inkling-2-Mini-MLX-4bit
+draft: incoai/Inkling-2-Mini-DFlash2
+engine: Splash + DFlash2
+omlx_settings:
+  external_engine: "splash"
+  dflash_enabled: true
+  dflash_draft_model: "~/.omlx/models/incoai/Inkling-2-Mini-DFlash2"
+  dflash_draft_quant_enabled: true
+  dflash_draft_quant_weight_bits: 4
+  dflash_draft_quant_group_size: 64
+  dflash_verify_mode: "adaptive"

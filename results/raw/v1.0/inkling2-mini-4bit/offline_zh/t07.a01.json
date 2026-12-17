@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__inkling2-mini-4bit__offline_zh__t07__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "inkling2-mini-4bit",
+  "name": "Inkling-2-Mini 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Inkling-2-Mini-MLX-4bit",
+  "engine": "Splash + DFlash2",
+  "order": 3,
+  "repo": "lmstudio-community/Inkling-2-Mini-MLX-4bit",
+  "draft": "incoai/Inkling-2-Mini-DFlash2",
+  "omlx_settings": {
+   "external_engine": "splash",
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/incoai/Inkling-2-Mini-DFlash2",
+   "dflash_draft_quant_enabled": true,
+   "dflash_draft_quant_weight_bits": 4,
+   "dflash_draft_quant_group_size": 64,
+   "dflash_verify_mode": "adaptive"
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 7,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "c3425bba6baae2e64701942f5784961c1abed17f8d7b40383c4e5680eef64718",
+ "tools_offered": [],
+ "generation": {
+  "model": "Inkling-2-Mini-MLX-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Inkling-2-Mini-MLX-4bit"
+  ],
+  "engine": "splash",
+  "model_memory_bytes": 20847189816
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-16T23:05:30.947+00:00",
+ "finished_at": "2026-12-16T23:07:01.944+00:00",
+ "agent_duration_s": 90.7522919580224,
+ "model_duration_s": 61.09869991696905,
+ "answer": "先说明：以下是基于一般路程数据的合理估算，距离和车程会因路线、天气和加油停车而变化，行前建议用 Google/Waze 复核，尤其是 Anza-Borrego 的道路条件。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 2026-12-21 | 周一 | 洛杉矶 → Joshua Tree | ~2.5–3h | 出发，途中可顺路看下 CA 州立公园/Coachella 一带，到 Joshua Tree 安顿 | Joshua Tree 镇/公园周边 |\n| 2026-12-22 | 周二 | Joshua Tree 内 | 0h | 主干道沿途短徒步，看沙丘/天空下拍照，老人小孩节奏 | Joshua Tree 周边 |\n| 2026-12-23 | 周三 | Joshua Tree → Anza-Borrego（Borrego Springs） | ~2–2.5h | 进入 Anza-Borrego，沿途停车/看野生动物，抵 Borrego Springs | Borrego Springs |\n| 2026-12-24 | 周四 | Anza-Borrego 内 | 0h | 一整天在荒漠：干涸槽谷、观星、短步道；注意防晒、防水 | Borrego Springs |\n| 2026-12-25 | 周五 | Anza-Borrego → Sedona | ~4h | 圣诞节，提前发车，途中短停 | Sedona |\n| 2026-12-26 | 周六 | Sedona 内 | 0h | 红岩公园/山脊短步道，带小孩的休闲节奏 | Sedona |\n| 2026-12-27 | 周日 | Sedona → 大峡谷（南缘） | ~2.5–3h | 进入峡谷南缘，带老人小孩的观景和短步道 | 峡谷南缘附近（如 Tusayan） |\n| 2026-12-28 | 周一 | 大峡谷 → Petrified Forest | ~3h | 南缘全天，沿途短停，抵 Petrified Forest | Petrified Forest 附近（Holbrook/Winslow） |\n| 2026-12-29 | 周二 | Petrified Forest 内 | 0h | 石化林步道、彩色沙丘，休整 | Petrified Forest 附近 |\n| 2026-12-30 | 周三 | Petrified Forest → Chiricahua | ~3h | 抵 Chiricahua 周边，短程步道 | Bisbee/Sierra Vista 一带 |\n| 2026-12-31 | 周四 | Chiricahua 内 | 0–1h | 石峡谷/短步道，老人小孩慢节奏 | Bisbee 一带 |\n| 2027-01-01 | 周五 | Chiricahua → Las Vegas | ~4.5–5h | 返程，途中加油休息，到拉斯维加斯 | Las Vegas |\n| 2027-01-02 | 周六 | Las Vegas → 洛杉矶 | ~4.5h | 返回，抵洛杉矶 | 洛杉矶 |\n| 2027-01-03 | 周日 | 洛杉矶 | 0h | 缓冲/返程确认 | 洛杉矶 |\n\n备注：\n- 路线顺序：Joshua Tree → Anza-Borrego → Sedona → 大峡谷南缘 → Petrified Forest → Chiricahua → Las Vegas → 洛杉矶，是从西向东再折返，符合每天不超过 5 小时的限制。\n- 圣诞节（12/25）是返程日，建议提前订车/酒店，路况可能较快车较多。\n- 12/26 周末建议避开红岩主景点拥挤时段；老人小孩建议每天只安排 1–2 个核心点。\n- Chiricahua → Las Vegas 是返程中最长一段，约 330 英里，按实际路况可能 5 小时上下；如果担心超标，可把 1/1 改为 Chiricahua → Phoenix（约 3.5h），1/2 Phoenix → 洛杉矶（约 5.5–6h，会超 5 小时，不建议）。所以 Las Vegas 路线更稳妥。\n- Anza-Borrego 的部分道路和步道冬季天气变化大，出行前查公园公告。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-16T23:05:56.748+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.23129045794485137,
+   "first_content_s": 37.300168916990515,
+   "total_s": 61.09869991696905,
+   "prompt_tokens": 811,
+   "output_tokens": 3202,
+   "cached_tokens": 800,
+   "reasoning_tokens": 2048,
+   "output_tokens_per_s": 52.606148815246996,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "The user asks for a trip plan, no search, no file. This is a planning task with real-world facts (distances, park opening hours) — I should give a reasonable plan but be honest about uncertainty. No tools needed? I have no web search presumably. Just answer directly.\n\nCompute distances roughly:\n- LA to Joshua Tree: ~2.5-3h (about 150-170 miles)\n- JT to Anza-Borrego: ~2-2.5h (~110-130 mi)\n- Anza-Borrego to Sedona: ~4.5-5h? AB (Borrego Springs) to Sedona ~ 4h (240 mi). Hmm, that's near limit. Maybe reorder.\n\nBetter order: LA → Joshua Tree (2.5h) → Joshua Tree to Petrified Forest? ~ 6h too long.\n\nPlan:\n- Dec 21 (Mon): LA → Joshua Tree (~3h)\n- Dec 22 (Tue): Joshua Tree stay/hike\n- Dec 23 (Wed): JT → Anza-Borrego (~2.5h), stay Borrego Springs\n- Dec 24 (Thu): Anza-Borrego day trip, stay Borrego Springs\n- Dec 25 (Fri): Anza-Borrego → Sedona? ~4h... Actually Borrego Springs to Sedona ~ 235 mi, ~4h. OK within 5h.\n- Dec 26 (Sat): Sedona (red rocks, maybe Cathedral Rock)\n- Dec 27 (Sun): Sedona → Grand Canyon (south rim, ~2.5-3h; Sedona to south rim ~ 2.5h via US-89)\n- Dec 28 (Mon): Grand Canyon + maybe to Petrified Forest: south rim to Petrified Forest ~ 3h (~180 mi)? Actually Grand Canyon to Petrified Forest ~ 3h. OK.\n- Dec 29 (Tue): Petrified Forest day, stay nearby (Holbrook/Winslow area or Petrified Forest town)\n- Dec 30 (Wed): Petrified Forest → Chiricahua (~2.5-3h? Petrified Forest to Chiricahua ~ 170 mi, ~3h). Stay near Bisbee/Tombstone.\n- Dec 31 (Thu): Chiricahua day trip\n- Jan 1 (Fri): Chiricahua → LA? Tombstone to LA ~ 6.5h — too long. Need to break. Hmm.\n\nNeed to return by Jan 3. Options: Jan 1 Chiricahua → somewhere, Jan 2 → LA? Chiricahua to LA is ~6.5-7h, too much for one day. Maybe Jan 1: Chiricahua → Phoenix? ~3h (Tombstone to Phoenix ~3.5h). Then Jan 2: Phoenix → LA (~5h, borderline). Jan 3: arrive LA. That works: Jan 1 (Thu) Chiricahua → Phoenix (~3-3.5h), Jan 2 (Fri) Phoenix → LA (~5h via I-10/I-15? Phoenix to LA ~ 5.5h... ~470 mi, ~6h. Too much). Hmm.\n\nAlternative: skip... no, user wants all places.\n\nOption: Jan 1: Chiricahua → Santa Fe? no.\n\nAlternative ordering: LA → Joshua Tree → Anza-Borrego → then to Sedona... Actually maybe LA → Sedona first? LA to Sedona ~4.5h. Then Sedona → Grand Canyon (south rim) 2.5h → Petrified Forest 3h → Chiricahua 3h → then LA needs break: Chiricahua → Phoenix 3.5h → LA 5.5h too long for 2 days? Jan 1: Chiricahua → Phoenix (3.5h), Jan 2: Phoenix → LA? Phoenix to LA is ~460-480 miles, ~6h. Too much.\n\nAlternative: Chiricahua → Tucson? ~2h. Jan 1: Chiricahua → Tucson (~2h). Jan 2: Tucson → LA (~5.5h? Tucson to LA ~ 440 mi, ~6h). Hmm. Tucson to LA is about 5.5-6h.\n\nAlternative: Jan 1: Chiricahua → Nogales/Flagstaff? Let's think differently: maybe order Joshua Tree → Anza-Borrego → Sedona → Grand Canyon → Petrified Forest → Chiricahua → back via... Chiricahua to LA direct is ~7h. With 5h limit, need 2 legs: Chiricahua → Phoenix (3.5h) on Jan 1; Phoenix → LA... that's the problem.\n\nCould do Jan 1: Chiricahua → Kingman/Las Vegas? Chiricahua to Las Vegas ~ 4.5-5h (~330 mi). Then Jan 2: Las Vegas → LA (~4.5h, 270 mi). Jan 3: LA arrive. That works! Jan 1 Thu: Chiricahua → Las Vegas (~4.5-5h), Jan 2 Fri: LV → LA (~4.5h), arrive Jan 2-3. Then Jan 3? Could just arrive LA Jan 2. But plan says 12/21–Jan 3; ending Jan 3 is fine.\n\nActually could do: Jan 1: Chiricahua → Flagstaff (~3.5h), Jan 2: Flagstaff → LA? ~6h. No.\n\nVegas route: Tombstone → Las Vegas: ~330 miles, ~4.5-5h. OK, tight but fine. Jan 2: Las Vegas → LAX ~4.5h. Arrive Jan 2, Jan 3 buffer day in LA. Good.\n\nAlternative: order so that LA return is easier: LA → Joshua Tree → Sedona → Grand Canyon → Petrified Forest → Chiricahua → ... same return problem.\n\nMaybe better: LA → Joshua Tree → Anza-Borrego → ... Anza-Borrego to Sedona is ~4h. Fine.\n\nAlso check Sedona → Grand Canyon: Sedona to South Rim ~ 150 mi, ~2.5-3h. Good.\n\nGrand Canyon South Rim → Petrified Forest: ~180 mi, ~3h. Good.\n\nPetrified Forest → Chiricahua: ~170-180 mi, ~3h. Good.\n\nChiricahua → Las Vegas: ~330 mi, ~5h. Acceptable but borderline; could do Jan 1 Chiricahua → Flagstaff? Then Flagstaff → LA ~6h no. Las Vegas route: Jan 2 LV → LAX ~4.5h, arrive Jan 2 night. Then Jan 3 spare.\n\nAlternatively Jan 1: Chiricahua → Phoenix (3.5h), Jan 2: Phoenix → LAX (~5.5h — over limit?). Phoenix-LAX is ~470 mi; with traffic ~5.5-6h. Too much. Keep LV route.\n\nDates: Dec 21 2026 is a Monday? Dec 21, 2026 — check: Jan 1 2026 is Thursday. Let me compute: 2026-01-01 Thursday. Dec 21, 2026... easier: 2026-12-21. Use known: 2026-01-01 Thu. Days to Dec 21: 2026 not leap (2026/4 no). Jan 1 Thu. Jan 8 Thu, ... Actually let me just compute weekday for 2026-12-21. 2026-12-31: Jan 1 Thu → Jan 31 = Thu+30 → 30 mod 7 = 2 → Sat? Jan 1 Thu; Jan 8 Thu, 15 Thu, 22 Thu, 29 Thu; Jan 31 Sat. Feb 1 Sun... This is tedious. Alternative: trust the user said 2026 年 12 月 21 日（周一）. User asserts it's a Monday; accept it. So 12/21 Mon, 12/22 Tue, 12/23 Wed, 12/24 Thu, 12/25 Fri, 12/26 Sat, 12/27 Sun, 12/28 Mon, 12/29 Tue, 12/30 Wed, 12/31 Thu, Jan 1 Fri, Jan 2 Sat, Jan 3 Sun.\n\nAdjust: Dec 25 Fri is Christmas — travel day. Fine, note it.\n\nDay-by-day:\n- Dec 21 Mon: LA → Joshua Tree (~3h). Stay Joshua Tree.\n- Dec 22 Tue: Joshua Tree (hike, canyon). Stay Joshua Tree.\n- Dec 23 Wed: Joshua Tree → Anza-Borrego (~2.",
+   "content": "先说明：以下是基于一般路程数据的合理估算，距离和车程会因路线、天气和加油停车而变化，行前建议用 Google/Waze 复核，尤其是 Anza-Borrego 的道路条件。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 2026-12-21 | 周一 | 洛杉矶 → Joshua Tree | ~2.5–3h | 出发，途中可顺路看下 CA 州立公园/Coachella 一带，到 Joshua Tree 安顿 | Joshua Tree 镇/公园周边 |\n| 2026-12-22 | 周二 | Joshua Tree 内 | 0h | 主干道沿途短徒步，看沙丘/天空下拍照，老人小孩节奏 | Joshua Tree 周边 |\n| 2026-12-23 | 周三 | Joshua Tree → Anza-Borrego（Borrego Springs） | ~2–2.5h | 进入 Anza-Borrego，沿途停车/看野生动物，抵 Borrego Springs | Borrego Springs |\n| 2026-12-24 | 周四 | Anza-Borrego 内 | 0h | 一整天在荒漠：干涸槽谷、观星、短步道；注意防晒、防水 | Borrego Springs |\n| 2026-12-25 | 周五 | Anza-Borrego → Sedona | ~4h | 圣诞节，提前发车，途中短停 | Sedona |\n| 2026-12-26 | 周六 | Sedona 内 | 0h | 红岩公园/山脊短步道，带小孩的休闲节奏 | Sedona |\n| 2026-12-27 | 周日 | Sedona → 大峡谷（南缘） | ~2.5–3h | 进入峡谷南缘，带老人小孩的观景和短步道 | 峡谷南缘附近（如 Tusayan） |\n| 2026-12-28 | 周一 | 大峡谷 → Petrified Forest | ~3h | 南缘全天，沿途短停，抵 Petrified Forest | Petrified Forest 附近（Holbrook/Winslow） |\n| 2026-12-29 | 周二 | Petrified Forest 内 | 0h | 石化林步道、彩色沙丘，休整 | Petrified Forest 附近 |\n| 2026-12-30 | 周三 | Petrified Forest → Chiricahua | ~3h | 抵 Chiricahua 周边，短程步道 | Bisbee/Sierra Vista 一带 |\n| 2026-12-31 | 周四 | Chiricahua 内 | 0–1h | 石峡谷/短步道，老人小孩慢节奏 | Bisbee 一带 |\n| 2027-01-01 | 周五 | Chiricahua → Las Vegas | ~4.5–5h | 返程，途中加油休息，到拉斯维加斯 | Las Vegas |\n| 2027-01-02 | 周六 | Las Vegas → 洛杉矶 | ~4.5h | 返回，抵洛杉矶 | 洛杉矶 |\n| 2027-01-03 | 周日 | 洛杉矶 | 0h | 缓冲/返程确认 | 洛杉矶 |\n\n备注：\n- 路线顺序：Joshua Tree → Anza-Borrego → Sedona → 大峡谷南缘 → Petrified Forest → Chiricahua → Las Vegas → 洛杉矶，是从西向东再折返，符合每天不超过 5 小时的限制。\n- 圣诞节（12/25）是返程日，建议提前订车/酒店，路况可能较快车较多。\n- 12/26 周末建议避开红岩主景点拥挤时段；老人小孩建议每天只安排 1–2 个核心点。\n- Chiricahua → Las Vegas 是返程中最长一段，约 330 英里，按实际路况可能 5 小时上下；如果担心超标，可把 1/1 改为 Chiricahua → Phoenix（约 3.5h），1/2 Phoenix → 洛杉矶（约 5.5–6h，会超 5 小时，不建议）。所以 Las Vegas 路线更稳妥。\n- Anza-Borrego 的部分道路和步道冬季天气变化大，出行前查公园公告。",
+   "server_usage": {
+    "prompt_tokens": 811,
+    "completion_tokens": 3202,
+    "total_tokens": 4013,
+    "input_tokens": 811,
+    "output_tokens": 3202,
+    "prompt_tokens_details": {
+     "cached_tokens": 800
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2048
+    },
+    "time_to_first_token": 0.21,
+    "time_to_first_visible_token": 0.21,
+    "total_time": 61.08,
+    "prompt_eval_duration": 0.21,
+    "generation_duration": 60.86,
+    "prompt_tokens_per_second": 51.69,
+    "generation_tokens_per_second": 52.61
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

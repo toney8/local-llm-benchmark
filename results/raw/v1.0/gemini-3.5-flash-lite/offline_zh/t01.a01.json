@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemini-3.5-flash-lite",
+  "name": "Gemini 3.5 Flash Lite",
+  "role": "cloud",
+  "server": {
+   "kind": "openai",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "keychain": "llm-bench-gemini"
+  },
+  "served_model": "gemini-3.5-flash-lite",
+  "engine": "Google AI Studio, free tier",
+  "order": 21,
+  "repo": null,
+  "draft": null,
+  "omlx_settings": {},
+  "overrides": {
+   "extra_body": {
+    "google": {
+     "thinking_config": {
+      "thinking_budget": 2048
+     }
+    }
+   }
+  },
+  "drop": [
+   "top_k",
+   "thinking_budget",
+   "reasoning_effort"
+  ]
+ },
+ "group": "offline_zh",
+ "trial": 1,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "gemini-3.5-flash-lite",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 6144,
+  "extra_body": {
+   "google": {
+    "thinking_config": {
+     "thinking_budget": 2048
+    }
+   }
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T05:12:00.060+00:00",
+ "finished_at": "2026-12-17T05:12:36.264+00:00",
+ "agent_duration_s": 35.90613483299967,
+ "model_duration_s": 5.916310125030577,
+ "answer": "日期       星期    出发地→目的地             大致车程    主要安排                     住宿地点\n---------------------------------------------------------------------------------------------------------\n12/21      周一    洛杉矶 → Anza-Borrego     约2.5小时   前往沙漠州立公园，看恶地风貌   Borrego Springs\n12/22      周二    Anza-Borrego本地          0小时       观赏金属雕塑、沙漠徒步、夜观星空 Borrego Springs\n12/23      周三    Anza-Borrego → 约书亚树   约2.5小时   下午游览约书亚树国家公园       Twentynine Palms\n12/24      周四    约书亚树本地              0小时       深度游览约书亚树岩石与奇特植物 Twentynine Palms\n12/25      周五    约书亚树 → 塞多纳         约4.5小时   驱车前往红岩之城，圣诞晚餐     Sedona\n12/26      周六    塞多纳本地                0小时       红岩吉普车或轻松步道、小镇休闲 Sedona\n12/27      周日    塞多纳 → 大峡谷南缘       约2小时     下午抵达大峡谷，看日落         Grand Canyon Village\n12/28      周一    大峡谷南缘本地            0小时       观景台观光、乘坐园区环保车     Grand Canyon Village\n12/29      周二    大峡谷 → 石化林           约3小时     游览石化林国家公园、彩绘沙漠   Holbrook\n12/30      周三    石化林 → 奇里卡瓦         约3.5小时   前往东南亚利桑那州奇里卡瓦     Willcox\n12/31      周四    奇里卡瓦本地              0小时       观赏奇特火山石柱群与平衡石     Willcox\n01/01      周五    奇里卡瓦 → 凤凰城         约3小时     向西返回，跨年夜休整           Phoenix\n01/02      周六    凤凰城 → 棕榈泉           约3.5小时   途经沙漠奥特莱斯购物、温泉休整 Palm Springs\n01/03      周日    棕榈泉 → 洛杉矶           约2小时     返回洛杉矶，结束行程           无（回到家中）",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T05:12:26.248+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 4.230378584004939,
+   "first_content_s": 4.230378584004939,
+   "total_s": 5.916310125030577,
+   "prompt_tokens": 738,
+   "output_tokens": 1921,
+   "cached_tokens": null,
+   "reasoning_tokens": 1373,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "日期       星期    出发地→目的地             大致车程    主要安排                     住宿地点\n---------------------------------------------------------------------------------------------------------\n12/21      周一    洛杉矶 → Anza-Borrego     约2.5小时   前往沙漠州立公园，看恶地风貌   Borrego Springs\n12/22      周二    Anza-Borrego本地          0小时       观赏金属雕塑、沙漠徒步、夜观星空 Borrego Springs\n12/23      周三    Anza-Borrego → 约书亚树   约2.5小时   下午游览约书亚树国家公园       Twentynine Palms\n12/24      周四    约书亚树本地              0小时       深度游览约书亚树岩石与奇特植物 Twentynine Palms\n12/25      周五    约书亚树 → 塞多纳         约4.5小时   驱车前往红岩之城，圣诞晚餐     Sedona\n12/26      周六    塞多纳本地                0小时       红岩吉普车或轻松步道、小镇休闲 Sedona\n12/27      周日    塞多纳 → 大峡谷南缘       约2小时     下午抵达大峡谷，看日落         Grand Canyon Village\n12/28      周一    大峡谷南缘本地            0小时       观景台观光、乘坐园区环保车     Grand Canyon Village\n12/29      周二    大峡谷 → 石化林           约3小时     游览石化林国家公园、彩绘沙漠   Holbrook\n12/30      周三    石化林 → 奇里卡瓦         约3.5小时   前往东南亚利桑那州奇里卡瓦     Willcox\n12/31      周四    奇里卡瓦本地              0小时       观赏奇特火山石柱群与平衡石     Willcox\n01/01      周五    奇里卡瓦 → 凤凰城         约3小时     向西返回，跨年夜休整           Phoenix\n01/02      周六    凤凰城 → 棕榈泉           约3.5小时   途经沙漠奥特莱斯购物、温泉休整 Palm Springs\n01/03      周日    棕榈泉 → 洛杉矶           约2小时     返回洛杉矶，结束行程           无（回到家中）",
+   "server_usage": {
+    "completion_tokens": 548,
+    "prompt_tokens": 738,
+    "total_tokens": 2659
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

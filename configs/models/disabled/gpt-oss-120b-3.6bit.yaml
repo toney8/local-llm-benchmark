@@ -1,0 +1,9 @@
+# Not in v1.0: 52 GB, no draft support. Move up one folder to enable.
+id: gpt-oss-120b-3.6bit
+name: GPT-OSS-120B 3.6-bit
+order: 90
+role: local
+server: default
+served_model: GPT-OSS-120B-MLX-3.6bit
+repo: MoringLabs/GPT-OSS-120B-MLX-3.6bit
+engine: unset

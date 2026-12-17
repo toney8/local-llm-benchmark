@@ -1,0 +1,17 @@
+{
+ "model": "gemma4-26b-4bit",
+ "decision": "full",
+ "offline_trials": 10,
+ "duration_s": 44.04661108297296,
+ "parsed_days": 14,
+ "level1": "fail",
+ "unknown_places": [],
+ "reasoning_tokens": 2045,
+ "thinking_budget_kept": true,
+ "engine": "native",
+ "output_tokens_per_s": 61.069656448999744,
+ "tools_offered": [],
+ "notes": [
+  "success: answered"
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemini-3.5-flash-lite__online_zh__t01__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemini-3.5-flash-lite",
+  "name": "Gemini 3.5 Flash Lite",
+  "role": "cloud",
+  "server": {
+   "kind": "openai",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "keychain": "llm-bench-gemini"
+  },
+  "served_model": "gemini-3.5-flash-lite",
+  "engine": "Google AI Studio, free tier",
+  "order": 21,
+  "repo": null,
+  "draft": null,
+  "omlx_settings": {},
+  "overrides": {
+   "extra_body": {
+    "google": {
+     "thinking_config": {
+      "thinking_budget": 2048
+     }
+    }
+   }
+  },
+  "drop": [
+   "top_k",
+   "thinking_budget",
+   "reasoning_effort"
+  ]
+ },
+ "group": "online_zh",
+ "trial": 1,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_online.txt",
+ "prompt_sha256": "877864ffc8d65739ca0b6f4df857f2d8f5050053b21e3e8937a421a3367886d4",
+ "system_prompt_sha256": "9ae1ca956e4cb9074db1d1fa7f9eb66102b6d8c767a885b03c29881d6ff74276",
+ "tools_offered": [
+  "web_extract",
+  "web_search"
+ ],
+ "generation": {
+  "model": "gemini-3.5-flash-lite",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 6144,
+  "extra_body": {
+   "google": {
+    "thinking_config": {
+     "thinking_budget": 2048
+    }
+   }
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T05:15:02.960+00:00",
+ "finished_at": "2026-12-17T05:15:55.906+00:00",
+ "agent_duration_s": 52.82159008301096,
+ "model_duration_s": 13.813809209968895,
+ "answer": "日期        星期    出发地 → 目的地       大致车程    主要安排                                    住宿地点\n----------------------------------------------------------------------------------------------------------------------------------\n12月21日    周一    洛杉矶 → Borrego Springs  2.5 - 3小时   下午出发前往安扎-博雷戈，参观Galleta Meadows金属雕塑   Borrego Springs\n12月22日    周二    Borrego Springs → 约书亚树  2.5小时     游览约书亚树国家公园（Keys View、Skull Rock等）     Joshua Tree / Twentynine Palms\n12月23日    周三    约书亚树 → 菲尼克斯       4小时       沿途欣赏沙漠风光，抵达菲尼克斯后游览沙漠植物园        Phoenix\n12月24日    周四    菲尼克斯 → 塞多纳         2小时       前往红岩之城塞多纳，游览圣十字教堂、红岩州立公园      Sedona\n12月25日    周五    塞多纳（圣诞节）          < 1小时     轻松游览Bell Rock/Cathedral Rock，享受圣诞假期      Sedona\n12月26日    周六    塞多纳 → 大峡谷南缘       2小时       驱车前往大峡谷国家公园南缘，Mather Point欣赏日落      Grand Canyon Village / Tusayan\n12月27日    周日    大峡谷南缘深度游          < 1小时     深度游览大峡谷南缘景观大道（Desert View Drive）     Grand Canyon Village / Tusayan\n12月28日    周一    大峡谷 → 石化林国家公园   3.5小时     游览石化林国家公园与彩绘沙漠（Painted Desert）      Holbrook / Winslow\n12月29日    周二    Holbrook → 奇里卡瓦       3.5小时     游览奇里卡瓦国家纪念区（奇特石柱景观与8英里观景路）   Willcox / Chiricahua 附近\n12月30日    周三    奇里卡瓦 → 图森         1.5小时     前往图森，游览萨瓜罗国家公园（仙人掌公园）            Tucson\n12月31日    周四    图森 → 尤马             3.5 - 4小时   沿I-8公路前往尤马，参观尤马州立监狱历史公园跨年       Yuma\n1月1日      周五    尤马 → 棕榈泉           3小时       经停帝王沙丘，抵达棕榈泉度假、泡温泉休息            Palm Springs\n1月2日      周六    棕榈泉 → 洛杉矶         2小时       轻松返回洛杉矶，下午抵达                            洛杉矶\n1月3日      周日    洛杉矶休整日            0小时       全天在洛杉矶休整，圆满结束行程                      洛杉矶",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T05:15:27.777+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 2.2809293339960277,
+   "first_content_s": null,
+   "total_s": 2.358909958973527,
+   "prompt_tokens": 2308,
+   "output_tokens": 686,
+   "cached_tokens": null,
+   "reasoning_tokens": 578,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time from Borrego Springs to Joshua Tree National Park\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time from Joshua Tree to Sedona AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time from Petrified Forest National Park to Chiricahua National Monument\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time from Chiricahua National Monument to Palm Springs or Los Angeles\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 2308,
+    "total_tokens": 2994
+   }
+  },
+  {
+   "index": 1,
+   "started_at": "2026-12-17T05:15:34.990+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 2.54453154199291,
+   "first_content_s": null,
+   "total_s": 2.5466831250232644,
+   "prompt_tokens": 12945,
+   "output_tokens": 709,
+   "cached_tokens": null,
+   "reasoning_tokens": 661,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time from Willcox AZ to Tucson AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time from Tucson AZ to Palm Springs CA\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 12945,
+    "total_tokens": 13654
+   }
+  },
+  {
+   "index": 2,
+   "started_at": "2026-12-17T05:15:42.224+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.9554709169897251,
+   "first_content_s": null,
+   "total_s": 1.0021109589724801,
+   "prompt_tokens": 16088,
+   "output_tokens": 156,
+   "cached_tokens": 12218,
+   "reasoning_tokens": 107,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time from Tucson AZ to Yuma AZ\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\":\"driving time from Yuma AZ to Palm Springs CA\"}"
+    }
+   ],
+   "reasoning": "",
+   "content": "",
+   "server_usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 16088,
+    "prompt_tokens_details": {
+     "cached_tokens": 12218
+    },
+    "total_tokens": 16244
+   }
+  },
+  {
+   "index": 3,
+   "started_at": "2026-12-17T05:15:43.884+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 6.141644582967274,
+   "first_content_s": 6.141644582967274,
+   "total_s": 7.906105166999623,
+   "prompt_tokens": 22572,
+   "output_tokens": 2884,
+   "cached_tokens": 14267,
+   "reasoning_tokens": 2225,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "日期        星期    出发地 → 目的地       大致车程    主要安排                                    住宿地点\n----------------------------------------------------------------------------------------------------------------------------------\n12月21日    周一    洛杉矶 → Borrego Springs  2.5 - 3小时   下午出发前往安扎-博雷戈，参观Galleta Meadows金属雕塑   Borrego Springs\n12月22日    周二    Borrego Springs → 约书亚树  2.5小时     游览约书亚树国家公园（Keys View、Skull Rock等）     Joshua Tree / Twentynine Palms\n12月23日    周三    约书亚树 → 菲尼克斯       4小时       沿途欣赏沙漠风光，抵达菲尼克斯后游览沙漠植物园        Phoenix\n12月24日    周四    菲尼克斯 → 塞多纳         2小时       前往红岩之城塞多纳，游览圣十字教堂、红岩州立公园      Sedona\n12月25日    周五    塞多纳（圣诞节）          < 1小时     轻松游览Bell Rock/Cathedral Rock，享受圣诞假期      Sedona\n12月26日    周六    塞多纳 → 大峡谷南缘       2小时       驱车前往大峡谷国家公园南缘，Mather Point欣赏日落      Grand Canyon Village / Tusayan\n12月27日    周日    大峡谷南缘深度游          < 1小时     深度游览大峡谷南缘景观大道（Desert View Drive）     Grand Canyon Village / Tusayan\n12月28日    周一    大峡谷 → 石化林国家公园   3.5小时     游览石化林国家公园与彩绘沙漠（Painted Desert）      Holbrook / Winslow\n12月29日    周二    Holbrook → 奇里卡瓦       3.5小时     游览奇里卡瓦国家纪念区（奇特石柱景观与8英里观景路）   Willcox / Chiricahua 附近\n12月30日    周三    奇里卡瓦 → 图森         1.5小时     前往图森，游览萨瓜罗国家公园（仙人掌公园）            Tucson\n12月31日    周四    图森 → 尤马             3.5 - 4小时   沿I-8公路前往尤马，参观尤马州立监狱历史公园跨年       Yuma\n1月1日      周五    尤马 → 棕榈泉           3小时       经停帝王沙丘，抵达棕榈泉度假、泡温泉休息            Palm Springs\n1月2日      周六    棕榈泉 → 洛杉矶         2小时       轻松返回洛杉矶，下午抵达                            洛杉矶\n1月3日      周日    洛杉矶休整日            0小时       全天在洛杉矶休整，圆满结束行程                      洛杉矶",
+   "server_usage": {
+    "completion_tokens": 659,
+    "prompt_tokens": 22572,
+    "prompt_tokens_details": {
+     "cached_tokens": 14267
+    },
+    "total_tokens": 25456
+   }
+  }
+ ],
+ "tool_result_sha256": [
+  "d0eba6193735ee1200c225dfd178b872f4ac26f74cee296657c6746fb53a1759",
+  "1a55e404a91049384716b33cf434f70e26cfd4075f015e42da080cc0fa5950cc",
+  "ade3680cf92eec4b05365a051527325b8f415c6de65c6f9c1f857107beca357f",
+  "9e5a9b72f1e1a5d4c4ea194a52b92139580dec686869229ef761f50095c879d8",
+  "7c487344c3cb84306cd49a0478d499cfe2b3ece15c929ff3996e4634312c9104",
+  "ff0e755e980f5dbb629336eef037aa99c42b0291ef7063057853a04d4571fe56",
+  "d7d367c2beb11a6ffaf6c81aa21d56917bc39e0e8fc0cfb25a97acca404795c3",
+  "80d593dedfb2e533acc1ebf430560ab135824951c8fa357dbfeb5757e8915866"
+ ]
+}

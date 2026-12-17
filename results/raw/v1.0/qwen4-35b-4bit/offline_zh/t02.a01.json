@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__qwen4-35b-4bit__offline_zh__t02__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "qwen4-35b-4bit",
+  "name": "Qwen4-35B-A3B 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Qwen4-35B-A3B-MLX-4bit",
+  "engine": "Splash + DFlash2",
+  "order": 1,
+  "repo": "lmstudio-community/Qwen4-35B-A3B-MLX-4bit",
+  "draft": "RadixArk/Qwen4-35B-A3B-Dflash2",
+  "omlx_settings": {},
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 2,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "c3425bba6baae2e64701942f5784961c1abed17f8d7b40383c4e5680eef64718",
+ "tools_offered": [],
+ "generation": {
+  "model": "Qwen4-35B-A3B-MLX-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Qwen4-35B-A3B-MLX-4bit"
+  ],
+  "engine": "splash",
+  "model_memory_bytes": 23799866416
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-16T21:19:07.842+00:00",
+ "finished_at": "2026-12-16T21:20:22.703+00:00",
+ "agent_duration_s": 74.63463537499774,
+ "model_duration_s": 46.99614341597771,
+ "answer": "下面是一张可直接用的 14 天行程（12/21 出发，1/3 回洛杉矶）。所有天数都控制在 5 小时以内（最长的一段是 4.5–5 小时，其余都在 2.5–3 小时）。因为带老人小孩，我把节奏排成「开车 2.5–3 小时 + 半天玩 + 下午 2 小时休息/晚餐」，并且把跨州的长路放在正午前出发。\n\n---\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶 → 莫哈默（约200km） | 约2小时 | 上午洛杉矶取车出发，中午到莫哈默，下午逛镇上的杂货店、加油、采购零食和水 | 莫哈默镇（29 Palms）民宿/酒店 |\n| 12/22 | 周二 | 莫哈默 → 约书亚树国家公园 | 约30–45分钟 | 上午进园玩：Cholla Cactus Garden 步道、Skull Rock、Hidden Valley（易走、适合老人小孩）；下午回镇上休息 | 莫哈默（29 Palms） |\n| 12/23 | 周三 | 莫哈默 → 安扎-博雷戈（Anza-Borrego） | 约3小时 | 上午出发，中午到，下午在 Borrego Springs 镇内散步、看沙漠植物、拍红山日落 | Anza-Borrego（Borrego Springs） |\n| 12/24 | 周四 | Anza-Borrego → 瑟多纳（Sedona） | 约4小时（建议中途在凤凰城/普雷斯科特吃午饭休息） | 早上出发，下午到瑟多纳，傍晚在 Sedona 溪边（Creekside trail）轻松走走，适应海拔 | Sedona |\n| 12/25 | 周五 | Sedona → 大峡谷南缘（South Rim） | 约2.5小时 | 上午在 Sedona 玩（蝴蝶小径、教堂广场），下午出发到南缘（Tusayan 镇），傍晚看日落 | Tusayan（大峡谷南门小镇） |\n| 12/26 | 周六 | 大峡谷南缘 | 0分钟（全天不开车） | 全天南缘：Yaki Point、Hermits Rest 环线、看日落；老人小孩可在 Hermit's Rest 和游客中心轻松活动 | Tusayan（大峡谷南门） |\n| 12/27 | 周日 | Tusayan → 石化林国家公园（Petrified Forest） | 约3.5小时 | 上午出发，中午到石化林；下午走 Logging Log 等短步道、看石化木，晚上在锥子城/钱伯斯（Chambers）附近住 | 石化林国家公园（Chambers 附近） |\n| 12/28 | 周一 | 石化林 → 奇里卡胡阿（Chiricahua） | 约2.5小时 | 上午出发，中午到奇里卡胡阿；下午走 Short Canyon、Silent Canyon 步道，看怪石 | 奇里卡胡阿（Chiricahua / Rye 附近民宿） |\n| 12/29 | 周二 | 奇里卡胡阿 → 土桑（Tucson） | 约1.5小时 | 上午在奇里卡胡阿轻松走走，下午出发到土桑，傍晚逛土桑的西班牙风老城、晚餐 | 土桑（Tucson）酒店 |\n| 12/30 | 周三 | 土桑 → 凤凰城（Phoenix） | 约2小时 | 上午出发，中午到凤凰城；下午逛 Camelback 山、沙漠植物园，晚上在凤凰城休息 | 凤凰城（Phoenix）酒店 |\n| 12/31 | 周四 | 凤凰城 → 棕榈泉（Palm Desert / 安大略湖附近） | 约3.5小时 | 早上出发，中午到，下午在湖边走走、买跨年夜的晚餐食材，晚上在酒店休息 | 棕榈泉（Palm Desert）/ 安大略湖附近酒店 |\n| 1/1 | 周五 | 棕榈泉 → 洛杉矶 | 约2.5小时 | 上午出发，中午前回洛杉矶；下午休整、收拾行李、买菜备新年食材 | 洛杉矶（家中/自家） |\n| 1/2 | 周六 | 洛杉矶市内（不开长途） | 0分钟 | 休整一天：逛超市、洗衣、喂老人小孩休息，准备后面回程 | 洛杉矶（家中） |\n| 1/3 | 周日 | 洛杉矶（最后期限日） | — | 最后一天留作缓冲/回洛杉矶，完成行程 | 洛杉矶 |\n\n---\n\n几个实用提醒：\n\n- 12/21 和 12/23 这两天是全程开车最长的（分别约 2 小时和 3 小时，加上中途停靠都远不到 5 小时），建议早上 8 点前出发，避开高速早高峰。\n- 12/24 和 12/29 是假期，瑟多纳、土桑一带可能堵车，预留额外半小时。\n- 全程有老人小孩，建议把「上午玩 + 下午休」的节奏保持住；每个国家公园的短步道（如石化林、奇里卡胡阿）都很适合老人慢慢走。\n- 1/2 和 1/3 是缓冲日，如果前面某天走得快或想多玩一个点，可以用这两天补（比如再进一次约书亚树或瑟多纳）。\n\n需要的话我可以把某一天的行程再拆成「上午/下午/晚上」的细排，或者把住宿换成具体某几家可预订的民宿/酒店方向。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-16T21:19:31.607+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.18098091601859778,
+   "first_content_s": 27.634828499983996,
+   "total_s": 46.99614341597771,
+   "prompt_tokens": 739,
+   "output_tokens": 3383,
+   "cached_tokens": 704,
+   "reasoning_tokens": 2048,
+   "output_tokens_per_s": 72.26291268353398,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "The user wants a self-driving trip plan, written directly in the reply, a table with daily rows. Dates: 2026-12-21 (Monday) departure from LA, return to LA by 2027-01-03 (Sunday) at the latest. That's Dec 21 to Jan 3 = 14 days. Let me verify weekdays.\n\nDec 21, 2026: Let's check. The user says 2026-12-21 is Monday (周一). Let me verify with known anchors: Jan 1, 2027. If Dec 21, 2026 is Monday, then Dec 28 Monday, Jan 4 2027 Monday. So Jan 3, 2027 is Sunday. Yes, consistent.\n\nSo days:\nDec 21 Mon (D1)\nDec 22 Tue\nDec 23 Wed\nDec 24 Thu (Christmas Eve)\nDec 25 Fri (Christmas)\nDec 26 Sat\nDec 27 Sun\nDec 28 Mon\nDec 29 Tue\nDec 30 Wed\nDec 31 Thu (New Year's Eve)\nJan 1 Fri (New Year's Day)\nJan 2 Sat\nJan 3 Sun\n\nThat's 14 days: Dec 21 through Jan 3. Return to LA by Jan 3 — so the trip must be back in LA on Jan 3 (or on Jan 3 the last day is arriving home). Let's plan to arrive home Jan 3.\n\nLet me check the weekdays for Jan 1, 2027: Dec 21 2026 Monday → Dec 28 Monday → Jan 4 Monday, so Jan 3 = Sunday, Jan 2 = Saturday, Jan 1 = Friday, Dec 31 = Thursday. Yes matches.\n\nNow route planning. Destinations: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua. Order to minimize driving and keep daily drives under 5 hours.\n\nGeography: LA → Joshua Tree (~2h from LA, ~2.5h). Anza-Borrego is east of San Diego, ~2h from Joshua Tree (Joshua Tree NP to Anza-Borrego via I-10 to Highway 78... roughly 3h). Actually LA → Joshua Tree 2h; Joshua Tree → Anza-Borrego (Borrego Springs) about 3h (via CA-247/I-10 to San Gorgonio Pass, then CA-74... actually via CA-111 to Banning, then CA-62 to Borrego Springs ~2.5h). Anza-Borrego → Sedona: Anza-Borrego to Sedona via US-95 to I-40? Borrego Springs → Needles? No, better: Borrego Springs → Phoenix (PHX) about 5.5-6h. Hmm, that's over 5 hours.\n\nAlternative order: LA → Anza-Borrego → Joshua Tree? No, that doesn't help.\n\nLet me think of a loop. The natural loop: LA → Joshua Tree → Anza-Borrego → (through Phoenix/Phoenix area) → Sedona → Grand Canyon (South Rim) → Petrified Forest → Chiricahua → Tucson/Arizona → back to LA.\n\nActually a common loop: LA → Anza-Borrego → Phoenix → Tucson → Chiricahua → Safford →... hmm.\n\nLet's consider a clockwise loop: LA down I-10 to Anza-Borrego, then east on I-8 (I-10) to Tucson, then Chiricahua (Dos Cabeos), then north... but Sedona and Grand Canyon are in the northwest, Petrified Forest east-central.\n\nOptions:\n\nOption A (counter-clockwise): LA → Joshua Tree (D1) → Anza-Borrego (D2) → then need to get to Sedona. Anza-Borrego → Sedona is about 430 miles? Let's compute: Borrego Springs to Phoenix ~ 350 mi (5.5h). Phoenix to Sedona ~ 115 mi (2h). So Borrego Springs → Sedona direct ~ 465 mi, 7h. Too long for one day. Need an overnight midpoint. Options: Indio/Palm Desert, or Phoenix/Tempe.\n\nHmm, but we also need to fit everything. Let's think about the total structure with 14 days.\n\nAlternative: Do the loop: LA → Joshua Tree (D1, 2h) → Anza-Borrego (D2, 2.5h via CA-247/I-10) → Phoenix area overnight? That'd be a long drive: Borrego Springs → Phoenix ~5.5-6h via US-95/I-10... Actually the standard route: Borrego Springs → I-10 west? No, east to Blythe? Let's compute: Borrego Springs to Blythe ~60 mi, Blythe to Phoenix ~150 mi (2.5h). Total ~3.5h to Phoenix via I-10. Hmm, that's actually about 330 mi, ~5h. Let me reconsider: Borrego Springs to Phoenix distance is about 340 miles, roughly 5 hours 15 min.\n\nAlternatively Borrego Springs → Indio (Salton Sea area) → ... \n\nAlternative: reverse the loop so that the long hauls are in the middle where days are longer? But constraint is max 5 hours driving per day. So we need to break the big legs.\n\nLet me think about the geography and typical driving times:\n\n- LA → Joshua Tree (JT): ~2h15 (135 mi) via I-10.\n- Joshua Tree (twentynine palms) → Anza-Borrego (Borrego Springs): via CA-62/CA-111, ~2h30 (150 mi). Actually 29 Palms to Borrego Springs ~145 mi, 2.5h.\n- Anza-Borrego → Indio/Palm Springs: 2h.\n- Anza-Borrego → Phoenix: ~5h (340 mi).\n- Phoenix → Sedona: ~2h (115 mi).\n- Sedona → Grand Canyon South Rim (via TR of 180 to Flagstaff, then AZ-64 to Grand Canyon): Sedona → GC South Rim ~2h (110 mi). Actually Sedona to GC Village ~2h15 (110 mi).\n- Grand Canyon South Rim → Petrified Forest (Chambers, near Holbrook/I-40): South Rim → Flagstaff 1.5h, Flagstaff → Winslow 1h, Winslow → Holbrook/Chambers 45 min. So GC South Rim → Petrified Forest NP ~3h (190 mi). \n- Petrified Forest → Chiricahua: ~2h30 (160 mi) via US-180 to Show Low, then US-180/US-191 to Safford... Actually the route: Petrified Forest NP → Clifton/DB via US-191: ~3h. Let's think: Chambers (petrified forest visitor center) → Show Low (2h) → Springerville → Alpine? No. Better route: Petrified Forest → I-40 east to Winslow, then US-180 SE to Show Low, then AZ-180... Hmm. Chiricahua National Monument is near Dos Cabezas, accessed from I-40 at Pearce/Sunsite via US-191 to Bonita, then US-186 to the monument. Distance: Petrified Forest NP (Chambers) → Chiricahua NM ~ 200 mi, ~3.5h. Hmm.\n\nActually there's a more direct route: from Holbrook, take US-180 south to Springerville, then AZ-180? The \"New Deal\" route... Let me just estimate Chiricahua from Tucson: Tucson → Chiricahua ~2h (115 mi). Tucson → Safford ~1.5h. Safford → Chiricahua ~1h.\n\n- Chiricahua → LA: ~8h (500 mi). Too long. Need a break: Chiricahua → Indio/Palm Desert? That's ~7h. Hmm.\n\nSo the loop needs a split. Let me plan a route:\n\nDay 1 (Dec 21 Mon): LA → Joshua Tree (2h15). Arrive, afternoon at Joshua Tree, stay in Twentynine Palms or inside park (there's Cabins at Joshua Tree Treehouses; or lodging in Joshua Tree town, or Pinnacles Campground).\nDay 2 (Dec 22 Tue): Full day Joshua Tree NP (hidden Valley, Keys View, skull rock, tree cylinders, Cholla). Stay JT.\nDay 3 (Dec 23 Wed): Joshua Tree → Anza-Borrego (2.5-3h). Afternoon:",
+   "content": "下面是一张可直接用的 14 天行程（12/21 出发，1/3 回洛杉矶）。所有天数都控制在 5 小时以内（最长的一段是 4.5–5 小时，其余都在 2.5–3 小时）。因为带老人小孩，我把节奏排成「开车 2.5–3 小时 + 半天玩 + 下午 2 小时休息/晚餐」，并且把跨州的长路放在正午前出发。\n\n---\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶 → 莫哈默（约200km） | 约2小时 | 上午洛杉矶取车出发，中午到莫哈默，下午逛镇上的杂货店、加油、采购零食和水 | 莫哈默镇（29 Palms）民宿/酒店 |\n| 12/22 | 周二 | 莫哈默 → 约书亚树国家公园 | 约30–45分钟 | 上午进园玩：Cholla Cactus Garden 步道、Skull Rock、Hidden Valley（易走、适合老人小孩）；下午回镇上休息 | 莫哈默（29 Palms） |\n| 12/23 | 周三 | 莫哈默 → 安扎-博雷戈（Anza-Borrego） | 约3小时 | 上午出发，中午到，下午在 Borrego Springs 镇内散步、看沙漠植物、拍红山日落 | Anza-Borrego（Borrego Springs） |\n| 12/24 | 周四 | Anza-Borrego → 瑟多纳（Sedona） | 约4小时（建议中途在凤凰城/普雷斯科特吃午饭休息） | 早上出发，下午到瑟多纳，傍晚在 Sedona 溪边（Creekside trail）轻松走走，适应海拔 | Sedona |\n| 12/25 | 周五 | Sedona → 大峡谷南缘（South Rim） | 约2.5小时 | 上午在 Sedona 玩（蝴蝶小径、教堂广场），下午出发到南缘（Tusayan 镇），傍晚看日落 | Tusayan（大峡谷南门小镇） |\n| 12/26 | 周六 | 大峡谷南缘 | 0分钟（全天不开车） | 全天南缘：Yaki Point、Hermits Rest 环线、看日落；老人小孩可在 Hermit's Rest 和游客中心轻松活动 | Tusayan（大峡谷南门） |\n| 12/27 | 周日 | Tusayan → 石化林国家公园（Petrified Forest） | 约3.5小时 | 上午出发，中午到石化林；下午走 Logging Log 等短步道、看石化木，晚上在锥子城/钱伯斯（Chambers）附近住 | 石化林国家公园（Chambers 附近） |\n| 12/28 | 周一 | 石化林 → 奇里卡胡阿（Chiricahua） | 约2.5小时 | 上午出发，中午到奇里卡胡阿；下午走 Short Canyon、Silent Canyon 步道，看怪石 | 奇里卡胡阿（Chiricahua / Rye 附近民宿） |\n| 12/29 | 周二 | 奇里卡胡阿 → 土桑（Tucson） | 约1.5小时 | 上午在奇里卡胡阿轻松走走，下午出发到土桑，傍晚逛土桑的西班牙风老城、晚餐 | 土桑（Tucson）酒店 |\n| 12/30 | 周三 | 土桑 → 凤凰城（Phoenix） | 约2小时 | 上午出发，中午到凤凰城；下午逛 Camelback 山、沙漠植物园，晚上在凤凰城休息 | 凤凰城（Phoenix）酒店 |\n| 12/31 | 周四 | 凤凰城 → 棕榈泉（Palm Desert / 安大略湖附近） | 约3.5小时 | 早上出发，中午到，下午在湖边走走、买跨年夜的晚餐食材，晚上在酒店休息 | 棕榈泉（Palm Desert）/ 安大略湖附近酒店 |\n| 1/1 | 周五 | 棕榈泉 → 洛杉矶 | 约2.5小时 | 上午出发，中午前回洛杉矶；下午休整、收拾行李、买菜备新年食材 | 洛杉矶（家中/自家） |\n| 1/2 | 周六 | 洛杉矶市内（不开长途） | 0分钟 | 休整一天：逛超市、洗衣、喂老人小孩休息，准备后面回程 | 洛杉矶（家中） |\n| 1/3 | 周日 | 洛杉矶（最后期限日） | — | 最后一天留作缓冲/回洛杉矶，完成行程 | 洛杉矶 |\n\n---\n\n几个实用提醒：\n\n- 12/21 和 12/23 这两天是全程开车最长的（分别约 2 小时和 3 小时，加上中途停靠都远不到 5 小时），建议早上 8 点前出发，避开高速早高峰。\n- 12/24 和 12/29 是假期，瑟多纳、土桑一带可能堵车，预留额外半小时。\n- 全程有老人小孩，建议把「上午玩 + 下午休」的节奏保持住；每个国家公园的短步道（如石化林、奇里卡胡阿）都很适合老人慢慢走。\n- 1/2 和 1/3 是缓冲日，如果前面某天走得快或想多玩一个点，可以用这两天补（比如再进一次约书亚树或瑟多纳）。\n\n需要的话我可以把某一天的行程再拆成「上午/下午/晚上」的细排，或者把住宿换成具体某几家可预订的民宿/酒店方向。",
+   "server_usage": {
+    "prompt_tokens": 739,
+    "completion_tokens": 3383,
+    "total_tokens": 4122,
+    "input_tokens": 739,
+    "output_tokens": 3383,
+    "prompt_tokens_details": {
+     "cached_tokens": 704
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2048
+    },
+    "time_to_first_token": 0.14,
+    "time_to_first_visible_token": 0.14,
+    "total_time": 46.95,
+    "prompt_eval_duration": 0.14,
+    "generation_duration": 46.81,
+    "prompt_tokens_per_second": 245.67,
+    "generation_tokens_per_second": 72.27
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemini-3.5-flash-lite__offline_zh__t05__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemini-3.5-flash-lite",
+  "name": "Gemini 3.5 Flash Lite",
+  "role": "cloud",
+  "server": {
+   "kind": "openai",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "keychain": "llm-bench-gemini"
+  },
+  "served_model": "gemini-3.5-flash-lite",
+  "engine": "Google AI Studio, free tier",
+  "order": 21,
+  "repo": null,
+  "draft": null,
+  "omlx_settings": {},
+  "overrides": {
+   "extra_body": {
+    "google": {
+     "thinking_config": {
+      "thinking_budget": 2048
+     }
+    }
+   }
+  },
+  "drop": [
+   "top_k",
+   "thinking_budget",
+   "reasoning_effort"
+  ]
+ },
+ "group": "offline_zh",
+ "trial": 5,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "gemini-3.5-flash-lite",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 6144,
+  "extra_body": {
+   "google": {
+    "thinking_config": {
+     "thinking_budget": 2048
+    }
+   }
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T05:14:24.722+00:00",
+ "finished_at": "2026-12-17T05:15:02.955+00:00",
+ "agent_duration_s": 37.883681915991474,
+ "model_duration_s": 9.903277624980547,
+ "answer": "日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\n--- | --- | --- | --- | --- | ---\n2026/12/21 | 周一 | 洛杉矶 → 约书亚树 | 约 2.5 小时 | 从洛杉矶出发，下午游览约书亚树国家公园北门及 Hidden Valley | 约书亚树 / 二十九棕榈村\n2026/12/22 | 周二 | 约书亚树深度游 | 约 1 小时 | 游览 Skull Rock、Arch Rock，傍晚至 Keys View 欣赏日落 | 约书亚树 / 二十九棕榈村\n2026/12/23 | 周三 | 约书亚树 → 安扎博雷戈 | 约 3 小时 | 驱车前往安扎博雷戈沙漠，抵达后参观 Borrego Springs 巨型金属雕塑 | 博雷戈斯普林斯 (Borrego Springs)\n2026/12/24 | 周四 | 安扎博雷戈深度游 | 约 1 小时 | 探索 Slot Canyon 狭缝谷短途徒步，体验沙漠绿洲与荒野风光 | 博雷戈斯普林斯 (Borrego Springs)\n2026/12/25 | 周五 | 安扎博雷戈 → 图森 | 约 4.5 小时 | 跨州驱车前往亚利桑那州图森市，途中适应休整，照顾老人小孩 | 图森 (Tucson)\n2026/12/26 | 周六 | 图森 → 奇里卡瓦 | 约 2 小时 | 游览奇里卡瓦国家纪念区，观赏壮观的流纹岩石柱与平衡石 | 威尔科克斯 (Willcox) / 图森\n2026/12/27 | 周日 | 威尔科克斯 → 石化林 | 约 3.5 小时 | 驱车前往石化林国家公园，游览彩绘沙漠 (Painted Desert) 及硅化木 |霍尔布鲁克 (Holbrook)\n2026/12/28 | 周一 | 石化林 → 塞多纳 | 约 2.5 小时 | 前往红岩之城塞多纳，漫步 Tlaquepaque 艺术村，欣赏红岩落日 | 塞多纳 (Sedona)\n2026/12/29 | 周二 | 塞多纳深度游 | 约 1 小时 | 游览 Bell Rock、Cathedral Rock，乘坐观光车或轻松漫步红岩步道 | 塞多纳 (Sedona)\n2026/12/30 | 周三 | 塞多纳 → 大峡谷南缘 | 约 2 小时 | 驱车前往大峡谷国家公园南缘，于 Mather Point 欣赏大峡谷落日 | 大峡谷村 / 图萨扬\n2026/12/31 | 周四 | 大峡谷深度游 | 约 1 小时 | 沿 Desert View Drive 观景，适合老人小孩的轻松观景台游览 | 大峡谷村 / 图萨扬\n2027/01/01 | 周五 | 大峡谷 → 金曼 | 约 3 小时 | 驱车前往金曼，沿途体验一段经典 66 号公路复古风情 | 金曼 (Kingman)\n2027/01/02 | 周六 | 金曼 → 洛杉矶 | 约 4.5 小时 | 从金曼返回洛杉矶，途中视情况经停奥特莱斯休息，顺利抵达 | 洛杉矶\n2027/01/03 | 周日 | 洛杉矶休整 | 0 小时 | 全天居家休整，结束愉快充实的自驾旅程 | 洛杉矶",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T05:14:49.032+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 7.644745500001591,
+   "first_content_s": 7.644745500001591,
+   "total_s": 9.903277624980547,
+   "prompt_tokens": 738,
+   "output_tokens": 3557,
+   "cached_tokens": null,
+   "reasoning_tokens": 2651,
+   "output_tokens_per_s": null,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\n--- | --- | --- | --- | --- | ---\n2026/12/21 | 周一 | 洛杉矶 → 约书亚树 | 约 2.5 小时 | 从洛杉矶出发，下午游览约书亚树国家公园北门及 Hidden Valley | 约书亚树 / 二十九棕榈村\n2026/12/22 | 周二 | 约书亚树深度游 | 约 1 小时 | 游览 Skull Rock、Arch Rock，傍晚至 Keys View 欣赏日落 | 约书亚树 / 二十九棕榈村\n2026/12/23 | 周三 | 约书亚树 → 安扎博雷戈 | 约 3 小时 | 驱车前往安扎博雷戈沙漠，抵达后参观 Borrego Springs 巨型金属雕塑 | 博雷戈斯普林斯 (Borrego Springs)\n2026/12/24 | 周四 | 安扎博雷戈深度游 | 约 1 小时 | 探索 Slot Canyon 狭缝谷短途徒步，体验沙漠绿洲与荒野风光 | 博雷戈斯普林斯 (Borrego Springs)\n2026/12/25 | 周五 | 安扎博雷戈 → 图森 | 约 4.5 小时 | 跨州驱车前往亚利桑那州图森市，途中适应休整，照顾老人小孩 | 图森 (Tucson)\n2026/12/26 | 周六 | 图森 → 奇里卡瓦 | 约 2 小时 | 游览奇里卡瓦国家纪念区，观赏壮观的流纹岩石柱与平衡石 | 威尔科克斯 (Willcox) / 图森\n2026/12/27 | 周日 | 威尔科克斯 → 石化林 | 约 3.5 小时 | 驱车前往石化林国家公园，游览彩绘沙漠 (Painted Desert) 及硅化木 |霍尔布鲁克 (Holbrook)\n2026/12/28 | 周一 | 石化林 → 塞多纳 | 约 2.5 小时 | 前往红岩之城塞多纳，漫步 Tlaquepaque 艺术村，欣赏红岩落日 | 塞多纳 (Sedona)\n2026/12/29 | 周二 | 塞多纳深度游 | 约 1 小时 | 游览 Bell Rock、Cathedral Rock，乘坐观光车或轻松漫步红岩步道 | 塞多纳 (Sedona)\n2026/12/30 | 周三 | 塞多纳 → 大峡谷南缘 | 约 2 小时 | 驱车前往大峡谷国家公园南缘，于 Mather Point 欣赏大峡谷落日 | 大峡谷村 / 图萨扬\n2026/12/31 | 周四 | 大峡谷深度游 | 约 1 小时 | 沿 Desert View Drive 观景，适合老人小孩的轻松观景台游览 | 大峡谷村 / 图萨扬\n2027/01/01 | 周五 | 大峡谷 → 金曼 | 约 3 小时 | 驱车前往金曼，沿途体验一段经典 66 号公路复古风情 | 金曼 (Kingman)\n2027/01/02 | 周六 | 金曼 → 洛杉矶 | 约 4.5 小时 | 从金曼返回洛杉矶，途中视情况经停奥特莱斯休息，顺利抵达 | 洛杉矶\n2027/01/03 | 周日 | 洛杉矶休整 | 0 小时 | 全天居家休整，结束愉快充实的自驾旅程 | 洛杉矶",
+   "server_usage": {
+    "completion_tokens": 906,
+    "prompt_tokens": 738,
+    "total_tokens": 4295
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

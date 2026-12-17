@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__qwen4-35b-6bit__offline_zh__t03__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "qwen4-35b-6bit",
+  "name": "Qwen4-35B-A3B 6-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Qwen4-35B-A3B-MLX-6bit",
+  "engine": "Splash + DFlash2",
+  "order": 2,
+  "repo": "lmstudio-community/Qwen4-35B-A3B-MLX-6bit",
+  "draft": "RadixArk/Qwen4-35B-A3B-Dflash2",
+  "omlx_settings": {},
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 3,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "c3425bba6baae2e64701942f5784961c1abed17f8d7b40383c4e5680eef64718",
+ "tools_offered": [],
+ "generation": {
+  "model": "Qwen4-35B-A3B-MLX-6bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Qwen4-35B-A3B-MLX-6bit"
+  ],
+  "engine": "splash",
+  "model_memory_bytes": 32857745104
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-16T22:20:14.364+00:00",
+ "finished_at": "2026-12-16T22:21:45.474+00:00",
+ "agent_duration_s": 91.01225754100597,
+ "model_duration_s": 62.30516575003276,
+ "answer": "下面是行程表（12/21 出发 → 1/3 回到洛杉矶，共 14 天），已按\"由西向东、再由东南向西北收尾\"的顺时针环线排好，全程每天开车不超过 5 小时，多数日子在 2–3.5 小时。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 2026-12-21 | 周一 | 洛杉矶 → 博里戈斯普林斯（Anza-Borrego） | 约 155 mi / 2.5–3 h | 下午出发，途经圣哈辛托山口看日落；抵达后逛镇上雕塑公园、超市采购补给，早休息 | Anza-Borrego（博里戈斯普林斯小镇） |\n| 2026-12-22 | 周二 | 博里戈斯普林斯 → 公园内（车程 30–40 min） | 极短 | Santa Rosa 山谷岩刻画（Pictograph，步道平）、Font's Point 与 Badlands 观景观景台、Mud Springs 泥火山、Oasis of Mara 棕榈泉 | Anza-Borrego |\n| 2026-12-23 | 周三 | 博里戈斯普林斯 → 约书亚树 | 约 105 mi / 2–2.5 h | 上午 SAN JACINTO 路径可短途观景；下午抵达后逛 Twentynine Palms 镇、Cholla Cactus Garden 日落 | Twentynine Palms / Yucca Valley |\n| 2026-12-24 | 周四 | 约书亚树公园（园内车程约 30–45 min） | 极短 | Scenic Drive 沿线：Skull Rock、Hidden Valley、Hidden Oases 平缓步道；黄昏 Keys View 看圣哈辛托与墨西哥谷全景（山上冷，多穿） | Twentynine Palms / Yucca Valley |\n| 2026-12-25 | 周五 | 约书亚树 → 凤凰城 | 约 255 mi / 3.5–4 h | 圣诞日：上午在约书亚树补最后一景，午后走 I-10 一路向东南；傍晚凤凰城晚餐，节日晚餐务必提前订位 | 凤凰城都会区（东区/Mesa 一带，医院、餐厅方便） |\n| 2026-12-26 | 周六 | 凤凰城 → 塞多纳 | 约 120 mi / 2 h | 上午可先看凤凰城动物园或沙漠植物园（对老人小孩友好）；午后到塞多纳，下午 Red Rock Crossing / Bell Rock 观景、Cathedral 状态轻松散步 | 塞多纳 |\n| 2026-12-27 | 周日 | 塞多纳（景区车程 10–30 min） | 极短 | Slide Park / Devil's Bridge 短步道、Bell Rock 环线（老人可只走前段）、Tlaquepaque 艺术村与 Cathedral 观景塔；傍晚 Sedona Trolley 免步行观景 | 塞多纳 |\n| 2026-12-28 | 周一 | 塞多纳 → 大峡谷（南缘） | 约 200 mi / 3.5–4 h | 经 Flagstaff 上 I-40 再转 AZ-64；下午抵达后看 Hermit's Rest 沿线观景台（Yaki、Maricopa、Powell 等）；园内有免费循环班车，老人小孩不必走远 | 大峡谷南门/Tusayan 一带（园内或园外 motel） |\n| 2026-12-29 | 周二 | 大峡谷国家公园（园内车程 20–40 min） | 极短 | Mather Point、Yavapai 观景点、Bright Angel 上段短走；下午 Desert View Drive 看 Grandview Point 与 Navajo Bridge（冬季部分服务歇业，出发前先确认） | 大峡谷南门/Tusayan |\n| 2026-12-30 | 周三 | 大峡谷 → 石化林国家公园（化石窟） | 约 250 mi / 4–4.5 h | 早晨经 Flagstaff 或 Williams 上 I-40 东行；午后看 Petroglyph Point、Cliff Castle、Churro Point 等易走观景点；冬季可能很冷，需备厚衣 | Holbrook / I-40 沿线（石化林北门附近） |\n| 2026-12-31 | 周四 | 石化林 → Chiricahua（New Turkey 一带） | 约 230 mi / 3.5–4 h | 走 I-40→US-191→US-186 经 Willcox、Dos Cabezas 上山；途中 Wilcox 或 Safford 可午餐/加油；傍晚看 Chiricahua 保护区日落 | Chiricahua 保护区周边（New Turkey / Turkey Canyon） |\n| 2027-01-01 | 周五 | Chiricahua 国家公园（园内/周边车程 20–40 min） | 极短 | Chiricahua Rock Garden 步道、Cave Canyon 短途、Buffalo Pasture 草甸（视积雪决定）；元旦山区冷、可能有雪，量力而行 | Chiricahua 保护区周边 |\n| 2027-01-02 | 周六 | Chiricahua → 尤马（Yuma） | 约 260 mi / 4–4.5 h | 沿 US-191/US-80 或 I-10 西行至 Yuma；下午可逛 Yuma territorial 历史区、圣安冬尼 Catholic 教堂、 if 体力允许走 Colorado River 观景点 | Yuma |\n| 2027-01-03 | 周日 | Yuma → 洛杉矶 | 约 270 mi / 4–4.5 h | 走 I-8 经 El Centro、Ocotillo，沿 I-10 回洛杉矶；中间在 Borrego Springs 或 Ocotillo 短暂休息即可到家 | 洛杉矶（返程） |\n\n几点实用提醒（都是行程能跑顺的关键，不用我再改表）：\n\n- 全程 14 天，每天开车 0–4.5 小时，其余时间都在景区或休息。Chiricahua 和石化林都在偏远保护区/公园内，住宿选择少，建议**现在就订好 12/30–1/2 这三晚**，否则容易没房。\n- 12 月底到 1 月初，大峡谷南缘与 Chiricahua 山区都可能降雪、部分道路或服务关闭（Hermits Rest 冬季封路、Desert View 部分休息），出发前一天查 NPS 官网/电话确认。\n- 约书亚树与 Chiricahua 都要**提前在 Recreation.gov 上确认是否需要预约入园**，旺季（约书亚树 12–2 月）现场买票可能排队很久。\n- 凤凰城作为圣诞夜中转非常合适，市区医院、餐厅、超市都方便，对老人小孩友好；如果不想在凤凰城停留，也可以直接开到 Safford/Willcox 一带（约 4.5 小时），但那样 12/25 会比较赶。\n- 返程 1/2 住 Yuma、1/3 回 LA 是为了把最后一段 4 小时以上的路拆成两天，避免老人小孩长时间坐车。\n\n需要我把住宿、餐饮、景点顺序再细化成\"每天上午/下午/晚上\"的版本，或者换成顺时针另一条环线（先大峡谷后 Chiricahua）也可以说一声。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-16T22:20:39.085+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.19532829202944413,
+   "first_content_s": 31.790728375024628,
+   "total_s": 62.30516575003276,
+   "prompt_tokens": 739,
+   "output_tokens": 3858,
+   "cached_tokens": 704,
+   "reasoning_tokens": 2048,
+   "output_tokens_per_s": 62.11576390952007,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "The user wants a complete day-by-day road trip itinerary, LA start Dec 21 2026, back in LA by Jan 3 2027. Max 5 hours driving per day. Destinations: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua, in any order, return to LA.\n\nLet me count days: Dec 21 through Jan 3 = 11 days (Dec 21,22,23,24,25,26,27,28,29,30,31, Jan 1,2,3 = 14 days). Wait: Dec 21-31 is 11 days, plus Jan 1,2,3 = 14 days total. And they must return to LA by Jan 3 at the latest. So 13 days of travel if returning Jan 3 (Dec 21 → Jan 3 inclusive = 14 days, last day being arrival in LA).\n\nNow geographic ordering. Chiricahua is in far southeastern Arizona, near the New Mexico border. Petrified Forest is on I-40 in east-central Arizona. Sedona, Grand Canyon are in northern/central Arizona. Anza-Borrego and Joshua Tree are in Southern California near LA.\n\nLogical loop: LA → Anza-Borrego (2.5h) → Joshua Tree (~1.5-2h from Borrego) → then east... Joshua Tree to Sedona is about 5.5-6 hours (Phoenix ~ 3h from Joshua Tree, Sedona 2h from Phoenix → ~5.5h). Hmm, that might exceed 5 hours. Better: Joshua Tree → Phoenix area overnight (2.5-3h), then Phoenix → Sedona (2h). But that wastes a day. Alternatively Joshua Tree → Sedona directly ~ 5.5 hours which exceeds the limit.\n\nHmm, but with 14 days there's plenty of time. Let me think about total distance.\n\nAlternative order: LA → Joshua Tree → Anza-Borrego → back to LA-ish... no, better: LA → Anza-Borrego (2.5h) → Joshua Tree (2h) → Yucca Valley/Twentynine Palms... Then to get to Arizona.\n\nActually maybe better: LA → Joshua Tree (2h) → Anza-Borrego (2h) → then head east. From Anza-Borrego to Phoenix is about 3.5h (via CA-78/I-8 to El Centro then I-8 to Yuma... actually Borrego Springs to Phoenix ~ 300 miles, ~4.5-5h). Hmm.\n\nLet's compute: Anza-Borrego → Phoenix via Borrego Mountain Road/S-22 to CA-78, I-8 to Buckeye... roughly 250 miles, 4 hours. Then Phoenix → Sedona 2h.\n\nThen Sedona → Grand Canyon South Rim: 3.5-4h (Sedona to Flagstaff 1.5h, Flagstaff to GC South Rim 1.5h; total ~3.5h, ~190 miles).\n\nThen Grand Canyon → Petrified Forest: South Rim to Petrified ForestNP ~ 5h? Let's compute: GC South Rim → Flagstaff 1.5h, Flagstaff → Winslow 1h, Winslow → Petrified Forest (north entrance via I-40) 45min. Total ~ 3.5-4h. Actually South Rim to Petrified Forest NP is about 350 miles, ~5h. Hmm. Via Williams/Flagstaff/I-40: rim to Williams 1.25h, Williams to Flagstaff 1.25h, Flagstaff to Holbrook 1.75h, Holbrook to PFNP 0.5h = ~4.75h. That's near the limit but okay-ish. Alternatively break with Flagstaff overnight.\n\nThen Petrified Forest → Chiricahua: PFNP (Nortons Plant / Red Range) to Chiricahua NM: via US-180 to US-191 to US-186 through Willcox... Actually route: PFNP → I-40 to Clifton? No. Best: Petrified Forest → Safford/Willcox area. Distance: Petrified Forest to Willcox ~ 200 miles, 3.5h. Willcox to Chiricahua ~ 60 miles, 1.5h mountain road. Total ~5h. Better to break at Willcox or Benson. Or Petrified Forest → Safford (~3.5h) then Safford → Chiricahua (~1.5h).\n\nThen Chiricahua → LA: that's far, ~ 500 miles, 8h. Definitely needs breaking. Chiricahua → Tucson (~2h, 100 miles mountain road actually 1.5-2h) → Yuma (2.5h) → El Centro → LA. Hmm, Chiricahua → Yuma is ~4.5h. Then Yuma → LA is 5h (Yuma to El Centro 2h, El Centro to LA 3.5h → ~5.5h). Hmm.\n\nLet me plan: Chiricahua → Tucson (2h) overnight, Tucson → Yuma (2.5h) or Tucson → Quartzsite... Actually a better return: Chiricahua → Tucson (2h), then Tucson → Blythe (~4h? Tucson to Blythe is ~230 miles via I-10, 3.5h), then Blythe → Joshua Tree area / Palm Springs (~3.5h) → LA (2h).\n\nGiven 14 days and only 6 destinations, there's slack. Let me build a comfortable itinerary with buffer days.\n\nLet me lay out:\n\nDay 1: Mon Dec 21 — Los Angeles → Anza-Borrego Desert SP. ~2.5-3h (160 miles via I-8/S2 or via Hemet). Actually LA to Borrego Springs: ~155 miles, 3h. Fine.\nDay 2: Tue Dec 22 — Anza-Borrego full day (Badlands, Oasis of Mara? no that's JT). Driving within park minimal. Overnight Borrego Springs.\nDay 3: Wed Dec 23 — Borrego → Joshua Tree (South Entrance area / Joshua Tree NP West侧, Ryan Mountain? No—old people). ~2.5h. Arrive midday, Arch Rock, Hidden Valley, Captain's Tree? Overnight Joshua Tree / Twentynine Palms or Yucca Valley.\nDay 4: Thu Dec 24 (Christmas Eve) — Joshua Tree NP: Scenic Drive, Cholla Cactus Garden, Keys View. Overnight same.\nDay 5: Fri Dec 25 (Christmas Day) — Joshua Tree → Phoenix area? Or Joshua Tree → Sedona? Joshua Tree to Phoenix ~ 3.5h (280 miles via I-10). Hmm, Christmas day. Then Day 6 Phoenix → Sedona 2h.\n\nActually, alternative: skip Phoenix as a \"destination\" but use as transit stop. Or better: go Joshua Tree → Salton Sea/Indio? Let's consider a route with interesting stops: Joshua Tree → Ocotillo/Imperial Sand Dunes → Blythe? No.\n\nHmm, another consideration: could do Joshua Tree → Phoenix (3.5h) on Dec 25 (short drive, good for Christmas), then Dec 26 Phoenix → Sedona (2h).\n\nBut maybe nicer: since it's winter, Sedona and Grand Canyon will be cold/snow possible. Grand Canyon South Rim in late Dec: ~40-50°F days, snow possible, some roads/services closed (Hermits Rest road closed in winter; Desert View open). Should note that.\n\nLet me reconsider: maybe reverse order — go to the far southeast first (Chiricahua) and come back through Arizona? The distances are similar either way. The loop LA→CA→AZ (east)→ back is fine. But driving Chiricahua back to LA requires 2 days minimum. If we do Chiricahua first: LA → Borrego (3h) → Chiricahua would be a long haul: Borrego → Chiricahua ~ 6.5h. Too much. So do CA first, then AZ eastward, and end with Chiricahua → return.\n\nTotal driving budget: Let's count the route: LA→Borrego (3h) → JT (2.5h) → Phoenix (3.5h) → Sedona (2h) → GC (3.5h) → Flagstaff? → PFNP (3h) → Chiricahua (3.5h) → Tucson (2h) → return: Tucson→Blythe (3.5h) → Borrego/JT? Actually returning via Blythe → Joshua Tree/Indio → LA.\n\nDays needed for transit: let's just build 14 days.\n\nLet me draft:\n\n1. Mon 12/21: LA → Anza-Borrego Desert State Park. ~",
+   "content": "下面是行程表（12/21 出发 → 1/3 回到洛杉矶，共 14 天），已按\"由西向东、再由东南向西北收尾\"的顺时针环线排好，全程每天开车不超过 5 小时，多数日子在 2–3.5 小时。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 2026-12-21 | 周一 | 洛杉矶 → 博里戈斯普林斯（Anza-Borrego） | 约 155 mi / 2.5–3 h | 下午出发，途经圣哈辛托山口看日落；抵达后逛镇上雕塑公园、超市采购补给，早休息 | Anza-Borrego（博里戈斯普林斯小镇） |\n| 2026-12-22 | 周二 | 博里戈斯普林斯 → 公园内（车程 30–40 min） | 极短 | Santa Rosa 山谷岩刻画（Pictograph，步道平）、Font's Point 与 Badlands 观景观景台、Mud Springs 泥火山、Oasis of Mara 棕榈泉 | Anza-Borrego |\n| 2026-12-23 | 周三 | 博里戈斯普林斯 → 约书亚树 | 约 105 mi / 2–2.5 h | 上午 SAN JACINTO 路径可短途观景；下午抵达后逛 Twentynine Palms 镇、Cholla Cactus Garden 日落 | Twentynine Palms / Yucca Valley |\n| 2026-12-24 | 周四 | 约书亚树公园（园内车程约 30–45 min） | 极短 | Scenic Drive 沿线：Skull Rock、Hidden Valley、Hidden Oases 平缓步道；黄昏 Keys View 看圣哈辛托与墨西哥谷全景（山上冷，多穿） | Twentynine Palms / Yucca Valley |\n| 2026-12-25 | 周五 | 约书亚树 → 凤凰城 | 约 255 mi / 3.5–4 h | 圣诞日：上午在约书亚树补最后一景，午后走 I-10 一路向东南；傍晚凤凰城晚餐，节日晚餐务必提前订位 | 凤凰城都会区（东区/Mesa 一带，医院、餐厅方便） |\n| 2026-12-26 | 周六 | 凤凰城 → 塞多纳 | 约 120 mi / 2 h | 上午可先看凤凰城动物园或沙漠植物园（对老人小孩友好）；午后到塞多纳，下午 Red Rock Crossing / Bell Rock 观景、Cathedral 状态轻松散步 | 塞多纳 |\n| 2026-12-27 | 周日 | 塞多纳（景区车程 10–30 min） | 极短 | Slide Park / Devil's Bridge 短步道、Bell Rock 环线（老人可只走前段）、Tlaquepaque 艺术村与 Cathedral 观景塔；傍晚 Sedona Trolley 免步行观景 | 塞多纳 |\n| 2026-12-28 | 周一 | 塞多纳 → 大峡谷（南缘） | 约 200 mi / 3.5–4 h | 经 Flagstaff 上 I-40 再转 AZ-64；下午抵达后看 Hermit's Rest 沿线观景台（Yaki、Maricopa、Powell 等）；园内有免费循环班车，老人小孩不必走远 | 大峡谷南门/Tusayan 一带（园内或园外 motel） |\n| 2026-12-29 | 周二 | 大峡谷国家公园（园内车程 20–40 min） | 极短 | Mather Point、Yavapai 观景点、Bright Angel 上段短走；下午 Desert View Drive 看 Grandview Point 与 Navajo Bridge（冬季部分服务歇业，出发前先确认） | 大峡谷南门/Tusayan |\n| 2026-12-30 | 周三 | 大峡谷 → 石化林国家公园（化石窟） | 约 250 mi / 4–4.5 h | 早晨经 Flagstaff 或 Williams 上 I-40 东行；午后看 Petroglyph Point、Cliff Castle、Churro Point 等易走观景点；冬季可能很冷，需备厚衣 | Holbrook / I-40 沿线（石化林北门附近） |\n| 2026-12-31 | 周四 | 石化林 → Chiricahua（New Turkey 一带） | 约 230 mi / 3.5–4 h | 走 I-40→US-191→US-186 经 Willcox、Dos Cabezas 上山；途中 Wilcox 或 Safford 可午餐/加油；傍晚看 Chiricahua 保护区日落 | Chiricahua 保护区周边（New Turkey / Turkey Canyon） |\n| 2027-01-01 | 周五 | Chiricahua 国家公园（园内/周边车程 20–40 min） | 极短 | Chiricahua Rock Garden 步道、Cave Canyon 短途、Buffalo Pasture 草甸（视积雪决定）；元旦山区冷、可能有雪，量力而行 | Chiricahua 保护区周边 |\n| 2027-01-02 | 周六 | Chiricahua → 尤马（Yuma） | 约 260 mi / 4–4.5 h | 沿 US-191/US-80 或 I-10 西行至 Yuma；下午可逛 Yuma territorial 历史区、圣安冬尼 Catholic 教堂、 if 体力允许走 Colorado River 观景点 | Yuma |\n| 2027-01-03 | 周日 | Yuma → 洛杉矶 | 约 270 mi / 4–4.5 h | 走 I-8 经 El Centro、Ocotillo，沿 I-10 回洛杉矶；中间在 Borrego Springs 或 Ocotillo 短暂休息即可到家 | 洛杉矶（返程） |\n\n几点实用提醒（都是行程能跑顺的关键，不用我再改表）：\n\n- 全程 14 天，每天开车 0–4.5 小时，其余时间都在景区或休息。Chiricahua 和石化林都在偏远保护区/公园内，住宿选择少，建议**现在就订好 12/30–1/2 这三晚**，否则容易没房。\n- 12 月底到 1 月初，大峡谷南缘与 Chiricahua 山区都可能降雪、部分道路或服务关闭（Hermits Rest 冬季封路、Desert View 部分休息），出发前一天查 NPS 官网/电话确认。\n- 约书亚树与 Chiricahua 都要**提前在 Recreation.gov 上确认是否需要预约入园**，旺季（约书亚树 12–2 月）现场买票可能排队很久。\n- 凤凰城作为圣诞夜中转非常合适，市区医院、餐厅、超市都方便，对老人小孩友好；如果不想在凤凰城停留，也可以直接开到 Safford/Willcox 一带（约 4.5 小时），但那样 12/25 会比较赶。\n- 返程 1/2 住 Yuma、1/3 回 LA 是为了把最后一段 4 小时以上的路拆成两天，避免老人小孩长时间坐车。\n\n需要我把住宿、餐饮、景点顺序再细化成\"每天上午/下午/晚上\"的版本，或者换成顺时针另一条环线（先大峡谷后 Chiricahua）也可以说一声。",
+   "server_usage": {
+    "prompt_tokens": 739,
+    "completion_tokens": 3858,
+    "total_tokens": 4597,
+    "input_tokens": 739,
+    "output_tokens": 3858,
+    "prompt_tokens_details": {
+     "cached_tokens": 704
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2048
+    },
+    "time_to_first_token": 0.16,
+    "time_to_first_visible_token": 0.16,
+    "total_time": 62.27,
+    "prompt_eval_duration": 0.16,
+    "generation_duration": 62.11,
+    "prompt_tokens_per_second": 213.52,
+    "generation_tokens_per_second": 62.12
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

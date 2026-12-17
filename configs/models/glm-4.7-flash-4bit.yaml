@@ -1,0 +1,10 @@
+id: glm-4.7-flash-4bit
+name: GLM-4.7-Flash 4-bit
+order: 7
+role: local
+server: default
+served_model: GLM-4.7-Flash-MLX-4bit
+repo: lmstudio-community/GLM-4.7-Flash-MLX-4bit
+engine: oMLX native + F16
+omlx_settings:
+  activation_fp16_enabled: true

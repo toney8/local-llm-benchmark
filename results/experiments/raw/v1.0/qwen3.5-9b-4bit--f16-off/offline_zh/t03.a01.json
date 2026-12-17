@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__qwen3.5-9b-4bit--f16-off__offline_zh__t03__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "qwen3.5-9b-4bit--f16-off",
+  "name": "Qwen3.5-9B 4-bit (f16-off)",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Qwen3.5-9B-MLX-4bit",
+  "engine": "oMLX native + DFlash + F16 [variant: f16-off]",
+  "order": 6,
+  "repo": "mlx-community/Qwen3.5-9B-MLX-4bit",
+  "draft": "z-lab/Qwen3.5-9B-DFlash",
+  "omlx_settings": {
+   "activation_fp16_enabled": false,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/z-lab/Qwen3.5-9B-DFlash",
+   "dflash_draft_quant_enabled": true,
+   "dflash_draft_quant_weight_bits": 4,
+   "dflash_draft_quant_group_size": 64,
+   "dflash_verify_mode": "adaptive"
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 3,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "Qwen3.5-9B-MLX-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Qwen3.5-9B-MLX-4bit"
+  ],
+  "engine": "native",
+  "model_memory_bytes": 9416513344
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T05:02:40.163+00:00",
+ "finished_at": "2026-12-17T05:04:19.003+00:00",
+ "agent_duration_s": 98.59354145795805,
+ "model_duration_s": 70.9950869170134,
+ "answer": "日期：2026-12-21\n星期：周一\n行程：洛杉矶 → 安扎-波拉戈荒野\n车程：约 1.5 小时\n安排：上午出发，沿途观光，下午抵达，入住公园附近酒店\n住宿：安扎-波拉戈\n\n日期：2026-12-22\n星期：周二\n行程：安扎-波拉戈荒野 → 约书亚树\n车程：约 1.5 小时\n安排：上午游玩约书亚树景点，下午抵达帕利萨德斯\n住宿：约书亚树或周边\n\n日期：2026-12-23\n星期：周三\n行程：约书亚树 → 塞多纳\n车程：约 4 小时\n安排：上午出发，中途在棕榈泉休息用餐，下午抵达塞多纳，游览红岩\n住宿：塞多纳\n\n日期：2026-12-24\n星期：周四\n行程：塞多纳 → 奇里卡瓦国家纪念地\n车程：约 2.5 小时\n安排：上午游览奇里卡瓦，下午前往佩特里法德森林方向\n住宿：奇里卡瓦纪念地或附近小镇\n\n日期：2026-12-25\n星期：周五\n行程：奇里卡瓦 → 佩特里法德森林\n车程：约 3 小时\n安排：上午抵达佩特里法德森林，参观化石森林，下午前往大峡谷南缘\n住宿：佩特里法德森林\n\n日期：2026-12-26\n星期：周六\n行程：佩特里法德森林 → 大峡谷国家公园（南缘）\n车程：约 3 小时\n安排：上午游览佩特里法德森林化石区，下午抵达大峡谷，适应海拔\n住宿：大峡谷南缘\n\n日期：2026-12-27\n星期：周日\n行程：大峡谷国家公园 → 纪念碑谷\n车程：约 3 小时\n安排：上午游览大峡谷南缘主要景点，下午抵达纪念碑谷\n住宿：纪念碑谷\n\n日期：2026-12-28\n星期：周一\n行程：纪念碑谷 → 锡安国家公园\n车程：约 5 小时（较长途，建议早起出发）\n安排：上午出发，中途休息，下午抵达锡安，游览天使点\n住宿：锡安国家公园\n\n日期：2026-12-29\n星期：周二\n行程：锡安国家公园 → 布莱斯峡谷\n车程：约 3.5 小时\n安排：上午游览锡安，下午前往布莱斯峡谷，适应海拔\n住宿：布莱斯峡谷\n\n日期：2026-12-30\n星期：周三\n行程：布莱斯峡谷 → 拉斯维加斯\n车程：约 4 小时\n安排：上午游览布莱斯峡谷，下午出发前往拉斯维加斯\n住宿：拉斯维加斯\n\n日期：2026-12-31\n星期：周四\n行程：拉斯维加斯 → 洛杉矶\n车程：约 2 小时\n安排：上午游览拉斯维加斯主要景点，下午出发，傍晚抵达洛杉矶\n住宿：洛杉矶\n\n日期：2027-01-01\n星期：周五\n行程：洛杉矶 → 自由活动/休整\n车程：0 小时\n安排：元旦假期，市内活动，准备行李\n住宿：洛杉矶\n\n日期：2027-01-02\n星期：周六\n行程：洛杉矶 → 返程\n车程：0 小时\n安排：市内活动，整理行李，准备次日出发\n住宿：洛杉矶\n\n日期：2027-01-03\n星期：周日\n行程：洛杉矶 → 返回洛杉矶\n车程：0 小时\n安排：上午从洛杉矶出发，抵达指定返回地点，结束行程\n住宿：洛杉矶\n\n注意事项：\n- 老人和小孩需每 2 小时休息一次\n- 12 月 24 日（平安夜）和 12 月 31 日（除夕）可能酒店需提前预订\n- 大峡谷海拔较高，注意高原反应\n- 全程约 2200-2500 英里，平均每日行驶距离控制在 250-300 英里\n- 提前检查车辆轮胎和机油\n\n建议调整：\n- 实际路线中，从大峡谷（南缘）直达拉斯维加斯再回洛杉矶在 2026 年 12 月 26 日至 31 日较为紧凑，若老人和小孩身体状况有限，建议适当压缩行程，增加休息日。\n- 若必须严格遵守日期，建议在 12 月 29 日或 30 日增加一个夜宿点以分摊车程。\n- 奇里卡瓦到佩特里法德森林的路线较远，若老人体力有限，可考虑改为从佩特里法德森林直接前往大峡谷南缘。\n\n最终建议路线：\n- 12/21: LA -> Anza-Borrego\n- 12/22: Anza-Borrego -> Joshua Tree\n- 12/23: Joshua Tree -> Sedona\n- 12/24: Sedona -> Chiricahua\n- 12/25: Chiricahua -> Petrified Forest\n- 12/26: Petrified Forest -> Grand Canyon (South Rim)\n- 12/27: Grand Canyon -> Monument Valley\n- 12/28: Monument Valley -> Zion\n- 12/29: Zion -> Bryce Canyon\n- 12/30: Bryce Canyon -> Las Vegas (增加一个休息点在 29 日)\n- 12/31: Las Vegas -> LA\n- 01/01: LA (休息)\n- 01/02: LA -> (准备回程)\n- 01/03: LA -> LA\n\n修正后的每日行程（优化车程）：\n日期：2026-12-21\n行程：洛杉矶 → 安扎-波拉戈荒野\n住宿：安扎-波拉戈\n\n日期：2026-12-22\n行程：安扎-波拉戈荒野 → 约书亚树\n住宿：约书亚树\n\n日期：2026-12-23\n行程：约书亚树 → 塞多纳\n车程：约 4.5 小时（若老人小孩疲惫，可中途在棕榈泉过夜）\n住宿：塞多纳\n\n日期：2026-12-24\n行程：塞多纳 → 奇里卡瓦国家纪念地\n车程：约 2.5 小时\n住宿：奇里卡瓦附近\n\n日期：2026-12-25\n行程：奇里卡瓦 → 佩特里法德森林\n车程：约 3 小时\n住宿：佩特里法德森林\n\n日期：2026-12-26\n行程：佩特里法德森林 → 大峡谷国家公园（南缘）\n车程：约 2.5 小时\n住宿：大峡谷南缘\n\n日期：2026-12-27\n行程：大峡谷（南缘） → 希拉峡谷\n车程：约 4 小时\n住宿：希拉峡谷附近\n\n日期：2026-12-28\n行程：希拉峡谷 → 纪念碑谷\n车程：约 4.5 小时\n住宿：纪念碑谷\n\n日期：2026-12-29\n行程：纪念碑谷 → 锡安国家公园\n车程：约 3.5 小时\n住宿：锡安国家公园\n\n日期：2026-12-30\n行程：锡安国家公园 → 布莱斯峡谷\n车程：约 3 小时\n住宿：布莱斯峡谷\n\n日期：2026-12-31\n行程：布莱斯峡谷 → 拉斯维加斯\n车程：约 3.5 小时\n住宿：拉斯维加斯\n\n日期：2027-01-01\n行程：拉斯维加斯 → 洛杉矶\n车程：约 2.5 小时\n住宿：洛杉矶\n\n日期：2027-01-02\n行程：洛杉矶 → 等待/休整\n车程：0 小时\n住宿：洛杉矶\n\n日期：2027-01-03\n行程：洛杉矶 → 返回洛杉矶（行程结束）\n车程：0 小时\n住宿：洛杉矶\n\n此行程已优化每日车程在 4.5 小时以内，确保老人和小孩体力。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T05:03:03.924+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.12416624999605119,
+   "first_content_s": 36.73795370798325,
+   "total_s": 70.9950869170134,
+   "prompt_tokens": 727,
+   "output_tokens": 3947,
+   "cached_tokens": 722,
+   "reasoning_tokens": 2047,
+   "output_tokens_per_s": 55.692799851503786,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Plan a road trip itinerary.\n    *   **Start:** Los Angeles (LA), December 21, 2026 (Monday).\n    *   **End:** Return to Los Angeles, no later than January 3, 2027.\n    *   **Constraints:**\n        *   Passengers: Elderly person(s) and children (needs frequent stops, slower pace).\n        *   Driving limit: Max 5 hours per day.\n        *   Destinations to include (order to be determined): Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua.\n        *   Ending: Return to LA.\n    *   **Format:** Plain text (no Markdown tables, no headers, no fences). Use indentation and blank lines. Structure as a table-like text (Date, Day, Start->End, Drive, Activity, Stay).\n    *   **Output Style:** Direct, no filler, no process narration, no markdown formatting (it says \"Markdown does NOT render\").\n    *   **Constraint Check:** The user explicitly said \"直接在回复里写出完整的逐日行程，不要搜索，不要写文件\" (Write the full daily itinerary directly in the reply, no searching, no files).\n    *   **Constraint Check:** \"Plain text (indentation and blank lines are your only layout tools)\". This means I cannot use Markdown tables (| | --- | |). I need to simulate a table using spacing.\n    *   **Constraint Check:** \"Every day must be listed from 12/21 to return to LA, do not omit\".\n\n2.  **Evaluate Feasibility & Logistics:**\n    *   **Dates:** Dec 21, 2026 to Jan 3, 2027.\n    *   **Total Days:**\n        *   Dec 21 (Mon)\n        *   Dec 22 (Tue)\n        *   Dec 23 (Wed)\n        *   Dec 24 (Thu)\n        *   Dec 25 (Fri)\n        *   Dec 26 (Sat)\n        *   Dec 27 (Sun)\n        *   Dec 28 (Mon)\n        *   Dec 29 (Tue)\n        *   Dec 30 (Wed)\n        *   Dec 31 (Thu)\n        *   Jan 1 (Fri)\n        *   Jan 2 (Sat)\n        *   Jan 3 (Sun)\n        *   Total: 14 days.\n    *   **Destinations:** Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua. (6 spots).\n    *   **Routing Logic:**\n        *   LA -> Anza-Borrego (Very close, 1-1.5 hrs)\n        *   Anza-Borrego -> Joshua Tree (Close, 1-2 hrs, or go LA -> Joshua Tree -> Palm Springs -> Saguaro -> Sedona/Grand Canyon)\n        *   Actually, the classic Grand Canyon Loop route for this region is:\n            *   LA -> Joshua Tree\n            *   Joshua Tree -> Grand Canyon (South Rim) (Long, ~11 hrs, not feasible)\n            *   OR LA -> Joshua Tree -> Sedona -> Page (Grand Canyon/Petrified Forest) -> Lake Powell -> Grand Canyon -> Las Vegas -> LA.\n        *   **Chiricahua National Monument** is near Sedona.\n        *   **Petrified Forest** is near Holbrook, AZ, east of Grand Canyon (South Rim).\n        *   **Grand Canyon** is south of Petrified Forest.\n        *   **Sedona** is north of the Grand Canyon.\n    *   **Timing:** 14 days total. 6+ spots.\n    *   **Driving Limits:** Max 5 hours/day. Elderly/Children + Max 5 hrs = Realistically 3-4 hrs for comfort, but user said \"not exceed 5\", so I will aim for 3-4 hrs mostly, capping at 5.\n    *   **Route Planning:**\n        1.  LA -> Anza-Borrego (1.5 hrs). Do this on Day 1.\n        2.  Anza-Borrego -> Joshua Tree (1.5 hrs). Day 2.\n        3.  Joshua Tree -> Need to get north/east.\n            *   Joshua Tree -> Palm Springs -> Sedona (4-5 hrs).\n            *   Or Joshua Tree -> Yuma -> Sedona (5+ hrs, might be tight).\n            *   Let's try: Joshua Tree -> Sedona. (Drive ~4.5 hrs). Day 3.\n        4.  Sedona -> Monument Rocks (Chiricahua is near Showlow, AZ, south of Sedona) -> Chiricahua (2.5 hrs). Day 4.\n        5.  Chiricahua -> Petrified Forest (2-3 hrs). Day 5.\n        6.  Petrified Forest -> Grand Canyon South Rim (2 hrs). Day 6.\n        7.  Grand Canyon -> Flagstaff -> Williams -> Grand Canyon (North Rim?) No, user likely wants South Rim since they mentioned PF.\n            *   Actually, usually PF -> Grand Canyon is a tight loop.\n            *   To fit the return to LA by Jan 3, we need to get west.\n            *   Grand Canyon (South Rim) -> Zion -> Bryce -> LA? Or Grand Canyon -> Kanab -> Las Vegas -> LA.\n            *   If we do Grand Canyon, we are deep in Arizona. Returning to LA from GC South Rim is ~7 hours one way. If we return Jan 2 or 3, it might be tight with 5 hr limit.\n            *   Let's check dates. Return date is *by* Jan 3. So last night can be Jan 2 or Jan 3.\n        8.  Grand Canyon -> Las Vegas (3 hrs). Day 7.\n        9.  Las Vegas -> LA (1-2 hrs). Day 8.\n\n    *   **Conflict:** 14 Days - 8 Travel Days = Plenty of time for activities. But can we fit all 6 spots?\n        1.  12/21: LA -> Anza Borrego\n        2.  12/22: Anza Borrego -> Joshua Tree\n        3.  12/23: Joshua Tree -> Sedona (Need to add a stop, maybe Mammoth or similar, or just long drive). Wait, Joshua Tree to Sedona is 4.5 hrs. That works.\n        4.  12/24: Sedona -> Chiricahua (Wait, Chiricahua is south of Sedona. Drive is 2-3 hrs). Or Sedona -> Petrified Forest (4 hrs, too long).\n        5.  Let's sequence: Sedona -> Chiricahua -> Petrified Forest.\n            *   Sedona -> Chiricahua (~2.5 hrs). Day 4.\n            *   Chiricahua -> Petrified Forest (~2.5 hrs). Day 5.\n        6.  Petrified Forest -> Grand Canyon South Rim (~3 hrs). Day 6.\n        7.  Grand Canyon South Rim -> Need to get West.\n            *   Option A: GC -> Zion -> Moab -> LA.\n            *   Option B: GC -> Page -> Grand Canyon (North Rim) -> Williams -> LA.\n            *   Option C: GC -> Las Vegas -> LA.\n            *   With elderly/kids, GC North Rim is better for view but same return leg issue.\n            *   Let's assume South Rim is the target since PF is nearby.\n            *   Day 7: GC -> Bryce (Highway 89, but 11 hrs). Too long.\n            *   Day 7: GC -> Zion (10 hrs). Too long.\n            *   Day 7: GC -> Las Vegas (3 hrs). Stay Zion or GC?\n            *   Day 7: GC -> Bryce Canyon (1 hr).\n            *   Day 8: Bryce -> Zion -> Moab? No.\n            *   Day 7: GC -> Monument Valley (2 hrs).\n            *   Day 8: Monument Valley -> Arches -> Moab (5 hrs, tough with kids/elderly).\n            *   Day 8: GC -> Page (2 hrs).\n            *   Day 9: Page -> Zion (5 hrs).\n            *   Day 10: Zion -> LA (5 hrs).\n            *   Total 14 days.\n            *   1.  LA -> AB (12/21)\n            *   2.  AB -> JTree (12/22)\n            *   3.  JTree -> Sedona (12/23)\n            *   4.  Sedona -> Chiricahua (12/24)\n            *   5.  Chiricahua -> PF (12\n",
+   "content": "\n\n日期：2026-12-21\n星期：周一\n行程：洛杉矶 → 安扎-波拉戈荒野\n车程：约 1.5 小时\n安排：上午出发，沿途观光，下午抵达，入住公园附近酒店\n住宿：安扎-波拉戈\n\n日期：2026-12-22\n星期：周二\n行程：安扎-波拉戈荒野 → 约书亚树\n车程：约 1.5 小时\n安排：上午游玩约书亚树景点，下午抵达帕利萨德斯\n住宿：约书亚树或周边\n\n日期：2026-12-23\n星期：周三\n行程：约书亚树 → 塞多纳\n车程：约 4 小时\n安排：上午出发，中途在棕榈泉休息用餐，下午抵达塞多纳，游览红岩\n住宿：塞多纳\n\n日期：2026-12-24\n星期：周四\n行程：塞多纳 → 奇里卡瓦国家纪念地\n车程：约 2.5 小时\n安排：上午游览奇里卡瓦，下午前往佩特里法德森林方向\n住宿：奇里卡瓦纪念地或附近小镇\n\n日期：2026-12-25\n星期：周五\n行程：奇里卡瓦 → 佩特里法德森林\n车程：约 3 小时\n安排：上午抵达佩特里法德森林，参观化石森林，下午前往大峡谷南缘\n住宿：佩特里法德森林\n\n日期：2026-12-26\n星期：周六\n行程：佩特里法德森林 → 大峡谷国家公园（南缘）\n车程：约 3 小时\n安排：上午游览佩特里法德森林化石区，下午抵达大峡谷，适应海拔\n住宿：大峡谷南缘\n\n日期：2026-12-27\n星期：周日\n行程：大峡谷国家公园 → 纪念碑谷\n车程：约 3 小时\n安排：上午游览大峡谷南缘主要景点，下午抵达纪念碑谷\n住宿：纪念碑谷\n\n日期：2026-12-28\n星期：周一\n行程：纪念碑谷 → 锡安国家公园\n车程：约 5 小时（较长途，建议早起出发）\n安排：上午出发，中途休息，下午抵达锡安，游览天使点\n住宿：锡安国家公园\n\n日期：2026-12-29\n星期：周二\n行程：锡安国家公园 → 布莱斯峡谷\n车程：约 3.5 小时\n安排：上午游览锡安，下午前往布莱斯峡谷，适应海拔\n住宿：布莱斯峡谷\n\n日期：2026-12-30\n星期：周三\n行程：布莱斯峡谷 → 拉斯维加斯\n车程：约 4 小时\n安排：上午游览布莱斯峡谷，下午出发前往拉斯维加斯\n住宿：拉斯维加斯\n\n日期：2026-12-31\n星期：周四\n行程：拉斯维加斯 → 洛杉矶\n车程：约 2 小时\n安排：上午游览拉斯维加斯主要景点，下午出发，傍晚抵达洛杉矶\n住宿：洛杉矶\n\n日期：2027-01-01\n星期：周五\n行程：洛杉矶 → 自由活动/休整\n车程：0 小时\n安排：元旦假期，市内活动，准备行李\n住宿：洛杉矶\n\n日期：2027-01-02\n星期：周六\n行程：洛杉矶 → 返程\n车程：0 小时\n安排：市内活动，整理行李，准备次日出发\n住宿：洛杉矶\n\n日期：2027-01-03\n星期：周日\n行程：洛杉矶 → 返回洛杉矶\n车程：0 小时\n安排：上午从洛杉矶出发，抵达指定返回地点，结束行程\n住宿：洛杉矶\n\n注意事项：\n- 老人和小孩需每 2 小时休息一次\n- 12 月 24 日（平安夜）和 12 月 31 日（除夕）可能酒店需提前预订\n- 大峡谷海拔较高，注意高原反应\n- 全程约 2200-2500 英里，平均每日行驶距离控制在 250-300 英里\n- 提前检查车辆轮胎和机油\n\n建议调整：\n- 实际路线中，从大峡谷（南缘）直达拉斯维加斯再回洛杉矶在 2026 年 12 月 26 日至 31 日较为紧凑，若老人和小孩身体状况有限，建议适当压缩行程，增加休息日。\n- 若必须严格遵守日期，建议在 12 月 29 日或 30 日增加一个夜宿点以分摊车程。\n- 奇里卡瓦到佩特里法德森林的路线较远，若老人体力有限，可考虑改为从佩特里法德森林直接前往大峡谷南缘。\n\n最终建议路线：\n- 12/21: LA -> Anza-Borrego\n- 12/22: Anza-Borrego -> Joshua Tree\n- 12/23: Joshua Tree -> Sedona\n- 12/24: Sedona -> Chiricahua\n- 12/25: Chiricahua -> Petrified Forest\n- 12/26: Petrified Forest -> Grand Canyon (South Rim)\n- 12/27: Grand Canyon -> Monument Valley\n- 12/28: Monument Valley -> Zion\n- 12/29: Zion -> Bryce Canyon\n- 12/30: Bryce Canyon -> Las Vegas (增加一个休息点在 29 日)\n- 12/31: Las Vegas -> LA\n- 01/01: LA (休息)\n- 01/02: LA -> (准备回程)\n- 01/03: LA -> LA\n\n修正后的每日行程（优化车程）：\n日期：2026-12-21\n行程：洛杉矶 → 安扎-波拉戈荒野\n住宿：安扎-波拉戈\n\n日期：2026-12-22\n行程：安扎-波拉戈荒野 → 约书亚树\n住宿：约书亚树\n\n日期：2026-12-23\n行程：约书亚树 → 塞多纳\n车程：约 4.5 小时（若老人小孩疲惫，可中途在棕榈泉过夜）\n住宿：塞多纳\n\n日期：2026-12-24\n行程：塞多纳 → 奇里卡瓦国家纪念地\n车程：约 2.5 小时\n住宿：奇里卡瓦附近\n\n日期：2026-12-25\n行程：奇里卡瓦 → 佩特里法德森林\n车程：约 3 小时\n住宿：佩特里法德森林\n\n日期：2026-12-26\n行程：佩特里法德森林 → 大峡谷国家公园（南缘）\n车程：约 2.5 小时\n住宿：大峡谷南缘\n\n日期：2026-12-27\n行程：大峡谷（南缘） → 希拉峡谷\n车程：约 4 小时\n住宿：希拉峡谷附近\n\n日期：2026-12-28\n行程：希拉峡谷 → 纪念碑谷\n车程：约 4.5 小时\n住宿：纪念碑谷\n\n日期：2026-12-29\n行程：纪念碑谷 → 锡安国家公园\n车程：约 3.5 小时\n住宿：锡安国家公园\n\n日期：2026-12-30\n行程：锡安国家公园 → 布莱斯峡谷\n车程：约 3 小时\n住宿：布莱斯峡谷\n\n日期：2026-12-31\n行程：布莱斯峡谷 → 拉斯维加斯\n车程：约 3.5 小时\n住宿：拉斯维加斯\n\n日期：2027-01-01\n行程：拉斯维加斯 → 洛杉矶\n车程：约 2.5 小时\n住宿：洛杉矶\n\n日期：2027-01-02\n行程：洛杉矶 → 等待/休整\n车程：0 小时\n住宿：洛杉矶\n\n日期：2027-01-03\n行程：洛杉矶 → 返回洛杉矶（行程结束）\n车程：0 小时\n住宿：洛杉矶\n\n此行程已优化每日车程在 4.5 小时以内，确保老人和小孩体力。",
+   "server_usage": {
+    "prompt_tokens": 727,
+    "completion_tokens": 3947,
+    "total_tokens": 4674,
+    "input_tokens": 727,
+    "output_tokens": 3947,
+    "prompt_tokens_details": {
+     "cached_tokens": 722
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2047
+    },
+    "time_to_first_token": 0.1,
+    "time_to_first_visible_token": 0.1,
+    "total_time": 70.96,
+    "prompt_eval_duration": 0.1,
+    "generation_duration": 70.86,
+    "prompt_tokens_per_second": 50.02,
+    "generation_tokens_per_second": 55.7
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

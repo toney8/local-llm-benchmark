@@ -1,0 +1,118 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__glm-4.7-flash-4bit--6bit-f16-off__offline_zh__t01__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "glm-4.7-flash-4bit--6bit-f16-off",
+  "name": "GLM-4.7-Flash 4-bit (6bit-f16-off)",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "GLM-4.7-Flash-MLX-6bit",
+  "engine": "oMLX native + F16 [variant: 6bit-f16-off]",
+  "order": 7,
+  "repo": "lmstudio-community/GLM-4.7-Flash-MLX-4bit",
+  "draft": null,
+  "omlx_settings": {
+   "activation_fp16_enabled": false
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 1,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "e9e56b94b1b59f5d3a14f0daa481abdb62c64266ae7687e5a0ccdc96a7a8dcc9",
+ "tools_offered": [],
+ "generation": {
+  "model": "GLM-4.7-Flash-MLX-6bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.6rc1",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "GLM-4.7-Flash-MLX-6bit"
+  ],
+  "engine": "native",
+  "model_memory_bytes": 24407097472
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-17T05:22:19.076+00:00",
+ "finished_at": "2026-12-17T05:23:32.734+00:00",
+ "agent_duration_s": 73.44559841696173,
+ "model_duration_s": 45.089898792037275,
+ "answer": "# 2026-2027 自驾行程表\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|:---:|:---:|:---|:---:|:---|:---|\n| 12/21 | 周一 | 洛杉矶→Joshua Tree | 2.5h | 抵达后散步公园、看夕阳 | The Westwind Joshua Tree |\n| 12/22 | 周二 | Joshua Tree→Anza-Borrego | 2.5h | 观星、沙漠徒步、棕榈泉小憩 | Calico Ghost Town (Borrego Springs) |\n| 12/23 | 周三 | Anza-Borrego→Sedona | 4.5h | 红岩峡谷观景、午餐、下午自由活动 | Sedona Town Center |\n| 12/24 | 周四 | Sedona→Grand Canyon | 4h | 下午参观南缘、日落远眺 | Grand Canyon Village |\n| 12/25 | 周五 | Grand Canyon→Petrified Forest | 4h | 停照纪念碑谷、下午游览化石森林 | Window Rock 或 Navajo County |\n| 12/26 | 周六 | Petrified Forest→Tucson | 3h | 下午抵达，休整、市区小逛 | Tucson |\n| 12/27 | 周日 | Tucson→Chiricahua | 4h | 空心橡树园、岩石柱群、峡谷步道 | Chiricahua / Douglas |\n| 12/28 | 周一 | Chiricahua→Tucson | 4h | 炼狱山、返回休整 | Tucson |\n| 12/29 | 周二 | Tucson→Las Vegas | 6h | 开车过亚利桑那/内华达边界，下午抵达 | Las Vegas Strip |\n| 12/30 | 周三 | Las Vegas→Los Angeles | 4h | 下午离开，经Barstow返家 | 家中 |\n| 12/31 | 周四 | Los Angeles | 当天 | 纪念2027年、家庭活动 | 家中 |\n| 01/01 | 周五 | Los Angeles | 当天 | 新年休息、城市漫步 | 家中 |\n| 01/02 | 周六 | Los Angeles | 当天 | 休息、最后采购 | 家中 |\n| 01/03 | 周日 | Los Angeles | 当天 | 归途、收尾 | 家中 |",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-17T05:22:43.549+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 1.7841620840481482,
+   "first_content_s": 29.52415083401138,
+   "total_s": 45.089898792037275,
+   "prompt_tokens": 686,
+   "output_tokens": 1620,
+   "cached_tokens": 0,
+   "reasoning_tokens": 1044,
+   "output_tokens_per_s": 37.40843876929449,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "\n用户要求规划一次自驾旅行，具体要求如下：\n1. 时间：2026年12月21日（周一）出发，最晚2027年1月3日回到洛杉矶\n2. 限制条件：\n   - 同行有老人和小孩\n   - 每天开车不超过5小时\n3. 必须去的景点：Joshua Tree、Anza-Borrego、Sedona、Grand Canyon、Petrified Forest、Chiricahua\n4. 要求直接在回复里写出完整的逐日行程，不要搜索，不要写文件\n5. 格式：一张表，每天一行，列为：日期、星期、出发地→目的地、大致车程、主要安排、住宿地点\n6. 每一天都要列出来，从12/21写到回到洛杉矶那天，不要省略\n\n我需要规划一个合理的路线，确保每天开车不超过5小时（约300英里），考虑到老人和小孩，这已经是很高的要求了。\n\n路线规划：\n1. 洛杉矶出发，前往Joshua Tree\n2. Joshua Tree -> Anza-Borrego\n3. Anza-Borrego -> Sedona\n4. Sedona -> Grand Canyon\n5. Grand Canyon -> Petrified Forest\n6. Petrified Forest -> Chiricahua\n7. Chiricahua -> 洛杉矶\n\n时间安排：\n总共约14天（从12/21到1/3），我需要计算一下距离和时间。\n\n让我估算一下每天的距离和行车时间：\n\n\n我将详细检查每天的行车距离和时间，确保符合不超过5小时的车程限制。关键是合理安排每天的路线，避免过度疲劳。考虑到老人和小孩同行，我会选择风景优美但驾驶时间较短的路线。 洛杉矶到Anza-Borrego的行程约270英里，开车时间4.5小时。下午抵达后，我计划探索公园的自然景观。建议入住Calico Ghost Town附近，为第二天前往Sedona做好休息准备。\n\nSedona的行程距离约300英里，预计开车时间4.5小时。下午抵达后，我将探索该地区独特的红色岩石地貌和自然风光。住宿选择在Sedona中心区域，方便游览周边景点。\n\nGrand Canyon的行程距离约225英里，开车时间4小时。下午抵达后，计划参观南缘。住宿地点设在Grand Canyon Village或Tusayan区域。\n\nPetrified Forest的行程距离约250英里，开车时间4小时。下午探索公园内的化石森林。住宿地点选择在窗口城或圣达菲附近。\n\nChiricahua的行程距离约400英里，需要8小时车程。为了不超出5小时限制，我决定分两天完成。第二天从Petrified Forest到Tucson，住宿在图森或附近区域，为最后一天的行程做准备。\n\n第三天继续向东南行驶，经过萨克拉门托山脉，最终到达查拉维亚，全程约250英里，预计4小时车程。下午抵达后，探索这处独特的火山岩构造，住宿在查拉维亚附近或亚利桑那州库珀市。\n\n最后一天从查拉维亚返回洛杉矶，总行程约700英里，预计需要10小时车程。为了减轻驾驶压力，决定分两天完成长途驾驶。第二天从查拉维亚经亚利桑那州和内华达州到拉斯维加斯，全程约400英里，预计6小时车程。住宿选择在拉斯维加斯。\n\n第三天从拉斯维加斯返回洛杉矶，总距离约280英里，预计4小时车程。下午抵达，结束这段长途自驾旅程。\n\n我需要仔细计算时间，确保每天驾驶不超过5小时。重新审视距离和行程安排，确保不会过度疲劳。\n\n通过精心规划，我可以在两天内完成这段旅程，同时保持安全和舒适。\n\n第三天选择较短的路线，直接前往圣迭戈，这样可以避免不必要的长途驾驶。\n\n最后一天返回洛杉矶，总共需要4天，确保不会过度疲劳。整个行程安排灵活，可以根据实际情况调整，同时保证驾驶时间控制在合理范围内。\n\n从洛杉矶到查拉维亚，预计需要约10小时车程。为了减轻驾驶压力，我决定将行程分为三天：\n\n第一天从查拉维亚到图森，全程约400英里，预计开车6小时。下午到达后入住图森，为第二天做准备。\n\n第二天从图森到查拉维亚，全程约250英里，预计开车4小时。下午抵达后，可以探索查拉维亚国家公园的火山岩构造和自然风光。\n\n住宿选择查拉维亚附近或库珀市，为第二天返程做好准备。\n\n最后一天从查拉维亚到拉斯维加斯，全程约400英里，预计开车6小时。下午到达后，可以游览拉斯维加斯大道，入住酒店。\n\n第二天从拉斯维加斯返回洛杉矶，全程约280英里，预计开车4小时。下午抵达，结束这段自驾旅程。\n\n行程安排紧凑但合理，每天驾驶时间在可控范围内。",
+   "content": "# 2026-2027 自驾行程表\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|:---:|:---:|:---|:---:|:---|:---|\n| 12/21 | 周一 | 洛杉矶→Joshua Tree | 2.5h | 抵达后散步公园、看夕阳 | The Westwind Joshua Tree |\n| 12/22 | 周二 | Joshua Tree→Anza-Borrego | 2.5h | 观星、沙漠徒步、棕榈泉小憩 | Calico Ghost Town (Borrego Springs) |\n| 12/23 | 周三 | Anza-Borrego→Sedona | 4.5h | 红岩峡谷观景、午餐、下午自由活动 | Sedona Town Center |\n| 12/24 | 周四 | Sedona→Grand Canyon | 4h | 下午参观南缘、日落远眺 | Grand Canyon Village |\n| 12/25 | 周五 | Grand Canyon→Petrified Forest | 4h | 停照纪念碑谷、下午游览化石森林 | Window Rock 或 Navajo County |\n| 12/26 | 周六 | Petrified Forest→Tucson | 3h | 下午抵达，休整、市区小逛 | Tucson |\n| 12/27 | 周日 | Tucson→Chiricahua | 4h | 空心橡树园、岩石柱群、峡谷步道 | Chiricahua / Douglas |\n| 12/28 | 周一 | Chiricahua→Tucson | 4h | 炼狱山、返回休整 | Tucson |\n| 12/29 | 周二 | Tucson→Las Vegas | 6h | 开车过亚利桑那/内华达边界，下午抵达 | Las Vegas Strip |\n| 12/30 | 周三 | Las Vegas→Los Angeles | 4h | 下午离开，经Barstow返家 | 家中 |\n| 12/31 | 周四 | Los Angeles | 当天 | 纪念2027年、家庭活动 | 家中 |\n| 01/01 | 周五 | Los Angeles | 当天 | 新年休息、城市漫步 | 家中 |\n| 01/02 | 周六 | Los Angeles | 当天 | 休息、最后采购 | 家中 |\n| 01/03 | 周日 | Los Angeles | 当天 | 归途、收尾 | 家中 |",
+   "server_usage": {
+    "prompt_tokens": 686,
+    "completion_tokens": 1620,
+    "total_tokens": 2306,
+    "input_tokens": 686,
+    "output_tokens": 1620,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1044
+    },
+    "time_to_first_token": 1.76,
+    "time_to_first_visible_token": 1.76,
+    "total_time": 45.06,
+    "prompt_eval_duration": 1.76,
+    "generation_duration": 43.31,
+    "prompt_tokens_per_second": 390.1,
+    "generation_tokens_per_second": 37.41
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

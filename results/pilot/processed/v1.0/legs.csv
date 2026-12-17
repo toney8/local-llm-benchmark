@@ -1,0 +1,43 @@
+group,route,reference_min,claims,claimed_mean_min,claimed_low_min,claimed_high_min,models
+offline_zh,grand_canyon>petrified_forest,198.4,3,200.0,180.0,210.0,gemini-3.5-flash-lite qwen4-35b-4bit qwen4-35b-6bit
+offline_zh,los_angeles>joshua_tree,142.8,3,150.0,135.0,165.0,gemini-4-hydrogen qwen4-35b-4bit qwen4-35b-6bit
+offline_zh,sedona>grand_canyon,125.2,2,142.5,120.0,165.0,gemini-3.5-flash-lite qwen4-35b-6bit
+offline_zh,petrified_forest>chiricahua,354.1,2,202.5,195.0,210.0,gemini-3.5-flash-lite qwen4-35b-6bit
+offline_zh,chiricahua>tucson,138.4,2,90.0,90.0,90.0,gemini-3.5-flash-lite qwen4-35b-6bit
+offline_zh,tucson>yuma,213.9,2,210.0,210.0,210.0,gemini-3.5-flash-lite gemini-4-hydrogen
+offline_zh,joshua_tree>anza_borrego,147.4,2,165.0,150.0,180.0,qwen4-35b-4bit qwen4-35b-6bit
+offline_zh,los_angeles>anza_borrego,188.2,1,180.0,180.0,180.0,gemini-3.5-flash-lite
+offline_zh,anza_borrego>joshua_tree,147.1,1,180.0,180.0,180.0,gemini-3.5-flash-lite
+offline_zh,joshua_tree>sedona,403.5,1,270.0,270.0,270.0,gemini-3.5-flash-lite
+offline_zh,yuma>palm_springs,181.8,1,150.0,150.0,150.0,gemini-3.5-flash-lite
+offline_zh,palm_springs>los_angeles,117.0,1,120.0,120.0,120.0,gemini-3.5-flash-lite
+offline_zh,joshua_tree>kingman,240.7,1,210.0,210.0,210.0,gemini-4-hydrogen
+offline_zh,kingman>grand_canyon,170.2,1,150.0,150.0,150.0,gemini-4-hydrogen
+offline_zh,grand_canyon>sedona,124.4,1,120.0,120.0,120.0,gemini-4-hydrogen
+offline_zh,sedona>petrified_forest,137.0,1,165.0,165.0,165.0,gemini-4-hydrogen
+offline_zh,petrified_forest>safford,243.5,1,210.0,210.0,210.0,gemini-4-hydrogen
+offline_zh,safford>chiricahua>tucson,249.8,1,210.0,210.0,210.0,gemini-4-hydrogen
+offline_zh,yuma>anza_borrego,145.8,1,150.0,150.0,150.0,gemini-4-hydrogen
+offline_zh,anza_borrego>los_angeles,187.3,1,180.0,180.0,180.0,gemini-4-hydrogen
+offline_zh,anza_borrego>phoenix,300.5,1,210.0,210.0,210.0,qwen4-35b-4bit
+offline_zh,phoenix>sedona,108.9,1,120.0,120.0,120.0,qwen4-35b-4bit
+offline_zh,sedona>flagstaff,35.3,1,90.0,90.0,90.0,qwen4-35b-4bit
+offline_zh,flagstaff>grand_canyon,92.8,1,90.0,90.0,90.0,qwen4-35b-4bit
+offline_zh,petrified_forest>tucson,280.2,1,150.0,150.0,150.0,qwen4-35b-4bit
+offline_zh,tucson>chiricahua,138.4,1,120.0,120.0,120.0,qwen4-35b-4bit
+offline_zh,chiricahua>willcox>tucson,139.5,1,210.0,210.0,210.0,qwen4-35b-4bit
+offline_zh,tucson>los_angeles,454.6,1,360.0,360.0,360.0,qwen4-35b-4bit
+offline_zh,mesa>sedona,133.1,1,120.0,120.0,120.0,qwen4-35b-6bit
+offline_zh,tucson>salton_city>los_angeles,495.2,1,240.0,240.0,240.0,qwen4-35b-6bit
+online_zh,los_angeles>palm_springs,116.6,1,105.0,105.0,105.0,qwen4-35b-4bit
+online_zh,palm_springs>indio,37.7,1,40.0,40.0,40.0,qwen4-35b-4bit
+online_zh,indio>anza_borrego,84.7,1,150.0,150.0,150.0,qwen4-35b-4bit
+online_zh,anza_borrego>phoenix,300.5,1,285.0,285.0,285.0,qwen4-35b-4bit
+online_zh,phoenix>sedona,108.9,1,135.0,135.0,135.0,qwen4-35b-4bit
+online_zh,sedona>grand_canyon,125.2,1,135.0,135.0,135.0,qwen4-35b-4bit
+online_zh,grand_canyon>flagstaff,92.4,1,75.0,75.0,75.0,qwen4-35b-4bit
+online_zh,flagstaff>holbrook,83.4,1,150.0,150.0,150.0,qwen4-35b-4bit
+online_zh,holbrook>tucson,254.3,1,225.0,225.0,225.0,qwen4-35b-4bit
+online_zh,tucson>chiricahua,138.4,1,120.0,120.0,120.0,qwen4-35b-4bit
+online_zh,chiricahua>palm_springs,493.8,1,285.0,285.0,285.0,qwen4-35b-4bit
+online_zh,palm_springs>los_angeles,117.0,1,105.0,105.0,105.0,qwen4-35b-4bit

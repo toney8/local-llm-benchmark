@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "gemini-3.5-flash-lite",
+  "name": "Gemini 3.5 Flash Lite",
+  "role": "cloud",
+  "server": {
+   "kind": "openai",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "keychain": "llm-bench-gemini"
+  },
+  "served_model": "gemini-3.5-flash-lite",
+  "engine": "Google AI Studio, free tier",
+  "order": 21,
+  "repo": null,
+  "draft": null,
+  "omlx_settings": {},
+  "overrides": {
+   "extra_body": {
+    "google": {
+     "thinking_config": {
+      "thinking_budget": 2048
+     }
+    }
+   }
+  },
+  "drop": [
+   "top_k",
+   "thinking_budget",
+   "reasoning_effort"
+  ]
+ },
+ "group": "offline_zh",
+ "trial": 1,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "c3425bba6baae2e64701942f5784961c1abed17f8d7b40383c4e5680eef64718",
+ "tools_offered": [],
+ "generation": {
+  "model": "gemini-3.5-flash-lite",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 6144,
+  "extra_body": {
+   "google": {
+    "thinking_config": {
+     "thinking_budget": 2048
+    }
+   }
+  }
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-16T20:18:50.295+00:00",
+ "finished_at": "2026-12-16T20:19:23.372+00:00",
+ "agent_duration_s": 32.92445462499745,
+ "model_duration_s": 6.3503687079646625,
+ "answer": "日期       | 星期 | 出发地→目的地         | 大致车程 | 主要安排                 | 住宿地点\n-------------------------------------------------------------------------------------------------\n12/21      | 周一 | 洛杉矶→安沙波烈哥       | 3小时    | 抵达并观赏金属雕塑、沙漠日落   | 博雷戈斯普林斯\n12/22      | 周二 | 安沙波烈哥→约书亚树     | 3小时    | 上午峡谷风光，下午前往约书亚树 | 约书亚树/双二十九棕榈村\n12/23      | 周三 | 约书亚树国家公园        | <1小时   | 游览仙人掌花园、拱门岩，适合老幼 | 约书亚树/双二十九棕榈村\n12/24      | 周四 | 约书亚树→塞多纳         | 4.5小时  | 途径菲尼克斯向北，傍晚抵达塞多纳 | 塞多纳\n12/25      | 周五 | 塞多纳                  | 0小时    | 圣诞节观赏红岩景观、圣十字教堂 | 塞多纳\n12/26      | 周六 | 塞多纳→大峡谷南缘       | 2小时    | 经89号公路北上，大峡谷南缘日落 | 大峡谷村/图萨扬\n12/27      | 周日 | 大峡谷国家公园          | <1小时   | 游览沙漠景观大道、沿缘观景台   | 大峡谷村/图萨扬\n12/28      | 周一 | 大峡谷→石化林国家公园   | 3.5小时  | 探索彩绘沙漠、化石森林木       | 霍尔布鲁克\n12/29      | 周二 | 石化林→奇里卡瓦国家纪念区 | 3.5小时  | 南下抵达奇里卡瓦，适应周边环境 | 威尔科克斯\n12/30      | 周三 | 奇里卡瓦国家纪念区      | <1小时   | 游览巨石奇观、玛萨伊观景台     | 威尔科克斯\n12/31      | 周四 | 奇里卡瓦→图森           | 1.5小时  | 前往图森，参观仙人掌国家公园   | 图森\n1/1        | 周五 | 图森→尤马               | 3.5小时  | 跨年西行，参观尤马领地监狱旧址 | 尤马\n1/2        | 周六 | 尤马→棕榈泉             | 2.5小时  | 抵达棕榈泉，搭乘高空旋转缆车   | 棕榈泉\n1/3        | 周日 | 棕榈泉→洛杉矶           | 2小时    | 返回洛杉矶，结束行程         | 温暖的家",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-16T20:19:12.956+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 4.5328227920108475,
+   "first_content_s": 4.5328227920108475,
+   "total_s": 6.3503687079646625,
+   "prompt_tokens": 738,
+   "output_tokens": 678,
+   "cached_tokens": null,
+   "reasoning_tokens": null,
+   "output_tokens_per_s": 373.0304659974425,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "",
+   "content": "日期       | 星期 | 出发地→目的地         | 大致车程 | 主要安排                 | 住宿地点\n-------------------------------------------------------------------------------------------------\n12/21      | 周一 | 洛杉矶→安沙波烈哥       | 3小时    | 抵达并观赏金属雕塑、沙漠日落   | 博雷戈斯普林斯\n12/22      | 周二 | 安沙波烈哥→约书亚树     | 3小时    | 上午峡谷风光，下午前往约书亚树 | 约书亚树/双二十九棕榈村\n12/23      | 周三 | 约书亚树国家公园        | <1小时   | 游览仙人掌花园、拱门岩，适合老幼 | 约书亚树/双二十九棕榈村\n12/24      | 周四 | 约书亚树→塞多纳         | 4.5小时  | 途径菲尼克斯向北，傍晚抵达塞多纳 | 塞多纳\n12/25      | 周五 | 塞多纳                  | 0小时    | 圣诞节观赏红岩景观、圣十字教堂 | 塞多纳\n12/26      | 周六 | 塞多纳→大峡谷南缘       | 2小时    | 经89号公路北上，大峡谷南缘日落 | 大峡谷村/图萨扬\n12/27      | 周日 | 大峡谷国家公园          | <1小时   | 游览沙漠景观大道、沿缘观景台   | 大峡谷村/图萨扬\n12/28      | 周一 | 大峡谷→石化林国家公园   | 3.5小时  | 探索彩绘沙漠、化石森林木       | 霍尔布鲁克\n12/29      | 周二 | 石化林→奇里卡瓦国家纪念区 | 3.5小时  | 南下抵达奇里卡瓦，适应周边环境 | 威尔科克斯\n12/30      | 周三 | 奇里卡瓦国家纪念区      | <1小时   | 游览巨石奇观、玛萨伊观景台     | 威尔科克斯\n12/31      | 周四 | 奇里卡瓦→图森           | 1.5小时  | 前往图森，参观仙人掌国家公园   | 图森\n1/1        | 周五 | 图森→尤马               | 3.5小时  | 跨年西行，参观尤马领地监狱旧址 | 尤马\n1/2        | 周六 | 尤马→棕榈泉             | 2.5小时  | 抵达棕榈泉，搭乘高空旋转缆车   | 棕榈泉\n1/3        | 周日 | 棕榈泉→洛杉矶           | 2小时    | 返回洛杉矶，结束行程         | 温暖的家",
+   "server_usage": {
+    "completion_tokens": 678,
+    "prompt_tokens": 738,
+    "total_tokens": 2972
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}
