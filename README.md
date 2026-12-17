@@ -103,4 +103,6 @@ research/     run log (in Chinese) and the limits shown in the report
 results/      raw runs, processed tables, charts and report
 ```
 
-Map data © OpenStreetMap contributors, ODbL.
+## License
+
+MIT, see `LICENSE`. The places and driving times in `datasets/` derive from OpenStreetMap: map data © OpenStreetMap contributors, ODbL.
