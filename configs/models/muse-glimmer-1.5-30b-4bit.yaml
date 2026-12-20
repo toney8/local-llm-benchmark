@@ -1,0 +1,18 @@
+# Meta's quantization-aware INT4 weights, repacked for MLX without re-quantizing. Splash does not serve Muse.
+# Fastest of the setups tried on the M1 Max (results/performance/tuning/): oMLX native + F16 + DFlash2,
+# default block size 16 with adaptive verify. llama.cpp with the official GGUF was slower. Run on oMLX 0.8.7.
+id: muse-glimmer-1.5-30b-4bit
+name: Muse Glimmer 1.5 30B 4-bit
+order: 9
+role: local
+server: default
+served_model: Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit
+repo: seudonym/Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit
+draft: seudonym/Muse-Glimmer-1.5-30B-QAT-INT4-DFlash2-MLX-4bit
+engine: oMLX native + DFlash2 + F16
+omlx_settings:
+  activation_fp16_enabled: true
+  dflash_enabled: true
+  dflash_draft_model: "~/.omlx/models/seudonym/Muse-Glimmer-1.5-30B-QAT-INT4-DFlash2-MLX-4bit"
+  dflash_draft_quant_enabled: false
+  dflash_verify_mode: "adaptive"

@@ -6,7 +6,7 @@ anza_borrego: {required: true, query: "Borrego Springs, California", aliases: [�
 sedona: {required: true, query: "Sedona, Arizona", aliases: [Sedona, 塞多纳, 圣多娜, 赛多纳, 瑟多纳]}
 grand_canyon: {required: true, query: "Grand Canyon Village, Arizona", aliases: [Grand C., Grand Canyon National Park, Grand Canyon South Rim, Grand Canyon Village, Grand Canyon, 大峡谷国家公园, 大峡谷南缘, 大峡谷南沿, 大峡谷村, 大峡谷, South Rim, 南缘, GC]}
 petrified_forest: {required: true, query: "Painted Desert Visitor Center, Arizona", aliases: [玉化石国家公园, 水晶洞化石森林国家公园, 佩特里法化林, Petrified Forest National Park, Petrified Forest, 石化森林国家公园, 石化林国家公园, 石化森林, 石化林, 化石森林, 化石林, 硅化木国家公园, 硅化木, Painted Desert, PEFO, PF, Petrified]}
-chiricahua: {required: true, query: "Chiricahua National Monument Visitor Center, Arizona", fallback: "Chiricahua National Monument, Arizona", aliases: [丘里奎瓦, 基里基华, Chir, 奇里卡, 契里卡, 奇里卡胡阿, 奇里卡胡, Chiricahua National Monument, Chiricahua, 奇里卡华, 奇里卡瓦国家纪念地, 奇里卡瓦, 奇里卡胡瓦, 奇瓦瓦国家纪念碑, 契里卡瓦]}
+chiricahua: {required: true, query: "Chiricahua National Monument Visitor Center, Arizona", fallback: "Chiricahua National Monument, Arizona", aliases: [丘里奎瓦, 基里基华, 基里卡胡阿, Chir, 奇里卡, 契里卡, 奇里卡胡阿, 奇里卡胡, Chiricahua National Monument, Chiricahua, 奇里卡华, 奇里卡瓦国家纪念地, 奇里卡瓦, 奇里卡胡瓦, 奇瓦瓦国家纪念碑, 契里卡瓦]}
 twentynine_palms: {query: "Twentynine Palms, California", aliases: [Twentynine Palms, 29 Palms, 二十九棕榈村, 二十九棕榈, 二十九棕榈镇, 特温蒂奈恩帕姆斯]}
 yucca_valley: {query: "Yucca Valley, California", aliases: [Yucca Valley, 尤卡谷, 尤卡山谷]}
 palm_springs: {query: "Palm Springs, California", aliases: [PS, Palm Springs, 棕榈泉, 棕榈温泉]}

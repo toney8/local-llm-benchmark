@@ -1,7 +1,8 @@
 {
  "requests": {
   "2026-12-16": 49,
-  "2026-12-17": 29
+  "2026-12-17": 29,
+  "2026-12-19": 2
  },
  "schema": 1,
  "verdicts": {
@@ -179,6 +180,11 @@
    "checked_at": "2026-12-17T05:46:35+00:00",
    "over_limit": false,
    "within_tolerance": false
+  },
+  "holbrook>safford|235": {
+   "checked_at": "2026-12-20T02:06:08+00:00",
+   "over_limit": false,
+   "within_tolerance": true
   },
   "joshua_tree>anza_borrego|120": {
    "checked_at": "2026-12-17T05:46:31+00:00",
@@ -534,6 +540,11 @@
    "checked_at": "2026-12-17T05:46:36+00:00",
    "over_limit": false,
    "within_tolerance": false
+  },
+  "willcox>quartzsite|260": {
+   "checked_at": "2026-12-20T02:06:09+00:00",
+   "over_limit": false,
+   "within_tolerance": true
   },
   "willcox>tucson|120": {
    "checked_at": "2026-12-17T05:46:37+00:00",

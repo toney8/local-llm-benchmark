@@ -1,0 +1,17 @@
+{
+ "model": "muse-glimmer-1.5-30b-4bit",
+ "decision": "full",
+ "offline_trials": 10,
+ "duration_s": 167.04721366707236,
+ "parsed_days": 14,
+ "level1": "pass",
+ "unknown_places": [],
+ "reasoning_tokens": 2044,
+ "thinking_budget_kept": true,
+ "engine": "native",
+ "output_tokens_per_s": 18.523427114441105,
+ "tools_offered": [],
+ "notes": [
+  "success: answered"
+ ]
+}

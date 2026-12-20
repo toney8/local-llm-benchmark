@@ -567,6 +567,15 @@
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },
+  "flagstaff>kingman": {
+   "destination": "kingman",
+   "km": 237.5,
+   "minutes": 133.1,
+   "origin": "flagstaff",
+   "queried_at": "2026-12-20T00:41:20+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
   "flagstaff>las_vegas": {
    "destination": "las_vegas",
    "km": 408.6,
@@ -2808,6 +2817,15 @@
    "minutes": 178.2,
    "origin": "willcox",
    "queried_at": "2026-12-17T02:25:47+00:00",
+   "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
+   "traffic": "none (free-flow profile)"
+  },
+  "willcox>quartzsite": {
+   "destination": "quartzsite",
+   "km": 519.1,
+   "minutes": 288.4,
+   "origin": "willcox",
+   "queried_at": "2026-12-20T02:06:08+00:00",
    "source": "Valhalla (valhalla1.openstreetmap.de), OpenStreetMap data, ODbL",
    "traffic": "none (free-flow profile)"
   },

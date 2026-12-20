@@ -1046,6 +1046,121 @@
    "thinking_budget_hit_rate": 1.0
   },
   {
+   "model": "muse-glimmer-1.5-30b-4bit",
+   "group": "offline_zh",
+   "planned": 10,
+   "finished": 10,
+   "answered": 10,
+   "statuses": {
+    "success": 10
+   },
+   "level1": {
+    "pass": 10,
+    "pending": 0,
+    "n": 10,
+    "rate": 1.0,
+    "ci95": [
+     0.7224671969739421,
+     0.9999999999999999
+    ]
+   },
+   "level2": {
+    "pass": 0,
+    "pending": 0,
+    "n": 10,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2775328030260577
+    ]
+   },
+   "level3": {
+    "pass": 0,
+    "pending": 0,
+    "n": 10,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2775328030260577
+    ]
+   },
+   "drivable": {
+    "pass": 0,
+    "pending": 0,
+    "n": 10,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2775328030260577
+    ]
+   },
+   "failed_checks": {},
+   "accuracy": {
+    "driving_days": 100,
+    "scored_days": 100,
+    "coverage": 1.0,
+    "mae": 49.535,
+    "median_abs_error": 29.049999999999997,
+    "mean_signed_error": -40.025,
+    "underestimation_rate": 0.7,
+    "overestimation_rate": 0.3,
+    "under_by_more_than_tolerance": 0.44,
+    "over_by_more_than_tolerance": 0.06,
+    "long_days": 30,
+    "long_days_mean_signed_error": -103.69666666666666,
+    "long_days_under_by_more_than_tolerance": 0.9666666666666667
+   },
+   "mae_per_run": {
+    "n": 10,
+    "mean": 49.89152525252525,
+    "median": 49.91888888888889,
+    "sd": 7.413355312419323,
+    "min": 37.663636363636364,
+    "max": 60.43333333333333
+   },
+   "model_s": {
+    "n": 10,
+    "mean": 140.9749915251159,
+    "median": 148.81638808303978,
+    "sd": 16.23107054685751,
+    "min": 111.43429175007623,
+    "max": 155.32709983293898
+   },
+   "ttft_s": {
+    "n": 10,
+    "mean": 7.27103312110994,
+    "median": 7.489477083436213,
+    "sd": 0.35139076516352724,
+    "min": 6.810165292001329,
+    "max": 7.594327875063755
+   },
+   "tokens_per_s": {
+    "n": 10,
+    "mean": 19.636512792547027,
+    "median": 19.626475359376535,
+    "sd": 1.176008338251013,
+    "min": 18.11902164505533,
+    "max": 21.889456102079066
+   },
+   "output_tokens": {
+    "n": 10,
+    "mean": 2617.5,
+    "median": 2737.5,
+    "sd": 291.18922828062625,
+    "min": 2109.0,
+    "max": 2944.0
+   },
+   "searches": {
+    "n": 10,
+    "mean": 0.0,
+    "median": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "thinking_budget_hit_rate": 0.4
+  },
+  {
    "model": "gemini-4-carbon",
    "group": "offline_zh",
    "planned": 5,
@@ -2776,6 +2891,124 @@
    "thinking_budget_hit_rate": 0.3333333333333333
   },
   {
+   "model": "muse-glimmer-1.5-30b-4bit",
+   "group": "online_zh",
+   "planned": 5,
+   "finished": 5,
+   "answered": 5,
+   "statuses": {
+    "success": 5
+   },
+   "level1": {
+    "pass": 3,
+    "pending": 0,
+    "n": 5,
+    "rate": 0.6,
+    "ci95": [
+     0.23072427940911855,
+     0.8823792268590028
+    ]
+   },
+   "level2": {
+    "pass": 3,
+    "pending": 0,
+    "n": 5,
+    "rate": 0.6,
+    "ci95": [
+     0.23072427940911855,
+     0.8823792268590028
+    ]
+   },
+   "level3": {
+    "pass": 0,
+    "pending": 0,
+    "n": 5,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.43448246865939283
+    ]
+   },
+   "drivable": {
+    "pass": 4,
+    "pending": 0,
+    "n": 5,
+    "rate": 0.8,
+    "ci95": [
+     0.375534627029995,
+     0.9637758917743693
+    ]
+   },
+   "failed_checks": {
+    "returns_to_los_angeles": 1,
+    "returns_in_time": 2
+   },
+   "accuracy": {
+    "driving_days": 57,
+    "scored_days": 57,
+    "coverage": 1.0,
+    "mae": 20.103508771929825,
+    "median_abs_error": 12.6,
+    "mean_signed_error": 0.5210526315789473,
+    "underestimation_rate": 0.5087719298245614,
+    "overestimation_rate": 0.49122807017543857,
+    "under_by_more_than_tolerance": 0.08771929824561403,
+    "over_by_more_than_tolerance": 0.07017543859649122,
+    "long_days": 13,
+    "long_days_mean_signed_error": -18.946153846153845,
+    "long_days_under_by_more_than_tolerance": 0.15384615384615385
+   },
+   "mae_per_run": {
+    "n": 5,
+    "mean": 20.286195804195806,
+    "median": 21.16,
+    "sd": 5.511441559338893,
+    "min": 12.884615384615385,
+    "max": 25.55
+   },
+   "model_s": {
+    "n": 5,
+    "mean": 633.414465066581,
+    "median": 665.1338689600816,
+    "sd": 87.2251395174625,
+    "min": 512.8921150838723,
+    "max": 730.3693851240678
+   },
+   "ttft_s": {
+    "n": 5,
+    "mean": 8.481197591591627,
+    "median": 6.795779666979797,
+    "sd": 8.050220138078698,
+    "min": 0.4452592079760507,
+    "max": 22.054960542009212
+   },
+   "tokens_per_s": {
+    "n": 5,
+    "mean": 15.55601385879071,
+    "median": 15.98213192639631,
+    "sd": 0.9047267165903421,
+    "min": 14.561413184629332,
+    "max": 16.336890104443754
+   },
+   "output_tokens": {
+    "n": 5,
+    "mean": 6097.6,
+    "median": 6156.0,
+    "sd": 455.5889594799242,
+    "min": 5533.0,
+    "max": 6744.0
+   },
+   "searches": {
+    "n": 5,
+    "mean": 20.0,
+    "median": 20.0,
+    "sd": 2.9154759474226504,
+    "min": 16.0,
+    "max": 24.0
+   },
+   "thinking_budget_hit_rate": 0.6
+  },
+  {
    "model": "gemini-4-carbon",
    "group": "online_zh",
    "planned": 5,
@@ -3358,6 +3591,7 @@
  ],
  "google_requests": {
   "2026-12-16": 49,
-  "2026-12-17": 29
+  "2026-12-17": 29,
+  "2026-12-19": 2
  }
 }

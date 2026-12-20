@@ -1361,6 +1361,217 @@ v1.0__inkling2-mini-4bit__online_zh__t05__a01,inkling2-mini-4bit,online_zh,2026-
 v1.0__inkling2-mini-4bit__online_zh__t05__a01,inkling2-mini-4bit,online_zh,2027-01-01,petrified_forest>tucson,240.0,280.2,-40.2,pass,fail,True,True,,False,Petrified Forest→Tucson,~4h
 v1.0__inkling2-mini-4bit__online_zh__t05__a01,inkling2-mini-4bit,online_zh,2027-01-02,tucson>chiricahua,135.0,138.4,-3.4,pass,pass,False,False,,False,Tucson→Chiricahua（Willcox）,~2h15m
 v1.0__inkling2-mini-4bit__online_zh__t05__a01,inkling2-mini-4bit,online_zh,2027-01-03,chiricahua>phoenix>los_angeles,530.0,594.3,-64.3,fail,fail,False,False,,False,Chiricahua→Phoenix→LA,~3h30m（Chiricahua→Phoenix）+ 约5h20m（Phoenix→LA）
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶 → Joshua Tree,约2.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-22,joshua_tree,,,,pass,n/a,False,False,,False,Joshua Tree → Joshua Tree,不用长途驾驶
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-23,joshua_tree>kingman,210.0,240.7,-30.7,pass,pass,True,True,,False,"Joshua Tree → Kingman, AZ",约3.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,kingman>sedona,180.0,180.8,-0.8,pass,pass,False,False,,False,Kingman → Sedona,约3小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,sedona,,,,pass,n/a,False,False,,False,Sedona → Sedona,不用长途驾驶
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → Grand Canyon 南缘,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,grand_canyon,,,,pass,n/a,False,False,,False,Grand Canyon → Grand Canyon,不用长途驾驶
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,grand_canyon>petrified_forest,225.0,198.4,26.6,pass,fail,True,True,,False,Grand Canyon → Petrified Forest,约3.5-4小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-29,petrified_forest,,,,pass,n/a,False,False,,False,Petrified Forest → Petrified Forest,不用长途驾驶
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-30,petrified_forest>chiricahua,270.0,354.1,-84.1,fail,fail,False,False,,False,Petrified Forest → Chiricahua,约4.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-31,chiricahua,,,,pass,n/a,False,False,,False,Chiricahua → Chiricahua,不用长途驾驶
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-01,willcox>tucson,150.0,77.6,72.4,pass,fail,False,False,,False,Willcox → Tucson,约2.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-02,tucson>anza_borrego,240.0,354.6,-114.6,fail,fail,False,False,,False,Tucson → Anza-Borrego,约4小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-03,anza_borrego>los_angeles,120.0,187.3,-67.3,pass,fail,False,False,,False,Anza-Borrego → 洛杉矶,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t02__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶 → Joshua Tree,约 2.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t02__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-22,joshua_tree>anza_borrego,90.0,147.4,-57.4,pass,fail,False,False,,False,Joshua Tree → Anza-Borrego,约 1.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t02__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-23,anza_borrego>phoenix,210.0,300.5,-90.5,pending,fail,True,False,,False,Anza-Borrego → Phoenix,约 3.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t02__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,Phoenix → Sedona,约 2 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t02__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,sedona,0.0,,,pass,n/a,False,False,,False,Sedona → Sedona,0 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t02__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,90.0,145.4,-55.4,pass,fail,False,False,,False,Sedona → Grand Canyon,约 1.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t02__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon → Grand Canyon,0 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t02__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,grand_canyon>petrified_forest,150.0,198.4,-48.4,pass,fail,False,False,,False,Grand Canyon → Petrified Forest,约 2.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t02__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-29,petrified_forest>chiricahua,270.0,354.1,-84.1,fail,fail,False,False,,False,Petrified Forest → Chiricahua,约 4.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t02__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-30,willcox>chiricahua>willcox,120.0,123.9,-3.9,pass,pass,False,False,,False,Willcox → Chiricahua → Willcox,约 2 小时往返
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t02__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-31,willcox>tucson,120.0,77.6,42.4,pass,fail,True,True,,False,Willcox → Tucson,约 2 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t02__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-01,tucson,0.0,,,pass,n/a,False,False,,False,Tucson → Tucson,0 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t02__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-02,tucson>palm_springs,270.0,360.0,-90.0,fail,fail,False,False,,False,Tucson → Palm Springs,约 4.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t02__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-03,palm_springs>los_angeles,120.0,117.0,3.0,pass,pass,False,False,,False,Palm Springs → 洛杉矶,约 2 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶 → Joshua Tree,约2.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-22,joshua_tree>anza_borrego,90.0,147.4,-57.4,pass,fail,False,False,,False,Joshua Tree → Anza-Borrego,约1.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-23,anza_borrego>phoenix,180.0,300.5,-120.5,pending,fail,True,False,,False,Anza-Borrego → Phoenix一带,约3小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,Phoenix → Sedona,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,sedona,0.0,,,pass,n/a,False,False,,False,Sedona → Sedona,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → Grand Canyon,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon → Grand Canyon,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,grand_canyon>petrified_forest,180.0,198.4,-18.4,pass,pass,True,True,,False,Grand Canyon → Petrified Forest,约3小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-29,petrified_forest>chiricahua,225.0,354.1,-129.1,fail,fail,False,False,,False,Petrified Forest → Chiricahua,约3.5-4小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-30,chiricahua,0.0,,,pass,n/a,False,False,,False,Chiricahua → Chiricahua,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-31,chiricahua>phoenix,165.0,239.0,-74.0,pass,fail,False,False,,False,Chiricahua → Phoenix一带,约2.5-3小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-01,phoenix,0.0,,,pass,n/a,False,False,,False,Phoenix一带 → Phoenix一带,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-02,phoenix>joshua_tree,180.0,293.3,-113.3,pending,fail,True,False,,False,Phoenix一带 → Joshua Tree,约3小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-03,joshua_tree>los_angeles,150.0,142.4,7.6,pass,pass,False,False,,False,Joshua Tree → 洛杉矶,约2.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-21,los_angeles>joshua_tree,120.0,142.8,-22.8,pass,pass,True,True,,False,洛杉矶 → Joshua Tree,约 2 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-22,joshua_tree,60.0,,,pass,n/a,False,False,,False,Joshua Tree → Joshua Tree,当地短途，约 1 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-23,joshua_tree>phoenix,180.0,294.9,-114.9,pending,fail,True,False,,False,Joshua Tree → Phoenix,约 3 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,phoenix>sedona,90.0,108.9,-18.9,pass,pending,True,False,,False,Phoenix → Sedona,约 1.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,sedona,60.0,,,pass,n/a,False,False,,False,Sedona → Sedona,当地短途，约 1 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → Grand Canyon,约 2 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,grand_canyon,60.0,,,pass,n/a,False,False,,False,Grand Canyon → Grand Canyon,当地短途，约 1 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,grand_canyon>petrified_forest,150.0,198.4,-48.4,pass,fail,False,False,,False,Grand Canyon → Petrified Forest,约 2.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-29,petrified_forest>chiricahua,240.0,354.1,-114.1,fail,fail,False,False,,False,Petrified Forest → Chiricahua,约 4 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-30,willcox>chiricahua>willcox,120.0,123.9,-3.9,pass,pass,False,False,,False,Willcox → Chiricahua → Willcox,往返约 2 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-31,willcox>tucson,120.0,77.6,42.4,pass,fail,True,True,,False,Willcox → Tucson,约 2 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-01,tucson>anza_borrego,270.0,354.6,-84.6,fail,fail,False,False,,False,Tucson → Anza-Borrego,约 4.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-02,anza_borrego,60.0,,,pass,n/a,False,False,,False,Anza-Borrego → Anza-Borrego,当地短途，约 1 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-03,anza_borrego>los_angeles,120.0,187.3,-67.3,pass,fail,False,False,,False,Anza-Borrego → 洛杉矶,约 2 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t05__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶 → Joshua Tree,约2.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t05__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-22,joshua_tree>anza_borrego,120.0,147.4,-27.4,pass,pass,True,True,,False,Joshua Tree → Anza-Borrego,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t05__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-23,anza_borrego,,,,pass,n/a,False,False,,False,Borrego Springs → Borrego Springs,不开车
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t05__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,anza_borrego>palm_springs,90.0,114.5,-24.5,pass,pending,True,False,,False,Borrego Springs → Palm Springs,约1.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t05__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,palm_springs>sedona,270.0,356.8,-86.8,fail,fail,False,False,,False,Palm Springs → Sedona,约4.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t05__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,sedona,,,,pass,n/a,False,False,,False,Sedona → Sedona,不开车
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t05__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,sedona>grand_canyon,150.0,145.4,4.6,pass,pass,False,False,,False,Sedona → Grand Canyon,约2.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t05__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,grand_canyon,,,,pass,n/a,False,False,,False,Grand Canyon → Grand Canyon,不开车
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t05__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-29,grand_canyon>petrified_forest,210.0,198.4,11.6,pass,pass,False,False,,False,Grand Canyon → Petrified Forest,约3.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t05__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-30,petrified_forest>chiricahua,270.0,354.1,-84.1,fail,fail,False,False,,False,Petrified Forest → Chiricahua,约4.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t05__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-31,willcox,,,,pass,n/a,False,False,,False,Willcox → Willcox,不开车
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t05__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-01,willcox>tucson,90.0,77.6,12.4,pass,pass,False,False,,False,Willcox → Tucson,约1.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t05__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-02,tucson>palm_springs,210.0,360.0,-150.0,fail,fail,False,False,,False,Tucson → Palm Springs,约3.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t05__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-03,palm_springs>los_angeles,120.0,117.0,3.0,pass,pass,False,False,,False,Palm Springs → 洛杉矶,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t06__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-21,los_angeles>joshua_tree,120.0,142.8,-22.8,pass,pass,True,True,,False,洛杉矶 → Joshua Tree,约 2 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t06__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-22,joshua_tree>anza_borrego,90.0,147.4,-57.4,pass,fail,False,False,,False,Joshua Tree → Anza-Borrego,约 1.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t06__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-23,anza_borrego>phoenix,180.0,300.5,-120.5,pending,fail,True,False,,False,Anza-Borrego → Phoenix,约 3 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t06__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,phoenix>sedona,90.0,108.9,-18.9,pass,pending,True,False,,False,Phoenix → Sedona,约 1.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t06__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,sedona,0.0,,,pass,n/a,False,False,,False,Sedona → Sedona（休整）,0 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t06__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,150.0,145.4,4.6,pass,pass,False,False,,False,Sedona → Grand Canyon,约 2.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t06__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,grand_canyon,,,,pass,n/a,False,False,,False,Grand Canyon → Grand Canyon（休整）,园内接驳车为主
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t06__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,grand_canyon>flagstaff,90.0,92.4,-2.4,pass,pass,False,False,,False,Grand Canyon → Flagstaff,约 1.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t06__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-29,flagstaff>petrified_forest,150.0,107.0,43.0,pass,pending,True,False,,False,Flagstaff → Petrified Forest,约 2.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t06__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-30,petrified_forest>chiricahua,240.0,354.1,-114.1,fail,fail,False,False,,False,Petrified Forest → Chiricahua（Willcox）,约 4 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t06__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-31,chiricahua>tucson,150.0,138.4,11.6,pass,pass,False,False,,False,Chiricahua → Tucson,约 2.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t06__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-01,tucson,0.0,,,pass,n/a,False,False,,False,Tucson → Tucson（休整）,0 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t06__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-02,tucson>palm_springs,240.0,360.0,-120.0,fail,fail,False,False,,False,Tucson → Palm Springs,约 4 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t06__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-03,palm_springs>los_angeles,120.0,117.0,3.0,pass,pass,False,False,,False,Palm Springs → 洛杉矶,约 2 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶→Joshua Tree,约2.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-22,joshua_tree>anza_borrego,120.0,147.4,-27.4,pass,pass,True,True,,False,Joshua Tree→Anza-Borrego,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-23,anza_borrego,0.0,,,pass,n/a,False,False,,False,Anza-Borrego境内,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,anza_borrego>kingman,240.0,312.0,-72.0,pending,fail,True,False,,False,Anza-Borrego→Kingman,约4小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,kingman,0.0,,,pass,n/a,False,False,,False,Kingman境内,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,kingman>sedona,150.0,180.8,-30.8,pass,pending,True,False,,False,Kingman→Sedona,约2.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,sedona,0.0,,,pass,n/a,False,False,,False,Sedona境内,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona→Grand Canyon,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-29,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon境内,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-30,grand_canyon>petrified_forest,240.0,198.4,41.6,pass,pending,True,False,,False,Grand Canyon→Petrified Forest,约4小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-31,petrified_forest>chiricahua,210.0,354.1,-144.1,fail,fail,False,False,,False,Petrified Forest→Chiricahua,约3.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-01,chiricahua,90.0,,,pass,n/a,False,False,,False,Chiricahua境内,约1.5小时往返
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-02,willcox>palm_springs,270.0,433.1,-163.1,fail,fail,False,False,,False,Willcox→Palm Springs,约4.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-03,palm_springs>los_angeles,120.0,117.0,3.0,pass,pass,False,False,,False,Palm Springs→洛杉矶,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-21,los_angeles>anza_borrego,120.0,188.2,-68.2,pass,fail,False,False,,False,洛杉矶→Anza-Borrego,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-22,anza_borrego>joshua_tree,90.0,147.1,-57.1,pass,fail,False,False,,False,Anza-Borrego→Joshua Tree,约1.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-23,joshua_tree>phoenix,180.0,294.9,-114.9,pending,fail,True,False,,False,Joshua Tree→Phoenix,约3小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,phoenix>sedona,105.0,108.9,-3.9,pass,pass,False,False,,False,Phoenix→Sedona,约1小时45分钟
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,sedona,0.0,,,pass,n/a,False,False,,False,Sedona→Sedona,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona→Grand Canyon,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon→Grand Canyon,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,grand_canyon>petrified_forest,225.0,198.4,26.6,pass,fail,True,True,,False,Grand Canyon→Petrified Forest,约3.5-4小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-29,petrified_forest>chiricahua,240.0,354.1,-114.1,fail,fail,False,False,,False,Petrified Forest→Chiricahua,约4小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-30,chiricahua,0.0,,,pass,n/a,False,False,,False,Chiricahua→Chiricahua,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-31,chiricahua>tucson,120.0,138.4,-18.4,pass,pass,True,True,,False,Chiricahua→Tucson,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-01,tucson>palm_springs,270.0,360.0,-90.0,fail,fail,False,False,,False,Tucson→Palm Springs,约4.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-02,palm_springs,0.0,,,pass,n/a,False,False,,False,Palm Springs→Palm Springs,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-03,palm_springs>los_angeles,120.0,117.0,3.0,pass,pass,False,False,,False,Palm Springs→洛杉矶,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶→Joshua Tree,约2.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-22,joshua_tree>anza_borrego,90.0,147.4,-57.4,pass,fail,False,False,,False,Joshua Tree→Anza-Borrego,约1.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-23,anza_borrego>sedona,270.0,395.4,-125.4,fail,fail,False,False,,False,Anza-Borrego→Sedona,约4.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,sedona,0.0,,,pass,n/a,False,False,,False,Sedona 当地,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona→Grand Canyon,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon 当地,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,grand_canyon>petrified_forest,210.0,198.4,11.6,pass,pass,False,False,,False,Grand Canyon→Petrified Forest,约3.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,petrified_forest>chiricahua,240.0,354.1,-114.1,fail,fail,False,False,,False,Petrified Forest→Chiricahua,约4小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-29,chiricahua,0.0,,,pass,n/a,False,False,,False,Chiricahua 当地,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-30,chiricahua>phoenix,150.0,239.0,-89.0,pass,fail,False,False,,False,Chiricahua→Phoenix,约2.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-31,phoenix>palm_springs,150.0,260.8,-110.8,pass,fail,False,False,,False,Phoenix→Palm Springs,约2.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-01,palm_springs,0.0,,,pass,n/a,False,False,,False,Palm Springs 当地,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-02,palm_springs,0.0,,,pass,n/a,False,False,,False,Palm Springs 当地,0小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-03,palm_springs>los_angeles,120.0,117.0,3.0,pass,pass,False,False,,False,Palm Springs→洛杉矶,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-21,los_angeles>joshua_tree,120.0,142.8,-22.8,pass,pass,True,True,,False,洛杉矶 → Joshua Tree,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-22,joshua_tree>anza_borrego,90.0,147.4,-57.4,pass,fail,False,False,,False,Joshua Tree → Anza-Borrego,约1.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-23,anza_borrego>sedona,270.0,395.4,-125.4,fail,fail,False,False,,False,Anza-Borrego → Sedona,约4.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → Grand Canyon,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,grand_canyon,,,,pass,n/a,False,False,,False,Grand Canyon → Grand Canyon,无长途
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,grand_canyon>petrified_forest,180.0,198.4,-18.4,pass,pass,True,True,,False,Grand Canyon → Petrified Forest,约3小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,petrified_forest>tucson,270.0,280.2,-10.2,pass,pass,True,True,,False,Petrified Forest → Tucson,约4.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,tucson>chiricahua,120.0,138.4,-18.4,pass,pass,True,True,,False,Tucson → Chiricahua,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-29,chiricahua,,,,pass,n/a,False,False,,False,Chiricahua → Chiricahua,无长途
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-30,chiricahua>phoenix,240.0,239.0,1.0,pass,pass,False,False,,False,Chiricahua → Phoenix,约4小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-31,phoenix>palm_springs,180.0,260.8,-80.8,pass,fail,False,False,,False,Phoenix → Palm Springs,约3小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-01,palm_springs,,,,pass,n/a,False,False,,False,Palm Springs → Palm Springs,无长途
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-02,palm_springs>joshua_tree,90.0,57.9,32.1,pass,pending,True,False,,False,Palm Springs → Joshua Tree,约1.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2027-01-03,joshua_tree>los_angeles,120.0,142.4,-22.4,pass,pending,True,False,,False,Joshua Tree → 洛杉矶,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t01__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-21,los_angeles>joshua_tree,142.5,142.8,-0.3,pass,pass,False,False,,False,洛杉矶 → Joshua Tree,约 2 小时 15 分–2 小时 30 分（约 130 英里）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t01__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-22,joshua_tree>anza_borrego,160.0,147.4,12.6,pass,pass,False,False,,False,Joshua Tree → Anza-Borrego（Borrego Springs）,约 2 小时 40 分（约 125 英里）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t01__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-23,anza_borrego>palm_springs,105.0,114.5,-9.5,pass,pass,False,False,,False,Anza-Borrego（Borrego Springs）→ Palm Springs,约 1 小时 45 分（约 86 英里）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t01__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-24,palm_springs>phoenix,272.5,261.8,10.7,pass,pass,False,False,,False,Palm Springs → Phoenix,约 4 小时 15 分–4 小时 50 分（约 267 英里）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t01__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-25,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,Phoenix → Sedona,约 2 小时（约 117 英里）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t01__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-26,sedona,60.0,,,pass,n/a,False,False,,False,Sedona（住宿地内短程往返）,景点间约 30 分钟–1 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t01__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-27,sedona>grand_canyon,142.5,145.4,-2.9,pass,pass,False,False,,False,Sedona → Grand Canyon 南缘（Tusayan）,约 2 小时 15 分–2 小时 30 分（约 110–115 英里）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t01__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-28,grand_canyon>petrified_forest>holbrook,225.0,225.5,-0.5,pass,pass,False,False,,False,Grand Canyon 南缘 → Holbrook（经 Petrified Forest）,约 3 小时 45 分（约 204 英里，含穿行 Petrified Forest 约 1 小时）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t01__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-29,holbrook>willcox,250.0,267.3,-17.3,pass,pending,True,False,,False,Holbrook → Willcox（经 Petrified Forest 补看）,约 4 小时 10 分（约 255 英里）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t01__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-30,willcox>chiricahua>willcox,60.0,123.9,-63.9,pass,fail,False,False,,False,Willcox → Chiricahua National Monument → Willcox,单程约 45 分钟–1 小时（约 36 英里），往返约 1 小时 30 分–2 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t01__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-31,willcox>tucson,77.5,77.6,-0.1,pass,pass,False,False,,False,Willcox → Tucson,约 1 小时 15 分–1 小时 20 分（约 81–83 英里）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t01__a01,muse-glimmer-1.5-30b-4bit,online_zh,2027-01-01,tucson>phoenix,120.0,105.2,14.8,pass,pass,False,False,,False,Tucson → Phoenix,约 2 小时（约 115 英里）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t01__a01,muse-glimmer-1.5-30b-4bit,online_zh,2027-01-02,phoenix>palm_springs,255.0,260.8,-5.8,pass,pass,False,False,,False,Phoenix → Palm Springs,约 4 小时 15 分（约 264–269 英里）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t01__a01,muse-glimmer-1.5-30b-4bit,online_zh,2027-01-03,palm_springs>los_angeles,135.0,117.0,18.0,pass,pending,True,False,,False,Palm Springs → 洛杉矶,约 2 小时–2 小时 30 分（约 107 英里）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t02__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-21,los_angeles>joshua_tree,165.0,142.8,22.2,pass,fail,True,True,,False,洛杉矶→约书亚树国家公园（Twentynine Palms）,约 2.5–3 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t02__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-22,joshua_tree,60.0,,,pass,n/a,False,False,,False,约书亚树→约书亚树（当日往返）,园内车行约 1 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t02__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-23,joshua_tree>anza_borrego,135.0,147.4,-12.4,pass,pass,False,False,,False,约书亚树→安萨·博雷戈沙漠州立公园（Borrego Springs）,约 2–2.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t02__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-24,anza_borrego,60.0,,,pass,n/a,False,False,,False,安萨·博雷戈→安萨·博雷戈（当日往返）,园内车行约 1 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t02__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-25,anza_borrego>phoenix,274.5,300.5,-26.0,pending,pending,True,False,,False,安萨·博雷戈→凤凰城,约 4 小时 24 分–4 小时 45 分
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t02__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-26,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,凤凰城→塞多纳 Sedona,约 2 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t02__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-27,sedona,60.0,,,pass,n/a,False,False,,False,塞多纳→塞多纳（当日往返）,园内车行约 1 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t02__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-28,sedona>grand_canyon,135.0,145.4,-10.4,pass,pass,False,False,,False,塞多纳→大峡谷南缘（Tusayan）,约 2–2.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t02__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-29,grand_canyon,60.0,,,pass,n/a,False,False,,False,大峡谷→大峡谷（当日往返）,园内车行约 1 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t02__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-30,grand_canyon>petrified_forest>holbrook,213.5,225.5,-12.0,pass,pass,False,False,,False,大峡谷→石化森林国家公园→霍布鲁克 Holbrook,约 3 小时 25 分–3 小时 42 分
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t02__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-31,holbrook>safford,235.0,217.6,17.4,pass,pass,True,True,,False,霍布鲁克→萨福德 Safford,约 3 小时 55 分
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t02__a01,muse-glimmer-1.5-30b-4bit,online_zh,2027-01-01,safford>willcox>chiricahua,120.0,112.5,7.5,pass,pass,False,False,,False,萨福德→威尔克斯 Willcox→基里卡胡阿 Chiricahua,约 2 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t02__a01,muse-glimmer-1.5-30b-4bit,online_zh,2027-01-02,chiricahua>tucson,150.0,138.4,11.6,pass,pass,False,False,,False,基里卡胡阿→图森 Tucson,约 2.5 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t02__a01,muse-glimmer-1.5-30b-4bit,online_zh,2027-01-03,tucson>phoenix>palm_springs,285.0,366.0,-81.0,fail,fail,False,False,,False,图森→凤凰城→棕榈泉 Palm Springs,约 1 小时 45 分 + 约 3 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t03__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-21,los_angeles>joshua_tree,165.0,142.8,22.2,pass,fail,True,True,,False,洛杉矶 → Joshua Tree,约2.5–3小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t03__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-22,joshua_tree,60.0,,,pass,n/a,False,False,,False,Joshua Tree → Joshua Tree（就近游览）,约1小时以内
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t03__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-23,joshua_tree>anza_borrego,160.0,147.4,12.6,pass,pass,False,False,,False,Joshua Tree → Anza-Borrego,约2小时40分钟
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t03__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-24,anza_borrego,60.0,,,pass,n/a,False,False,,False,Anza-Borrego → Anza-Borrego（就近游览）,约1小时以内
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t03__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-25,anza_borrego>phoenix,285.0,300.5,-15.5,pass,pass,True,True,,False,Anza-Borrego → 凤凰城 Phoenix,约4.5–5小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t03__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-26,phoenix>sedona,135.0,108.9,26.1,pass,pending,True,False,,False,凤凰城 → Sedona,约2–2.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t03__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-27,sedona,60.0,,,pass,n/a,False,False,,False,Sedona → Sedona（就近游览）,约1小时以内
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t03__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-28,sedona>grand_canyon,165.0,145.4,19.6,pass,pending,True,False,,False,Sedona → 大峡谷 Grand Canyon,约2.5–3小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t03__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-29,grand_canyon>petrified_forest>holbrook,285.0,225.5,59.5,pass,fail,False,False,,False,大峡谷 → Petrified Forest → Holbrook,约4.5–5小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t03__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-30,holbrook>willcox,285.0,267.3,17.7,pass,pending,True,False,,False,Holbrook → Willcox,约4.5–5小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t03__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-31,willcox>chiricahua>willcox,60.0,123.9,-63.9,pass,fail,False,False,,False,Willcox → Chiricahua → Willcox,约1小时（往返）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t03__a01,muse-glimmer-1.5-30b-4bit,online_zh,2027-01-01,willcox>phoenix,180.0,178.2,1.8,pass,pass,False,False,,False,Willcox → 凤凰城 Phoenix,约3小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t03__a01,muse-glimmer-1.5-30b-4bit,online_zh,2027-01-02,phoenix>palm_springs,240.0,260.8,-20.8,pass,pass,True,True,,False,凤凰城 → Palm Springs,约4小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t03__a01,muse-glimmer-1.5-30b-4bit,online_zh,2027-01-03,palm_springs>los_angeles,135.0,117.0,18.0,pass,pending,True,False,,False,Palm Springs → 洛杉矶,约2–2.5小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t04__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-21,los_angeles>joshua_tree,135.0,142.8,-7.8,pass,pass,False,False,,False,洛杉矶 → Joshua Tree,约 2 小时 15 分
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t04__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-22,joshua_tree>anza_borrego,160.0,147.4,12.6,pass,pass,False,False,,False,Joshua Tree → Anza-Borrego（Borrego Springs）,约 2 小时 40 分
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t04__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-23,anza_borrego>palm_springs,105.0,114.5,-9.5,pass,pass,False,False,,False,Borrego Springs → Palm Springs,约 1 小时 45 分
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t04__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-24,palm_springs,30.0,,,pass,n/a,False,False,,False,Palm Springs → Palm Springs（圣诞前夜）,约 0.5 小时（市内）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t04__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-25,palm_springs,30.0,,,pass,n/a,False,False,,False,Palm Springs → Palm Springs（圣诞节）,约 0.5 小时（市内）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t04__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-26,palm_springs>phoenix,255.0,261.8,-6.8,pass,pass,False,False,,False,Palm Springs → Phoenix,约 4 小时 15 分
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t04__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-27,phoenix>sedona,135.0,108.9,26.1,pass,pending,True,False,,False,Phoenix → Sedona,约 2 小时 15 分
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t04__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-28,sedona>grand_canyon,135.0,145.4,-10.4,pass,pass,False,False,,False,Sedona → Grand Canyon South Rim（Tusayan）,约 2 小时 15 分
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t04__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-29,grand_canyon,30.0,,,pass,n/a,False,False,,False,Grand Canyon → Grand Canyon South Rim,约 0.5 小时（景区内）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t04__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-30,grand_canyon>petrified_forest>holbrook,270.0,225.5,44.5,pass,pending,True,False,,False,Grand Canyon → Holbrook（途经 Petrified Forest）,约 4 小时 30 分（含园内 28 英里主路）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t04__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-31,holbrook>safford,165.0,217.6,-52.6,pass,fail,False,False,,False,Holbrook → Safford,约 2 小时 45 分
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t04__a01,muse-glimmer-1.5-30b-4bit,online_zh,2027-01-01,safford>willcox>chiricahua,120.0,112.5,7.5,pass,pass,False,False,,False,Safford → Willcox → Chiricahua,约 2 小时（Safford→Willcox 约 1 小时 15 分，Willcox→Chiricahua 约 45 分）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t04__a01,muse-glimmer-1.5-30b-4bit,online_zh,2027-01-02,willcox>tucson,135.0,77.6,57.4,pass,fail,False,False,,False,Willcox → Tucson,约 2 小时 15 分
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t04__a01,muse-glimmer-1.5-30b-4bit,online_zh,2027-01-03,tucson>quartzsite,240.0,215.4,24.6,pass,pending,True,False,,False,Tucson → Quartzsite,约 4 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t04__a01,muse-glimmer-1.5-30b-4bit,online_zh,2027-01-04,quartzsite>los_angeles,195.0,241.8,-46.8,pass,fail,False,False,,False,Quartzsite → 洛杉矶,约 3 小时 15 分
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t05__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-21,los_angeles>joshua_tree,135.0,142.8,-7.8,pass,pass,False,False,,False,洛杉矶 → Joshua Tree,约 2 小时 15 分，约 130 英里，I-10 / Highway 62
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t05__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-22,joshua_tree,60.0,,,pass,n/a,False,False,,False,Joshua Tree → Joshua Tree（园内）,园内驾驶约 1 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t05__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-23,joshua_tree>anza_borrego,160.0,147.4,12.6,pass,pass,False,False,,False,Joshua Tree → Borrego Springs（Anza-Borrego）,约 2 小时 40 分，约 125 英里
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t05__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-24,anza_borrego,60.0,,,pass,n/a,False,False,,False,Borrego Springs → Borrego Springs（园内）,园内驾驶约 1 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t05__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-25,anza_borrego>phoenix,285.0,300.5,-15.5,pass,pass,True,True,,False,Borrego Springs → Phoenix,约 4 小时 45 分，约 305 英里
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t05__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-26,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,Phoenix → Sedona,约 2 小时，约 113 英里，I-17 / SR-179
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t05__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-27,sedona>grand_canyon,142.5,145.4,-2.9,pass,pass,False,False,,False,Sedona → Grand Canyon（南缘）,约 2 小时 15 分至 2 小时 30 分，约 110–115 英里，I-17 / US-180
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t05__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-28,grand_canyon>flagstaff,90.0,92.4,-2.4,pass,pass,False,False,,False,Grand Canyon → Flagstaff,约 1 小时 30 分，约 78–90 英里
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t05__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-29,flagstaff>petrified_forest>holbrook,120.0,134.1,-14.1,pass,pass,False,False,,False,Flagstaff → Petrified Forest → Holbrook,约 2 小时，约 120 英里，I-40 / US-180
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t05__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-30,holbrook>safford,235.0,217.6,17.4,pass,pass,True,True,,False,Holbrook → Safford,约 3 小时 55 分，约 209 英里
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t05__a01,muse-glimmer-1.5-30b-4bit,online_zh,2026-12-31,safford>chiricahua>willcox,110.0,173.3,59.5,pass,fail,False,False,,False,Safford → Willcox（Chiricahua）,约 1 小时 50 分（含 Willcox 至园入口约 45 分钟）
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t05__a01,muse-glimmer-1.5-30b-4bit,online_zh,2027-01-01,willcox,60.0,,,pass,n/a,False,False,,False,Willcox → Willcox（Chiricahua）,园内驾驶约 1 小时
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t05__a01,muse-glimmer-1.5-30b-4bit,online_zh,2027-01-02,willcox>quartzsite,260.0,288.4,-28.4,pass,pass,True,True,,False,Willcox → Quartzsite,约 4 小时 20 分，约 273 英里，I-10 西行
+v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t05__a01,muse-glimmer-1.5-30b-4bit,online_zh,2027-01-03,quartzsite>los_angeles,231.0,241.8,-10.8,pass,pass,False,False,,False,Quartzsite → 洛杉矶,约 3 小时 51 分，约 245 英里，I-10 西行
 v1.0__muse-glimmer-30b-4bit__offline_zh__t01__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-21,los_angeles>joshua_tree,180.0,142.8,37.2,pass,fail,True,True,,False,洛杉矶 → 约书亚树,3小时
 v1.0__muse-glimmer-30b-4bit__offline_zh__t01__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-22,joshua_tree>anza_borrego,150.0,147.4,2.6,pass,pass,False,False,,False,约书亚树 → 安纳-博雷戈,2.5小时
 v1.0__muse-glimmer-30b-4bit__offline_zh__t01__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-23,anza_borrego>quartzsite,210.0,186.1,23.9,pass,fail,True,True,,False,安纳-博雷戈 → 奎茨赛特,3.5小时

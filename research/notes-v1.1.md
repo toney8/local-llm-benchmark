@@ -12,3 +12,10 @@
 - Prefill 不能直接测：首字时间混着网络、排队、读入和隐藏的思考。只能给下限，即单次调用里（未缓存输入 ÷ 首字时间）的最高值：Carbon 3,565、Neon 3,152、Hydrogen 2,841、Flash Lite 6,380 tok/s。
 - Hydrogen 和 Flash Lite 用免费层，Carbon 和 Neon 用付费层。
 - Prefill 粗略估计：`scripts/cloud_prefill.py`（中位数回归 + 2,000 次重抽样）。每 1,000 个未缓存 token 的首字延迟，最佳估计（95% 区间）：Carbon 0.060 秒（−0.020–0.220）、Neon 0.105（−0.130–0.324）、Hydrogen 0.140（−2.0–1.4，不可用）、Flash Lite 0.008（−0.021–0.020）。区间都包含 0，所以没有速度上限。
+
+## 2026-12-19：Muse Glimmer 1.5
+
+- Meta 12 月 18 日发布。30B 稠密模型，结构与 Glimmer 1 相同。用户同意下载 MLX 官方 INT4 转换版、官方 GGUF 和 4-bit DFlash2 Draft（约 34 GB），并把 oMLX 升级到 0.8.7。
+- 测速（`scripts/tune_speed.py`）：MLX 原生 13 tok/s；+F16+DFlash 18.6；块大小 4 为 16.3、8 为 18.3；llama.cpp b13526 + 官方 GGUF + DFlash（n-max 15）11.1 tok/s，Prefill 97–119 tok/s，Draft 接受率 15%。用后已删除 llama.cpp。
+- 正式运行：离线 10/10 写完，L1 10、L2 0；联网 5/5 写完（8.5–12.2 分钟，没有超时），L1 3、L2 3、L3 0。两次联网 L1 不通过：t02 1 月 3 日停在 Palm Springs，t04 1 月 4 日才回到洛杉矶，说明却写按 1 月 3 日抵达。
+- 新增地点别名“基里卡胡阿”（Chiricahua）。

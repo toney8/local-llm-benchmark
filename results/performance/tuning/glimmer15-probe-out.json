@@ -1,0 +1,523 @@
+{
+ "mlx_native_f16_dflash": {
+  "model": "Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit",
+  "settings": {
+   "external_engine": null,
+   "activation_fp16_enabled": true,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/seudonym/Muse-Glimmer-1.5-30B-QAT-INT4-DFlash2-MLX-4bit",
+   "dflash_draft_quant_enabled": false
+  },
+  "omlx_version": "0.8.7",
+  "load_s": 5.3027289169840515,
+  "engine": "native",
+  "short": {
+   "runs": [
+    {
+     "started_at": "2026-12-20T00:17:48.573+00:00",
+     "finish_reason": "stop",
+     "ttft_s": 8.202233750023879,
+     "first_content_s": 93.85700166702736,
+     "total_s": 138.30545866594184,
+     "prompt_tokens": 858,
+     "cached_tokens": 0,
+     "output_tokens": 2421,
+     "reasoning_tokens": 1589,
+     "output_tokens_per_s": 18.60830122823338,
+     "thinking_tokens_per_s": 18.5512148201684,
+     "answer_tokens_per_s": 18.71831006462877,
+     "answer": "| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶→Joshua Tree | 2.5-3小时 | 午后抵达，Joshua Tree National Park南部入口短距离步道、观景台和日落，节奏放慢 | Joshua Tree / Yucca Valley |\n| 12/22 | 周二 | Joshua Tree→Anza-Borrego | 1.5-2小时 | 上午补看Joshua Tree，午后前往Anza-Borrego Desert State Park，Borrego Palm Canyon短徒步、砾石平原观景 | Borrego Springs |\n| 12/23 | 周三 | Anza-Borrego→Palm Springs | 1-1.5小时 |",
+     "foreign_requests": 0,
+     "warm_up": true,
+     "prefill_tokens_per_s": 104.60565086888704
+    }
+   ],
+   "stats": {
+    "ttft_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "total_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "prompt_tokens": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "output_tokens": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "output_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "thinking_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "answer_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "prefill_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    }
+   }
+  },
+  "long": {
+   "runs": [],
+   "stats": {
+    "ttft_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "total_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "prompt_tokens": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "output_tokens": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "output_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "thinking_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "answer_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "prefill_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    }
+   }
+  }
+ },
+ "gguf_splash": {
+  "model": "Muse-Glimmer-1.5-30B-INT4-Q4_K",
+  "settings": {
+   "external_engine": "splash",
+   "dflash_enabled": true
+  },
+  "omlx_version": "0.8.7",
+  "error": "RuntimeError: oMLX rejected settings for Muse-Glimmer-1.5-30B-INT4-Q4_K: HTTP 400 {\"detail\":\"Splash serves Qwen3.8-27B, Qwen3.6-35B-A3B, Qwen3.8-Flash-Next, Qwen3.5-122B-A10B, Flint, Qwen4-35B-A3B and Inkling-2-Mini only\"}"
+ },
+ "mlx_f16_dflash_block4": {
+  "model": "Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit",
+  "settings": {
+   "external_engine": null,
+   "activation_fp16_enabled": true,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/seudonym/Muse-Glimmer-1.5-30B-QAT-INT4-DFlash2-MLX-4bit",
+   "dflash_draft_quant_enabled": false,
+   "dflash_block_size": 4
+  },
+  "omlx_version": "0.8.7",
+  "load_s": 5.461816040915437,
+  "engine": "native",
+  "short": {
+   "runs": [
+    {
+     "started_at": "2026-12-20T00:22:31.314+00:00",
+     "finish_reason": "stop",
+     "ttft_s": 8.700338624999858,
+     "first_content_s": 95.05151591694448,
+     "total_s": 150.8387050840538,
+     "prompt_tokens": 863,
+     "cached_tokens": 0,
+     "output_tokens": 2313,
+     "reasoning_tokens": 1528,
+     "output_tokens_per_s": 16.272875913951847,
+     "thinking_tokens_per_s": 17.69518433818205,
+     "answer_tokens_per_s": 14.071330922383444,
+     "answer": "行程共14天，每天驾驶均在5小时以内，顺序按洛杉矶→南部沙漠→亚利桑那北部→新墨西哥/亚利桑那东南部→返回，避开长途日。12月25日和1月1日安排为在住宿地附近休整，不做长途。\n\n日期     星期  出发地→目的地                    大致车程  主要安排                                            住宿地点\n12/21    周一  洛杉矶 → Joshua Tree              2.5小时  下午入住后轻量游览Joshua Tree国家公园，短步道、观景台为主  Joshua Tree\n12/22    周二  Joshua Tree → Anza-Borrego        1.5小时  上午补看Joshua Tree，下午前往Anza-Borrego，园区内短途观光  Borrego Springs\n12",
+     "foreign_requests": 0,
+     "warm_up": true,
+     "prefill_tokens_per_s": 99.19154152462819
+    }
+   ],
+   "stats": {
+    "ttft_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "total_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "prompt_tokens": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "output_tokens": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "output_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "thinking_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "answer_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "prefill_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    }
+   }
+  },
+  "long": {
+   "runs": [],
+   "stats": {
+    "ttft_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "total_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "prompt_tokens": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "output_tokens": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "output_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "thinking_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "answer_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "prefill_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    }
+   }
+  }
+ },
+ "mlx_f16_dflash_block8": {
+  "model": "Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit",
+  "settings": {
+   "external_engine": null,
+   "activation_fp16_enabled": true,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/seudonym/Muse-Glimmer-1.5-30B-QAT-INT4-DFlash2-MLX-4bit",
+   "dflash_draft_quant_enabled": false,
+   "dflash_block_size": 8
+  },
+  "omlx_version": "0.8.7",
+  "load_s": 5.744944957899861,
+  "engine": "native",
+  "short": {
+   "runs": [
+    {
+     "started_at": "2026-12-20T00:25:08.966+00:00",
+     "finish_reason": "stop",
+     "ttft_s": 8.745271500083618,
+     "first_content_s": 81.00387179199606,
+     "total_s": 125.1524057079805,
+     "prompt_tokens": 862,
+     "cached_tokens": 0,
+     "output_tokens": 2135,
+     "reasoning_tokens": 1333,
+     "output_tokens_per_s": 18.34080028279886,
+     "thinking_tokens_per_s": 18.447631072493888,
+     "answer_tokens_per_s": 18.165948647948813,
+     "answer": "| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 2026-12-21 | 周一 | 洛杉矶 → Joshua Tree | 约2-2.5小时 | 下午游览Joshua Tree National Park，轻松徒步、拍照，避开日落拥堵路段 | Joshua Tree / Twentynine Palms |\n| 2026-12-22 | 周二 | Joshua Tree → Anza-Borrego | 约1.5-2小时 | 上午短途徒步后前往Anza-Borrego，参观Badlands、Palm Canyon等景点 | Borrego Springs |\n| 2026-12-23 | 周三 | Anza-Borrego → Phoenix | 约3小时 | 经I-8、I-10前往Phoenix",
+     "foreign_requests": 0,
+     "warm_up": true,
+     "prefill_tokens_per_s": 98.56755161823827
+    }
+   ],
+   "stats": {
+    "ttft_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "total_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "prompt_tokens": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "output_tokens": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "output_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "thinking_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "answer_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "prefill_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    }
+   }
+  },
+  "long": {
+   "runs": [],
+   "stats": {
+    "ttft_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "total_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "prompt_tokens": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "output_tokens": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "output_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "thinking_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "answer_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    },
+    "prefill_tokens_per_s": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "sd": null,
+     "min": null,
+     "max": null
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "muse-glimmer-1.5-30b-4bit",
+  "name": "Muse Glimmer 1.5 30B 4-bit",
+  "role": "local",
+  "server": {
+   "kind": "omlx",
+   "base_url": "http://127.0.0.1:8000/v1",
+   "key_env": "OMLX_API_KEY",
+   "keychain": "llm-bench-omlx"
+  },
+  "served_model": "Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit",
+  "engine": "oMLX native + DFlash2 + F16",
+  "order": 9,
+  "repo": "seudonym/Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit",
+  "draft": "seudonym/Muse-Glimmer-1.5-30B-QAT-INT4-DFlash2-MLX-4bit",
+  "omlx_settings": {
+   "activation_fp16_enabled": true,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/seudonym/Muse-Glimmer-1.5-30B-QAT-INT4-DFlash2-MLX-4bit",
+   "dflash_draft_quant_enabled": false,
+   "dflash_verify_mode": "adaptive"
+  },
+  "overrides": {},
+  "drop": []
+ },
+ "group": "offline_zh",
+ "trial": 9,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "bf83d27d4b96d7729b2b041de223fda49aa9e036984c6e5edbcea60926d802a5",
+ "tools_offered": [],
+ "generation": {
+  "model": "Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "omlx",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "version": "0.8.7",
+  "foreign_requests": 0,
+  "loaded_models": [
+   "Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit"
+  ],
+  "engine": "native",
+  "model_memory_bytes": 20145976352
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-20T01:03:36.821+00:00",
+ "finished_at": "2026-12-20T01:06:34.439+00:00",
+ "agent_duration_s": 177.42483379202895,
+ "model_duration_s": 150.1218161669094,
+ "answer": "| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 2026-12-21 | 周一 | 洛杉矶→Joshua Tree | 约2.5小时 | 下午抵达后在 Joshua Tree National Park 轻量游览，适合老人和孩子的短步道，如 Keys View；傍晚回酒店休息 | Joshua Tree / Twentynine Palms |\n| 2026-12-22 | 周二 | Joshua Tree→Anza-Borrego | 约1.5小时 | 上午在 Joshua Tree 看日出或短途徒步，中午出发前往 Anza-Borrego Desert State Park，下午游览 Borrego Palm Canyon | Borrego Springs |\n| 2026-12-23 | 周三 | Anza-Borrego→Sedona | 约4.5小时 | 早上出发，途经 I-10、US-93、I-17；下午抵达 Sedona 后只做轻松的镇区散步和日落观景点，不安排长徒步 | Sedona |\n| 2026-12-24 | 周四 | Sedona 当地 | 0小时 | 适合老人和孩子的短步道，如 Oak Creek Canyon、Bell Rock 观景台周边；圣诞夜提前回酒店休息 | Sedona |\n| 2026-12-25 | 周五 | Sedona→Grand Canyon | 约2小时 | 圣诞节安排轻量行程，上午出发，下午抵达南缘后游览 Mather Point、Yaki Point 等观景点，不安排长距离步道 | Grand Canyon South Rim |\n| 2026-12-26 | 周六 | Grand Canyon 当地 | 0小时 | 在南缘东、西两端做短途观景和短步道，如 Bright Angel Trail 只走一段后折返；下午休息 | Grand Canyon South Rim |\n| 2026-12-27 | 周日 | Grand Canyon→Petrified Forest | 约3.5小时 | 途经 Flagstaff、Williams 和 I-40，下午抵达后游览 Painted Desert 和 Blue Mesa 观景点 | Petrified Forest / Holbrook |\n| 2026-12-28 | 周一 | Petrified Forest→Chiricahua | 约4小时 | 上午游览 Petrified Forest 国家公园内的短步道，中午出发经 I-40、US-191 / 195 前往 Willcox 附近，下午抵达后在 Chiricahua National Monument 周边轻量观景 | Willcox |\n| 2026-12-29 | 周二 | Chiricahua 当地 | 0小时 | 游览 Chiricahua 的短步道和火山岩群观景点，如 Echo Park Trail 周边；不安排长距离登山 | Willcox |\n| 2026-12-30 | 周三 | Chiricahua→Phoenix | 约2.5小时 | 上午出发，下午抵达 Phoenix 后安排轻松的城市散步和休息，为跨年做准备 | Phoenix |\n| 2026-12-31 | 周四 | Phoenix→Palm Springs | 约2.5小时 | 早上出发，下午抵达 Palm Springs 后在酒店或公园区休息，跨年前提前休息 | Palm Springs |\n| 2027-01-01 | 周五 | Palm Springs 当地 | 0小时 | 元旦休息日，只安排 Palm Springs 附近短途散步和酒店周边活动，不安排长途驾驶 | Palm Springs |\n| 2027-01-02 | 周六 | Palm Springs 当地 | 0小时 | 轻松一日，补充休息；如需补游，可选择 Palm Springs 附近短步道或温泉/商场活动 | Palm Springs |\n| 2027-01-03 | 周日 | Palm Springs→洛杉矶 | 约2小时 | 上午出发，经 I-10 返回洛杉矶，结束旅程 | 洛杉矶（返程） |\n\n注：全程单日车程均控制在 5 小时以内；圣诞节、元旦前后均安排了较短车程或休息日。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-20T01:04:00.235+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 6.810165292001329,
+   "first_content_s": 100.81433924997691,
+   "total_s": 150.1218161669094,
+   "prompt_tokens": 838,
+   "output_tokens": 2944,
+   "cached_tokens": 0,
+   "reasoning_tokens": 2044,
+   "output_tokens_per_s": 20.542642430165838,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "Need plan trip, direct in reply, no search, no file. Table each day from 12/21 to return LA, by Jan 3 latest. Elderly+child, <=5h driving per day. Places: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua, order arrange, last return LA.\n\nNeed realistic distances.\n\nLA to Joshua Tree ~2-2.5h via I-10 / 62. Joshua Tree to Anza-Borrego: ~1h? Joshua Tree NP to Borrego Springs ~1h15 via ... Actually Joshua Tree to Borrego ~ 70 miles 1.25h.\n\nAnza-Borrego to Sedona: Borrego to Sedona ~ 4.5-5h via I-10, US-93, I-17. Tight but <=5. Maybe via ... 320 miles ~5h. Need careful: maybe 4h45. Could do.\n\nSedona to Grand Canyon South Rim: ~2h. Sedona to GC, stay GC.\n\nGrand Canyon to Petrified Forest: ~3.5-4h via I-40. GC South Rim to Petrified Forest via Williams I-40 ~ 200 miles 3.5h.\n\nPetrified Forest to Chiricahua: ~4h? Petrified Forest to Willcox / Chiricahua NM ~ 230 miles ~4h via I-40, US-191 / 195. Plausible 4-4.5h.\n\nChiricahua to LA: ~6-7h too long. Need split: Chiricahua to Joshua Tree? ~5h? Willcox to Joshua Tree ~ 380 miles 5.5h too long. Chiricahua to Phoenix ~2.5h, Phoenix to LA ~5h? Phoenix to LA ~5-5.5. Need intermediate: Chiricahua -> Palm Springs? ~5.5.\n\nBetter arrange order differently to make return feasible with stops.\n\nAlternative order: LA -> Joshua Tree -> Anza-Borrego -> ... -> Chiricahua -> ... -> ... Could go Chiricahua -> Petrified Forest -> Grand Canyon -> Sedona -> ... No return from Sedona to LA ~4.5h via I-17, plausible as final day. That chain:\n\nLA -> Joshua Tree (2h)\nJoshua Tree -> Anza-Borrego (1.25h)\nAnza-Borrego -> ??? Next Sedona is 5h borderline. Alternative Anza-Borrego -> ??? Chiricahua maybe 4.5h? Borrego Springs to Willcox ~ 430 miles 6h+ too long.\n\nSo west to east progression then back west via north route works: ... Sedona is westmost of eastern group, final return Sedona->LA 4.5h fits. So order: Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua, then back west: Chiricahua -> ??? Need stop en route west. Could do Chiricahua -> Phoenix (2.5h) overnight, Phoenix -> LA (5h? Actually 340 miles 5h15 maybe >5). Phoenix to ... Maybe Phoenix -> Palm Springs? 2.5h, then Palm Springs -> LA 2h.\n\nNeed total days: Dec21 to Jan3 = 14 days inclusive if return Jan3. Use maybe 12 days return Jan2? Must list every day to return day. Safer plan return Jan2 or Jan3? Christmas / New Year considerations: Dec25, Jan1 holidays - keep light driving those days. Elderly/child.\n\nDesign 13 days? Let's enumerate:\n\nDec21 Mon: LA -> Joshua Tree, ~2.5h, arrive afternoon, Joshua Tree NP late light, stay Joshua Tree / Twentynine Palms\nDec22 Tue: Joshua Tree day, short hikes, stay same\nDec23 Wed: Joshua Tree -> Anza-Borrego, ~1.5h, Borrego Palm Canyon, stay Borrego Springs\nDec24 Thu: Anza-Borrego day, Christmas Eve light, stay Borrego Springs\nDec25 Fri: Anza-Borrego -> Sedona, ~4.5-5h, note <=5, maybe start early, stay Sedona. Hmm Christmas day driving heavy? Alternative stay Borrego Dec25 and go Dec26. Better: Dec25 rest in Borrego, Dec26 drive to Sedona.\n\nRevised:\nDec21 Mon LA->Joshua Tree\nDec22 Tue Joshua Tree day\nDec23 Wed Joshua Tree->Anza-Borrego\nDec24 Thu Anza-Borrego day (Christmas Eve early evening back)\nDec25 Fri Anza-Borrego day / rest, Christmas\nDec26 Sat Anza-Borrego->Sedona 4.5h\nDec27 Sun Sedona day\nDec28 Mon Sedona->Grand Canyon South Rim 2h\nDec29 Tue Grand Canyon day\nDec30 Wed Grand Canyon->Petrified Forest 3.5h (via Flagstaff/Williams)\nDec31 Thu Petrified Forest day (New Year's Eve early stay)\nJan1 Fri Petrified Forest->Chiricahua (Willcox area) 4h, New Year's Day light driving afternoon\nJan2 Sat Chiricahua day\nJan3 Sun Chiricahua->Phoenix 2.5h ??? Then Jan3 need return LA - no days left. So need extra intermediate day, meaning need start... Wait count: we have until Jan3 return LA, so Jan3 must be return day, not Phoenix overnight. Then need Chiricahua->LA in one day impossible >5h (approx 7h). So need shorten earlier to insert Phoenix / Palm Springs stop before Jan3, while still covering all places with at least 1 night each? Could compress: Joshua Tree 1 night, Anza 1 night, Sedona 1, GC 1, Petrified 1, Chiricahua 1, Phoenix 1, Palm Springs? Let's count:\n\nDec21 LA->Joshua Tree (1)\nDec22 Joshua Tree->Anza-Borrego (1.5) maybe do both day? Could do Joshua Tree morning then drive.\nDec23 Anza->Sedona (4.5)\nDec24 Sedona day\nDec25 Sedona->Grand Canyon (2) Christmas light\nDec26 Grand Canyon day\nDec27 Grand Canyon->Petrified Forest (3.5)\nDec28 Petrified Forest->Chiricahua (4h)\nDec29 Chiricahua day\nDec30 Chiricahua->Phoenix (2.5)\nDec31 Phoenix->Palm Springs? 2.5h (New Year's Eve)\nJan1 Palm Springs day / rest New Year\nJan2 Palm Springs->LA (2h) ??? Then return Jan2, leave Jan3 spare? But requirement most latest Jan3 return, could return Jan2 and that's okay? It says write from 12/21 to return that day, don't omit. Returning Jan2 satisfies. But maybe they expect use window? Safer return Jan3 with extra rest day in Palm Springs Dec31-Jan2? Hmm.\n\nAlternative westbound intermediate: Chiricahua->Tucson 2h, Tucson->Palm Springs 4.5h? Tucson to Palm Springs via I-10, I-8 ~ 330 miles 4.5-5h borderline. Then Palm Springs->LA 2h next day.\n\nLet's design balanced but not too rushed for elderly/child, with return Jan3, inserting Phoenix overnight and using Jan2 as rest in Phoenix? Phoenix->LA is ~5h10 maybe exceeds 5. Could set Phoenix->... Wait check distances memory: Phoenix to Los Angeles via I-10 ~ 367 miles, drive time 5h 15m-5h30. So don't do direct if cap 5h strict. Need Palm Springs / Joshua Tree intermediate. Phoenix->Joshua Tree ~ 3h? Phoenix to Joshua Tree via I-10 ~ 250 miles 3.5h. Then Joshua Tree -> LA 2.5h. That revisits Joshua Tree but fine.\n\nBetter plan return leg: Chiricahua -> Phoenix (2.5h) Dec31, Phoenix -> Joshua Tree (3.5h) Jan1, Joshua Tree -> LA (2.5h) Jan3? Leave Jan2 Joshua Tree rest day. That uses days.\n\nBut front-loaded eastern loop still tight. Let's recount full 14 days with that:\n\n12/21 Mon LA->Joshua Tree 2.5h stay Joshua Tree\n12/22 Tue Joshua Tree day stay Joshua Tree\n12/23 Wed Joshua Tree->Anza-Borrego 1.5h stay Borrego Springs\n12/24 Thu Anza-Borrego day stay Borrego Springs\n12/25 Fri Borrego rest / short drive, stay Borrego (Christmas)\n12/26 Sat Borrego->Sedona 4.5h stay Sedona\n12/27 Sun Sedona day stay Sedona\n12/28 Mon Sedona->Grand Canyon 2h stay GC South Rim\n12/29 Tue Grand Canyon day stay GC\n12/30 Wed GC->Petrified Forest 3.5h stay Petrified Forest / Holbrook\n12/31 Thu Petrified Forest->Chiricahua 4h stay Willcox (Chiricahua area)\n1/1 Fri Chiricahua day, stay Willcox (New Year light)\n1/2 Sat Willcox->Phoenix 2.5h stay Phoenix\n1/3 Sun Phoenix->??? LA exceeds 5. Oops.\n\nSo need one more day before Phoenix or shorten one day earlier: Merge",
+   "content": "| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 2026-12-21 | 周一 | 洛杉矶→Joshua Tree | 约2.5小时 | 下午抵达后在 Joshua Tree National Park 轻量游览，适合老人和孩子的短步道，如 Keys View；傍晚回酒店休息 | Joshua Tree / Twentynine Palms |\n| 2026-12-22 | 周二 | Joshua Tree→Anza-Borrego | 约1.5小时 | 上午在 Joshua Tree 看日出或短途徒步，中午出发前往 Anza-Borrego Desert State Park，下午游览 Borrego Palm Canyon | Borrego Springs |\n| 2026-12-23 | 周三 | Anza-Borrego→Sedona | 约4.5小时 | 早上出发，途经 I-10、US-93、I-17；下午抵达 Sedona 后只做轻松的镇区散步和日落观景点，不安排长徒步 | Sedona |\n| 2026-12-24 | 周四 | Sedona 当地 | 0小时 | 适合老人和孩子的短步道，如 Oak Creek Canyon、Bell Rock 观景台周边；圣诞夜提前回酒店休息 | Sedona |\n| 2026-12-25 | 周五 | Sedona→Grand Canyon | 约2小时 | 圣诞节安排轻量行程，上午出发，下午抵达南缘后游览 Mather Point、Yaki Point 等观景点，不安排长距离步道 | Grand Canyon South Rim |\n| 2026-12-26 | 周六 | Grand Canyon 当地 | 0小时 | 在南缘东、西两端做短途观景和短步道，如 Bright Angel Trail 只走一段后折返；下午休息 | Grand Canyon South Rim |\n| 2026-12-27 | 周日 | Grand Canyon→Petrified Forest | 约3.5小时 | 途经 Flagstaff、Williams 和 I-40，下午抵达后游览 Painted Desert 和 Blue Mesa 观景点 | Petrified Forest / Holbrook |\n| 2026-12-28 | 周一 | Petrified Forest→Chiricahua | 约4小时 | 上午游览 Petrified Forest 国家公园内的短步道，中午出发经 I-40、US-191 / 195 前往 Willcox 附近，下午抵达后在 Chiricahua National Monument 周边轻量观景 | Willcox |\n| 2026-12-29 | 周二 | Chiricahua 当地 | 0小时 | 游览 Chiricahua 的短步道和火山岩群观景点，如 Echo Park Trail 周边；不安排长距离登山 | Willcox |\n| 2026-12-30 | 周三 | Chiricahua→Phoenix | 约2.5小时 | 上午出发，下午抵达 Phoenix 后安排轻松的城市散步和休息，为跨年做准备 | Phoenix |\n| 2026-12-31 | 周四 | Phoenix→Palm Springs | 约2.5小时 | 早上出发，下午抵达 Palm Springs 后在酒店或公园区休息，跨年前提前休息 | Palm Springs |\n| 2027-01-01 | 周五 | Palm Springs 当地 | 0小时 | 元旦休息日，只安排 Palm Springs 附近短途散步和酒店周边活动，不安排长途驾驶 | Palm Springs |\n| 2027-01-02 | 周六 | Palm Springs 当地 | 0小时 | 轻松一日，补充休息；如需补游，可选择 Palm Springs 附近短步道或温泉/商场活动 | Palm Springs |\n| 2027-01-03 | 周日 | Palm Springs→洛杉矶 | 约2小时 | 上午出发，经 I-10 返回洛杉矶，结束旅程 | 洛杉矶（返程） |\n\n注：全程单日车程均控制在 5 小时以内；圣诞节、元旦前后均安排了较短车程或休息日。",
+   "server_usage": {
+    "prompt_tokens": 838,
+    "completion_tokens": 2944,
+    "total_tokens": 3782,
+    "input_tokens": 838,
+    "output_tokens": 2944,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2044
+    },
+    "time_to_first_token": 6.46,
+    "time_to_first_visible_token": 6.8,
+    "total_time": 150.11,
+    "prompt_eval_duration": 6.46,
+    "generation_duration": 143.66,
+    "prompt_tokens_per_second": 129.8,
+    "generation_tokens_per_second": 20.49
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

@@ -1,0 +1,24 @@
+{
+ "mlx_f16_dflash_block4": {
+  "model": "Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit",
+  "settings": {
+   "external_engine": null,
+   "activation_fp16_enabled": true,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/seudonym/Muse-Glimmer-1.5-30B-QAT-INT4-DFlash2-MLX-4bit",
+   "dflash_draft_quant_enabled": false,
+   "dflash_block_size": 4
+  }
+ },
+ "mlx_f16_dflash_block8": {
+  "model": "Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit",
+  "settings": {
+   "external_engine": null,
+   "activation_fp16_enabled": true,
+   "dflash_enabled": true,
+   "dflash_draft_model": "~/.omlx/models/seudonym/Muse-Glimmer-1.5-30B-QAT-INT4-DFlash2-MLX-4bit",
+   "dflash_draft_quant_enabled": false,
+   "dflash_block_size": 8
+  }
+ }
+}

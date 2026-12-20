@@ -1,6 +1,6 @@
 # 本地模型自驾规划测试 v1.1：正式测试
 
-计划 195 次，完成 179 次。
+计划 210 次，完成 194 次。
 
 计分方法见 README。三个等级逐级包含：**守规则** → **每天实际驾驶 ≤5 小时** → **每天车程误差 ≤30 分钟**。没写出行程的运行计入分母。样本小，差一两次不代表模型有差别；“待核对”指还没法判定，不算通过。
 
@@ -13,13 +13,14 @@
 - **对话压缩全程关闭**，单条搜索结果最多保留 4,096 token。
 - **Gemma 4 联网时一次都没搜索**：工具可用，明确要求时也会调用，是它自己选择不查。
 - **GLM-4.7-Flash 4-bit 试跑 3 次都陷入重复，没有进入正式测试**；同一份文件直接用 mlx-lm 也会重复，6-bit 正常。计划里的 195 次包括它没有跑的 15 次。这是指这份 4-bit 量化在这套环境里写不完，不是说模型能力差。
-- **引擎不全相同**：Qwen4、Inkling、Flint 用 Splash + DFlash2，Gemma 4、Qwen3.5-9B、Muse 用 oMLX 原生引擎 + DFlash + F16，GLM 用原生引擎 + F16（没有 Draft），所以不同模型之间的速度差不只来自模型。
+- **引擎不全相同**：Qwen4、Inkling、Flint 用 Splash + DFlash2，Gemma 4、Qwen3.5-9B、Muse 用 oMLX 原生引擎 + DFlash + F16，GLM 用原生引擎 + F16（没有 Draft），所以不同模型之间的速度差不只来自模型。Muse Glimmer 1.5（2026-12-19 加入）用 oMLX 0.8.7 原生引擎 + DFlash2 + F16，其他模型用 0.8.6rc1。
 - **补跑**：写不完的不联网运行可以重试，每组最多多试 3 次；失败都列在“失败与重跑”。Qwen3.5-9B 用完了重试次数，所以少 1 次。
 - **Gemini 的用时只供参考**：包含 Google 拥堵时的等待和重试。被 Google 中途断开的回答算传输故障，重跑，不算模型失败。
 - **Gemini 4 Neon 的思考有时略超 2,048 token**（8 次调用，最多 2,925）。Neon 和 Carbon 用付费层，其余 Gemini 用免费层；设置相同。
+- **Muse Glimmer 1.5 的设置是测出来的**：在 M1 Max 上比较了 MLX（官方 INT4 原样转换）和官方 GGUF、F16、DFlash 块大小，以及 llama.cpp。最快的是 oMLX 原生 + F16 + DFlash 默认块大小（16，自动调整），短回答约 18.6 tok/s；不开 F16 和 DFlash 约 13，llama.cpp 约 11。Splash 不支持 Muse。过程见 `research/notes-v1.1.md`；被中途停止的 MLX 原生测试和 llama.cpp 的数字只在那里，没有存成测速文件。
 - **参考车程来自地图数据**，不含实时路况和停车休息。
 - **v1.1 只改了参考车程**：SR-89A（Sedona 与 Flagstaff 之间）自 2026 年 11 月洪水后封闭，参考路线改走 I-17，多约 20 分钟。回答沿用 v1.0 的运行，提示词、限制和三个等级的标准都没变。不联网的模型不可能知道封路，但按实际路况计分对所有模型相同。
-- **联网时有没有发现封路**（人工读原文，不计入等级；写“若封闭则绕行”的不算）：Qwen4 6-bit 3/5、Inkling 3/5、Gemini 4 Carbon 2/5、Flint 1/3、Qwen4 4-bit 1/5，其余 0。分母是写出行程的次数。
+- **联网时有没有发现封路**（人工读原文，不计入等级；写“若封闭则绕行”的不算）：Qwen4 6-bit 3/5、Inkling 3/5、Gemini 4 Carbon 2/5、Flint 1/3、Qwen4 4-bit 1/5、Muse Glimmer 1.5 1/5，其余 0。分母是写出行程的次数。
 
 **云模型的速度和费用（参考）**
 
@@ -55,6 +56,7 @@ API 不提供 Prefill 时间，只有首字时间，里面还有网络、排队�
 | Qwen3.5-9B 4-bit | 9/10 | 7/9 | 0/9 | 0/9 | 97 | 64 | -37 | 80%（40 天） |
 | GLM-4.7-Flash 6-bit | 10/10 | 8/10 | 0/10 | 0/10 | 86 | 56 | -53 | 91%（33 天） |
 | Muse Glimmer 30B 4-bit | 10/10 | 7/10 | 1/10 | 0/10 | 36 | 27 | +13 | 43%（23 天） |
+| Muse Glimmer 1.5 30B 4-bit | 10/10 | 10/10 | 0/10 | 0/10 | 50 | 29 | -40 | 97%（30 天） |
 | Gemini 4 Carbon | 5/5 | 5/5 | 5/5 | 0/5 | 17 | 9 | +5 | 33%（3 天） |
 | Gemini 4 Neon | 5/5 | 5/5 | 2/5 | 0/5 | 23 | 16 | -12 | 50%（8 天） |
 | Gemini 4 Hydrogen | 5/5 | 5/5 | 5/5 | 1/5 | 13 | 7 | -7 | 33%（6 天） |
@@ -78,6 +80,7 @@ API 不提供 Prefill 时间，只有首字时间，里面还有网络、排队�
 | Qwen3.5-9B 4-bit | 5/5 | 3/5 | 0/5 | 0/5 | 51 | 37 | +15 | 46%（13 天） |
 | GLM-4.7-Flash 6-bit | 5/5 | 4/5 | 0/5 | 0/5 | 33 | 13 | -9 | 47%（19 天） |
 | Muse Glimmer 30B 4-bit | 5/5 | 3/5 | 3/5 | 2/5 | 16 | 13 | -4 | 20%（10 天） |
+| Muse Glimmer 1.5 30B 4-bit | 5/5 | 3/5 | 3/5 | 0/5 | 20 | 13 | +1 | 15%（13 天） |
 | Gemini 4 Carbon | 5/5 | 5/5 | 5/5 | 0/5 | 16 | 10 | +9 | 25%（4 天） |
 | Gemini 4 Neon | 5/5 | 5/5 | 5/5 | 0/5 | 16 | 11 | -3 | 71%（7 天） |
 | Gemini 4 Hydrogen | 5/5 | 5/5 | 5/5 | 0/5 | 20 | 14 | -8 | 83%（6 天） |
@@ -118,6 +121,7 @@ API 不提供 Prefill 时间，只有首字时间，里面还有网络、排队�
 | Qwen3.5-9B 4-bit | offline_zh | 56 | 46–78 | 0.3 | 53 | 100% | 0.0 |
 | GLM-4.7-Flash 6-bit | offline_zh | 72 | 65–83 | 0.7 | 37 | 100% | 0.0 |
 | Muse Glimmer 30B 4-bit | offline_zh | 160 | 144–181 | 6.2 | 19 | 100% | 0.0 |
+| Muse Glimmer 1.5 30B 4-bit | offline_zh | 141 | 111–155 | 7.3 | 20 | 40% | 0.0 |
 | Gemini 4 Carbon | offline_zh | 22 | 13–51 | 10.2 | 87 | — | 0.0 |
 | Gemini 4 Neon | offline_zh | 26 | 25–27 | 20.3 | — | 100% | 0.0 |
 | Gemini 4 Hydrogen | offline_zh | 74 | 11–205 | 107.4 | — | 0% | 0.0 |
@@ -132,6 +136,7 @@ API 不提供 Prefill 时间，只有首字时间，里面还有网络、排队�
 | Qwen3.5-9B 4-bit | online_zh | 127 | 78–169 | 1.1 | 43 | 80% | 8.2 |
 | GLM-4.7-Flash 6-bit | online_zh | 513 | 318–630 | 1.2 | 16 | 0% | 24.0 |
 | Muse Glimmer 30B 4-bit | online_zh | 814 | 698–906 | 10.4 | 17 | 33% | 18.7 |
+| Muse Glimmer 1.5 30B 4-bit | online_zh | 633 | 513–730 | 8.5 | 16 | 60% | 20.0 |
 | Gemini 4 Carbon | online_zh | 91 | 56–138 | 3.9 | 76 | — | 21.2 |
 | Gemini 4 Neon | online_zh | 44 | 40–48 | 9.1 | — | 60% | 9.6 |
 | Gemini 4 Hydrogen | online_zh | 68 | 16–237 | 7.1 | — | 0% | 7.0 |
@@ -291,6 +296,21 @@ splash_dflash2_repeat 原本想测“不开 Draft”，但 Splash 总会加载 D
 | v1.0__inkling2-mini-4bit__online_zh__t03__a01 | pass | pass | fail | 16 |  |
 | v1.0__inkling2-mini-4bit__online_zh__t04__a01 | pass | fail | fail | 16 |  |
 | v1.0__inkling2-mini-4bit__online_zh__t05__a01 | pass | fail | fail | 24 |  |
+| v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01 | pass | fail | fail | 48 |  |
+| v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t02__a01 | pass | fail | fail | 45 |  |
+| v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01 | pass | fail | fail | 56 |  |
+| v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01 | pass | fail | fail | 54 |  |
+| v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t05__a01 | pass | fail | fail | 41 |  |
+| v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t06__a01 | pass | fail | fail | 47 |  |
+| v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01 | pass | fail | fail | 57 |  |
+| v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01 | pass | fail | fail | 52 |  |
+| v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01 | pass | fail | fail | 60 |  |
+| v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01 | pass | fail | fail | 38 |  |
+| v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t01__a01 | pass | pass | fail | 13 |  |
+| v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t02__a01 | fail | fail | fail | 21 | returns_to_los_angeles returns_in_time |
+| v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t03__a01 | pass | pass | fail | 25 |  |
+| v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t04__a01 | fail | fail | fail | 26 | returns_in_time |
+| v1.0__muse-glimmer-1.5-30b-4bit__online_zh__t05__a01 | pass | pass | fail | 17 |  |
 | v1.0__muse-glimmer-30b-4bit__offline_zh__t01__a01 | pass | fail | fail | 31 |  |
 | v1.0__muse-glimmer-30b-4bit__offline_zh__t02__a01 | pass | fail | fail | 48 |  |
 | v1.0__muse-glimmer-30b-4bit__offline_zh__t03__a01 | pass | fail | fail | 45 |  |
