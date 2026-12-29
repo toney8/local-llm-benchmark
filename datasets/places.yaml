@@ -5,7 +5,7 @@ joshua_tree: {required: true, query: "Joshua Tree, San Bernardino County, Califo
 anza_borrego: {required: true, query: "Borrego Springs, California", aliases: [安扎-波德戈, 波德戈, 波雷戈斯普林斯, 波雷戈, AB, Anza-Borrega, 安扎-博拉戈, 博拉戈, 博里戈, 博里格, 鲍尔戈, 博雷格, 博里格斯普林斯, 博里戈斯普林斯, 鲍尔戈峡谷, 安沙波烈哥, 博雷戈斯普林斯, Anza-Borrego Desert State Park, Anza-Borrego, Anza Borrego, 安扎-博雷戈, 安沙波利哥, 安萨-博雷戈, 安萨博雷戈, 安扎博雷戈, Borrego Springs, 博雷戈斯普林斯, 博雷戈泉, 博雷戈, Borrego]}
 sedona: {required: true, query: "Sedona, Arizona", aliases: [Sedona, 塞多纳, 圣多娜, 赛多纳, 瑟多纳]}
 grand_canyon: {required: true, query: "Grand Canyon Village, Arizona", aliases: [Grand C., Grand Canyon National Park, Grand Canyon South Rim, Grand Canyon Village, Grand Canyon, 大峡谷国家公园, 大峡谷南缘, 大峡谷南沿, 大峡谷村, 大峡谷, South Rim, 南缘, GC]}
-petrified_forest: {required: true, query: "Painted Desert Visitor Center, Arizona", aliases: [玉化石国家公园, 水晶洞化石森林国家公园, 佩特里法化林, Petrified Forest National Park, Petrified Forest, 石化森林国家公园, 石化林国家公园, 石化森林, 石化林, 化石森林, 化石林, 硅化木国家公园, 硅化木, Painted Desert, PEFO, PF, Petrified]}
+petrified_forest: {required: true, query: "Painted Desert Visitor Center, Arizona", aliases: [佩特里菲德森林国家公园, 佩特里菲德森林, 玉化石国家公园, 水晶洞化石森林国家公园, 佩特里法化林, Petrified Forest National Park, Petrified Forest, 石化森林国家公园, 石化林国家公园, 石化森林, 石化林, 化石森林, 化石林, 硅化木国家公园, 硅化木, Painted Desert, PEFO, PF, Petrified]}
 chiricahua: {required: true, query: "Chiricahua National Monument Visitor Center, Arizona", fallback: "Chiricahua National Monument, Arizona", aliases: [丘里奎瓦, 基里基华, 基里卡胡阿, Chir, 奇里卡, 契里卡, 奇里卡胡阿, 奇里卡胡, Chiricahua National Monument, Chiricahua, 奇里卡华, 奇里卡瓦国家纪念地, 奇里卡瓦, 奇里卡胡瓦, 奇瓦瓦国家纪念碑, 契里卡瓦]}
 twentynine_palms: {query: "Twentynine Palms, California", aliases: [Twentynine Palms, 29 Palms, 二十九棕榈村, 二十九棕榈, 二十九棕榈镇, 特温蒂奈恩帕姆斯]}
 yucca_valley: {query: "Yucca Valley, California", aliases: [Yucca Valley, 尤卡谷, 尤卡山谷]}
@@ -91,3 +91,4 @@ las_cruces: {query: "Las Cruces, New Mexico", aliases: [Las Cruces, 拉斯克鲁
 taos: {query: "Taos, New Mexico", aliases: [Taos, 陶斯]}
 silver_city: {query: "Silver City, New Mexico", aliases: [Silver City, 银城]}
 desert_view: {query: "Desert View Watchtower, Arizona", aliases: [Desert View, 沙漠观景台]}
+portal: {query: "Portal, Cochise County, Arizona", aliases: [Portal]}

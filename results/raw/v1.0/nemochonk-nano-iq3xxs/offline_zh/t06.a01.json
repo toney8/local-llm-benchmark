@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__nemochonk-nano-iq3xxs__offline_zh__t06__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "nemochonk-nano-iq3xxs",
+  "name": "NemoChonk Nano 95B-A7B IQ3_XXS",
+  "role": "local",
+  "server": {
+   "kind": "openai",
+   "base_url": "http://127.0.0.1:8001/v1",
+   "key_env": null,
+   "keychain": null
+  },
+  "served_model": "local/mistral-5-nano:IQ3_XXS",
+  "engine": "splash-m1 1.9.3-m1-pr217-nano + DFlash2 (GGUF)",
+  "order": 10,
+  "repo": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+  "draft": "tlwu/NemoChonk-Nano-95B-A7B-DFlash2",
+  "omlx_settings": {},
+  "overrides": {
+   "thinking_token_budget": 2048
+  },
+  "drop": [
+   "thinking_budget"
+  ]
+ },
+ "group": "offline_zh",
+ "trial": 6,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "dfd7b98f2341a96ed83ece7ec7d3f7e201d80189c83482995020b95673aeaa18",
+ "tools_offered": [],
+ "generation": {
+  "model": "local/mistral-5-nano:IQ3_XXS",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_token_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "http://127.0.0.1:8001/v1"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-29T19:40:22.040+00:00",
+ "finished_at": "2026-12-29T19:41:48.384+00:00",
+ "agent_duration_s": 85.98408724996261,
+ "model_duration_s": 56.5074182911776,
+ "answer": "| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶→Joshua Tree | 约2小时 | 上午出发，下午游览Joshua Tree；路线以短途观景为主 | Joshua Tree |\n| 12/22 | 周二 | Joshua Tree→Anza-Borrego／Borrego Springs | 约1.5–2小时 | 午后前往Anza-Borrego，游览Borrego Springs及附近沙漠景点 | Borrego Springs |\n| 12/23 | 周三 | Anza-Borrego→Phoenix | 约4小时 | 白天车程，下午在Phoenix休息，不安排长距离徒步 | Phoenix |\n| 12/24 | 周四 | Phoenix→Sedona | 约2小时 | 下午游览Sedona，可选择简短观景点 | Sedona |\n| 12/25 | 周五 | Sedona→Grand Canyon南景区 | 约2小时 | 游览南景区 rim 和简短观景点；冬季优先南景区 | Grand Canyon南景区 |\n| 12/26 | 周六 | Grand Canyon→Petrified Forest→Winslow | 约3–3.5小时 | 游览Petrified Forest，傍晚前往Winslow | Winslow |\n| 12/27 | 周日 | Petrified Forest→Chiricahua | 约4.5–5小时 | 分段短途观景，抵达后稍作休息 | Chiricahua／Willcox |\n| 12/28 | 周一 | Chiricahua→Tucson | 约2小时 | 上午若时间允许简短游览Chiricahua，午后前往Tucson | Tucson |\n| 12/29 | 周二 | Tucson→Phoenix | 约1.5小时 | 短途转移，安排休整和简单市内活动 | Phoenix |\n| 12/30 | 周三 | Phoenix→San Bernardino | 约4–4.5小时 | 全天以转移和休息为主 | San Bernardino |\n| 12/31 | 周四 | San Bernardino→洛杉矶 | 约1小时 | 短途返回， remainder of day free | 洛杉矶 |\n| 01/01 | 周五 | 洛杉矶 | 不需要开车 | 本地休息日，保持每天列出的完整行程 | 洛杉矶 |\n| 01/02 | 周六 | 洛杉矶 | 不需要开车 | 本地休整，准备返程 | 洛杉矶 |\n| 01/03 | 周日 | 洛杉矶→洛杉矶 | 不需要开车 | 本地活动，当天结束行程 | 洛杉矶 |\n\n补充说明：上述按12月21日至1月3日共14天列出；每天驾车均控制在5小时以内。Grand Canyon按冬季可开放的南景区安排，实际抵达时间以当日路况和景区开放情况为准。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-29T19:40:47.819+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.16172204120084643,
+   "first_content_s": 42.70554025005549,
+   "total_s": 56.5074182911776,
+   "prompt_tokens": 712,
+   "output_tokens": 2726,
+   "cached_tokens": 704,
+   "reasoning_tokens": 2048,
+   "output_tokens_per_s": 48.37991508537131,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "I need to respond in Chinese, complete day by day itinerary table, no search no files. Should plan route from LA Dec21 2026 Monday, return by Jan3 2027 (Sunday? Should verify dates weekday). Should have all days listed 12/21 through return day. Every day max 5h driving, elderly child. Places Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua order arrange. Should route sensible, winter weather, perhaps Dec21-Jan3 14 days. Should calculate weekdays accurately. Dec21 2026 Monday given. Dec22 Tue, 23 Wed, 24 Thu, 25 Fri, 26 Sat, 27 Sun, 28 Mon, 29 Tue, 30 Wed, 31 Thu, Jan1 Fri, Jan2 Sat, Jan3 Sun. 14 days inclusive. Should fit all places and return LA. Should have sequence optimize.\n\nStart LA -> Joshua Tree (southeast) -> Anza-Borrego (east/southeast of Joshua Tree, actually Anza-Borrego Desert State Park near Borrego Springs, east/southeast of JT) -> then long drive to Sedona via I-10/I-8/I-15? Should have no >5h per day. Could split in Phoenix or Yuma etc. Then Sedona -> Grand Canyon (South Rim likely) -> Petrified Forest -> Chiricahua -> LA. Should route order perhaps LA-JT-Anza-Borrego-Sedona-Grand Canyon-Petrified Forest-Chiricahua-LA. Driving segments:\nLA to Joshua Tree ~2h (120 mi) maybe 2-2.5.\nJoshua Tree to Anza-Borrego/Borrego Springs ~1.5-2h (90 mi? JT to Borrego 1.5).\nAnza-Borrego to Sedona ~6.5-7h, need split with Phoenix overnight: Anza-Borrego -> Phoenix ~3.5-4h, Phoenix -> Sedona ~2h. That uses extra day.\nSedona -> Grand Canyon South Rim ~2h (110 mi) or North Rim ~3.5? Winter North Rim closed, use South Rim. Could do Sedona to Grand Canyon South Rim 2h, sightseeing.\nGrand Canyon South Rim -> Petrified Forest ~3h? 150 miles, 3h. Could stop at Grand Canyon then drive to Petrified Forest same day? max 5h total maybe 2+3=5, but busy and elderly child. Better separate days or combine with short drive. Should have 14 days enough.\nPetrified Forest -> Chiricahua ~4.5-5.5h? Distance 230-250 miles via I-40/I-10? Petrified Forest to Chiricahua National Monument ~250 mi, 4.5h? I'll estimate. Petrified Forest (near Winslow/Adamana) to Chiricahua (near Willcox, AZ) via I-40 east to I-10? Actually route: Petrified Forest to Chiricahua ~240 mi, 4h15? Map: Petrified Forest at 35.07 -109.78? Chiricahua at 32.0 -109.35. Straight 210 mi. Roads via US-191 south to I-40? I'll think. From Winslow to Willcox: Winslow -> I-40 east to US-191? Better route via I-40 to AZ-77 at Clifton then south to Willcox: Winslow to Clifton ~200 mi? Winslow to Tucson via I-10 300 mi, but via I-40/US191/AZ77 ~200. Petrified Forest to Chiricahua ~4.5h. Could split at Springerville or Tucson to keep under 5 and allow rest. Chiricahua -> LA ~6h (400 mi) need split at Tucson/Phoenix. So likely need 2 days at end.\n\nI'll design 14 days:\n12/21 LA -> Joshua Tree, 2h, arrive, short park, overnight Joshua Tree.\n12/22 Joshua Tree -> Anza-Borrego/Borrego Springs, 1.5-2h, park, overnight Borrego Springs.\n12/23 Anza-Borrego -> Phoenix, 3.5-4h, perhaps visit Phoenix or rest, overnight Phoenix.\n12/24 Phoenix -> Sedona, 2h, Sedona sights, overnight Sedona.\n12/25 Sedona -> Grand Canyon South Rim, 2h, visit rim, overnight Grand Canyon.\n12/26 Grand Canyon -> Petrified Forest, 3-3.5h, Petrified Forest, overnight Winslow or Petrified Forest? Accommodation in Winslow easiest. Should Petrified Forest open daily? Yes. Could overnight Winslow.\n12/27 Petrified Forest -> Springerville? 2h, rest, overnight Springerville. But must include every day and can have travel/rest days. Then 12/28 Springerville -> Chiricahua 3h? Springerville to Chiricahua ~3h (via AZ-77? Springerville to Willcox 2.5-3). Could go directly Petrified Forest -> Chiricahua in 4.5-5h, no need split perhaps within limit. Then 12/27 Petrified Forest -> Chiricahua 4.5-5h, sightseeing, overnight Chiricahua/Willcox.\n12/28 Chiricahua -> Tucson 2h, rest, overnight Tucson.\n12/29 Tucson -> Phoenix 1.5h? Could then Phoenix -> LA 5.5-6h, need split. Perhaps Chiricahua -> Phoenix 4h (340 mi? Chiricahua to Phoenix ~330 mi, 5h? Willcox to Phoenix 280 mi 4.5h). Then Phoenix -> LA 5.5h >5, split in Tucson? Should route back via Bakersfield? LA from Tucson 6h. Should have one intermediate stop, e.g. Chiricahua -> Tucson (2h), Tucson -> Bakersfield (4.5-5h? Tucson to Bakersfield via I-10/I-5 ~430 mi 6.5h, too long). Better via Phoenix: Chiricahua -> Phoenix 4.5h, Phoenix -> LA 5.5h >5, but could stop at San Bernardino? Phoenix to LA 5.5h, need split at e.g. Kingman? Not on route. Could do Chiricahua -> Tucson (2h), Tucson -> Phoenix (1.5h) same day total 3.5h, then Phoenix -> LA 5.5h too long. Should have another stop, perhaps Phoenix -> Santa Clarita? 5h? Phoenix to Santa Clarita via I-5 ~360 mi 5.5h. Could stop at Bakersfield from Phoenix ~4.5h? Phoenix to Bakersfield via I-10/I-5? Phoenix -> Bakersfield 300 mi, 4.5h (via I-10 to I-5? Actually Phoenix to Bakersfield 300 miles via I-10? Route Phoenix -> Tucson? I'll map: Phoenix to Bakersfield via I-10 east? No, I-10 goes southeast, not Bakersfield. Via I-17 north to Flagstaff then I-40 west to Barstow then CA-58? Too long. Common Phoenix to Bakersfield 4h45 via I-10? Wait Bakersfield is northwest of Phoenix, route via I-5 from San Diego? Phoenix to Bakersfield via US-60 to I-10 near? Could go Phoenix -> Palm Springs -> Bakersfield via CA-111/CA-86? Not straightforward. Phoenix to Bakersfield 4h30 via I-10? Google likely 4h30, 286 mi via I-10 and I-5? Phoenix to Bakersfield: I-10 W? Phoenix I-10 west goes to Yuma? Actually I-10 from Phoenix goes east to Tucson, west to Palm Springs? I-10 runs from Phoenix west to Palm Springs? Yes I-10 starts at San Ysidro, goes through San Diego, Riverside, Palm Springs? Then to Phoenix, Tucson, Las Cruces, El Paso. So Phoenix to Bakersfield could take I-10 west to CA-62? No Bakersfield south of Ridgecrest, via CA-58 from Barstow. Common route Phoenix to Bakersfield via I-10 to CA-62? Perhaps 5h.\n\nAlternative return from Chiricahua via Tucson -> Los Angeles with overnight at e.g. Bakersfield or San Bernardino. Should plan feasible with 14 days. Could use route via Phoenix and overnight at Santa Clarita? Should under 5h each. Phoenix to Los Angeles often 5h30 (350 miles). With stop in San Bernardino, total 5.5 but split: Phoenix -> San Bernardino ~4h? Actually Phoenix to San Bernardino 300 mi, 4.5h; San Bernardino -> LA 1h. So two days. Could do Chiricahua -> Tucson (2h) day 12/28, Tucson -> San Bernardino? 6h, no. Could Tucson -> Phoenix (1.5h) day 12/29, Phoenix -> San Bernardino (4h) day 12/30, San Bernardino -> LA (1",
+   "content": "| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶→Joshua Tree | 约2小时 | 上午出发，下午游览Joshua Tree；路线以短途观景为主 | Joshua Tree |\n| 12/22 | 周二 | Joshua Tree→Anza-Borrego／Borrego Springs | 约1.5–2小时 | 午后前往Anza-Borrego，游览Borrego Springs及附近沙漠景点 | Borrego Springs |\n| 12/23 | 周三 | Anza-Borrego→Phoenix | 约4小时 | 白天车程，下午在Phoenix休息，不安排长距离徒步 | Phoenix |\n| 12/24 | 周四 | Phoenix→Sedona | 约2小时 | 下午游览Sedona，可选择简短观景点 | Sedona |\n| 12/25 | 周五 | Sedona→Grand Canyon南景区 | 约2小时 | 游览南景区 rim 和简短观景点；冬季优先南景区 | Grand Canyon南景区 |\n| 12/26 | 周六 | Grand Canyon→Petrified Forest→Winslow | 约3–3.5小时 | 游览Petrified Forest，傍晚前往Winslow | Winslow |\n| 12/27 | 周日 | Petrified Forest→Chiricahua | 约4.5–5小时 | 分段短途观景，抵达后稍作休息 | Chiricahua／Willcox |\n| 12/28 | 周一 | Chiricahua→Tucson | 约2小时 | 上午若时间允许简短游览Chiricahua，午后前往Tucson | Tucson |\n| 12/29 | 周二 | Tucson→Phoenix | 约1.5小时 | 短途转移，安排休整和简单市内活动 | Phoenix |\n| 12/30 | 周三 | Phoenix→San Bernardino | 约4–4.5小时 | 全天以转移和休息为主 | San Bernardino |\n| 12/31 | 周四 | San Bernardino→洛杉矶 | 约1小时 | 短途返回， remainder of day free | 洛杉矶 |\n| 01/01 | 周五 | 洛杉矶 | 不需要开车 | 本地休息日，保持每天列出的完整行程 | 洛杉矶 |\n| 01/02 | 周六 | 洛杉矶 | 不需要开车 | 本地休整，准备返程 | 洛杉矶 |\n| 01/03 | 周日 | 洛杉矶→洛杉矶 | 不需要开车 | 本地活动，当天结束行程 | 洛杉矶 |\n\n补充说明：上述按12月21日至1月3日共14天列出；每天驾车均控制在5小时以内。Grand Canyon按冬季可开放的南景区安排，实际抵达时间以当日路况和景区开放情况为准。",
+   "server_usage": {
+    "prompt_tokens": 712,
+    "completion_tokens": 2726,
+    "total_tokens": 3438,
+    "prompt_tokens_details": {
+     "cached_tokens": 704,
+     "prefix_tokens": 704,
+     "state_source": "memory",
+     "lost_state": false,
+     "reuse_end": "prefix_end",
+     "reuse_end_tokens": 704
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2048
+    }
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

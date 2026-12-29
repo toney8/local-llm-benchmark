@@ -1,0 +1,19 @@
+# Runs on its own splash-m1 server, not through oMLX. Start it first:
+#   splash-m1 serve --model local/mistral-5-nano:IQ3_XXS --model-dir <the .gguf file> \
+#     --draft-model <the DFlash2 folder> --port 8001 --max-context 128K --max-concurrent-requests 1
+# This server calls the thinking limit thinking_token_budget and ignores thinking_budget.
+# It has no medium effort and treats medium as high; the 2048-token limit still applies.
+id: nemochonk-nano-iq3xxs
+name: NemoChonk Nano 95B-A7B IQ3_XXS
+order: 10
+role: local
+served_model: "local/mistral-5-nano:IQ3_XXS"
+repo: ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF
+draft: tlwu/NemoChonk-Nano-95B-A7B-DFlash2
+engine: splash-m1 1.9.3-m1-pr217-nano + DFlash2 (GGUF)
+server:
+  kind: openai
+  base_url: http://127.0.0.1:8001/v1
+drop: [thinking_budget]
+overrides:
+  thinking_token_budget: 2048

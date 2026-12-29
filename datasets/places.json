@@ -726,5 +726,13 @@
   "name": "Desert View Watchtower, Bus Loading, Coconino County, Arizona, United States",
   "query": "Desert View Watchtower, Arizona",
   "geocoded_at": "2026-12-17T17:53:17+00:00"
+ },
+ "portal": {
+  "lat": 31.9135924,
+  "lon": -109.1414262,
+  "osm": "node/151930499",
+  "name": "Portal, Cochise County, Arizona, United States",
+  "query": "Portal, Cochise County, Arizona",
+  "geocoded_at": "2026-12-29T20:28:49+00:00"
  }
 }

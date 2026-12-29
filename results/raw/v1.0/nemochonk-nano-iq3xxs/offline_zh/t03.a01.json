@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__nemochonk-nano-iq3xxs__offline_zh__t03__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "nemochonk-nano-iq3xxs",
+  "name": "NemoChonk Nano 95B-A7B IQ3_XXS",
+  "role": "local",
+  "server": {
+   "kind": "openai",
+   "base_url": "http://127.0.0.1:8001/v1",
+   "key_env": null,
+   "keychain": null
+  },
+  "served_model": "local/mistral-5-nano:IQ3_XXS",
+  "engine": "splash-m1 1.9.3-m1-pr217-nano + DFlash2 (GGUF)",
+  "order": 10,
+  "repo": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+  "draft": "tlwu/NemoChonk-Nano-95B-A7B-DFlash2",
+  "omlx_settings": {},
+  "overrides": {
+   "thinking_token_budget": 2048
+  },
+  "drop": [
+   "thinking_budget"
+  ]
+ },
+ "group": "offline_zh",
+ "trial": 3,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "dfd7b98f2341a96ed83ece7ec7d3f7e201d80189c83482995020b95673aeaa18",
+ "tools_offered": [],
+ "generation": {
+  "model": "local/mistral-5-nano:IQ3_XXS",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_token_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "http://127.0.0.1:8001/v1"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-29T19:36:00.792+00:00",
+ "finished_at": "2026-12-29T19:37:30.785+00:00",
+ "agent_duration_s": 89.64203500002623,
+ "model_duration_s": 61.728541624965146,
+ "answer": "下面按“洛杉矶→Joshua Tree→Anza-Borrego→Bakersfield→Las Vegas→Flagstaff→Sedona→Grand Canyon→Petrified Forest→Chiricahua→洛杉矶”安排；过境城市只作住宿和驱车休息，每天车程均控制在5小时以内。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶→Joshua Tree | 2.5—3小时 | 下午前往Joshua Tree，只游览附近入口及短距离观景点，避免长时间徒步 | Joshua Tree/Twentynine Palms |\n| 12/22 | 周二 | Joshua Tree→Anza-Borrego | 2—2.5小时 | 早上继续游览Joshua Tree，随后前往Borrego Springs，下午短途看沙漠景色 | Borrego Springs |\n| 12/23 | 周三 | Anza-Borrego→Indio | 2—2.5小时 | 上午在Borrego Springs稍作游览，午后前往Indio，安排轻松休整 | Indio |\n| 12/24 | 周四 | Indio→Bakersfield | 2—2.5小时 | 白天休息，下午驱车前往Bakersfield，不必安排长距离徒步 | Bakersfield |\n| 12/25 | 周五 | Bakersfield→Las Vegas | 4—4.5小时 | 早上出发，沿途少量休息后抵达Las Vegas；仅安排简短观光或休整 | Las Vegas |\n| 12/26 | 周六 | Las Vegas→Flagstaff | 4—4.5小时 | 早上出发，下午抵达Flagstaff，在老城区附近短途散步 | Flagstaff |\n| 12/27 | 周日 | Flagstaff→Sedona | 1—1.5小时 | 上午前往Sedona，下午游览附近观景点和市区，不安排长距离步道 | Sedona |\n| 12/28 | 周一 | Sedona→Grand Canyon | 1.5—2小时 | 早上出发，下午到达Grand Canyon南缘，只选几个 convenient 观景点 | Grand Canyon South Rim |\n| 12/29 | 周二 | Grand Canyon→Petrified Forest | 3—3.5小时 | 上午在Grand Canyon稍作游览，午后前往Petrified Forest，短途看化石林景色 | Petrified Forest/Winslow |\n| 12/30 | 周三 | Petrified Forest→Tucson | 3—3.5小时 | 上午继续短途游览，随后前往Tucson并充分休息 | Tucson |\n| 12/31 | 周四 | Tucson→Chiricahua | 2—2.5小时 | 早上出发，下午抵达Chiricahua，仅安排短距离观景或步道 | Chiricahua附近/Willcox |\n| 2027/01/01 | 周五 | Chiricahua→Blythe | 4—4.5小时 | 早上出发，途中休息后前往Blythe，避免当日长途返程 | Blythe |\n| 2027/01/02 | 周六 | Blythe→Bakersfield | 3.5—4小时 | 白天在Blythe附近稍作休整，随后前往Bakersfield | Bakersfield |\n| 2027/01/03 | 周日 | Bakersfield→洛杉矶 | 2—2.5小时 | 早上返程，午后回到洛杉矶，结束旅行 | 洛杉矶 |\n\n注：车程为无交通拥堵时的粗略估计；实际应按天气、路况和老人小孩的休息需求预留时间。Grand Canyon与Chiricahua若遇雪或道路关闭，需临时调整。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-29T19:36:25.004+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.16665041586384177,
+   "first_content_s": 42.93834966584109,
+   "total_s": 61.728541624965146,
+   "prompt_tokens": 712,
+   "output_tokens": 2948,
+   "cached_tokens": 704,
+   "reasoning_tokens": 2048,
+   "output_tokens_per_s": 47.88676796797574,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "I need respond Chinese, complete daily itinerary from Dec21 2026 Monday? Should verify weekdays. User says no search, don't write files. Should plan route satisfying constraints: start LA Mon Dec21 2026, return by Jan3 2027 Sunday. Elderly/kids, daily driving <=5h. Places Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua, order choose, final LA. Table one row/day, columns date weekday route approximate drive major activities lodging. Every day 12/21 through return date no omissions. Should carefully calculate dates weekdays and route distances/times realistic. Should have no web/search. I can use knowledge and arithmetic. Should design feasible 14 days Dec21-Jan3 inclusive = 14 days. Should include all destinations and perhaps sightseeing. Should route order optimize: LA -> Joshua Tree -> Anza-Borrego -> then huge north? Could go Joshua Tree -> Anza-Borrego -> return? Should get to Sedona/Grand Canyon etc. Logical loop: LA to Joshua Tree (2h), Joshua Tree to Anza-Borrego (1.5-2h), Anza-Borrego to Sedona (~6h) too long. Should intermediate overnight e.g. Palm Springs? Anza-Borrego to Phoenix 5h? I'll estimate: Borrego Springs to Phoenix via I-8/I-10/CA-78? Actually Borrego to Phoenix ~400 mi, 6h. Could break in Indio/Imperial? Should route to north eventually. Perhaps order LA -> Anza-Borrego -> Joshua Tree -> then drive north in stages to Sedona -> Grand Canyon -> Petrified Forest -> Chiricahua -> LA. Should have all legs <=5h, can have multiple short legs. Start Joshua Tree first close, Anza-Borrego second close, then head north via Palm Springs/Indio and Bakersfield? But route to Sedona via Phoenix. I'll map.\n\nOption:\n12/21 LA -> Joshua Tree, 2.5h, lodge Twentynine Palms/Joshua Tree.\n12/22 Joshua Tree -> Anza-Borrego, 1.5-2h, Borrego Springs.\n12/23 Anza-Borrego -> Indio/Palm Springs, 1.5-2h? Borrego to Indio 100 mi ~2h. sightseeing perhaps rest, drive to Bakersfield? Should progress toward north. Could go Anza-Borrego -> Bakersfield ~4.5h? Borrego Springs to Bakersfield: via CA-78 to San Diego? No. From Borrego to Julian CA-76 to CA-79? Better route Borrego -> San Diego? Should understand roads. Borrego Springs at CA-78. To Bakersfield likely via CA-78 east to I-8? I'll calculate typical: Borrego Springs to Los Angeles 95 mi 1h50 via CA-78 to San Diego? Actually Borrego to LA: CA-78 west to CA-76? Google route often Borrego Springs -> Julian -> Escondido -> I-15 north -> LA, 130 mi 2h30. Borrego to Palm Springs: CA-78 east to I-8? Borrego to Palm Springs via CA-78 to CA-111? Hmm Borrego is in Anza valley, CA-78 runs from San Diego through Julian, then east through Borrego, then to Ocotillo, then I-8 near? CA-78 ends at I-8? It continues to Imperial? I'll recall California State Route 78: from I-15 in Escondido to I-8 near? It runs east to Borrego Springs, then to Ocotillo, ends at I-8. From Ocotillo, I-8 east to El Centro, then CA-? To Palm Springs via CA-111? Or I-8 to I-10 at? Could take CA-78 east to I-8, I-8 east to I-10? I-8 and I-10 don't directly connect until near? I-8 runs San Diego-El Centro-Yuma. I-10 runs LA-Palm Springs-Blythe. Connect via CA-111 from Mecca to Indio? From Borrego to Indio perhaps CA-78 to Ocotillo, I-8 to? CA-86? Hmm.\n\nAlternative order could start Anza-Borrego then Joshua Tree, and after Joshua Tree go north via Bakersfield. Joshua Tree to Bakersfield ~4.5-5h (280 mi) via CA-62? Joshua Tree to Bakersfield 260 mi 4h30. Good. Then Bakersfield to Sedona ~5.5h (370 mi) too long. Break at Barstow or Ridgecrest? Should get to Phoenix/Sedona in stages.\n\nCould do:\nDec21 LA -> Joshua Tree 2.5h\nDec22 Joshua Tree -> Anza-Borrego 2h\nDec23 Anza-Borrego -> Palm Springs/Indio 2h (rest, perhaps drive)\nDec24 Indio/Palm Springs -> Bakersfield 2h (140 mi)\nDec25 Bakersfield -> Barstow 2h (130 mi) or Las Vegas? Bakersfield to Las Vegas ~4.5h (290 mi), could direct. Then Las Vegas -> Sedona 4.5h (300 mi) via I-15/I-40? Las Vegas to Sedona ~5h? 315 mi 5h. Should break at Flagstaff? Las Vegas to Flagstaff 4h (280 mi), Flagstaff to Sedona 1h. Could:\nDec25 Bakersfield -> Las Vegas 4.5h\nDec26 Las Vegas -> Flagstaff 4h\nDec27 Flagstaff -> Sedona 1h, visit Sedona\nDec28 Sedona -> Grand Canyon South Rim 1.5h, visit\nDec29 Grand Canyon -> Petrified Forest 3h (via I-40, 180 mi? GC to Petrified Forest ~3h), visit\nDec30 Petrified Forest -> Chiricahua 5h? Petrified Forest to Chiricahua National Monument ~4.5-5h (300 mi) via Tucson. Should check. Petrified Forest (northeast AZ near Winslow) to Chiricahua (SE AZ near Willcox) ~290 mi, 4h45. Could be 5h. To be safe split at Tucson: Dec30 Petrified Forest -> Tucson 3h, Dec31 Tucson -> Chiricahua 2h, visit. Then Jan1 Chiricahua -> Las Cruces? 3.5h? Jan2 Las Cruces -> Bakersfield? 7h no. Should return LA by Jan3 with <=5h/day. Chiricahua to LA ~6.5h (450 mi), need break at e.g. Blythe/Palm Springs or Bakersfield. Jan1 Chiricahua -> Blythe ~3.5h (220 mi), Jan2 Blythe -> Bakersfield ~4.5h (280 mi) or Palm Springs 1.5h, Jan3 Bakersfield -> LA 2h. Or Jan1 Chiricahua -> Palm Springs 4.5h (320 mi) via I-10, Jan2 Palm Springs -> Bakersfield 2h, Jan3 Bakersfield -> LA 2h. Could reduce days.\n\nI'll count:\n21 Joshua Tree\n22 Anza-Borrego\n23 Anza-Borrego -> Indio/Palm Springs\n24 Palm Springs -> Bakersfield\n25 Bakersfield -> Las Vegas\n26 Las Vegas -> Flagstaff\n27 Flagstaff -> Sedona\n28 Sedona -> Grand Canyon\n29 Grand Canyon -> Petrified Forest\n30 Petrified Forest -> Tucson\n31 Tucson -> Chiricahua\nJan1 Chiricahua -> Palm Springs (4.5h? Actually Chiricahua to Palm Springs 340 mi 5h15 perhaps too long)\nJan2 Palm Springs -> Bakersfield\nJan3 Bakersfield -> LA\nWorks if Chiricahua->Palm Springs <=5h? Should estimate. Chiricahua National Monument to Palm Springs: willcox to Tucson 65 mi 1h, Tucson to Blythe 260 mi 4h, Blythe to Palm Springs 90 mi 1.5h = 415 mi 6.5h. Wait distance: Chiricahua to Tucson ~75 mi, Tucson to Palm Springs ~340 mi = 415 mi, 6h30. So too long. Should split at Blythe or Yuma. Chiricahua -> Blythe: Willcox to Blythe via I-10 ~220 mi, 3h20 plus monument to Willcox 1h = 4h20. Good. Jan1 Chiricahua -> Blythe 4h. Jan2 Blythe -> Bakersfield: Blythe to Bakersfield via I-10/CA-58? 300 mi? Blythe to Palm Springs 90, Palm Springs to Bakersfield 140 =230 mi 3h30. Good. Jan3 Bakersfield -> LA 2h. All <=5.\n\nBut total 14 days. Should have every day with meaningful arrangements, rest for elderly/kids. Could perhaps skip extra days? I have exactly 14 days, need fill. Make sure weekdays:\n2026 Dec21 Monday given.\nDec22 Tuesday\nDec23 Wednesday\nDec24 Thursday",
+   "content": "下面按“洛杉矶→Joshua Tree→Anza-Borrego→Bakersfield→Las Vegas→Flagstaff→Sedona→Grand Canyon→Petrified Forest→Chiricahua→洛杉矶”安排；过境城市只作住宿和驱车休息，每天车程均控制在5小时以内。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶→Joshua Tree | 2.5—3小时 | 下午前往Joshua Tree，只游览附近入口及短距离观景点，避免长时间徒步 | Joshua Tree/Twentynine Palms |\n| 12/22 | 周二 | Joshua Tree→Anza-Borrego | 2—2.5小时 | 早上继续游览Joshua Tree，随后前往Borrego Springs，下午短途看沙漠景色 | Borrego Springs |\n| 12/23 | 周三 | Anza-Borrego→Indio | 2—2.5小时 | 上午在Borrego Springs稍作游览，午后前往Indio，安排轻松休整 | Indio |\n| 12/24 | 周四 | Indio→Bakersfield | 2—2.5小时 | 白天休息，下午驱车前往Bakersfield，不必安排长距离徒步 | Bakersfield |\n| 12/25 | 周五 | Bakersfield→Las Vegas | 4—4.5小时 | 早上出发，沿途少量休息后抵达Las Vegas；仅安排简短观光或休整 | Las Vegas |\n| 12/26 | 周六 | Las Vegas→Flagstaff | 4—4.5小时 | 早上出发，下午抵达Flagstaff，在老城区附近短途散步 | Flagstaff |\n| 12/27 | 周日 | Flagstaff→Sedona | 1—1.5小时 | 上午前往Sedona，下午游览附近观景点和市区，不安排长距离步道 | Sedona |\n| 12/28 | 周一 | Sedona→Grand Canyon | 1.5—2小时 | 早上出发，下午到达Grand Canyon南缘，只选几个 convenient 观景点 | Grand Canyon South Rim |\n| 12/29 | 周二 | Grand Canyon→Petrified Forest | 3—3.5小时 | 上午在Grand Canyon稍作游览，午后前往Petrified Forest，短途看化石林景色 | Petrified Forest/Winslow |\n| 12/30 | 周三 | Petrified Forest→Tucson | 3—3.5小时 | 上午继续短途游览，随后前往Tucson并充分休息 | Tucson |\n| 12/31 | 周四 | Tucson→Chiricahua | 2—2.5小时 | 早上出发，下午抵达Chiricahua，仅安排短距离观景或步道 | Chiricahua附近/Willcox |\n| 2027/01/01 | 周五 | Chiricahua→Blythe | 4—4.5小时 | 早上出发，途中休息后前往Blythe，避免当日长途返程 | Blythe |\n| 2027/01/02 | 周六 | Blythe→Bakersfield | 3.5—4小时 | 白天在Blythe附近稍作休整，随后前往Bakersfield | Bakersfield |\n| 2027/01/03 | 周日 | Bakersfield→洛杉矶 | 2—2.5小时 | 早上返程，午后回到洛杉矶，结束旅行 | 洛杉矶 |\n\n注：车程为无交通拥堵时的粗略估计；实际应按天气、路况和老人小孩的休息需求预留时间。Grand Canyon与Chiricahua若遇雪或道路关闭，需临时调整。",
+   "server_usage": {
+    "prompt_tokens": 712,
+    "completion_tokens": 2948,
+    "total_tokens": 3660,
+    "prompt_tokens_details": {
+     "cached_tokens": 704,
+     "prefix_tokens": 704,
+     "state_source": "memory",
+     "lost_state": false,
+     "reuse_end": "prefix_end",
+     "reuse_end_tokens": 704
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2048
+    }
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

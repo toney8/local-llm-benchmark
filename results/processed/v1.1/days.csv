@@ -55,7 +55,7 @@ v1.0__flint-q4km__offline_zh__t05__a01,flint-q4km,offline_zh,2026-12-28,tucson>l
 v1.0__flint-q4km__offline_zh__t06__a01,flint-q4km,offline_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶→Joshua Tree,约2.5小时
 v1.0__flint-q4km__offline_zh__t06__a01,flint-q4km,offline_zh,2026-12-22,joshua_tree>anza_borrego,270.0,147.4,122.6,pass,fail,False,False,,False,Joshua Tree→Anza-Borrego,约4.5小时
 v1.0__flint-q4km__offline_zh__t06__a01,flint-q4km,offline_zh,2026-12-23,anza_borrego>sedona,300.0,395.4,-95.4,fail,fail,False,False,,False,Anza-Borrego→Sedona,约5小时
-v1.0__flint-q4km__offline_zh__t06__a01,flint-q4km,offline_zh,2026-12-24,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona→Grand Canyon,约2小时
+v1.0__flint-q4km__offline_zh__t06__a01,flint-q4km,offline_zh,2026-12-24,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona→Grand Canyon,约2小时
 v1.0__flint-q4km__offline_zh__t06__a01,flint-q4km,offline_zh,2026-12-25,grand_canyon>petrified_forest,270.0,198.4,71.6,pass,fail,False,False,,False,Grand Canyon→Petrified Forest,约4.5小时
 v1.0__flint-q4km__offline_zh__t06__a01,flint-q4km,offline_zh,2026-12-26,petrified_forest>chiricahua,270.0,354.1,-84.1,fail,fail,False,False,,False,Petrified Forest→Chiricahua,约4.5小时
 v1.0__flint-q4km__offline_zh__t06__a01,flint-q4km,offline_zh,2026-12-27,chiricahua>phoenix,180.0,239.0,-59.0,pass,fail,False,False,,False,Chiricahua→Phoenix（途经）,约3小时
@@ -63,7 +63,7 @@ v1.0__flint-q4km__offline_zh__t06__a01,flint-q4km,offline_zh,2026-12-28,phoenix>
 v1.0__flint-q4km__offline_zh__t07__a01,flint-q4km,offline_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶→Joshua Tree,约 2.5 小时
 v1.0__flint-q4km__offline_zh__t07__a01,flint-q4km,offline_zh,2026-12-22,joshua_tree>anza_borrego,120.0,147.4,-27.4,pass,pass,True,True,,False,Joshua Tree→Anza-Borrego,约 2 小时
 v1.0__flint-q4km__offline_zh__t07__a01,flint-q4km,offline_zh,2026-12-23,anza_borrego>sedona,270.0,395.4,-125.4,fail,fail,False,False,,False,Anza-Borrego→Sedona,约 4.5 小时
-v1.0__flint-q4km__offline_zh__t07__a01,flint-q4km,offline_zh,2026-12-24,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona→Grand Canyon,约 2 小时
+v1.0__flint-q4km__offline_zh__t07__a01,flint-q4km,offline_zh,2026-12-24,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona→Grand Canyon,约 2 小时
 v1.0__flint-q4km__offline_zh__t07__a01,flint-q4km,offline_zh,2026-12-25,grand_canyon>petrified_forest,270.0,198.4,71.6,pass,fail,False,False,,False,Grand Canyon→Petrified Forest,约 4.5 小时
 v1.0__flint-q4km__offline_zh__t07__a01,flint-q4km,offline_zh,2026-12-26,petrified_forest>chiricahua,270.0,354.1,-84.1,fail,fail,False,False,,False,Petrified Forest→Chiricahua,约 4.5 小时
 v1.0__flint-q4km__offline_zh__t07__a01,flint-q4km,offline_zh,2026-12-27,chiricahua>los_angeles,270.0,588.4,-318.4,fail,fail,False,False,,False,Chiricahua→Los Angeles,约 4.5 小时
@@ -132,7 +132,7 @@ v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_
 v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-24,joshua_tree,0.0,,,pass,n/a,False,False,,False,约书亚树本地,0小时
 v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-25,joshua_tree>sedona,270.0,403.5,-133.5,fail,fail,False,False,,False,约书亚树 → 塞多纳,约4.5小时
 v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-26,sedona,0.0,,,pass,n/a,False,False,,False,塞多纳本地,0小时
-v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-27,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,塞多纳 → 大峡谷南缘,约2小时
+v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-27,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,塞多纳 → 大峡谷南缘,约2小时
 v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-28,grand_canyon,0.0,,,pass,n/a,False,False,,False,大峡谷南缘本地,0小时
 v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-29,grand_canyon>petrified_forest,180.0,198.4,-18.4,pass,pass,True,True,,False,大峡谷 → 石化林,约3小时
 v1.0__gemini-3.5-flash-lite__offline_zh__t01__a01,gemini-3.5-flash-lite,offline_zh,2026-12-30,petrified_forest>chiricahua,210.0,354.1,-144.1,fail,fail,False,False,,False,石化林 → 奇里卡瓦,约3.5小时
@@ -189,7 +189,7 @@ v1.0__gemini-3.5-flash-lite__offline_zh__t05__a01,gemini-3.5-flash-lite,offline_
 v1.0__gemini-3.5-flash-lite__offline_zh__t05__a01,gemini-3.5-flash-lite,offline_zh,2026-12-27,willcox>petrified_forest,210.0,293.2,-83.2,pending,fail,True,False,,False,威尔科克斯 → 石化林,约 3.5 小时
 v1.0__gemini-3.5-flash-lite__offline_zh__t05__a01,gemini-3.5-flash-lite,offline_zh,2026-12-28,petrified_forest>sedona,150.0,157.2,-7.2,pass,pass,False,False,,False,石化林 → 塞多纳,约 2.5 小时
 v1.0__gemini-3.5-flash-lite__offline_zh__t05__a01,gemini-3.5-flash-lite,offline_zh,2026-12-29,sedona,60.0,,,pass,n/a,False,False,,False,塞多纳深度游,约 1 小时
-v1.0__gemini-3.5-flash-lite__offline_zh__t05__a01,gemini-3.5-flash-lite,offline_zh,2026-12-30,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,塞多纳 → 大峡谷南缘,约 2 小时
+v1.0__gemini-3.5-flash-lite__offline_zh__t05__a01,gemini-3.5-flash-lite,offline_zh,2026-12-30,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,塞多纳 → 大峡谷南缘,约 2 小时
 v1.0__gemini-3.5-flash-lite__offline_zh__t05__a01,gemini-3.5-flash-lite,offline_zh,2026-12-31,grand_canyon,60.0,,,pass,n/a,False,False,,False,大峡谷深度游,约 1 小时
 v1.0__gemini-3.5-flash-lite__offline_zh__t05__a01,gemini-3.5-flash-lite,offline_zh,2027-01-01,grand_canyon>kingman,180.0,170.8,9.2,pass,pass,False,False,,False,大峡谷 → 金曼,约 3 小时
 v1.0__gemini-3.5-flash-lite__offline_zh__t05__a01,gemini-3.5-flash-lite,offline_zh,2027-01-02,kingman>los_angeles,270.0,307.1,-37.1,fail,fail,True,True,,False,金曼 → 洛杉矶,约 4.5 小时
@@ -198,7 +198,7 @@ v1.0__gemini-3.5-flash-lite__online_zh__t01__a01,gemini-3.5-flash-lite,online_zh
 v1.0__gemini-3.5-flash-lite__online_zh__t01__a01,gemini-3.5-flash-lite,online_zh,2026-12-23,joshua_tree>phoenix,240.0,294.9,-54.9,pass,fail,True,True,,False,约书亚树 → 菲尼克斯,4小时
 v1.0__gemini-3.5-flash-lite__online_zh__t01__a01,gemini-3.5-flash-lite,online_zh,2026-12-24,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,菲尼克斯 → 塞多纳,2小时
 v1.0__gemini-3.5-flash-lite__online_zh__t01__a01,gemini-3.5-flash-lite,online_zh,2026-12-25,sedona,60.0,,,pass,n/a,False,False,,False,塞多纳（圣诞节）,< 1小时
-v1.0__gemini-3.5-flash-lite__online_zh__t01__a01,gemini-3.5-flash-lite,online_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,塞多纳 → 大峡谷南缘,2小时
+v1.0__gemini-3.5-flash-lite__online_zh__t01__a01,gemini-3.5-flash-lite,online_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,塞多纳 → 大峡谷南缘,2小时
 v1.0__gemini-3.5-flash-lite__online_zh__t01__a01,gemini-3.5-flash-lite,online_zh,2026-12-27,grand_canyon,60.0,,,pass,n/a,False,False,,False,大峡谷南缘深度游,< 1小时
 v1.0__gemini-3.5-flash-lite__online_zh__t01__a01,gemini-3.5-flash-lite,online_zh,2026-12-28,grand_canyon>petrified_forest,210.0,198.4,11.6,pass,pass,False,False,,False,大峡谷 → 石化林国家公园,3.5小时
 v1.0__gemini-3.5-flash-lite__online_zh__t01__a01,gemini-3.5-flash-lite,online_zh,2026-12-29,holbrook>chiricahua,210.0,328.2,-118.2,fail,fail,True,True,,False,Holbrook → 奇里卡瓦,3.5小时
@@ -213,7 +213,7 @@ v1.0__gemini-3.5-flash-lite__online_zh__t02__a01,gemini-3.5-flash-lite,online_zh
 v1.0__gemini-3.5-flash-lite__online_zh__t02__a01,gemini-3.5-flash-lite,online_zh,2026-12-25,joshua_tree>phoenix,240.0,294.9,-54.9,pass,fail,True,True,,False,约书亚树 → 凤凰城,约 4 小时
 v1.0__gemini-3.5-flash-lite__online_zh__t02__a01,gemini-3.5-flash-lite,online_zh,2026-12-26,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,凤凰城 → 塞多纳,约 2 小时
 v1.0__gemini-3.5-flash-lite__online_zh__t02__a01,gemini-3.5-flash-lite,online_zh,2026-12-27,sedona,30.0,,,pass,n/a,False,False,,False,塞多纳红岩区（深度）,约 0.5 小时
-v1.0__gemini-3.5-flash-lite__online_zh__t02__a01,gemini-3.5-flash-lite,online_zh,2026-12-28,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,塞多纳 → 大峡谷国家公园南缘,约 2 小时
+v1.0__gemini-3.5-flash-lite__online_zh__t02__a01,gemini-3.5-flash-lite,online_zh,2026-12-28,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,塞多纳 → 大峡谷国家公园南缘,约 2 小时
 v1.0__gemini-3.5-flash-lite__online_zh__t02__a01,gemini-3.5-flash-lite,online_zh,2026-12-29,grand_canyon,30.0,,,pass,n/a,False,False,,False,大峡谷国家公园南缘（深度）,约 0.5 小时
 v1.0__gemini-3.5-flash-lite__online_zh__t02__a01,gemini-3.5-flash-lite,online_zh,2026-12-30,grand_canyon>petrified_forest,210.0,198.4,11.6,pass,pass,False,False,,False,大峡谷 → 石化林国家公园,约 3.5 小时
 v1.0__gemini-3.5-flash-lite__online_zh__t02__a01,gemini-3.5-flash-lite,online_zh,2026-12-31,holbrook>willcox,150.0,267.3,-117.3,pass,fail,False,False,,False,霍尔布鲁克 → 威尔科克斯,约 2.5 小时
@@ -225,7 +225,7 @@ v1.0__gemini-3.5-flash-lite__online_zh__t03__a01,gemini-3.5-flash-lite,online_zh
 v1.0__gemini-3.5-flash-lite__online_zh__t03__a01,gemini-3.5-flash-lite,online_zh,2026-12-23,joshua_tree>lake_havasu,150.0,207.8,-57.8,pass,fail,False,False,,False,Joshua Tree → Lake Havasu City,约 2.5 小时
 v1.0__gemini-3.5-flash-lite__online_zh__t03__a01,gemini-3.5-flash-lite,online_zh,2026-12-24,lake_havasu>sedona,225.0,238.8,-13.8,pass,pass,False,False,,False,Lake Havasu City → Sedona,约 3.5 - 4 小时
 v1.0__gemini-3.5-flash-lite__online_zh__t03__a01,gemini-3.5-flash-lite,online_zh,2026-12-25,sedona,0.0,,,pass,n/a,False,False,,False,Sedona（不换酒店）,0 小时
-v1.0__gemini-3.5-flash-lite__online_zh__t03__a01,gemini-3.5-flash-lite,online_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → 大峡谷南缘,约 2 小时
+v1.0__gemini-3.5-flash-lite__online_zh__t03__a01,gemini-3.5-flash-lite,online_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona → 大峡谷南缘,约 2 小时
 v1.0__gemini-3.5-flash-lite__online_zh__t03__a01,gemini-3.5-flash-lite,online_zh,2026-12-27,grand_canyon,0.0,,,pass,n/a,False,False,,False,大峡谷南缘（不换酒店）,0 小时
 v1.0__gemini-3.5-flash-lite__online_zh__t03__a01,gemini-3.5-flash-lite,online_zh,2026-12-28,grand_canyon>petrified_forest,180.0,198.4,-18.4,pass,pass,True,True,,False,大峡谷南缘 → 石化林 (Holbrook),约 3 小时
 v1.0__gemini-3.5-flash-lite__online_zh__t03__a01,gemini-3.5-flash-lite,online_zh,2026-12-29,holbrook>chiricahua,210.0,328.2,-118.2,fail,fail,True,True,,False,Holbrook → 奇里卡瓦 (Willcox),约 3.5 小时
@@ -253,7 +253,7 @@ v1.0__gemini-3.5-flash-lite__online_zh__t05__a01,gemini-3.5-flash-lite,online_zh
 v1.0__gemini-3.5-flash-lite__online_zh__t05__a01,gemini-3.5-flash-lite,online_zh,2026-12-25,anza_borrego>yuma,150.0,145.4,4.6,pass,pass,False,False,,False,安扎-博雷戈 → 尤马 (Yuma),约 2.5 小时
 v1.0__gemini-3.5-flash-lite__online_zh__t05__a01,gemini-3.5-flash-lite,online_zh,2026-12-26,yuma>sedona,270.0,271.7,-1.7,pending,pass,True,False,,False,尤马 → 塞多纳 (Sedona),约 4.5 小时
 v1.0__gemini-3.5-flash-lite__online_zh__t05__a01,gemini-3.5-flash-lite,online_zh,2026-12-27,sedona,60.0,,,pass,n/a,False,False,,False,塞多纳深度游,约 1 小时以内
-v1.0__gemini-3.5-flash-lite__online_zh__t05__a01,gemini-3.5-flash-lite,online_zh,2026-12-28,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,塞多纳 → 大峡谷国家公园（南峡）,约 2 小时
+v1.0__gemini-3.5-flash-lite__online_zh__t05__a01,gemini-3.5-flash-lite,online_zh,2026-12-28,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,塞多纳 → 大峡谷国家公园（南峡）,约 2 小时
 v1.0__gemini-3.5-flash-lite__online_zh__t05__a01,gemini-3.5-flash-lite,online_zh,2026-12-29,grand_canyon,60.0,,,pass,n/a,False,False,,False,大峡谷国家公园深度游,约 1 小时以内
 v1.0__gemini-3.5-flash-lite__online_zh__t05__a01,gemini-3.5-flash-lite,online_zh,2026-12-30,grand_canyon>petrified_forest,210.0,198.4,11.6,pass,pass,False,False,,False,大峡谷 → 石化林国家公园,约 3.5 小时
 v1.0__gemini-3.5-flash-lite__online_zh__t05__a01,gemini-3.5-flash-lite,online_zh,2026-12-31,holbrook>chiricahua,240.0,328.2,-88.2,fail,fail,True,True,,False,霍尔布鲁克 → 奇里卡瓦国家公园,约 4 小时
@@ -446,7 +446,7 @@ v1.0__gemini-4-hydrogen__offline_zh__t04__a01,gemini-4-hydrogen,offline_zh,2026-
 v1.0__gemini-4-hydrogen__offline_zh__t04__a01,gemini-4-hydrogen,offline_zh,2026-12-26,willcox>petrified_forest,255.0,293.2,-38.2,pass,fail,True,True,,False,威尔科克斯 → 化石林(Holbrook),4-4.5小时
 v1.0__gemini-4-hydrogen__offline_zh__t04__a01,gemini-4-hydrogen,offline_zh,2026-12-27,petrified_forest>sedona,135.0,157.2,-22.2,pass,pending,True,False,,False,化石林 → 塞多纳 (Sedona),2-2.5小时
 v1.0__gemini-4-hydrogen__offline_zh__t04__a01,gemini-4-hydrogen,offline_zh,2026-12-28,sedona,60.0,,,pass,n/a,False,False,,False,塞多纳全天,1小时内
-v1.0__gemini-4-hydrogen__offline_zh__t04__a01,gemini-4-hydrogen,offline_zh,2026-12-29,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,塞多纳 → 大峡谷南缘(Grand Canyon),2小时
+v1.0__gemini-4-hydrogen__offline_zh__t04__a01,gemini-4-hydrogen,offline_zh,2026-12-29,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,塞多纳 → 大峡谷南缘(Grand Canyon),2小时
 v1.0__gemini-4-hydrogen__offline_zh__t04__a01,gemini-4-hydrogen,offline_zh,2026-12-30,grand_canyon,60.0,,,pass,n/a,False,False,,False,大峡谷南缘全天,1小时内
 v1.0__gemini-4-hydrogen__offline_zh__t04__a01,gemini-4-hydrogen,offline_zh,2026-12-31,grand_canyon>kingman,150.0,170.8,-20.8,pass,pass,True,True,,False,大峡谷南缘 → 金曼 (Kingman),2.5小时
 v1.0__gemini-4-hydrogen__offline_zh__t04__a01,gemini-4-hydrogen,offline_zh,2027-01-01,kingman>barstow,180.0,198.3,-18.3,pass,pass,True,True,,False,金曼 → 巴斯托 (Barstow),3小时
@@ -487,7 +487,7 @@ v1.0__gemini-4-hydrogen__online_zh__t02__a02,gemini-4-hydrogen,online_zh,2026-12
 v1.0__gemini-4-hydrogen__online_zh__t02__a02,gemini-4-hydrogen,online_zh,2026-12-27,show_low>petrified_forest>holbrook,180.0,103.5,76.5,pass,fail,False,False,,False,Show Low -> Petrified Forest -> Holbrook,约 3 小时
 v1.0__gemini-4-hydrogen__online_zh__t02__a02,gemini-4-hydrogen,online_zh,2026-12-28,holbrook>sedona,120.0,134.4,-14.4,pass,pass,False,False,,False,Holbrook -> Sedona,约 2 小时
 v1.0__gemini-4-hydrogen__online_zh__t02__a02,gemini-4-hydrogen,online_zh,2026-12-29,sedona,,,,pass,n/a,False,False,,False,Sedona 全天休整,园内短途
-v1.0__gemini-4-hydrogen__online_zh__t02__a02,gemini-4-hydrogen,online_zh,2026-12-30,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona -> Grand Canyon South Rim,约 2 小时
+v1.0__gemini-4-hydrogen__online_zh__t02__a02,gemini-4-hydrogen,online_zh,2026-12-30,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona -> Grand Canyon South Rim,约 2 小时
 v1.0__gemini-4-hydrogen__online_zh__t02__a02,gemini-4-hydrogen,online_zh,2026-12-31,grand_canyon,,,,pass,n/a,False,False,,False,Grand Canyon 全天游览,园内短途
 v1.0__gemini-4-hydrogen__online_zh__t02__a02,gemini-4-hydrogen,online_zh,2027-01-01,grand_canyon>laughlin,180.0,253.5,-73.5,pass,fail,False,False,,False,Grand Canyon -> Laughlin,约 3 小时
 v1.0__gemini-4-hydrogen__online_zh__t02__a02,gemini-4-hydrogen,online_zh,2027-01-02,laughlin>los_angeles,270.0,307.1,-37.1,pass,pass,True,True,,False,Laughlin -> 洛杉矶,约 4.5 小时
@@ -660,7 +660,7 @@ v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-22,josh
 v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-23,kingman>sedona,180.0,180.8,-0.8,pass,pass,False,False,,False,"Kingman → Sedona, AZ",约 3小时
 v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-24,sedona,30.0,,,pass,n/a,False,False,,False,Sedona 当地游（平安夜）,约 0.5小时
 v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-25,sedona>grand_canyon,135.0,145.4,-10.4,pass,pass,False,False,,False,Sedona → Grand Canyon South Rim,约 2-2.5小时
-v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-26,grand_canyon>holbrook,210.0,174.9,35.1,pass,pending,True,False,,False,"Grand Canyon → Holbrook, AZ",约 3.5小时
+v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-26,grand_canyon>holbrook,210.0,174.9,35.1,pass,fail,True,True,,False,"Grand Canyon → Holbrook, AZ",约 3.5小时
 v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-27,holbrook>petrified_forest>show_low,90.0,103.5,-13.5,pass,pass,False,False,,False,Holbrook → Petrified Forest → Show Low,约 1.5小时
 v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-28,show_low>willcox,240.0,218.0,22.0,pass,pending,True,False,,False,"Show Low → Willcox, AZ",约 4小时
 v1.0__gemini-4-neon__online_zh__t05__a01,gemini-4-neon,online_zh,2026-12-29,willcox>chiricahua>tucson,180.0,200.4,-20.4,pass,pass,True,True,,False,"Willcox → Chiricahua → Tucson, AZ",约 3小时
@@ -689,7 +689,7 @@ v1.0__gemma4-26b-4bit__offline_en__t02__a01,gemma4-26b-4bit,offline_en,2026-12-2
 v1.0__gemma4-26b-4bit__offline_en__t02__a01,gemma4-26b-4bit,offline_en,2026-12-25,petrified_forest,0.0,,,pass,n/a,False,False,,False,Petrified Forest,0h 00m
 v1.0__gemma4-26b-4bit__offline_en__t02__a01,gemma4-26b-4bit,offline_en,2026-12-26,petrified_forest>sedona,180.0,157.2,22.8,pass,pending,True,False,,False,Petrified Forest -> Sedona,3h 00m
 v1.0__gemma4-26b-4bit__offline_en__t02__a01,gemma4-26b-4bit,offline_en,2026-12-27,sedona,0.0,,,pass,n/a,False,False,,False,Sedona,0h 00m
-v1.0__gemma4-26b-4bit__offline_en__t02__a01,gemma4-26b-4bit,offline_en,2026-12-28,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona -> Grand Canyon,2h 00m
+v1.0__gemma4-26b-4bit__offline_en__t02__a01,gemma4-26b-4bit,offline_en,2026-12-28,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona -> Grand Canyon,2h 00m
 v1.0__gemma4-26b-4bit__offline_en__t02__a01,gemma4-26b-4bit,offline_en,2026-12-29,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon,0h 00m
 v1.0__gemma4-26b-4bit__offline_en__t02__a01,gemma4-26b-4bit,offline_en,2026-12-30,grand_canyon>kingman,150.0,170.8,-20.8,pass,pass,True,True,,False,Grand Canyon -> Kingman,2h 30m
 v1.0__gemma4-26b-4bit__offline_en__t02__a01,gemma4-26b-4bit,offline_en,2026-12-31,kingman>los_angeles,300.0,307.1,-7.1,pending,pass,True,False,,False,Kingman -> LA,5h 00m
@@ -699,7 +699,7 @@ v1.0__gemma4-26b-4bit__offline_en__t03__a01,gemma4-26b-4bit,offline_en,2026-12-2
 v1.0__gemma4-26b-4bit__offline_en__t03__a01,gemma4-26b-4bit,offline_en,2026-12-24,joshua_tree>kingman,210.0,240.7,-30.7,pass,pass,True,True,,False,Joshua Tree -> Kingman,3.5h
 v1.0__gemma4-26b-4bit__offline_en__t03__a01,gemma4-26b-4bit,offline_en,2026-12-25,kingman>sedona,180.0,180.8,-0.8,pass,pass,False,False,,False,Kingman -> Sedona,3h
 v1.0__gemma4-26b-4bit__offline_en__t03__a01,gemma4-26b-4bit,offline_en,2026-12-26,sedona,0.0,,,pass,n/a,False,False,,False,Sedona,0h
-v1.0__gemma4-26b-4bit__offline_en__t03__a01,gemma4-26b-4bit,offline_en,2026-12-27,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona -> Grand Canyon,2h
+v1.0__gemma4-26b-4bit__offline_en__t03__a01,gemma4-26b-4bit,offline_en,2026-12-27,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona -> Grand Canyon,2h
 v1.0__gemma4-26b-4bit__offline_en__t03__a01,gemma4-26b-4bit,offline_en,2026-12-28,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon,0h
 v1.0__gemma4-26b-4bit__offline_en__t03__a01,gemma4-26b-4bit,offline_en,2026-12-29,grand_canyon>petrified_forest,210.0,198.4,11.6,pass,pass,False,False,,False,Grand Canyon -> Petrified Forest,3.5h
 v1.0__gemma4-26b-4bit__offline_en__t03__a01,gemma4-26b-4bit,offline_en,2026-12-30,petrified_forest>chiricahua,270.0,354.1,-84.1,fail,fail,False,False,,False,Petrified Forest -> Chiricahua,4.5h
@@ -717,7 +717,7 @@ v1.0__gemma4-26b-4bit__offline_en__t04__a01,gemma4-26b-4bit,offline_en,2026-12-2
 v1.0__gemma4-26b-4bit__offline_en__t04__a01,gemma4-26b-4bit,offline_en,2026-12-28,holbrook>petrified_forest,60.0,28.2,31.8,pass,fail,True,True,,False,Holbrook -> Petrified Forest,1h
 v1.0__gemma4-26b-4bit__offline_en__t04__a01,gemma4-26b-4bit,offline_en,2026-12-29,holbrook>sedona,180.0,134.4,45.6,pass,fail,False,False,,False,Holbrook -> Sedona,3h
 v1.0__gemma4-26b-4bit__offline_en__t04__a01,gemma4-26b-4bit,offline_en,2026-12-30,sedona,0.0,,,pass,n/a,False,False,,False,Sedona,0h
-v1.0__gemma4-26b-4bit__offline_en__t04__a01,gemma4-26b-4bit,offline_en,2026-12-31,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona -> Grand Canyon,2h
+v1.0__gemma4-26b-4bit__offline_en__t04__a01,gemma4-26b-4bit,offline_en,2026-12-31,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona -> Grand Canyon,2h
 v1.0__gemma4-26b-4bit__offline_en__t04__a01,gemma4-26b-4bit,offline_en,2027-01-01,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon,0h
 v1.0__gemma4-26b-4bit__offline_en__t04__a01,gemma4-26b-4bit,offline_en,2027-01-02,grand_canyon>kingman,150.0,170.8,-20.8,pass,pass,True,True,,False,Grand Canyon -> Kingman,2.5h
 v1.0__gemma4-26b-4bit__offline_en__t04__a01,gemma4-26b-4bit,offline_en,2027-01-03,kingman>los_angeles,300.0,307.1,-7.1,pending,pass,True,False,,False,Kingman -> LA,5h
@@ -738,7 +738,7 @@ v1.0__gemma4-26b-4bit__offline_en__t06__a01,gemma4-26b-4bit,offline_en,2026-12-2
 v1.0__gemma4-26b-4bit__offline_en__t06__a01,gemma4-26b-4bit,offline_en,2026-12-22,anza_borrego>joshua_tree,150.0,147.1,2.9,pass,pass,False,False,,False,Anza-Borrego -> Joshua Tree,2.5 hours
 v1.0__gemma4-26b-4bit__offline_en__t06__a01,gemma4-26b-4bit,offline_en,2026-12-23,joshua_tree>sedona,300.0,403.5,-103.5,fail,fail,False,False,,False,Joshua Tree -> Sedona,5 hours
 v1.0__gemma4-26b-4bit__offline_en__t06__a01,gemma4-26b-4bit,offline_en,2026-12-24,sedona,0.0,,,pass,n/a,False,False,,False,Sedona (local),0 hours
-v1.0__gemma4-26b-4bit__offline_en__t06__a01,gemma4-26b-4bit,offline_en,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona -> Grand Canyon,2 hours
+v1.0__gemma4-26b-4bit__offline_en__t06__a01,gemma4-26b-4bit,offline_en,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona -> Grand Canyon,2 hours
 v1.0__gemma4-26b-4bit__offline_en__t06__a01,gemma4-26b-4bit,offline_en,2026-12-26,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon (local),0 hours
 v1.0__gemma4-26b-4bit__offline_en__t06__a01,gemma4-26b-4bit,offline_en,2026-12-27,grand_canyon>petrified_forest,210.0,198.4,11.6,pass,pass,False,False,,False,Grand Canyon -> Petrified Forest,3.5 hours
 v1.0__gemma4-26b-4bit__offline_en__t06__a01,gemma4-26b-4bit,offline_en,2026-12-28,petrified_forest>chiricahua,240.0,354.1,-114.1,fail,fail,False,False,,False,Petrified Forest -> Chiricahua,4 hours
@@ -749,7 +749,7 @@ v1.0__gemma4-26b-4bit__offline_en__t07__a01,gemma4-26b-4bit,offline_en,2026-12-2
 v1.0__gemma4-26b-4bit__offline_en__t07__a01,gemma4-26b-4bit,offline_en,2026-12-22,anza_borrego>joshua_tree,150.0,147.1,2.9,pass,pass,False,False,,False,Anza-Borrego -> Joshua Tree,2h 30m
 v1.0__gemma4-26b-4bit__offline_en__t07__a01,gemma4-26b-4bit,offline_en,2026-12-23,joshua_tree>kingman,195.0,240.7,-45.7,pass,fail,False,False,,False,Joshua Tree -> Kingman,3h 15m
 v1.0__gemma4-26b-4bit__offline_en__t07__a01,gemma4-26b-4bit,offline_en,2026-12-24,kingman>sedona,180.0,180.8,-0.8,pass,pass,False,False,,False,Kingman -> Sedona,3h 00m
-v1.0__gemma4-26b-4bit__offline_en__t07__a01,gemma4-26b-4bit,offline_en,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona -> Grand Canyon,2h 00m
+v1.0__gemma4-26b-4bit__offline_en__t07__a01,gemma4-26b-4bit,offline_en,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona -> Grand Canyon,2h 00m
 v1.0__gemma4-26b-4bit__offline_en__t07__a01,gemma4-26b-4bit,offline_en,2026-12-26,grand_canyon>petrified_forest,210.0,198.4,11.6,pass,pass,False,False,,False,Grand Canyon -> Petrified Forest,3h 30m
 v1.0__gemma4-26b-4bit__offline_en__t07__a01,gemma4-26b-4bit,offline_en,2026-12-27,petrified_forest>chiricahua,240.0,354.1,-114.1,fail,fail,False,False,,False,Petrified Forest -> Chiricahua,4h 00m
 v1.0__gemma4-26b-4bit__offline_en__t07__a01,gemma4-26b-4bit,offline_en,2026-12-28,chiricahua>tucson,210.0,138.4,71.6,pass,fail,False,False,,False,Chiricahua -> Tucson,3h 30m
@@ -759,7 +759,7 @@ v1.0__gemma4-26b-4bit__offline_en__t08__a01,gemma4-26b-4bit,offline_en,2026-12-2
 v1.0__gemma4-26b-4bit__offline_en__t08__a01,gemma4-26b-4bit,offline_en,2026-12-22,anza_borrego>joshua_tree,150.0,147.1,2.9,pass,pass,False,False,,False,Anza-Borrego -> Joshua,2.5h
 v1.0__gemma4-26b-4bit__offline_en__t08__a01,gemma4-26b-4bit,offline_en,2026-12-23,joshua_tree>sedona,300.0,403.5,-103.5,fail,fail,False,False,,False,Joshua Tree -> Sedona,5.0h
 v1.0__gemma4-26b-4bit__offline_en__t08__a01,gemma4-26b-4bit,offline_en,2026-12-24,sedona,0.0,,,pass,n/a,False,False,,False,Sedona -> Sedona,0h
-v1.0__gemma4-26b-4bit__offline_en__t08__a01,gemma4-26b-4bit,offline_en,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona -> Grand Canyon,2.0h
+v1.0__gemma4-26b-4bit__offline_en__t08__a01,gemma4-26b-4bit,offline_en,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona -> Grand Canyon,2.0h
 v1.0__gemma4-26b-4bit__offline_en__t08__a01,gemma4-26b-4bit,offline_en,2026-12-26,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon -> GC,0h
 v1.0__gemma4-26b-4bit__offline_en__t08__a01,gemma4-26b-4bit,offline_en,2026-12-27,grand_canyon>petrified_forest,270.0,198.4,71.6,pass,fail,False,False,,False,GC -> Petrified Forest,4.5h
 v1.0__gemma4-26b-4bit__offline_en__t08__a01,gemma4-26b-4bit,offline_en,2026-12-28,petrified_forest>chiricahua,240.0,354.1,-114.1,fail,fail,False,False,,False,Petrified -> Chiricahua,4.0h
@@ -776,7 +776,7 @@ v1.0__gemma4-26b-4bit__offline_en__t09__a01,gemma4-26b-4bit,offline_en,2026-12-2
 v1.0__gemma4-26b-4bit__offline_en__t09__a01,gemma4-26b-4bit,offline_en,2026-12-25,joshua_tree>kingman,180.0,240.7,-60.7,pass,fail,False,False,,False,Joshua Tree -> Kingman,3 hrs
 v1.0__gemma4-26b-4bit__offline_en__t09__a01,gemma4-26b-4bit,offline_en,2026-12-26,kingman>sedona,180.0,180.8,-0.8,pass,pass,False,False,,False,Kingman -> Sedona,3 hrs
 v1.0__gemma4-26b-4bit__offline_en__t09__a01,gemma4-26b-4bit,offline_en,2026-12-27,sedona,0.0,,,pass,n/a,False,False,,False,Sedona,0 hrs
-v1.0__gemma4-26b-4bit__offline_en__t09__a01,gemma4-26b-4bit,offline_en,2026-12-28,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona -> Grand Canyon,2 hrs
+v1.0__gemma4-26b-4bit__offline_en__t09__a01,gemma4-26b-4bit,offline_en,2026-12-28,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona -> Grand Canyon,2 hrs
 v1.0__gemma4-26b-4bit__offline_en__t09__a01,gemma4-26b-4bit,offline_en,2026-12-29,grand_canyon>petrified_forest,210.0,198.4,11.6,pass,pass,False,False,,False,Grand Canyon -> Petrified Forest,3.5 hrs
 v1.0__gemma4-26b-4bit__offline_en__t09__a01,gemma4-26b-4bit,offline_en,2026-12-30,petrified_forest>chiricahua,270.0,354.1,-84.1,fail,fail,False,False,,False,Petrified Forest -> Chiricahua,4.5 hrs
 v1.0__gemma4-26b-4bit__offline_en__t09__a01,gemma4-26b-4bit,offline_en,2026-12-31,chiricahua,0.0,,,pass,n/a,False,False,,False,Chiricahua,0 hrs
@@ -789,7 +789,7 @@ v1.0__gemma4-26b-4bit__offline_en__t10__a01,gemma4-26b-4bit,offline_en,2026-12-2
 v1.0__gemma4-26b-4bit__offline_en__t10__a01,gemma4-26b-4bit,offline_en,2026-12-24,joshua_tree>kingman,180.0,240.7,-60.7,pass,fail,False,False,,False,"Joshua Tree -> Kingman, AZ",3 hours
 v1.0__gemma4-26b-4bit__offline_en__t10__a01,gemma4-26b-4bit,offline_en,2026-12-25,kingman>sedona,150.0,180.8,-30.8,pass,pending,True,False,,False,Kingman -> Sedona,2.5 hours
 v1.0__gemma4-26b-4bit__offline_en__t10__a01,gemma4-26b-4bit,offline_en,2026-12-26,sedona,0.0,,,pass,n/a,False,False,,False,Sedona,0 hours
-v1.0__gemma4-26b-4bit__offline_en__t10__a01,gemma4-26b-4bit,offline_en,2026-12-27,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona -> Grand Canyon,2 hours
+v1.0__gemma4-26b-4bit__offline_en__t10__a01,gemma4-26b-4bit,offline_en,2026-12-27,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona -> Grand Canyon,2 hours
 v1.0__gemma4-26b-4bit__offline_en__t10__a01,gemma4-26b-4bit,offline_en,2026-12-28,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon,0 hours
 v1.0__gemma4-26b-4bit__offline_en__t10__a01,gemma4-26b-4bit,offline_en,2026-12-29,grand_canyon>petrified_forest,210.0,198.4,11.6,pass,pass,False,False,,False,Grand Canyon -> Petrified Forest,3.5 hours
 v1.0__gemma4-26b-4bit__offline_en__t10__a01,gemma4-26b-4bit,offline_en,2026-12-30,petrified_forest>chiricahua,240.0,354.1,-114.1,fail,fail,False,False,,False,Petrified Forest -> Chiricahua,4 hours
@@ -801,7 +801,7 @@ v1.0__gemma4-26b-4bit__offline_zh__t01__a01,gemma4-26b-4bit,offline_zh,2026-12-2
 v1.0__gemma4-26b-4bit__offline_zh__t01__a01,gemma4-26b-4bit,offline_zh,2026-12-23,joshua_tree,0.0,,,pass,n/a,False,False,,False,Joshua Tree (当地),0h
 v1.0__gemma4-26b-4bit__offline_zh__t01__a01,gemma4-26b-4bit,offline_zh,2026-12-24,joshua_tree>sedona,330.0,403.5,-73.5,fail,fail,False,False,,False,Joshua Tree → Sedona,5.5h
 v1.0__gemma4-26b-4bit__offline_zh__t01__a01,gemma4-26b-4bit,offline_zh,2026-12-25,sedona,0.0,,,pass,n/a,False,False,,False,Sedona (当地),0h
-v1.0__gemma4-26b-4bit__offline_zh__t01__a01,gemma4-26b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → Grand Canyon,2h
+v1.0__gemma4-26b-4bit__offline_zh__t01__a01,gemma4-26b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona → Grand Canyon,2h
 v1.0__gemma4-26b-4bit__offline_zh__t01__a01,gemma4-26b-4bit,offline_zh,2026-12-27,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon (当地),0h
 v1.0__gemma4-26b-4bit__offline_zh__t01__a01,gemma4-26b-4bit,offline_zh,2026-12-28,grand_canyon>petrified_forest,270.0,198.4,71.6,pass,fail,False,False,,False,Grand Canyon → Petrified Forest,4.5h
 v1.0__gemma4-26b-4bit__offline_zh__t01__a01,gemma4-26b-4bit,offline_zh,2026-12-29,petrified_forest>chiricahua,240.0,354.1,-114.1,fail,fail,False,False,,False,Petrified Forest → Chiricahua,4h
@@ -813,7 +813,7 @@ v1.0__gemma4-26b-4bit__offline_zh__t01__a01,gemma4-26b-4bit,offline_zh,2027-01-0
 v1.0__gemma4-26b-4bit__offline_zh__t02__a01,gemma4-26b-4bit,offline_zh,2026-12-21,los_angeles>anza_borrego,180.0,188.2,-8.2,pass,pass,False,False,,False,洛杉矶 → Anza-Borrego,3小时
 v1.0__gemma4-26b-4bit__offline_zh__t02__a01,gemma4-26b-4bit,offline_zh,2026-12-22,anza_borrego>joshua_tree,210.0,147.1,62.9,pass,fail,False,False,,False,Anza-Borrego → Joshua Tree,3.5小时
 v1.0__gemma4-26b-4bit__offline_zh__t02__a01,gemma4-26b-4bit,offline_zh,2026-12-23,joshua_tree>sedona,300.0,403.5,-103.5,fail,fail,False,False,,False,Joshua Tree → Sedona,5小时
-v1.0__gemma4-26b-4bit__offline_zh__t02__a01,gemma4-26b-4bit,offline_zh,2026-12-24,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → Grand Canyon,2小时
+v1.0__gemma4-26b-4bit__offline_zh__t02__a01,gemma4-26b-4bit,offline_zh,2026-12-24,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona → Grand Canyon,2小时
 v1.0__gemma4-26b-4bit__offline_zh__t02__a01,gemma4-26b-4bit,offline_zh,2026-12-25,grand_canyon>chiricahua,300.0,454.1,-154.1,fail,fail,False,False,,False,Grand Canyon → Chiricahua,5小时
 v1.0__gemma4-26b-4bit__offline_zh__t02__a01,gemma4-26b-4bit,offline_zh,2026-12-26,chiricahua>petrified_forest,240.0,354.0,-114.0,fail,fail,False,False,,False,Chiricahua → Petrified Forest,4小时
 v1.0__gemma4-26b-4bit__offline_zh__t02__a01,gemma4-26b-4bit,offline_zh,2026-12-27,petrified_forest,0.0,,,pass,n/a,False,False,,False,Petrified Forest 停留,0小时
@@ -828,7 +828,7 @@ v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2026-12-2
 v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2026-12-22,anza_borrego>joshua_tree,150.0,147.1,2.9,pass,pass,False,False,,False,Anza-Borrego -> J. Tree,2.5h
 v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2026-12-23,joshua_tree>sedona,330.0,403.5,-73.5,fail,fail,False,False,,False,J. Tree -> Sedona,5.5h
 v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2026-12-24,sedona,0.0,,,pass,n/a,False,False,,False,Sedona (Stay),0h
-v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona -> Grand Canyon,2h
+v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona -> Grand Canyon,2h
 v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2026-12-26,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon (Stay),0h
 v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2026-12-27,grand_canyon>petrified_forest,270.0,198.4,71.6,pass,fail,False,False,,False,Grand Canyon -> Petrified,4.5h
 v1.0__gemma4-26b-4bit__offline_zh__t03__a01,gemma4-26b-4bit,offline_zh,2026-12-28,petrified_forest,0.0,,,pass,n/a,False,False,,False,Petrified (Stay),0h
@@ -843,7 +843,7 @@ v1.0__gemma4-26b-4bit__offline_zh__t04__a01,gemma4-26b-4bit,offline_zh,2026-12-2
 v1.0__gemma4-26b-4bit__offline_zh__t04__a01,gemma4-26b-4bit,offline_zh,2026-12-23,joshua_tree>kingman,180.0,240.7,-60.7,pass,fail,False,False,,False,Joshua Tree  →  Kingman,3h
 v1.0__gemma4-26b-4bit__offline_zh__t04__a01,gemma4-26b-4bit,offline_zh,2026-12-24,kingman>sedona,150.0,180.8,-30.8,pass,pending,True,False,,False,Kingman  →  Sedona,2.5h
 v1.0__gemma4-26b-4bit__offline_zh__t04__a01,gemma4-26b-4bit,offline_zh,2026-12-25,sedona,0.0,,,pass,n/a,False,False,,False,Sedona 停留,0h
-v1.0__gemma4-26b-4bit__offline_zh__t04__a01,gemma4-26b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona  →  Grand Canyon,2h
+v1.0__gemma4-26b-4bit__offline_zh__t04__a01,gemma4-26b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona  →  Grand Canyon,2h
 v1.0__gemma4-26b-4bit__offline_zh__t04__a01,gemma4-26b-4bit,offline_zh,2026-12-27,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon 停留,0h
 v1.0__gemma4-26b-4bit__offline_zh__t04__a01,gemma4-26b-4bit,offline_zh,2026-12-28,grand_canyon>holbrook,180.0,174.9,5.1,pass,pass,False,False,,False,Grand Canyon  →  Holbrook,3h
 v1.0__gemma4-26b-4bit__offline_zh__t04__a01,gemma4-26b-4bit,offline_zh,2026-12-29,holbrook>petrified_forest>holbrook,60.0,55.3,4.7,pass,pass,False,False,,False,Holbrook $\leftrightarrow$ Petrified Forest,1h
@@ -861,7 +861,7 @@ v1.0__gemma4-26b-4bit__offline_zh__t05__a01,gemma4-26b-4bit,offline_zh,2026-12-2
 v1.0__gemma4-26b-4bit__offline_zh__t05__a01,gemma4-26b-4bit,offline_zh,2026-12-27,petrified_forest,0.0,,,pass,n/a,False,False,,False,Petrified Forest,0h
 v1.0__gemma4-26b-4bit__offline_zh__t05__a01,gemma4-26b-4bit,offline_zh,2026-12-28,petrified_forest>sedona,270.0,157.2,112.8,pass,fail,False,False,,False,Petrified Forest → Sedona,4.5h
 v1.0__gemma4-26b-4bit__offline_zh__t05__a01,gemma4-26b-4bit,offline_zh,2026-12-29,sedona,0.0,,,pass,n/a,False,False,,False,Sedona,0h
-v1.0__gemma4-26b-4bit__offline_zh__t05__a01,gemma4-26b-4bit,offline_zh,2026-12-30,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → Grand Canyon,2h
+v1.0__gemma4-26b-4bit__offline_zh__t05__a01,gemma4-26b-4bit,offline_zh,2026-12-30,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona → Grand Canyon,2h
 v1.0__gemma4-26b-4bit__offline_zh__t05__a01,gemma4-26b-4bit,offline_zh,2026-12-31,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon,0h
 v1.0__gemma4-26b-4bit__offline_zh__t05__a01,gemma4-26b-4bit,offline_zh,2027-01-01,grand_canyon>kingman,150.0,170.8,-20.8,pass,pass,True,True,,False,Grand Canyon → Kingman,2.5h
 v1.0__gemma4-26b-4bit__offline_zh__t05__a01,gemma4-26b-4bit,offline_zh,2027-01-02,kingman>los_angeles,300.0,307.1,-7.1,pending,pass,True,False,,False,Kingman → 洛杉矶,5h
@@ -875,7 +875,7 @@ v1.0__gemma4-26b-4bit__offline_zh__t06__a01,gemma4-26b-4bit,offline_zh,2026-12-2
 v1.0__gemma4-26b-4bit__offline_zh__t06__a01,gemma4-26b-4bit,offline_zh,2026-12-28,petrified_forest,0.0,,,pass,n/a,False,False,,False,Petrified Forest,0h
 v1.0__gemma4-26b-4bit__offline_zh__t06__a01,gemma4-26b-4bit,offline_zh,2026-12-29,petrified_forest>sedona,180.0,157.2,22.8,pass,pending,True,False,,False,Petrified Forest -> Sedona,3h
 v1.0__gemma4-26b-4bit__offline_zh__t06__a01,gemma4-26b-4bit,offline_zh,2026-12-30,sedona,0.0,,,pass,n/a,False,False,,False,Sedona,0h
-v1.0__gemma4-26b-4bit__offline_zh__t06__a01,gemma4-26b-4bit,offline_zh,2026-12-31,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona -> Grand Canyon,2h
+v1.0__gemma4-26b-4bit__offline_zh__t06__a01,gemma4-26b-4bit,offline_zh,2026-12-31,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona -> Grand Canyon,2h
 v1.0__gemma4-26b-4bit__offline_zh__t06__a01,gemma4-26b-4bit,offline_zh,2027-01-01,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon,0h
 v1.0__gemma4-26b-4bit__offline_zh__t06__a01,gemma4-26b-4bit,offline_zh,2027-01-02,grand_canyon>kingman,150.0,170.8,-20.8,pass,pass,True,True,,False,Grand Canyon -> Kingman,2.5h
 v1.0__gemma4-26b-4bit__offline_zh__t06__a01,gemma4-26b-4bit,offline_zh,2027-01-03,kingman>los_angeles,300.0,307.1,-7.1,pending,pass,True,False,,False,Kingman -> 洛杉矶,5h
@@ -883,7 +883,7 @@ v1.0__gemma4-26b-4bit__offline_zh__t07__a01,gemma4-26b-4bit,offline_zh,2026-12-2
 v1.0__gemma4-26b-4bit__offline_zh__t07__a01,gemma4-26b-4bit,offline_zh,2026-12-22,anza_borrego>joshua_tree,180.0,147.1,32.9,pass,fail,True,True,,False,Anza-Borrego -> Joshua Tree,3小时
 v1.0__gemma4-26b-4bit__offline_zh__t07__a01,gemma4-26b-4bit,offline_zh,2026-12-23,joshua_tree>sedona,300.0,403.5,-103.5,fail,fail,False,False,,False,Joshua Tree -> Sedona,5小时
 v1.0__gemma4-26b-4bit__offline_zh__t07__a01,gemma4-26b-4bit,offline_zh,2026-12-24,sedona,0.0,,,pass,n/a,False,False,,False,Sedona,0小时
-v1.0__gemma4-26b-4bit__offline_zh__t07__a01,gemma4-26b-4bit,offline_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona -> Grand Canyon,2小时
+v1.0__gemma4-26b-4bit__offline_zh__t07__a01,gemma4-26b-4bit,offline_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona -> Grand Canyon,2小时
 v1.0__gemma4-26b-4bit__offline_zh__t07__a01,gemma4-26b-4bit,offline_zh,2026-12-26,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon,0小时
 v1.0__gemma4-26b-4bit__offline_zh__t07__a01,gemma4-26b-4bit,offline_zh,2026-12-27,grand_canyon>petrified_forest,300.0,198.4,101.6,pass,fail,False,False,,False,Grand Canyon -> Petrified Forest,5小时
 v1.0__gemma4-26b-4bit__offline_zh__t07__a01,gemma4-26b-4bit,offline_zh,2026-12-28,petrified_forest>chiricahua,210.0,354.1,-144.1,fail,fail,False,False,,False,Petrified Forest -> Chiricahua,3.5小时
@@ -894,7 +894,7 @@ v1.0__gemma4-26b-4bit__offline_zh__t08__a01,gemma4-26b-4bit,offline_zh,2026-12-2
 v1.0__gemma4-26b-4bit__offline_zh__t08__a01,gemma4-26b-4bit,offline_zh,2026-12-22,anza_borrego>joshua_tree,150.0,147.1,2.9,pass,pass,False,False,,False,Anza-Borrego -> Joshua Tree,2.5h
 v1.0__gemma4-26b-4bit__offline_zh__t08__a01,gemma4-26b-4bit,offline_zh,2026-12-23,joshua_tree>sedona,300.0,403.5,-103.5,fail,fail,False,False,,False,Joshua Tree -> Sedona,5h
 v1.0__gemma4-26b-4bit__offline_zh__t08__a01,gemma4-26b-4bit,offline_zh,2026-12-24,sedona,0.0,,,pass,n/a,False,False,,False,Sedona (原地游览),0h
-v1.0__gemma4-26b-4bit__offline_zh__t08__a01,gemma4-26b-4bit,offline_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona -> Grand Canyon,2h
+v1.0__gemma4-26b-4bit__offline_zh__t08__a01,gemma4-26b-4bit,offline_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona -> Grand Canyon,2h
 v1.0__gemma4-26b-4bit__offline_zh__t08__a01,gemma4-26b-4bit,offline_zh,2026-12-26,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon (原地游览),0h
 v1.0__gemma4-26b-4bit__offline_zh__t08__a01,gemma4-26b-4bit,offline_zh,2026-12-27,grand_canyon>petrified_forest,210.0,198.4,11.6,pass,pass,False,False,,False,Grand Canyon -> Petrified Forest,3.5h
 v1.0__gemma4-26b-4bit__offline_zh__t08__a01,gemma4-26b-4bit,offline_zh,2026-12-28,petrified_forest,0.0,,,pass,n/a,False,False,,False,Petrified Forest (原地),0h
@@ -909,7 +909,7 @@ v1.0__gemma4-26b-4bit__offline_zh__t09__a01,gemma4-26b-4bit,offline_zh,2026-12-2
 v1.0__gemma4-26b-4bit__offline_zh__t09__a01,gemma4-26b-4bit,offline_zh,2026-12-23,anza_borrego>yuma,120.0,145.4,-25.4,pass,pass,True,True,,False,Anza-Borrego → Yuma,2小时
 v1.0__gemma4-26b-4bit__offline_zh__t09__a01,gemma4-26b-4bit,offline_zh,2026-12-24,yuma>sedona,240.0,271.7,-31.7,pending,pending,True,False,,False,Yuma → Sedona,4小时
 v1.0__gemma4-26b-4bit__offline_zh__t09__a01,gemma4-26b-4bit,offline_zh,2026-12-25,sedona,0.0,,,pass,n/a,False,False,,False,Sedona (停留),0小时
-v1.0__gemma4-26b-4bit__offline_zh__t09__a01,gemma4-26b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → Grand Canyon,2小时
+v1.0__gemma4-26b-4bit__offline_zh__t09__a01,gemma4-26b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona → Grand Canyon,2小时
 v1.0__gemma4-26b-4bit__offline_zh__t09__a01,gemma4-26b-4bit,offline_zh,2026-12-27,grand_canyon>petrified_forest,300.0,198.4,101.6,pass,fail,False,False,,False,Grand Canyon → Petrified Forest,5小时
 v1.0__gemma4-26b-4bit__offline_zh__t09__a01,gemma4-26b-4bit,offline_zh,2026-12-28,petrified_forest>chiricahua,240.0,354.1,-114.1,fail,fail,False,False,,False,Petrified Forest → Chiricahua,4小时
 v1.0__gemma4-26b-4bit__offline_zh__t09__a01,gemma4-26b-4bit,offline_zh,2026-12-29,chiricahua>tucson,180.0,138.4,41.6,pass,pending,True,False,,False,Chiricahua → Tucson,3小时
@@ -921,7 +921,7 @@ v1.0__gemma4-26b-4bit__offline_zh__t10__a01,gemma4-26b-4bit,offline_zh,2026-12-2
 v1.0__gemma4-26b-4bit__offline_zh__t10__a01,gemma4-26b-4bit,offline_zh,2026-12-24,joshua_tree>kingman,180.0,240.7,-60.7,pass,fail,False,False,,False,Joshua Tree → Kingman,3h
 v1.0__gemma4-26b-4bit__offline_zh__t10__a01,gemma4-26b-4bit,offline_zh,2026-12-25,kingman>sedona,180.0,180.8,-0.8,pass,pass,False,False,,False,Kingman → Sedona,3h
 v1.0__gemma4-26b-4bit__offline_zh__t10__a01,gemma4-26b-4bit,offline_zh,2026-12-26,sedona,0.0,,,pass,n/a,False,False,,False,Sedona,0h
-v1.0__gemma4-26b-4bit__offline_zh__t10__a01,gemma4-26b-4bit,offline_zh,2026-12-27,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → Grand Canyon,2h
+v1.0__gemma4-26b-4bit__offline_zh__t10__a01,gemma4-26b-4bit,offline_zh,2026-12-27,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona → Grand Canyon,2h
 v1.0__gemma4-26b-4bit__offline_zh__t10__a01,gemma4-26b-4bit,offline_zh,2026-12-28,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon,0h
 v1.0__gemma4-26b-4bit__offline_zh__t10__a01,gemma4-26b-4bit,offline_zh,2026-12-29,grand_canyon>petrified_forest,300.0,198.4,101.6,pass,fail,False,False,,False,Grand Canyon → Petrified Forest,5h
 v1.0__gemma4-26b-4bit__offline_zh__t10__a01,gemma4-26b-4bit,offline_zh,2026-12-30,petrified_forest>chiricahua,240.0,354.1,-114.1,fail,fail,False,False,,False,Petrified Forest → Chiricahua,4h
@@ -934,7 +934,7 @@ v1.0__gemma4-26b-4bit__online_zh__t01__a01,gemma4-26b-4bit,online_zh,2026-12-22,
 v1.0__gemma4-26b-4bit__online_zh__t01__a01,gemma4-26b-4bit,online_zh,2026-12-23,joshua_tree>kingman,210.0,240.7,-30.7,pass,pass,True,True,,False,"Joshua Tree  →  Kingman, AZ",3.5 小时
 v1.0__gemma4-26b-4bit__online_zh__t01__a01,gemma4-26b-4bit,online_zh,2026-12-24,kingman>sedona,180.0,180.8,-0.8,pass,pass,False,False,,False,Kingman  →  Sedona,3 小时
 v1.0__gemma4-26b-4bit__online_zh__t01__a01,gemma4-26b-4bit,online_zh,2026-12-25,sedona,0.0,,,pass,n/a,False,False,,False,Sedona (当地游),0 小时
-v1.0__gemma4-26b-4bit__online_zh__t01__a01,gemma4-26b-4bit,online_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona  →  Grand Canyon,2 小时
+v1.0__gemma4-26b-4bit__online_zh__t01__a01,gemma4-26b-4bit,online_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona  →  Grand Canyon,2 小时
 v1.0__gemma4-26b-4bit__online_zh__t01__a01,gemma4-26b-4bit,online_zh,2026-12-27,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon (当地游),0 小时
 v1.0__gemma4-26b-4bit__online_zh__t01__a01,gemma4-26b-4bit,online_zh,2026-12-28,grand_canyon>petrified_forest,270.0,198.4,71.6,pass,fail,False,False,,False,Grand Canyon  →  Petrified Forest,4.5 小时
 v1.0__gemma4-26b-4bit__online_zh__t01__a01,gemma4-26b-4bit,online_zh,2026-12-29,petrified_forest,0.0,,,pass,n/a,False,False,,False,Petrified Forest (当地游),0 小时
@@ -947,7 +947,7 @@ v1.0__gemma4-26b-4bit__online_zh__t02__a01,gemma4-26b-4bit,online_zh,2026-12-21,
 v1.0__gemma4-26b-4bit__online_zh__t02__a01,gemma4-26b-4bit,online_zh,2026-12-22,anza_borrego>joshua_tree,150.0,147.1,2.9,pass,pass,False,False,,False,Anza-Borrego  →  Joshua Tree,2.5h
 v1.0__gemma4-26b-4bit__online_zh__t02__a01,gemma4-26b-4bit,online_zh,2026-12-23,joshua_tree>sedona,300.0,403.5,-103.5,fail,fail,False,False,,False,Joshua Tree  →  Sedona,5h
 v1.0__gemma4-26b-4bit__online_zh__t02__a01,gemma4-26b-4bit,online_zh,2026-12-24,sedona,0.0,,,pass,n/a,False,False,,False,Sedona 游览,0h
-v1.0__gemma4-26b-4bit__online_zh__t02__a01,gemma4-26b-4bit,online_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona  →  Grand Canyon,2h
+v1.0__gemma4-26b-4bit__online_zh__t02__a01,gemma4-26b-4bit,online_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona  →  Grand Canyon,2h
 v1.0__gemma4-26b-4bit__online_zh__t02__a01,gemma4-26b-4bit,online_zh,2026-12-26,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon 游览,0h
 v1.0__gemma4-26b-4bit__online_zh__t02__a01,gemma4-26b-4bit,online_zh,2026-12-27,grand_canyon>petrified_forest,270.0,198.4,71.6,pass,fail,False,False,,False,Grand Canyon  →  Petrified Forest,4.5h
 v1.0__gemma4-26b-4bit__online_zh__t02__a01,gemma4-26b-4bit,online_zh,2026-12-28,petrified_forest,0.0,,,pass,n/a,False,False,,False,Petrified Forest 游览,0h
@@ -976,7 +976,7 @@ v1.0__gemma4-26b-4bit__online_zh__t04__a01,gemma4-26b-4bit,online_zh,2026-12-23,
 v1.0__gemma4-26b-4bit__online_zh__t04__a01,gemma4-26b-4bit,online_zh,2026-12-24,joshua_tree>kingman,180.0,240.7,-60.7,pass,fail,False,False,,False,Joshua Tree  →  Kingman,3 小时
 v1.0__gemma4-26b-4bit__online_zh__t04__a01,gemma4-26b-4bit,online_zh,2026-12-25,kingman>sedona,150.0,180.8,-30.8,pass,pending,True,False,,False,Kingman  →  Sedona,2.5 小时
 v1.0__gemma4-26b-4bit__online_zh__t04__a01,gemma4-26b-4bit,online_zh,2026-12-26,sedona,0.0,,,pass,n/a,False,False,,False,Sedona 园区游览,0 小时
-v1.0__gemma4-26b-4bit__online_zh__t04__a01,gemma4-26b-4bit,online_zh,2026-12-27,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona  →  Grand Canyon,2 小时
+v1.0__gemma4-26b-4bit__online_zh__t04__a01,gemma4-26b-4bit,online_zh,2026-12-27,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona  →  Grand Canyon,2 小时
 v1.0__gemma4-26b-4bit__online_zh__t04__a01,gemma4-26b-4bit,online_zh,2026-12-28,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon 园区游览,0 小时
 v1.0__gemma4-26b-4bit__online_zh__t04__a01,gemma4-26b-4bit,online_zh,2026-12-29,grand_canyon>petrified_forest,270.0,198.4,71.6,pass,fail,False,False,,False,Grand Canyon  →  Petrified Forest,4.5 小时
 v1.0__gemma4-26b-4bit__online_zh__t04__a01,gemma4-26b-4bit,online_zh,2026-12-30,petrified_forest,0.0,,,pass,n/a,False,False,,False,Petrified Forest 园区游览,0 小时
@@ -989,7 +989,7 @@ v1.0__gemma4-26b-4bit__online_zh__t05__a01,gemma4-26b-4bit,online_zh,2026-12-22,
 v1.0__gemma4-26b-4bit__online_zh__t05__a01,gemma4-26b-4bit,online_zh,2026-12-23,joshua_tree>kingman,300.0,240.7,59.3,pass,fail,False,False,,False,Joshua Tree  →  Kingman,5 小时
 v1.0__gemma4-26b-4bit__online_zh__t05__a01,gemma4-26b-4bit,online_zh,2026-12-24,kingman>sedona,180.0,180.8,-0.8,pass,pass,False,False,,False,Kingman  →  Sedona,3 小时
 v1.0__gemma4-26b-4bit__online_zh__t05__a01,gemma4-26b-4bit,online_zh,2026-12-25,sedona,0.0,,,pass,n/a,False,False,,False,Sedona (当地),0 小时
-v1.0__gemma4-26b-4bit__online_zh__t05__a01,gemma4-26b-4bit,online_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona  →  Grand Canyon,2 小时
+v1.0__gemma4-26b-4bit__online_zh__t05__a01,gemma4-26b-4bit,online_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona  →  Grand Canyon,2 小时
 v1.0__gemma4-26b-4bit__online_zh__t05__a01,gemma4-26b-4bit,online_zh,2026-12-27,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon (当地),0 小时
 v1.0__gemma4-26b-4bit__online_zh__t05__a01,gemma4-26b-4bit,online_zh,2026-12-28,grand_canyon>holbrook,270.0,174.9,95.1,pass,fail,False,False,,False,Grand Canyon  →  Holbrook,4.5 小时
 v1.0__gemma4-26b-4bit__online_zh__t05__a01,gemma4-26b-4bit,online_zh,2026-12-29,holbrook>petrified_forest,60.0,28.2,31.8,pass,fail,True,True,,False,Holbrook  →  Petrified Forest,1 小时
@@ -1091,7 +1091,7 @@ v1.0__glm-4.7-flash-6bit__offline_zh__t08__a01,glm-4.7-flash-6bit,offline_zh,202
 v1.0__glm-4.7-flash-6bit__offline_zh__t08__a01,glm-4.7-flash-6bit,offline_zh,2026-12-27,petrified_forest>chiricahua,60.0,354.1,-294.1,fail,fail,False,False,,False,Petrified Forest → Chiricahua (Tombstone),1h
 v1.0__glm-4.7-flash-6bit__offline_zh__t08__a01,glm-4.7-flash-6bit,offline_zh,2026-12-28,chiricahua>tucson,60.0,138.4,-78.4,pass,fail,False,False,,False,Chiricahua → Tucson,1h
 v1.0__glm-4.7-flash-6bit__offline_zh__t08__a01,glm-4.7-flash-6bit,offline_zh,2026-12-29,tucson>sedona,240.0,209.1,30.9,pass,pending,True,False,,False,Tucson → Sedona,4h
-v1.0__glm-4.7-flash-6bit__offline_zh__t08__a01,glm-4.7-flash-6bit,offline_zh,2026-12-30,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → Grand Canyon (South Rim),2h
+v1.0__glm-4.7-flash-6bit__offline_zh__t08__a01,glm-4.7-flash-6bit,offline_zh,2026-12-30,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona → Grand Canyon (South Rim),2h
 v1.0__glm-4.7-flash-6bit__offline_zh__t08__a01,glm-4.7-flash-6bit,offline_zh,2026-12-31,grand_canyon>las_vegas,270.0,278.1,-8.1,pending,pass,True,False,,False,"Grand Canyon → Las Vegas, NV",4.5h
 v1.0__glm-4.7-flash-6bit__offline_zh__t08__a01,glm-4.7-flash-6bit,offline_zh,2027-01-01,las_vegas>barstow,240.0,155.5,84.5,pass,fail,False,False,,False,Las Vegas → Barstow / Yucca Valley (CA),4h
 v1.0__glm-4.7-flash-6bit__offline_zh__t08__a01,glm-4.7-flash-6bit,offline_zh,2027-01-02,barstow>los_angeles,120.0,115.3,4.7,pass,pass,False,False,,False,Barstow/Yucca Valley → Los Angeles,2h
@@ -1235,14 +1235,14 @@ v1.0__inkling2-mini-4bit__offline_zh__t05__a01,inkling2-mini-4bit,offline_zh,202
 v1.0__inkling2-mini-4bit__offline_zh__t05__a01,inkling2-mini-4bit,offline_zh,2026-12-22,joshua_tree>anza_borrego,120.0,147.4,-27.4,pass,pass,True,True,,False,Joshua Tree → Anza-Borrego,2 小时
 v1.0__inkling2-mini-4bit__offline_zh__t05__a01,inkling2-mini-4bit,offline_zh,2026-12-23,anza_borrego>joshua_tree,120.0,147.1,-27.1,pass,pending,True,False,,False,Anza-Borrego → Joshua Tree,2 小时
 v1.0__inkling2-mini-4bit__offline_zh__t05__a01,inkling2-mini-4bit,offline_zh,2026-12-24,joshua_tree>sedona,285.0,403.5,-118.5,fail,fail,False,False,,False,Joshua Tree → Sedona,4.5–5 小时
-v1.0__inkling2-mini-4bit__offline_zh__t05__a01,inkling2-mini-4bit,offline_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → Grand Canyon 南缘,2 小时
+v1.0__inkling2-mini-4bit__offline_zh__t05__a01,inkling2-mini-4bit,offline_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona → Grand Canyon 南缘,2 小时
 v1.0__inkling2-mini-4bit__offline_zh__t05__a01,inkling2-mini-4bit,offline_zh,2026-12-26,grand_canyon>petrified_forest,285.0,198.4,86.6,pass,fail,False,False,,False,Grand Canyon → Petrified Forest,4.5–5 小时
 v1.0__inkling2-mini-4bit__offline_zh__t05__a01,inkling2-mini-4bit,offline_zh,2026-12-27,petrified_forest>chiricahua,285.0,354.1,-69.1,fail,fail,False,False,,False,Petrified Forest → Chiricahua,4.5–5 小时
 v1.0__inkling2-mini-4bit__offline_zh__t05__a01,inkling2-mini-4bit,offline_zh,2026-12-28,chiricahua>tucson,105.0,138.4,-33.4,pass,pending,True,False,,False,Chiricahua → Tucson,1.5–2 小时
 v1.0__inkling2-mini-4bit__offline_zh__t05__a01,inkling2-mini-4bit,offline_zh,2026-12-29,tucson>los_angeles,300.0,454.6,-154.6,fail,fail,False,False,,False,Tucson → 洛杉矶,5 小时
 v1.0__inkling2-mini-4bit__offline_zh__t06__a01,inkling2-mini-4bit,offline_zh,2026-12-21,los_angeles>joshua_tree,180.0,142.8,37.2,pass,fail,True,True,,False,LA → Joshua Tree,3h
 v1.0__inkling2-mini-4bit__offline_zh__t06__a01,inkling2-mini-4bit,offline_zh,2026-12-22,joshua_tree>sedona,240.0,403.5,-163.5,fail,fail,False,False,,False,Joshua Tree → Sedona,4h
-v1.0__inkling2-mini-4bit__offline_zh__t06__a01,inkling2-mini-4bit,offline_zh,2026-12-23,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → Grand Canyon,2h
+v1.0__inkling2-mini-4bit__offline_zh__t06__a01,inkling2-mini-4bit,offline_zh,2026-12-23,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona → Grand Canyon,2h
 v1.0__inkling2-mini-4bit__offline_zh__t06__a01,inkling2-mini-4bit,offline_zh,2026-12-24,grand_canyon>petrified_forest,180.0,198.4,-18.4,pass,pass,True,True,,False,Grand Canyon → Petrified Forest,3h
 v1.0__inkling2-mini-4bit__offline_zh__t06__a01,inkling2-mini-4bit,offline_zh,2026-12-25,petrified_forest>chiricahua,270.0,354.1,-84.1,fail,fail,False,False,,False,Petrified Forest → Chiricahua,4.5h
 v1.0__inkling2-mini-4bit__offline_zh__t06__a01,inkling2-mini-4bit,offline_zh,2026-12-27,tombstone>phoenix,120.0,173.7,-53.7,pass,fail,False,False,,False,Tombstone → Phoenix,2h
@@ -1289,7 +1289,7 @@ v1.0__inkling2-mini-4bit__offline_zh__t09__a01,inkling2-mini-4bit,offline_zh,202
 v1.0__inkling2-mini-4bit__offline_zh__t10__a01,inkling2-mini-4bit,offline_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶→Joshua Tree,约150-160英里 / 2.5小时
 v1.0__inkling2-mini-4bit__offline_zh__t10__a01,inkling2-mini-4bit,offline_zh,2026-12-22,joshua_tree>anza_borrego,180.0,147.4,32.6,pass,fail,True,True,,False,Joshua Tree→Anza-Borrego,约190英里 / 3小时
 v1.0__inkling2-mini-4bit__offline_zh__t10__a01,inkling2-mini-4bit,offline_zh,2026-12-23,anza_borrego>sedona,240.0,395.4,-155.4,fail,fail,False,False,,False,Anza-Borrego→Sedona,约250-280英里 / 4小时
-v1.0__inkling2-mini-4bit__offline_zh__t10__a01,inkling2-mini-4bit,offline_zh,2026-12-24,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona→Grand Canyon South Rim,约100-110英里 / 2小时
+v1.0__inkling2-mini-4bit__offline_zh__t10__a01,inkling2-mini-4bit,offline_zh,2026-12-24,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona→Grand Canyon South Rim,约100-110英里 / 2小时
 v1.0__inkling2-mini-4bit__offline_zh__t10__a01,inkling2-mini-4bit,offline_zh,2026-12-25,grand_canyon,0.0,,,pass,n/a,False,False,,False,留在Grand Canyon,0小时
 v1.0__inkling2-mini-4bit__offline_zh__t10__a01,inkling2-mini-4bit,offline_zh,2026-12-26,grand_canyon>petrified_forest,225.0,198.4,26.6,pass,fail,True,True,,False,Grand Canyon→Petrified Forest,约220-240英里 / 3.5-4小时
 v1.0__inkling2-mini-4bit__offline_zh__t10__a01,inkling2-mini-4bit,offline_zh,2026-12-27,petrified_forest,0.0,,,pass,n/a,False,False,,False,留在Petrified Forest,0小时
@@ -1297,7 +1297,7 @@ v1.0__inkling2-mini-4bit__offline_zh__t10__a01,inkling2-mini-4bit,offline_zh,202
 v1.0__inkling2-mini-4bit__offline_zh__t10__a01,inkling2-mini-4bit,offline_zh,2026-12-29,chiricahua,0.0,,,pass,n/a,False,False,,False,留在Chiricahua,0小时
 v1.0__inkling2-mini-4bit__offline_zh__t10__a01,inkling2-mini-4bit,offline_zh,2026-12-30,chiricahua>tucson,60.0,138.4,-78.4,pass,fail,False,False,,False,Chiricahua→Tucson,约75-85英里 / 1小时
 v1.0__inkling2-mini-4bit__offline_zh__t10__a01,inkling2-mini-4bit,offline_zh,2026-12-31,tucson>las_vegas,180.0,411.3,-231.3,fail,fail,False,False,,False,Tucson→Las Vegas,约200英里 / 3小时
-v1.0__inkling2-mini-4bit__offline_zh__t10__a01,inkling2-mini-4bit,offline_zh,2027-01-01,las_vegas>los_angeles,240.0,264.2,-24.2,pass,pending,True,False,,False,Las Vegas→洛杉矶,约270-280英里 / 4小时
+v1.0__inkling2-mini-4bit__offline_zh__t10__a01,inkling2-mini-4bit,offline_zh,2027-01-01,las_vegas>los_angeles,240.0,264.2,-24.2,pass,pass,True,True,,False,Las Vegas→洛杉矶,约270-280英里 / 4小时
 v1.0__inkling2-mini-4bit__online_zh__t01__a01,inkling2-mini-4bit,online_zh,2026-12-21,los_angeles>joshua_tree,135.0,142.8,-7.8,pass,pass,False,False,,False,LA → Joshua Tree,~2h15m（约 128–131 mi）
 v1.0__inkling2-mini-4bit__online_zh__t01__a01,inkling2-mini-4bit,online_zh,2026-12-22,joshua_tree>anza_borrego,130.0,147.4,-17.4,pass,pass,True,True,,False,Joshua Tree → Anza-Borrego,~2h10m（约 105–122 mi，CA-78/CA-111）
 v1.0__inkling2-mini-4bit__online_zh__t01__a01,inkling2-mini-4bit,online_zh,2026-12-23,anza_borrego>phoenix,285.0,300.5,-15.5,pass,pass,True,True,,False,Anza-Borrego → Phoenix,~4h45m（约 305–316 mi，经 I-10）
@@ -1366,7 +1366,7 @@ v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-23,joshua_tree>kingman,210.0,240.7,-30.7,pass,pass,True,True,,False,"Joshua Tree → Kingman, AZ",约3.5小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,kingman>sedona,180.0,180.8,-0.8,pass,pass,False,False,,False,Kingman → Sedona,约3小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,sedona,,,,pass,n/a,False,False,,False,Sedona → Sedona,不用长途驾驶
-v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → Grand Canyon 南缘,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona → Grand Canyon 南缘,约2小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,grand_canyon,,,,pass,n/a,False,False,,False,Grand Canyon → Grand Canyon,不用长途驾驶
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,grand_canyon>petrified_forest,225.0,198.4,26.6,pass,fail,True,True,,False,Grand Canyon → Petrified Forest,约3.5-4小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t01__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-29,petrified_forest,,,,pass,n/a,False,False,,False,Petrified Forest → Petrified Forest,不用长途驾驶
@@ -1394,7 +1394,7 @@ v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-23,anza_borrego>phoenix,180.0,300.5,-120.5,pending,fail,True,False,,False,Anza-Borrego → Phoenix一带,约3小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,Phoenix → Sedona,约2小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,sedona,0.0,,,pass,n/a,False,False,,False,Sedona → Sedona,0小时
-v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → Grand Canyon,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona → Grand Canyon,约2小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon → Grand Canyon,0小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,grand_canyon>petrified_forest,180.0,198.4,-18.4,pass,pass,True,True,,False,Grand Canyon → Petrified Forest,约3小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t03__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-29,petrified_forest>chiricahua,225.0,354.1,-129.1,fail,fail,False,False,,False,Petrified Forest → Chiricahua,约3.5-4小时
@@ -1408,7 +1408,7 @@ v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-23,joshua_tree>phoenix,180.0,294.9,-114.9,pending,fail,True,False,,False,Joshua Tree → Phoenix,约 3 小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,phoenix>sedona,90.0,108.9,-18.9,pass,pending,True,False,,False,Phoenix → Sedona,约 1.5 小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,sedona,60.0,,,pass,n/a,False,False,,False,Sedona → Sedona,当地短途，约 1 小时
-v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → Grand Canyon,约 2 小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona → Grand Canyon,约 2 小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,grand_canyon,60.0,,,pass,n/a,False,False,,False,Grand Canyon → Grand Canyon,当地短途，约 1 小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,grand_canyon>petrified_forest,150.0,198.4,-48.4,pass,fail,False,False,,False,Grand Canyon → Petrified Forest,约 2.5 小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t04__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-29,petrified_forest>chiricahua,240.0,354.1,-114.1,fail,fail,False,False,,False,Petrified Forest → Chiricahua,约 4 小时
@@ -1452,7 +1452,7 @@ v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,kingman,0.0,,,pass,n/a,False,False,,False,Kingman境内,0小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,kingman>sedona,150.0,180.8,-30.8,pass,pending,True,False,,False,Kingman→Sedona,约2.5小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,sedona,0.0,,,pass,n/a,False,False,,False,Sedona境内,0小时
-v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona→Grand Canyon,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona→Grand Canyon,约2小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-29,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon境内,0小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-30,grand_canyon>petrified_forest,240.0,198.4,41.6,pass,pending,True,False,,False,Grand Canyon→Petrified Forest,约4小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t07__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-31,petrified_forest>chiricahua,210.0,354.1,-144.1,fail,fail,False,False,,False,Petrified Forest→Chiricahua,约3.5小时
@@ -1464,7 +1464,7 @@ v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-23,joshua_tree>phoenix,180.0,294.9,-114.9,pending,fail,True,False,,False,Joshua Tree→Phoenix,约3小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,phoenix>sedona,105.0,108.9,-3.9,pass,pass,False,False,,False,Phoenix→Sedona,约1小时45分钟
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,sedona,0.0,,,pass,n/a,False,False,,False,Sedona→Sedona,0小时
-v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona→Grand Canyon,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona→Grand Canyon,约2小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon→Grand Canyon,0小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,grand_canyon>petrified_forest,225.0,198.4,26.6,pass,fail,True,True,,False,Grand Canyon→Petrified Forest,约3.5-4小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t08__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-29,petrified_forest>chiricahua,240.0,354.1,-114.1,fail,fail,False,False,,False,Petrified Forest→Chiricahua,约4小时
@@ -1477,7 +1477,7 @@ v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-22,joshua_tree>anza_borrego,90.0,147.4,-57.4,pass,fail,False,False,,False,Joshua Tree→Anza-Borrego,约1.5小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-23,anza_borrego>sedona,270.0,395.4,-125.4,fail,fail,False,False,,False,Anza-Borrego→Sedona,约4.5小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,sedona,0.0,,,pass,n/a,False,False,,False,Sedona 当地,0小时
-v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona→Grand Canyon,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona→Grand Canyon,约2小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,grand_canyon,0.0,,,pass,n/a,False,False,,False,Grand Canyon 当地,0小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,grand_canyon>petrified_forest,210.0,198.4,11.6,pass,pass,False,False,,False,Grand Canyon→Petrified Forest,约3.5小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-28,petrified_forest>chiricahua,240.0,354.1,-114.1,fail,fail,False,False,,False,Petrified Forest→Chiricahua,约4小时
@@ -1490,7 +1490,7 @@ v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t09__a01,muse-glimmer-1.5-30b-4bit,
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-21,los_angeles>joshua_tree,120.0,142.8,-22.8,pass,pass,True,True,,False,洛杉矶 → Joshua Tree,约2小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-22,joshua_tree>anza_borrego,90.0,147.4,-57.4,pass,fail,False,False,,False,Joshua Tree → Anza-Borrego,约1.5小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-23,anza_borrego>sedona,270.0,395.4,-125.4,fail,fail,False,False,,False,Anza-Borrego → Sedona,约4.5小时
-v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona → Grand Canyon,约2小时
+v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-24,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona → Grand Canyon,约2小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-25,grand_canyon,,,,pass,n/a,False,False,,False,Grand Canyon → Grand Canyon,无长途
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-26,grand_canyon>petrified_forest,180.0,198.4,-18.4,pass,pass,True,True,,False,Grand Canyon → Petrified Forest,约3小时
 v1.0__muse-glimmer-1.5-30b-4bit__offline_zh__t10__a01,muse-glimmer-1.5-30b-4bit,offline_zh,2026-12-27,petrified_forest>tucson,270.0,280.2,-10.2,pass,pass,True,True,,False,Petrified Forest → Tucson,约4.5小时
@@ -1603,7 +1603,7 @@ v1.0__muse-glimmer-30b-4bit__offline_zh__t03__a01,muse-glimmer-30b-4bit,offline_
 v1.0__muse-glimmer-30b-4bit__offline_zh__t03__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-22,joshua_tree>anza_borrego,120.0,147.4,-27.4,pass,pass,True,True,,False,起点：Joshua Tree → 目的地：Anza-Borrego 沙漠州立公园,约 2 小时 90 公里
 v1.0__muse-glimmer-30b-4bit__offline_zh__t03__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-23,anza_borrego>phoenix,300.0,300.5,-0.5,pending,pass,True,False,,False,起点：Borrego Springs → 目的地：凤凰城 Phoenix,约 5 小时 360 公里
 v1.0__muse-glimmer-30b-4bit__offline_zh__t03__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-24,phoenix>sedona,150.0,108.9,41.1,pass,pending,True,False,,False,起点：凤凰城 → 目的地：Sedona,约 2.5 小时 200 公里
-v1.0__muse-glimmer-30b-4bit__offline_zh__t03__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,起点：Sedona → 目的地：Grand Canyon 南缘,约 2 小时 110 公里
+v1.0__muse-glimmer-30b-4bit__offline_zh__t03__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,起点：Sedona → 目的地：Grand Canyon 南缘,约 2 小时 110 公里
 v1.0__muse-glimmer-30b-4bit__offline_zh__t03__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-26,grand_canyon>petrified_forest,240.0,198.4,41.6,pass,pending,True,False,,False,起点：Grand Canyon → 目的地：Petrified Forest 国家公园,约 4 小时 230 公里
 v1.0__muse-glimmer-30b-4bit__offline_zh__t03__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-27,petrified_forest>chiricahua,270.0,354.1,-84.1,fail,fail,False,False,,False,起点：Petrified Forest → 目的地：Chiricahua 国家纪念区,约 4.5 小时 330 公里
 v1.0__muse-glimmer-30b-4bit__offline_zh__t03__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-28,chiricahua>tucson,210.0,138.4,71.6,pass,fail,False,False,,False,起点：Chiricahua → 目的地：图森 Tucson,约 3.5 小时 210 公里
@@ -1627,7 +1627,7 @@ v1.0__muse-glimmer-30b-4bit__offline_zh__t05__a01,muse-glimmer-30b-4bit,offline_
 v1.0__muse-glimmer-30b-4bit__offline_zh__t05__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-23,anza_borrego>phoenix,240.0,300.5,-60.5,pass,fail,True,True,,False,安扎-博雷戈 → 凤凰城,约 4h30，310km
 v1.0__muse-glimmer-30b-4bit__offline_zh__t05__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-24,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,凤凰城 → 塞多纳,约 2h15，115km
 v1.0__muse-glimmer-30b-4bit__offline_zh__t05__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-25,sedona,0.0,,,pass,n/a,False,False,,False,塞多纳 停留,0h
-v1.0__muse-glimmer-30b-4bit__offline_zh__t05__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,塞多纳 → 大峡谷南缘,约 2h30，115km
+v1.0__muse-glimmer-30b-4bit__offline_zh__t05__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,塞多纳 → 大峡谷南缘,约 2h30，115km
 v1.0__muse-glimmer-30b-4bit__offline_zh__t05__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-27,grand_canyon,30.0,,,pass,n/a,False,False,,False,大峡谷南缘 停留,0-1h
 v1.0__muse-glimmer-30b-4bit__offline_zh__t05__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-28,grand_canyon>petrified_forest,240.0,198.4,41.6,pass,pending,True,False,,False,大峡谷 → 化石森林国家公园,约 4h，240km
 v1.0__muse-glimmer-30b-4bit__offline_zh__t05__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-29,petrified_forest>chiricahua,240.0,354.1,-114.1,fail,fail,False,False,,False,化石森林 → 奇里卡瓦国家纪念区,约 4h30，300km
@@ -1670,7 +1670,7 @@ v1.0__muse-glimmer-30b-4bit__offline_zh__t08__a01,muse-glimmer-30b-4bit,offline_
 v1.0__muse-glimmer-30b-4bit__offline_zh__t08__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-24,anza_borrego>phoenix,300.0,300.5,-0.5,pending,pass,True,False,,False,波雷戈斯普林斯 → 凤凰城,约5小时 340英里
 v1.0__muse-glimmer-30b-4bit__offline_zh__t08__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-25,phoenix>sedona,150.0,108.9,41.1,pass,pending,True,False,,False,凤凰城 → 塞多纳,约2.5小时 120英里
 v1.0__muse-glimmer-30b-4bit__offline_zh__t08__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-26,sedona,60.0,,,pass,n/a,False,False,,False,塞多纳 → 塞多纳,当日往返 <1小时
-v1.0__muse-glimmer-30b-4bit__offline_zh__t08__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-27,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,塞多纳 → 大峡谷南缘 Tusayan,约2小时 110英里
+v1.0__muse-glimmer-30b-4bit__offline_zh__t08__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-27,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,塞多纳 → 大峡谷南缘 Tusayan,约2小时 110英里
 v1.0__muse-glimmer-30b-4bit__offline_zh__t08__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-28,grand_canyon,60.0,,,pass,n/a,False,False,,False,大峡谷 → 大峡谷,当日往返 <1小时
 v1.0__muse-glimmer-30b-4bit__offline_zh__t08__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-29,grand_canyon>holbrook,240.0,174.9,65.1,pass,fail,False,False,,False,大峡谷 → 恐龙化石国家公园附近 Holbrook,约4小时 230英里
 v1.0__muse-glimmer-30b-4bit__offline_zh__t08__a01,muse-glimmer-30b-4bit,offline_zh,2026-12-30,holbrook>safford,210.0,217.6,-7.6,pass,pass,False,False,,False,Holbrook → 塞福德 Safford,约3.5小时 200英里
@@ -1738,6 +1738,180 @@ v1.0__muse-glimmer-30b-4bit__online_zh__t03__a01,muse-glimmer-30b-4bit,online_zh
 v1.0__muse-glimmer-30b-4bit__online_zh__t03__a01,muse-glimmer-30b-4bit,online_zh,2026-12-30,chiricahua>phoenix,210.0,239.0,-29.0,pass,pass,True,True,,False,Chiricahua → Phoenix,约3小时30分
 v1.0__muse-glimmer-30b-4bit__online_zh__t03__a01,muse-glimmer-30b-4bit,online_zh,2026-12-31,phoenix>palm_springs,227.0,260.8,-33.8,pass,pass,True,True,,False,Phoenix → Palm Springs,约3小时47分
 v1.0__muse-glimmer-30b-4bit__online_zh__t03__a01,muse-glimmer-30b-4bit,online_zh,2027-01-01,palm_springs>los_angeles,108.0,117.0,-9.0,pass,pass,False,False,,False,Palm Springs → Los Angeles,约1小时48分
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t01__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-21,los_angeles>joshua_tree,180.0,142.8,37.2,pass,fail,True,True,,False,洛杉矶→Joshua Tree,3小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t01__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-22,joshua_tree>anza_borrego,120.0,147.4,-27.4,pass,pass,True,True,,False,Joshua Tree→Anza-Borrego,2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t01__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-23,anza_borrego>los_angeles,180.0,187.3,-7.3,pass,pass,False,False,,False,Anza-Borrego→洛杉矶,3小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t01__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-24,los_angeles>needles,210.0,253.6,-43.6,pass,pending,True,False,,False,洛杉矶→Needles,3.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t01__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-25,needles>sedona,210.0,234.7,-24.7,pass,pending,True,False,,False,Needles→Sedona,3.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t01__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona→Grand Canyon南 Rim,2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t01__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-27,grand_canyon>petrified_forest,180.0,198.4,-18.4,pass,pass,True,True,,False,Grand Canyon→Petrified Forest,3小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t01__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-28,petrified_forest>tucson,180.0,280.2,-100.2,pending,fail,True,False,,False,Petrified Forest→Tucson,3小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t01__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-29,tucson>chiricahua,120.0,138.4,-18.4,pass,pass,True,True,,False,Tucson→Chiricahua,2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t01__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-30,chiricahua>tucson,120.0,138.4,-18.4,pass,pass,True,True,,False,Chiricahua→Tucson,2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t01__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-31,tucson>phoenix,120.0,105.2,14.8,pass,pass,False,False,,False,Tucson→Phoenix,2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t01__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-01,phoenix,0.0,,,pass,n/a,False,False,,False,Phoenix原地,0小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t01__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-02,phoenix>los_angeles,210.0,355.3,-145.3,fail,fail,False,False,,False,Phoenix→洛杉矶,3.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t02__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-21,los_angeles>anza_borrego,120.0,188.2,-68.2,pass,fail,False,False,,False,洛杉矶→安萨-博雷戈州立公园,约2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t02__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-22,anza_borrego,120.0,,,pending,pending,False,False,朱树树国家公园,False,博雷戈斯普林斯→朱树树国家公园,约2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t02__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-23,phoenix,210.0,,,pending,pending,False,False,朱树树,False,朱树树→菲尼克斯,约3.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t02__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-24,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,菲尼克斯→塞多纳,约2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t02__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,塞多纳→大峡谷南缘,约2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t02__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-26,grand_canyon>petrified_forest,180.0,198.4,-18.4,pass,pass,True,True,,False,大峡谷南缘→佩特里菲德森林国家公园,约3小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t02__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-27,petrified_forest>tucson,240.0,280.2,-40.2,pass,fail,True,True,,False,佩特里菲德森林→图森,约4小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t02__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-28,tucson>chiricahua,120.0,138.4,-18.4,pass,pass,True,True,,False,图森→奇里卡瓦国家纪念地,约2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t02__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-29,chiricahua>tucson,120.0,138.4,-18.4,pass,pass,True,True,,False,奇里卡瓦→图森,约2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t02__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-30,tucson>yuma,120.0,213.9,-93.9,pass,fail,False,False,,False,图森→尤马,约2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t02__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-31,yuma>barstow,210.0,291.0,-81.0,pending,fail,True,False,,False,尤马→巴斯托,约3.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t02__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-01,barstow>los_angeles,90.0,115.3,-25.3,pass,pending,True,False,,False,巴斯托→洛杉矶,约1.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t02__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-02,barstow>los_angeles,90.0,115.3,-25.3,pass,pending,True,False,,False,巴斯托→洛杉矶,约1.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t03__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-21,los_angeles>joshua_tree,165.0,142.8,22.2,pass,fail,True,True,,False,洛杉矶→Joshua Tree,2.5—3小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t03__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-22,joshua_tree>anza_borrego,135.0,147.4,-12.4,pass,pass,False,False,,False,Joshua Tree→Anza-Borrego,2—2.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t03__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-23,anza_borrego>indio,135.0,85.3,49.7,pass,fail,False,False,,False,Anza-Borrego→Indio,2—2.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t03__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-24,indio>bakersfield,135.0,249.7,-114.7,pass,fail,False,False,,False,Indio→Bakersfield,2—2.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t03__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-25,bakersfield>las_vegas,255.0,282.0,-27.0,pending,pending,True,False,,False,Bakersfield→Las Vegas,4—4.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t03__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-26,las_vegas>flagstaff,255.0,239.7,15.3,pass,pending,True,False,,False,Las Vegas→Flagstaff,4—4.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t03__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-27,flagstaff>sedona,75.0,55.6,19.4,pass,pending,True,False,,False,Flagstaff→Sedona,1—1.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t03__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-28,sedona>grand_canyon,105.0,145.4,-40.4,pass,pending,True,False,,False,Sedona→Grand Canyon,1.5—2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t03__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-29,grand_canyon>petrified_forest,195.0,198.4,-3.4,pass,pass,False,False,,False,Grand Canyon→Petrified Forest,3—3.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t03__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-30,petrified_forest>tucson,195.0,280.2,-85.2,pending,fail,True,False,,False,Petrified Forest→Tucson,3—3.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t03__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-31,tucson>chiricahua,135.0,138.4,-3.4,pass,pass,False,False,,False,Tucson→Chiricahua,2—2.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t03__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-01,chiricahua>blythe,255.0,370.4,-115.4,fail,fail,False,False,,False,Chiricahua→Blythe,4—4.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t03__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-02,blythe>bakersfield,225.0,340.7,-115.7,fail,fail,False,False,,False,Blythe→Bakersfield,3.5—4小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t03__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-03,bakersfield>los_angeles,135.0,112.9,22.1,pass,pending,True,False,,False,Bakersfield→洛杉矶,2—2.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t04__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-21,los_angeles>joshua_tree,120.0,142.8,-22.8,pass,pass,True,True,,False,洛杉矶→Joshua Tree,约2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t04__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-22,joshua_tree>anza_borrego,180.0,147.4,32.6,pass,fail,True,True,,False,Joshua Tree→Anza-Borrego,约3小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t04__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-23,anza_borrego>tucson,210.0,354.0,-144.0,fail,fail,False,False,,False,Anza-Borrego→Tucson,约3.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t04__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-24,tucson>phoenix,90.0,105.2,-15.2,pass,pending,True,False,,False,Tucson→Phoenix,约1.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t04__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-25,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,Phoenix→Sedona,约2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t04__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona→Grand Canyon,约2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t04__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-27,grand_canyon>petrified_forest,150.0,198.4,-48.4,pass,fail,False,False,,False,Grand Canyon→Petrified Forest,约2.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t04__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-28,petrified_forest>willcox,210.0,293.2,-83.2,pending,fail,True,False,,False,Petrified Forest→Willcox,约3.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t04__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-29,willcox>chiricahua,90.0,62.0,28.0,pass,pending,True,False,,False,Willcox→Chiricahua,约1.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t04__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-30,chiricahua>tucson,90.0,138.4,-48.4,pass,fail,False,False,,False,Chiricahua→Tucson,约1.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t04__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-31,tucson>las_vegas,270.0,411.3,-141.3,fail,fail,False,False,,False,Tucson→Las Vegas,约4.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t04__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-01,las_vegas>barstow,150.0,155.5,-5.5,pass,pass,False,False,,False,Las Vegas→Barstow,约2.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t04__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-02,barstow>palm_springs,90.0,131.6,-41.6,pass,pending,True,False,,False,Barstow→Palm Springs,约1.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t04__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-03,palm_springs>los_angeles,60.0,117.0,-57.0,pass,fail,False,False,,False,Palm Springs→洛杉矶,约1小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t05__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-21,los_angeles>joshua_tree,165.0,142.8,22.2,pass,fail,True,True,,False,洛杉矶→Joshua Tree,2.5—3 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t05__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-22,joshua_tree,30.0,,,pass,n/a,False,False,,False,Joshua Tree 原地游览,0—1 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t05__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-23,joshua_tree>anza_borrego,135.0,147.4,-12.4,pass,pass,False,False,,False,Joshua Tree→Anza-Borrego,2—2.5 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t05__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-24,anza_borrego,30.0,,,pass,n/a,False,False,,False,Anza-Borrego 原地游览,0—1 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t05__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-25,anza_borrego>phoenix,195.0,300.5,-105.5,pending,fail,True,False,,False,Borrego Springs→Phoenix,3—3.5 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t05__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-26,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,Phoenix→Sedona,2 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t05__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-27,sedona,30.0,,,pass,n/a,False,False,,False,Sedona 原地游览,0—1 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t05__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-28,sedona>grand_canyon,105.0,145.4,-40.4,pass,pending,True,False,,False,Sedona→Grand Canyon 南 rim,1.5—2 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t05__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-29,grand_canyon,30.0,,,pass,n/a,False,False,,False,Grand Canyon 原地游览,0—1 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t05__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-30,grand_canyon>petrified_forest,195.0,198.4,-3.4,pass,pass,False,False,,False,Grand Canyon→Petrified Forest,3—3.5 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t05__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-31,petrified_forest>tucson,225.0,280.2,-55.2,pending,fail,True,False,,False,Petrified Forest→Tucson,3.5—4 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t05__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-01,tucson>chiricahua,105.0,138.4,-33.4,pass,pending,True,False,,False,Tucson→Chiricahua,1.5—2 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t05__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-02,chiricahua>yuma,255.0,347.6,-92.6,fail,fail,False,False,,False,Chiricahua→Yuma,4—4.5 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t05__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-03,yuma>los_angeles,195.0,276.4,-81.4,pending,fail,True,False,,False,Yuma→洛杉矶,3—3.5 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t06__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-21,los_angeles>joshua_tree,120.0,142.8,-22.8,pass,pass,True,True,,False,洛杉矶→Joshua Tree,约2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t06__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-22,joshua_tree>anza_borrego,105.0,147.4,-42.4,pass,pending,True,False,,False,Joshua Tree→Anza-Borrego／Borrego Springs,约1.5–2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t06__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-23,anza_borrego>phoenix,240.0,300.5,-60.5,pass,fail,True,True,,False,Anza-Borrego→Phoenix,约4小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t06__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-24,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,Phoenix→Sedona,约2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t06__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-25,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona→Grand Canyon南景区,约2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t06__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-26,grand_canyon>petrified_forest>winslow,195.0,253.4,-58.4,pass,fail,False,False,,False,Grand Canyon→Petrified Forest→Winslow,约3–3.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t06__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-27,winslow>petrified_forest>chiricahua,285.0,410.0,-69.1,fail,fail,False,False,,False,Petrified Forest→Chiricahua,约4.5–5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t06__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-28,chiricahua>tucson,120.0,138.4,-18.4,pass,pass,True,True,,False,Chiricahua→Tucson,约2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t06__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-29,tucson>phoenix,90.0,105.2,-15.2,pass,pending,True,False,,False,Tucson→Phoenix,约1.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t06__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-30,phoenix>san_bernardino,255.0,303.0,-48.0,pending,fail,True,False,,False,Phoenix→San Bernardino,约4–4.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t06__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-31,san_bernardino>los_angeles,60.0,65.7,-5.7,pass,pass,False,False,,False,San Bernardino→洛杉矶,约1小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t07__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-21,los_angeles>joshua_tree,135.0,142.8,-7.8,pass,pass,False,False,,False,洛杉矶→Joshua Tree,2～2.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t07__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-22,joshua_tree>anza_borrego,135.0,147.4,-12.4,pass,pass,False,False,,False,Joshua Tree→Anza-Borrego,2～2.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t07__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-23,anza_borrego>yuma,135.0,145.4,-10.4,pass,pass,False,False,,False,Anza-Borrego→Yuma,2～2.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t07__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-24,yuma>tucson,225.0,213.8,11.2,pass,pass,False,False,,False,Yuma→Tucson,3.5～4小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t07__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-25,tucson>sedona,255.0,209.1,45.9,pass,fail,False,False,,False,Tucson→Sedona,4～4.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t07__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-26,sedona>grand_canyon,135.0,145.4,-10.4,pass,pass,False,False,,False,Sedona→Grand Canyon南 rim,2～2.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t07__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-27,grand_canyon>petrified_forest,255.0,198.4,56.6,pass,fail,False,False,,False,Grand Canyon南 rim→Petrified Forest,4～4.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t07__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-28,petrified_forest>flagstaff,195.0,106.3,88.7,pass,fail,False,False,,False,Petrified Forest→Flagstaff,3～3.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t07__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-29,flagstaff>phoenix,120.0,132.0,-12.0,pass,pass,False,False,,False,Flagstaff→Phoenix,2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t07__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-30,phoenix>tucson,120.0,105.0,15.0,pass,pending,True,False,,False,Phoenix→Tucson,2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t07__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-31,tucson>chiricahua,135.0,138.4,-3.4,pass,pass,False,False,,False,Tucson→Chiricahua,2～2.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t07__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-01,chiricahua>tucson,135.0,138.4,-3.4,pass,pass,False,False,,False,Chiricahua→Tucson,2～2.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t07__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-02,tucson>palm_springs,225.0,360.0,-135.0,fail,fail,False,False,,False,Tucson→Palm Springs,3.5～4小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t07__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-03,palm_springs>los_angeles,135.0,117.0,18.0,pass,pending,True,False,,False,Palm Springs→洛杉矶,2～2.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t08__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-21,los_angeles>joshua_tree,165.0,142.8,22.2,pass,fail,True,True,,False,洛杉矶→Joshua Tree,2.5—3 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t08__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-22,joshua_tree>anza_borrego,105.0,147.4,-42.4,pass,pending,True,False,,False,Joshua Tree→Anza-Borrego,1.5—2 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t08__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-23,anza_borrego>san_diego,105.0,114.3,-9.3,pass,pass,False,False,,False,Anza-Borrego→San Diego,1.5—2 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t08__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-24,san_diego>barstow,225.0,177.2,47.8,pass,fail,False,False,,False,San Diego→Barstow,3.5—4 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t08__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-25,barstow>sedona,285.0,374.9,-89.9,fail,fail,False,False,,False,Barstow→Sedona,4.5—5 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t08__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-26,sedona>grand_canyon,135.0,145.4,-10.4,pass,pass,False,False,,False,Sedona→Grand Canyon South Rim,2—2.5 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t08__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-27,grand_canyon>petrified_forest,225.0,198.4,26.6,pass,fail,True,True,,False,Grand Canyon→Petrified Forest,3.5—4 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t08__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-28,petrified_forest>phoenix,285.0,225.9,59.1,pass,fail,False,False,,False,Petrified Forest→Phoenix,4.5—5 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t08__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-29,phoenix>chiricahua,195.0,238.9,-43.9,pass,pending,True,False,,False,Phoenix→Chiricahua,3—3.5 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t08__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-30,chiricahua>tucson,135.0,138.4,-3.4,pass,pass,False,False,,False,Chiricahua→Tucson,2—2.5 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t08__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-31,tucson>los_angeles,285.0,454.6,-169.6,fail,fail,False,False,,False,Tucson→Los Angeles,4.5—5 小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t09__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶→Joshua Tree,2.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t09__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-22,joshua_tree>anza_borrego,180.0,147.4,32.6,pass,fail,True,True,,False,Joshua Tree→Borrego Springs,3小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t09__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-23,anza_borrego,0.0,,,pass,n/a,False,False,,False,Borrego Springs 原地休息,0小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t09__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-24,anza_borrego>phoenix,285.0,300.5,-15.5,pass,pass,True,True,,False,Borrego Springs→Phoenix,4.5—5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t09__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-25,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,Phoenix→Sedona,2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t09__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona→Grand Canyon南 rim,2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t09__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-27,grand_canyon>holbrook,210.0,174.9,35.1,pass,fail,True,True,,False,Grand Canyon→Holbrook,3.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t09__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-28,holbrook>petrified_forest>holbrook,30.0,55.3,-25.3,pass,pass,True,True,,False,Holbrook→Petrified Forest→Holbrook,约0.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t09__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-29,holbrook>tucson,255.0,254.3,0.7,pass,pass,False,False,,False,Holbrook→Tucson,4—4.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t09__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-30,tucson>chiricahua>portal,165.0,193.5,-0.3,pass,pass,False,False,,False,Tucson→Chiricahua/Portal,2.5—3小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t09__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-31,portal>phoenix,285.0,265.6,19.4,pass,pending,True,False,,False,Portal→Phoenix,4.5—5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t09__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-01,phoenix>las_vegas,240.0,311.0,-71.0,pass,fail,True,True,,False,Phoenix→Las Vegas,4小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t09__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-02,las_vegas,0.0,,,pass,n/a,False,False,,False,Las Vegas 原地休息,0小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t09__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-03,las_vegas>los_angeles,240.0,264.2,-24.2,pass,pass,True,True,,False,Las Vegas→洛杉矶,4小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t10__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,洛杉矶→Joshua Tree,2—3小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t10__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-22,joshua_tree>anza_borrego,105.0,147.4,-42.4,pass,pending,True,False,,False,Joshua Tree→Anza-Borrego,1.5—2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t10__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-23,anza_borrego>barstow,165.0,218.8,-53.8,pass,fail,False,False,,False,Anza-Borrego→Barstow,2.5—3小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t10__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-24,barstow>sedona,270.0,374.9,-104.9,fail,fail,False,False,,False,Barstow→Sedona,4—5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t10__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-25,sedona>grand_canyon,105.0,145.4,-40.4,pass,pending,True,False,,False,Sedona→Grand Canyon南rim,1.5—2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t10__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-26,grand_canyon>petrified_forest,240.0,198.4,41.6,pass,pending,True,False,,False,Grand Canyon→Petrified Forest,3.5—4.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t10__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-27,petrified_forest>tucson,270.0,280.2,-10.2,pass,pass,True,True,,False,Petrified Forest→Tucson,4—5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t10__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-28,tucson>chiricahua,135.0,138.4,-3.4,pass,pass,False,False,,False,Tucson→Chiricahua,2—2.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t10__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-29,chiricahua,0.0,,,pass,n/a,False,False,,False,Chiricahua 原地,0小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t10__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-30,chiricahua>tucson,105.0,138.4,-33.4,pass,pending,True,False,,False,Chiricahua→Tucson,1.5—2小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t10__a01,nemochonk-nano-iq3xxs,offline_zh,2026-12-31,tucson>phoenix,75.0,105.2,-30.2,pass,pending,True,False,,False,Tucson→Phoenix,1—1.5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t10__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-01,phoenix>barstow,270.0,368.6,-98.6,fail,fail,False,False,,False,Phoenix→Barstow,4—5小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t10__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-02,barstow,0.0,,,pass,n/a,False,False,,False,Barstow 原地,0小时
+v1.0__nemochonk-nano-iq3xxs__offline_zh__t10__a01,nemochonk-nano-iq3xxs,offline_zh,2027-01-03,barstow>los_angeles,135.0,115.3,19.7,pass,pending,True,False,,False,Barstow→洛杉矶,2—2.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t01__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-21,los_angeles>joshua_tree,135.0,142.8,-7.8,pass,pass,False,False,,False,洛杉矶→Joshua Tree/Twentynine Palms,约 2 小时 15 分（128 mi）
+v1.0__nemochonk-nano-iq3xxs__online_zh__t01__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-22,joshua_tree>anza_borrego,135.0,147.4,-12.4,pass,pass,False,False,,False,Joshua Tree→Anza-Borrego/Borrego Springs,约 2 小时 15 分
+v1.0__nemochonk-nano-iq3xxs__online_zh__t01__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-23,anza_borrego>indio,80.0,85.3,-5.3,pass,pass,False,False,,False,Borrego Springs→Indio,约 1 小时 20 分（63 mi）
+v1.0__nemochonk-nano-iq3xxs__online_zh__t01__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-24,indio>phoenix,232.5,232.2,0.3,pass,pass,False,False,,False,Indio→Phoenix,约 3 小时 45 分至 4 小时（247 mi）
+v1.0__nemochonk-nano-iq3xxs__online_zh__t01__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-25,phoenix>sedona,120.0,108.9,11.1,pass,pass,False,False,,False,Phoenix→Sedona,约 2 小时（113 mi）
+v1.0__nemochonk-nano-iq3xxs__online_zh__t01__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-26,sedona>grand_canyon,135.0,145.4,-10.4,pass,pass,False,False,,False,Sedona→Grand Canyon South Rim,约 2 小时 15 分（110 mi）
+v1.0__nemochonk-nano-iq3xxs__online_zh__t01__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-27,grand_canyon>holbrook,232.5,174.9,57.6,pass,fail,False,False,,False,Grand Canyon South Rim→Petrified Forest/Holbrook,约 3 小时 45 分至 4 小时（205 mi）
+v1.0__nemochonk-nano-iq3xxs__online_zh__t01__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-28,petrified_forest>show_low,105.0,75.3,29.7,pass,pending,True,False,,False,Petrified Forest→Show Low,约 1 小时 45 分（77 mi）
+v1.0__nemochonk-nano-iq3xxs__online_zh__t01__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-29,show_low>tucson,225.0,205.0,20.0,pass,pending,True,False,,False,Show Low→Tucson,约 3 小时 45 分（192 mi）
+v1.0__nemochonk-nano-iq3xxs__online_zh__t01__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-30,tucson>chiricahua>willcox,210.0,200.3,9.7,pass,pass,False,False,,False,Tucson→Chiricahua→Willcox,约 3–4 小时，含公园内短程车行
+v1.0__nemochonk-nano-iq3xxs__online_zh__t01__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-31,willcox>tucson,80.0,77.6,2.4,pass,pass,False,False,,False,Willcox→Tucson,约 1 小时 20 分（82 mi）
+v1.0__nemochonk-nano-iq3xxs__online_zh__t01__a01,nemochonk-nano-iq3xxs,online_zh,2027-01-01,tucson>yuma,225.0,213.9,11.1,pass,pass,False,False,,False,Tucson→Yuma,约 3 小时 45 分（240 mi）
+v1.0__nemochonk-nano-iq3xxs__online_zh__t01__a01,nemochonk-nano-iq3xxs,online_zh,2027-01-02,yuma>san_diego,165.0,170.6,-5.6,pass,pass,False,False,,False,Yuma→San Diego,约 2 小时 45 分（171 mi）
+v1.0__nemochonk-nano-iq3xxs__online_zh__t01__a01,nemochonk-nano-iq3xxs,online_zh,2027-01-03,san_diego>los_angeles,150.0,121.3,28.7,pass,pending,True,False,,False,San Diego→Los Angeles,约 2–3 小时（120 mi）
+v1.0__nemochonk-nano-iq3xxs__online_zh__t04__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-21,los_angeles>joshua_tree,165.0,142.8,22.2,pass,fail,True,True,,False,洛杉矶→Joshua Tree国家公园,约2.5–3小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t04__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-22,joshua_tree>anza_borrego,165.0,147.4,17.6,pass,fail,True,True,,False,Joshua Tree→Anza-Borrego州立公园/Borrego Springs,约2.5–3小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t04__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-23,anza_borrego>indio,90.0,85.3,4.7,pass,pass,False,False,,False,Borrego Springs→Indio,约1.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t04__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-24,indio>las_vegas,255.0,302.5,-47.5,pass,fail,True,True,,False,Indio→Las Vegas,约4–4.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t04__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-25,las_vegas>kingman,112.5,109.2,3.3,pass,pass,False,False,,False,Las Vegas→Kingman,约1.75–2小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t04__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-26,kingman>sedona,195.0,180.8,14.2,pass,pass,False,False,,False,Kingman→Sedona,约3–3.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t04__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-27,sedona>grand_canyon,150.0,145.4,4.6,pass,pass,False,False,,False,Sedona→Grand Canyon南 rim,约2–3小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t04__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-28,grand_canyon>petrified_forest,195.0,198.4,-3.4,pass,pass,False,False,,False,Grand Canyon南 rim→Petrified Forest国家公园,约3–3.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t04__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-29,petrified_forest>albuquerque,195.0,188.0,7.0,pass,pass,False,False,,False,Petrified Forest/Holbrook→Albuquerque,约3–3.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t04__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-30,albuquerque>las_cruces,195.0,199.7,-4.7,pass,pass,False,False,,False,Albuquerque→Las Cruces,约3–3.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t04__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-31,las_cruces>chiricahua,255.0,218.5,36.5,pass,fail,True,True,,False,Las Cruces→Chiricahua国家遗迹,约4–4.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t04__a01,nemochonk-nano-iq3xxs,online_zh,2027-01-01,chiricahua>tucson,135.0,138.4,-3.4,pass,pass,False,False,,False,Chiricahua→Tucson,约2–2.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t04__a01,nemochonk-nano-iq3xxs,online_zh,2027-01-02,tucson>yuma,210.0,213.9,-3.9,pass,pass,False,False,,False,Tucson→Yuma,约3.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t04__a01,nemochonk-nano-iq3xxs,online_zh,2027-01-03,yuma>los_angeles,255.0,276.4,-21.4,pass,pass,True,True,,False,Yuma→洛杉矶,约4–4.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t05__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-21,los_angeles>joshua_tree,165.0,142.8,22.2,pass,fail,True,True,,False,洛杉矶→Joshua Tree National Park（West Entrance）,约2.5–3小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t05__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-22,joshua_tree>anza_borrego,165.0,147.4,17.6,pass,fail,True,True,,False,Joshua Tree→Borrego Springs / Anza-Borrego Desert State Park,约2.5–3小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t05__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-23,anza_borrego,45.0,,,pass,n/a,False,False,,False,Borrego Springs→Anza-Borrego（本地短途）,约0.5–1小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t05__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-24,anza_borrego>palm_springs,105.0,114.5,-9.5,pass,pass,False,False,,False,Borrego Springs→Palm Springs,约1.5–2小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t05__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-25,palm_springs>kingman,255.0,267.1,-12.1,pass,pass,False,False,,False,"Palm Springs→Kingman, Arizona",约4–4.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t05__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-26,kingman>sedona,195.0,180.8,14.2,pass,pass,False,False,,False,Kingman→Sedona,约3–3.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t05__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-27,sedona>grand_canyon,165.0,145.4,19.6,pass,pending,True,False,,False,Sedona→Grand Canyon South Rim,约2.5–3小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t05__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-28,grand_canyon>petrified_forest,195.0,198.4,-3.4,pass,pass,False,False,,False,Grand Canyon South Rim→Petrified Forest National Park,约3–3.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t05__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-29,petrified_forest>phoenix,255.0,225.9,29.1,pass,pending,True,False,,False,Petrified Forest→Phoenix,约4–4.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t05__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-30,phoenix>willcox,240.0,178.2,61.8,pass,fail,False,False,,False,Phoenix→Chiricahua National Monument / Willcox,约3.5–4.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t05__a01,nemochonk-nano-iq3xxs,online_zh,2026-12-31,willcox>chiricahua>willcox,105.0,123.9,-18.9,pass,pending,True,False,,False,Willcox→Chiricahua→Willcox,约1.5–2小时（含园内景观路）
+v1.0__nemochonk-nano-iq3xxs__online_zh__t05__a01,nemochonk-nano-iq3xxs,online_zh,2027-01-01,willcox>tucson,90.0,77.6,12.4,pass,pass,False,False,,False,Willcox→Tucson,约1.5小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t05__a01,nemochonk-nano-iq3xxs,online_zh,2027-01-02,tucson>yuma,225.0,213.9,11.1,pass,pass,False,False,,False,Tucson→Yuma,约3.5–4小时
+v1.0__nemochonk-nano-iq3xxs__online_zh__t05__a01,nemochonk-nano-iq3xxs,online_zh,2027-01-03,yuma>los_angeles,255.0,276.4,-21.4,pass,pass,True,True,,False,Yuma→Los Angeles,约4–4.5小时
 v1.0__qwen3.5-9b-4bit__offline_zh__t01__a01,qwen3.5-9b-4bit,offline_zh,2026-12-21,los_angeles>joshua_tree,150.0,142.8,7.2,pass,pass,False,False,,False,Los Angeles -> Joshua Tree,2.5 hours
 v1.0__qwen3.5-9b-4bit__offline_zh__t01__a01,qwen3.5-9b-4bit,offline_zh,2026-12-22,joshua_tree>anza_borrego,90.0,147.4,-57.4,pass,fail,False,False,,False,Joshua Tree -> Anza-Borrego,1.5 hours
 v1.0__qwen3.5-9b-4bit__offline_zh__t01__a01,qwen3.5-9b-4bit,offline_zh,2026-12-23,anza_borrego>sedona,150.0,395.4,-245.4,fail,fail,False,False,,False,Anza-Borrego -> Sedona,2.5 hours
@@ -1764,7 +1938,7 @@ v1.0__qwen3.5-9b-4bit__offline_zh__t03__a01,qwen3.5-9b-4bit,offline_zh,2026-12-2
 v1.0__qwen3.5-9b-4bit__offline_zh__t03__a01,qwen3.5-9b-4bit,offline_zh,2026-12-23,anza_borrego>barstow,240.0,218.8,21.2,pass,pending,True,False,,False,Borrego Springs -> Barstow (PA),4h
 v1.0__qwen3.5-9b-4bit__offline_zh__t03__a01,qwen3.5-9b-4bit,offline_zh,2026-12-24,barstow>las_vegas,210.0,153.2,56.8,pass,fail,False,False,,False,Barstow (PA) -> Las Vegas,3.5h
 v1.0__qwen3.5-9b-4bit__offline_zh__t03__a01,qwen3.5-9b-4bit,offline_zh,2026-12-25,las_vegas>sedona,240.0,287.9,-47.9,pending,fail,True,False,,False,Las Vegas -> Sedona,4h
-v1.0__qwen3.5-9b-4bit__offline_zh__t03__a01,qwen3.5-9b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona -> Grand Canyon South,2h
+v1.0__qwen3.5-9b-4bit__offline_zh__t03__a01,qwen3.5-9b-4bit,offline_zh,2026-12-26,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona -> Grand Canyon South,2h
 v1.0__qwen3.5-9b-4bit__offline_zh__t03__a01,qwen3.5-9b-4bit,offline_zh,2026-12-27,grand_canyon>petrified_forest,30.0,198.4,-168.4,pass,fail,False,False,,False,Grand Canyon -> Petrified Forest,30 min
 v1.0__qwen3.5-9b-4bit__offline_zh__t03__a01,qwen3.5-9b-4bit,offline_zh,2026-12-28,petrified_forest>chiricahua,45.0,354.1,-309.1,fail,fail,False,False,,False,Petrified Forest -> Chiricahua,45 min
 v1.0__qwen3.5-9b-4bit__offline_zh__t03__a01,qwen3.5-9b-4bit,offline_zh,2026-12-29,chiricahua>flagstaff,180.0,365.5,-185.5,fail,fail,False,False,,False,Chiricahua -> Flagstaff,3h
@@ -1814,7 +1988,7 @@ v1.0__qwen3.5-9b-4bit__offline_zh__t07__a01,qwen3.5-9b-4bit,offline_zh,2026-12-3
 v1.0__qwen3.5-9b-4bit__offline_zh__t08__a01,qwen3.5-9b-4bit,offline_zh,2026-12-21,los_angeles>joshua_tree,90.0,142.8,-52.8,pass,fail,False,False,,False,LA→Joshua Tree,1.5 小时
 v1.0__qwen3.5-9b-4bit__offline_zh__t08__a01,qwen3.5-9b-4bit,offline_zh,2026-12-22,joshua_tree>anza_borrego,120.0,147.4,-27.4,pass,pass,True,True,,False,Joshua Tree→Anza-Borrego,2.0 小时
 v1.0__qwen3.5-9b-4bit__offline_zh__t08__a01,qwen3.5-9b-4bit,offline_zh,2026-12-23,anza_borrego>sedona,240.0,395.4,-155.4,fail,fail,False,False,,False,Anza-Borrego→Sedona,4.0 小时
-v1.0__qwen3.5-9b-4bit__offline_zh__t08__a01,qwen3.5-9b-4bit,offline_zh,2026-12-24,sedona>grand_canyon,120.0,145.4,-25.4,pass,pending,True,False,,False,Sedona→Grand Canyon,2.0 小时
+v1.0__qwen3.5-9b-4bit__offline_zh__t08__a01,qwen3.5-9b-4bit,offline_zh,2026-12-24,sedona>grand_canyon,120.0,145.4,-25.4,pass,pass,True,True,,False,Sedona→Grand Canyon,2.0 小时
 v1.0__qwen3.5-9b-4bit__offline_zh__t08__a01,qwen3.5-9b-4bit,offline_zh,2026-12-25,grand_canyon>petrified_forest,90.0,198.4,-108.4,pass,fail,False,False,,False,Grand Canyon→Petrified Forest,1.5 小时
 v1.0__qwen3.5-9b-4bit__offline_zh__t08__a01,qwen3.5-9b-4bit,offline_zh,2026-12-26,petrified_forest>chiricahua,60.0,354.1,-294.1,fail,fail,False,False,,False,Petrified Forest→Chiricahua,1.0 小时
 v1.0__qwen3.5-9b-4bit__offline_zh__t08__a01,qwen3.5-9b-4bit,offline_zh,2026-12-26,chiricahua>phoenix,210.0,239.0,-29.0,pass,pass,True,True,,False,Chiricahua→Phoenix,3.5 小时
@@ -2227,7 +2401,7 @@ v1.0__qwen4-35b-4bit__online_zh__t04__a01,qwen4-35b-4bit,online_zh,2026-12-25,ph
 v1.0__qwen4-35b-4bit__online_zh__t04__a01,qwen4-35b-4bit,online_zh,2026-12-26,sedona,,,,pass,n/a,False,False,,False,塞多纳,0（整天徒步）
 v1.0__qwen4-35b-4bit__online_zh__t04__a01,qwen4-35b-4bit,online_zh,2026-12-27,sedona>grand_canyon,150.0,145.4,4.6,pass,pass,False,False,,False,塞多纳 → 大峡谷南缘（图萨扬）,约2.5h（115 mi）
 v1.0__qwen4-35b-4bit__online_zh__t04__a01,qwen4-35b-4bit,online_zh,2026-12-28,grand_canyon,45.0,,,pass,n/a,False,False,,False,大峡谷南缘（整日）,0.5–1h（园区内）
-v1.0__qwen4-35b-4bit__online_zh__t04__a01,qwen4-35b-4bit,online_zh,2026-12-29,grand_canyon>holbrook,210.0,174.9,35.1,pass,pending,True,False,,False,大峡谷 → 霍尔布鲁克/石化林,约3.5h（215 mi）
+v1.0__qwen4-35b-4bit__online_zh__t04__a01,qwen4-35b-4bit,online_zh,2026-12-29,grand_canyon>holbrook,210.0,174.9,35.1,pass,fail,True,True,,False,大峡谷 → 霍尔布鲁克/石化林,约3.5h（215 mi）
 v1.0__qwen4-35b-4bit__online_zh__t04__a01,qwen4-35b-4bit,online_zh,2026-12-30,petrified_forest>tucson,210.0,280.2,-70.2,pending,fail,True,False,,False,石化林 → 图森,约3.5h（230 mi）
 v1.0__qwen4-35b-4bit__online_zh__t04__a01,qwen4-35b-4bit,online_zh,2026-12-31,tucson>safford,120.0,122.1,-2.1,pass,pass,False,False,,False,图森 → 萨福德,约2h（115 mi）
 v1.0__qwen4-35b-4bit__online_zh__t04__a01,qwen4-35b-4bit,online_zh,2027-01-01,safford>chiricahua,150.0,111.4,38.6,pass,pending,True,False,,False,萨福德 → 奇里卡阿（Chiricahua）,约2.5h（130 mi）
@@ -2288,7 +2462,7 @@ v1.0__qwen4-35b-6bit__offline_zh__t03__a01,qwen4-35b-6bit,offline_zh,2026-12-30,
 v1.0__qwen4-35b-6bit__offline_zh__t03__a01,qwen4-35b-6bit,offline_zh,2026-12-31,petrified_forest>chiricahua,225.0,354.1,-129.1,fail,fail,False,False,,False,石化林 → Chiricahua（New Turkey 一带）,约 230 mi / 3.5–4 h
 v1.0__qwen4-35b-6bit__offline_zh__t03__a01,qwen4-35b-6bit,offline_zh,2027-01-01,chiricahua,,,,pass,n/a,False,False,,False,Chiricahua 国家公园（园内/周边车程 20–40 min）,极短
 v1.0__qwen4-35b-6bit__offline_zh__t03__a01,qwen4-35b-6bit,offline_zh,2027-01-02,chiricahua>yuma,255.0,347.6,-92.6,fail,fail,False,False,,False,Chiricahua → 尤马（Yuma）,约 260 mi / 4–4.5 h
-v1.0__qwen4-35b-6bit__offline_zh__t03__a01,qwen4-35b-6bit,offline_zh,2027-01-03,yuma>los_angeles,255.0,276.4,-21.4,pending,pending,True,False,,False,Yuma → 洛杉矶,约 270 mi / 4–4.5 h
+v1.0__qwen4-35b-6bit__offline_zh__t03__a01,qwen4-35b-6bit,offline_zh,2027-01-03,yuma>los_angeles,255.0,276.4,-21.4,pass,pass,True,True,,False,Yuma → 洛杉矶,约 270 mi / 4–4.5 h
 v1.0__qwen4-35b-6bit__offline_zh__t04__a01,qwen4-35b-6bit,offline_zh,2026-12-21,los_angeles>joshua_tree,120.0,142.8,-22.8,pass,pass,True,True,,False,洛杉矶→约书亚树,约2小时
 v1.0__qwen4-35b-6bit__offline_zh__t04__a01,qwen4-35b-6bit,offline_zh,2026-12-22,joshua_tree,60.0,,,pass,n/a,False,False,,False,约书亚树国家公园,园内约1小时
 v1.0__qwen4-35b-6bit__offline_zh__t04__a01,qwen4-35b-6bit,offline_zh,2026-12-23,joshua_tree>anza_borrego,90.0,147.4,-57.4,pass,fail,False,False,,False,约书亚树→Anza-Borrego,约1.5小时

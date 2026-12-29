@@ -1,0 +1,620 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__nemochonk-nano-iq3xxs__online_zh__t05__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "nemochonk-nano-iq3xxs",
+  "name": "NemoChonk Nano 95B-A7B IQ3_XXS",
+  "role": "local",
+  "server": {
+   "kind": "openai",
+   "base_url": "http://127.0.0.1:8001/v1",
+   "key_env": null,
+   "keychain": null
+  },
+  "served_model": "local/mistral-5-nano:IQ3_XXS",
+  "engine": "splash-m1 1.9.3-m1-pr217-nano + DFlash2 (GGUF)",
+  "order": 10,
+  "repo": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+  "draft": "tlwu/NemoChonk-Nano-95B-A7B-DFlash2",
+  "omlx_settings": {},
+  "overrides": {
+   "thinking_token_budget": 2048
+  },
+  "drop": [
+   "thinking_budget"
+  ]
+ },
+ "group": "online_zh",
+ "trial": 5,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_online.txt",
+ "prompt_sha256": "877864ffc8d65739ca0b6f4df857f2d8f5050053b21e3e8937a421a3367886d4",
+ "system_prompt_sha256": "943d9d329efd593d387ec884d1bcb4a32921713c0518f5286880ac71b9eae951",
+ "tools_offered": [
+  "web_extract",
+  "web_search"
+ ],
+ "generation": {
+  "model": "local/mistral-5-nano:IQ3_XXS",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_token_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "http://127.0.0.1:8001/v1"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-29T20:18:55.315+00:00",
+ "finished_at": "2026-12-29T20:27:18.776+00:00",
+ "agent_duration_s": 503.0553119999822,
+ "model_duration_s": 455.2054567930754,
+ "answer": "下面按 2026/12/21–2027/1/3 共 14 天排。车程是无停靠、无严重拥堵的大致估算；实际以出发前导航和 NPS/ADOT 的路况为准。\n\n日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\n2026/12/21 | 周一 | 洛杉矶→Joshua Tree National Park（West Entrance） | 约2.5–3小时 | 早出发；游览visitor center、Keys View及短距离步道，避开正在施工/关闭的区域 | Joshua Tree或Twentynine Palms\n2026/12/22 | 周二 | Joshua Tree→Borrego Springs / Anza-Borrego Desert State Park | 约2.5–3小时 | 午后游览park visitor center、Borrego Springs雕像及短途观景 | Borrego Springs\n2026/12/23 | 周三 | Borrego Springs→Anza-Borrego（本地短途） | 约0.5–1小时 | 全天游览Anza-Borrego；选择短步道，午休后看日落/暗 sky | Borrego Springs\n2026/12/24 | 周四 | Borrego Springs→Palm Springs | 约1.5–2小时 | 短途转移， rest 和市内轻松活动 | Palm Springs\n2026/12/25 | 周五 | Palm Springs→Kingman, Arizona | 约4–4.5小时 | 分段长途驾车，沿途加油/休息；抵达后稍作Route 66市区活动 | Kingman\n2026/12/26 | 周六 | Kingman→Sedona | 约3–3.5小时 | 经I-40前往；午后游览Sedona visitor center和短距离观景点 | Sedona\n2026/12/27 | 周日 | Sedona→Grand Canyon South Rim | 约2.5–3小时 | 走SR-179/I-17等开放路线前往；游览South Rim景点，不安排North Rim | Grand Canyon Village或Tusayan\n2026/12/28 | 周一 | Grand Canyon South Rim→Petrified Forest National Park | 约3–3.5小时 | 经US-180/I-40；在park开放时间内游览Painted Desert和短步道 | Holbrook\n2026/12/29 | 周二 | Petrified Forest→Phoenix | 约4–4.5小时 | 主要转移日，抵达后 rest | Phoenix\n2026/12/30 | 周三 | Phoenix→Chiricahua National Monument / Willcox | 约3.5–4.5小时 | 早出发，抵达Willcox补给油水；不赶在当日完成园区游览 | Willcox\n2026/12/31 | 周四 | Willcox→Chiricahua→Willcox | 约1.5–2小时（含园内景观路） | 全天游览Bonita Canyon Drive、 visitor center及短步道；注意冬季雪冰 | Willcox\n2027/01/01 | 周五 | Willcox→Tucson | 约1.5小时 | 短途转移， rest；New Year’s Day不安排visitor center游览 | Tucson\n2027/01/02 | 周六 | Tucson→Yuma | 约3.5–4小时 | 经I-10/I-8转移，沿途休息 | Yuma\n2027/01/03 | 周日 | Yuma→Los Angeles | 约4–4.5小时 | 早出发经I-8/I-10返回，完成整个行程 | 洛杉矶（返家）\n\n核对与提醒：\n- 最长单段是 Palm Springs→Kingman（约240英里，公开路线估算约3.8–4.2小时）和 Yuma→Los Angeles（约269英里，约4.1–4.5小时），均留有不超过5小时的余量；停靠、堵车和雪冰会增加实际时间。\n- Grand Canyon 只安排全年开放的South Rim；North Rim冬季关闭。Sedona附近SR-89A在2026/12/28的ADOT公告中仍有387–390英里处关闭，因此上述路线使用SR-179/I-17等替代路线，出发前再查AZ511。\n- Joshua Tree的Cholla Cactus Garden在2026/11/30–2027/4/29期间关闭，已不作为游览项目。\n- Petrified Forest通常为8:00–17:00，Chiricahua visitor center通常为8:30–16:30；均需出发前确认当日开放及雪冰情况。\n- 住宿建议提前预订，尤其Borrego Springs、Grand Canyon和Willcox附近；Chiricahua园内没有加油、餐饮或住宿设施，必须在Willcox补给。\n\n参考来源：NPS [Joshua Tree路况](https://www.nps.gov/jotr/planyourvisit/conditions.htm)、[Grand Canyon冬季](https://www.nps.gov/grca/planyourvisit/winter-visits.htm)、[Petrified Forest开放时间](https://home.nps.gov/pefo/planyourvisit/hours.htm)、[Chiricahua开放时间](https://nps.gov/chir/planyourvisit/hours.htm)，以及 [AZ511路况公告](https://az511.gov/List/Alerts)。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-29T20:19:19.493+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 0.16222466714680195,
+   "first_content_s": 40.82749062520452,
+   "total_s": 44.97815762506798,
+   "prompt_tokens": 2249,
+   "output_tokens": 2298,
+   "cached_tokens": 2240,
+   "reasoning_tokens": 2048,
+   "output_tokens_per_s": 51.27640658864897,
+   "tool_results_truncated": 0,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Los Angeles to Joshua Tree drive time West Entrance Google Maps\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Joshua Tree to Borrego Springs drive time Anza Borrego\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Barstow to Sedona drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Sedona to Grand Canyon South Rim drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Grand Canyon South Rim to Petrified Forest drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Petrified Forest to Chiricahua National Monument drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Chiricahua National Monument to Tucson drive time Phoenix to Las Vegas drive time Las Vegas to Los Angeles drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Chiricahua National Monument winter hours closed December January\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Anza Borrego Desert State Park winter Borrego Springs lodging\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Petrified Forest National Park winter hours\"}"
+    }
+   ],
+   "reasoning": "I need respond Chinese full day by day itinerary table, must search verify drive times. Should carefully plan constraints: dates 2026 Dec 21 Monday through return by Jan 3 2027. Start LA, places Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua, order arrange, return LA. Elderly children, max 5h driving/day. Should have all days listed 12/21 to return day no omissions. Should have accurate weekday dates. Should route distances and drive times, likely road trips feasible. Should search web. I have web tools only no maps direct perhaps search queries. Should determine route optimizing order and <=5h each day. Should include all dates, lodging. Should consider winter conditions, park hours, reservations, closures. Should probably have 14 days Dec21-Jan3 inclusive = 14 days. Should have destinations all six plus LA. Should have route with daily driving <=5h. I'll map.\n\nStart LA Dec21. Joshua Tree is ~2.5-3h from LA (depending entrance). Anza-Borrego from Joshua Tree ~2.5-3h? Joshua Tree to Borrego Springs via CA-78 perhaps 3h. Then long route to Sedona: Borrego Springs to Sedona ~7h (500 mi) so split. Could do Joshua Tree -> Anza Borrego -> San Diego? Should get to Sedona with max 5h/day. Could route:\nDec21 LA -> Joshua Tree (2h45)\nDec22 Joshua Tree -> Anza-Borrego/Borrego Springs (2h45)\nDec23 Borrego Springs -> San Diego (1h45) then perhaps San Diego ->? To Sedona ~6h, need intermediate e.g. Palm Springs? But backtracking. Better route Anza-Borrego -> Los Angeles (2.5h), then LA -> Sedona ~5.5-6h, split at e.g. Barstow? Should efficient.\n\nCould start LA -> Joshua Tree -> Anza Borrego -> San Diego ->? Then return LA? Should eventually Sedona, Grand Canyon, Petrified Forest, Chiricahua. Geographical route likely LA -> Joshua Tree -> Anza Borrego -> (back through LA) -> Sedona -> Grand Canyon -> Petrified Forest -> Chiricahua -> LA. But Chiricahua (Arizona near Willcox) to LA ~7h, split at Tucson/Phoenix. Should fit 14 days.\n\nPotential route order: LA → Joshua Tree → Anza-Borrego → Sedona → Grand Canyon → Petrified Forest → Chiricahua → LA. Should daily segments <=5h. I can use overnight intermediate stops.\n\nI'll calculate approximate drive times:\nLA to Joshua Tree (West Entrance) 2h30 (125 mi).\nJoshua Tree to Anza-Borrego (Borrego Springs) via CA-62/CA-78: ~2h30? Joshua Tree to Borrego Springs 150 mi, 2h45. Google perhaps 2h 45.\nBorrego Springs to Sedona: ~490 mi, 7h30. Split at e.g. Los Angeles? Borrego to LA 2h30, LA to Sedona 5h30 (too >5). Split LA to Barstow 2h, Barstow to Sedona 4h? Barstow to Sedona via I-15/I-40? 310 mi 5h? Should check. Or Borrego -> Riverside (1.5h), Riverside -> Sedona 6h. Should intermediate at e.g. Barstow. Borrego -> Barstow via San Diego? 4h? Borrego Springs to Barstow 260 mi ~4h30 via CA-78/I-15? Then Barstow -> Sedona ~5h? 320 mi 5h. Could split Borrego -> San Diego (2h), San Diego -> Barstow (3h), Barstow -> Sedona (5h) = 3 days. But perhaps route via Palm Springs: Borrego -> Palm Springs 2h, Palm Springs -> Sedona 5h? Palm Springs to Sedona ~330 mi 5h15. Split at Barstow.\n\nAlternative after Anza Borrego go back LA, then LA -> Sedona via Barstow with 2 days:\nBorrego Springs -> Los Angeles 2h30 (Dec23)\nLA -> Barstow 2h (Dec24) perhaps sightseeing\nBarstow -> Sedona 5h? Should verify <=5 perhaps 4h45. Then Sedona.\nBut total days:\n12/21 LA-Joshua Tree\n12/22 Joshua Tree-Anza Borrego\n12/23 Borrego Springs-LA\n12/24 LA-Barstow\n12/25 Barstow-Sedona\n12/26 Sedona-Grand Canyon (South Rim) ~2h\n12/27 Grand Canyon-Petrified Forest ~3h (via I-40? South Rim to Petrified Forest 3h? 190 mi 3h)\n12/28 Petrified Forest-Chiricahua ~4h? Petrified Forest to Chiricahua National Monument ~270 mi 4h30? Should check. Route via I-40 to Tucson? Petrified Forest to Chiricahua 4h perhaps.\n12/29 Chiricahua-Tucson 1.5h (or Chiricahua to Tucson 1h15)\n12/30 Tucson-Phoenix 1.5h\n12/31 Phoenix-LA 5h? Phoenix to LA 4h45 (370 mi) borderline <=5. Return Jan3? I have extra days Jan1-3. Could use slower pace, include rest days. Should have every day through return, can have rest days. User asks latest Jan3, could return earlier but likely itinerary through Jan3? \"最后回洛杉矶\" and \"最晚 2027 年 1 月 3 日回到洛杉矶\"; \"每一天都要列出来，从 12/21 写到回到洛杉矶那天\" means can return Jan1 etc. Should plan 14 days perhaps return Jan3. Should include daily rows. Could design relaxed 14-day trip with rest days and intermediate stops. Make sure max 5h each day. I can return Jan3, with 12/31 Phoenix -> Las Vegas? 4h, Jan1 Las Vegas -> LA 4h, Jan2-3 rest? But if return Jan1 then stop; could include Jan2/3 as return LA? User may expect until Jan3. Better use full window with return Jan3, but avoid unnecessary driving. Could have Jan1 Phoenix -> LA (4h45) and Jan2-3 LA rest? But \"回到洛杉矶那天\" would be Jan1, and rows after return weird. Could instead delay with sightseeing in Phoenix/Tucson etc and return Jan3. Should have all days listed. Could plan:\nDec21 LA -> Joshua Tree\nDec22 Joshua Tree -> Anza Borrego\nDec23 Borrego Springs -> San Diego (1h45) perhaps overnight San Diego\nDec24 San Diego -> Barstow (3h)\nDec25 Barstow -> Sedona (5h? verify)\nDec26 Sedona -> Grand Canyon South Rim (2h)\nDec27 Grand Canyon -> Petrified Forest (3h)\nDec28 Petrified Forest -> Chiricahua (4h)\nDec29 Chiricahua -> Tucson (1h)\nDec30 Tucson -> Phoenix (1h30) sightseeing/rest\nDec31 Phoenix -> Las Vegas (4h)\nJan1 Las Vegas -> LA (4h)\nJan2 LA rest? But returned Jan1. Could instead:\nDec31 Phoenix -> Barstow (3h)\nJan1 Barstow -> LA (2h) return. Still early.\nCould use Jan1 Phoenix -> LA and Jan2/3 no? User says latest, not must use all. Could return Jan2 or Jan3 with slower route and rest days. Should have no driving >5. I can make:\nDec29 Chiricahua -> Tucson\nDec30 Tucson -> Phoenix (rest/sightseeing)\nDec31 Phoenix -> Las Vegas (4h)\nJan1 Las Vegas -> Los Angeles (4h) return. Then itinerary ends Jan1, within deadline. But user specifically \"从 12/21 写到回到洛杉矶那天\" so Jan1 is fine. Yet perhaps they expect 14 days and all dates through Jan3? Could return Jan3 by adding rest days in Phoenix/Las Vegas:\nDec29 Chiricahua -> Tucson\nDec30 Tucson -> Phoenix\nDec31 Phoenix (rest, no driving)\nJan1 Phoenix -> Las Vegas (4h)\nJan2 Las Vegas (rest)\nJan3 Las Vegas -> LA (4h)\nThis uses full period and all days, driving <=5. But perhaps too much backtracking and unnecessary. Could instead:\nDec29 Chiricahua -> Tucson\nDec30 Tucson -> Phoenix\nDec31 Phoenix -> Barstow? \nJan1 Barstow -> LA? return early.\nCould plan return Jan3 with a leisurely route:\nDec29 Chiricahua -> Tucson\nDec30 Tucson -> Phoenix\nDec31 Phoenix -> Las Vegas\nJan1 Las Vegas rest\nJan2 Las Vegas -> Los Angeles (4h) return Jan2, not Jan3. Add Jan2 LA rest? no.\nCould make Jan1 Phoenix -> Barstow (3h), Jan2 Barstow -> LA (2h), return Jan2. To return Jan3",
+   "content": "我会先核实各段车程和目的地的冬季开放情况，再把全程排成每天不超过 5 小时驾车的逐日表。",
+   "server_usage": {
+    "prompt_tokens": 2249,
+    "completion_tokens": 2298,
+    "total_tokens": 4547,
+    "prompt_tokens_details": {
+     "cached_tokens": 2240,
+     "prefix_tokens": 2240,
+     "state_source": "memory",
+     "lost_state": false,
+     "reuse_end": "prefix_end",
+     "reuse_end_tokens": 2240
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2048
+    }
+   }
+  },
+  {
+   "index": 1,
+   "started_at": "2026-12-29T20:20:08.903+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 32.58920483314432,
+   "first_content_s": null,
+   "total_s": 52.0325728750322,
+   "prompt_tokens": 23599,
+   "output_tokens": 953,
+   "cached_tokens": 4544,
+   "reasoning_tokens": 743,
+   "output_tokens_per_s": 49.01414188873561,
+   "tool_results_truncated": 1,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Petrified Forest National Park to Chiricahua National Monument driving distance time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Holbrook Arizona to Chiricahua National Monument drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Borrego Springs to Palm Springs drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Palm Springs to Las Vegas drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Las Vegas to Sedona drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Chiricahua National Monument to Tucson drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Tucson to Phoenix drive time Phoenix to Los Angeles drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Los Angeles to Joshua Tree National Park West Entrance drive time 2026\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Grand Canyon South Rim winter weather road closures December 2026 NPS\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Joshua Tree National Park winter hours December 2026 NPS\"}"
+    }
+   ],
+   "reasoning": "Search results weird future dates (current Dec29 2026 per system) okay. Should have more targeted queries for Petrified->Chiricahua, Borrego->Sedona route, LA etc. Should plan robustly.\n\nI'll reason route with daily <=5h and 14 days. I can choose order to minimize backtracking: LA → Joshua Tree → Anza-Borrego → Sedona → Grand Canyon → Petrified Forest → Chiricahua → LA. Should get from Borrego to Sedona in <=5h segments. Could use Borrego Springs → San Diego (2h) → Barstow? San Diego to Barstow ~3h; Barstow to Sedona >5 (5h40-6h40), so need another intermediate, e.g. Las Vegas? Barstow -> Las Vegas 3h, Las Vegas -> Sedona 4h? Las Vegas to Sedona ~290 mi 4h30 via I-15/I-40? Actually Las Vegas to Sedona 4h30 (300 mi) likely. Route Borrego -> San Diego -> Barstow -> Las Vegas -> Sedona = 4 days after Anza. Or Borrego -> LA (2h) -> Las Vegas (4h) -> Sedona (4h) = 3 days. That's efficient:\nDec23 Borrego Springs → Los Angeles (2h30)\nDec24 Los Angeles → Las Vegas (4h)\nDec25 Las Vegas → Sedona (4h30? Should verify; perhaps 4h)\nThen Sedona etc. But going Borrego to LA then Las Vegas is backtracking but necessary due max 5. Could instead Borrego -> San Diego -> Las Vegas? San Diego to Las Vegas 4h30 (330 mi) perhaps <=5, so:\nDec23 Borrego Springs → San Diego (2h)\nDec24 San Diego → Las Vegas (4h30)\nDec25 Las Vegas → Sedona (4h30)\nThis avoids LA but still route. Or Borrego -> Palm Springs (2h) -> Las Vegas (3h30) -> Sedona (4h30). Borrego to Palm Springs ~2h (via CA-86/I-10) perhaps 2h15. Palm Springs to Las Vegas ~3h45 (280 mi) and Las Vegas to Sedona ~4h30. This is more direct and less backtracking:\nDec23 Borrego Springs → Palm Springs (2h)\nDec24 Palm Springs → Las Vegas (3h45)\nDec25 Las Vegas → Sedona (4h30)\nCould even Borrego -> Indio (1h) -> Las Vegas (4h) etc. Should verify exact. Palm Springs to Las Vegas drive ~3h 50, 270 mi. Las Vegas to Sedona ~4h 30, 290 mi. Good. But user wants elderly/child, perhaps overnight in Palm Springs and Las Vegas, okay.\n\nThen:\nDec26 Sedona → Grand Canyon South Rim (2h30), visit canyon afternoon, lodging Grand Canyon Village.\nDec27 Grand Canyon → Petrified Forest (3h-3h45), visit park (open 8-5), lodging Holbrook or Petrified Forest? Should park visit and overnight. If drive from South Rim to Petrified Forest 3h, arrive midday, visit until 4, stay Holbrook. Good.\nDec28 Petrified Forest → Chiricahua (perhaps 4h? Should verify). If >5, split at Tucson or Willcox. I'll search.",
+   "content": "",
+   "server_usage": {
+    "prompt_tokens": 23599,
+    "completion_tokens": 953,
+    "total_tokens": 24552,
+    "prompt_tokens_details": {
+     "cached_tokens": 4544,
+     "prefix_tokens": 4544,
+     "state_source": "memory",
+     "lost_state": false,
+     "reuse_end": "prefix_end",
+     "reuse_end_tokens": 4544
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 743
+    }
+   }
+  },
+  {
+   "index": 2,
+   "started_at": "2026-12-29T20:21:05.006+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 25.955001333961263,
+   "first_content_s": null,
+   "total_s": 51.23522020899691,
+   "prompt_tokens": 39712,
+   "output_tokens": 1241,
+   "cached_tokens": 24544,
+   "reasoning_tokens": 1068,
+   "output_tokens_per_s": 49.08976485268861,
+   "tool_results_truncated": 1,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Palm Springs to Kingman Arizona drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Petrified Forest National Park to Phoenix drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Phoenix to Chiricahua National Monument drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Tucson to Palm Springs drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Palm Springs to Los Angeles drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Kingman to Sedona drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Las Vegas to Kingman drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Borrego Springs to Anza Borrego Desert State Park visitor center drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"2026 December 21 weekday 2027 January 3 weekday\"}"
+    }
+   ],
+   "reasoning": "Important: Las Vegas to Sedona may be 5h+ due closure 89A; constraint strict daily <=5. Should choose intermediate Kingman to split. Could do Palm Springs -> Las Vegas (4h), Las Vegas -> Kingman (2h), Kingman -> Sedona (3h) = extra day. Or Palm Springs -> Kingman directly perhaps 5h? Palm Springs to Kingman ~4h? 250 mi via I-10/I-15/US93? Could be 5h. Better use Las Vegas -> Kingman (2h) and Kingman -> Sedona (3h) with 2 days. I have enough 14 days perhaps.\n\nPetrified Forest to Chiricahua >5 (5h27), split at Tucson or Phoenix. Could do Petrified Forest -> Tucson (4h? 273 mi 5h perhaps) or Petrified Forest -> Phoenix (4h) then Phoenix -> Chiricahua (3.5-4h). Should route order perhaps Petrified Forest -> Phoenix -> Chiricahua -> Tucson -> ... return. I can split at Phoenix (4h) and then Chiricahua (4h), then Tucson (2h), then return via Palm Springs/LA. Should fit.\n\nI'll construct full 14-day itinerary with all constraints and perhaps return Jan3. Should count and route.\n\nOption:\n12/21 Mon LA → Joshua Tree (2.5-3h)\n12/22 Tue Joshua Tree → Borrego Springs (2.5-3h), Anza-Borrego visit\n12/23 Wed Borrego Springs → Palm Springs (1.5h), rest / perhaps no driving more\n12/24 Thu Palm Springs → Las Vegas (4h)\n12/25 Fri Las Vegas → Kingman (2h), perhaps rest\n12/26 Sat Kingman → Sedona (3h), Sedona visit\n12/27 Sun Sedona → Grand Canyon South Rim (2.5h), visit\n12/28 Mon Grand Canyon → Petrified Forest (3-3.5h), visit (but Monday okay)\n12/29 Tue Petrified Forest → Phoenix (4h), rest\n12/30 Wed Phoenix → Chiricahua (3.5-4h), visit? arrive late, perhaps lodging Willcox; need visit next day\n12/31 Thu Chiricahua → Tucson (2h), visit morning then drive? Could stay Willcox on 12/30 and visit 12/31, then drive Tucson.\n01/01 Fri Tucson → Palm Springs (3h? 230 mi 3h) or Tucson → Phoenix? Should return LA by Jan3 with <=5.\n01/02 Sat Palm Springs → Los Angeles (1.5h) return Jan2, then Jan3 not needed. Could instead use Jan1 Tucson → Palm Springs, Jan2 Palm Springs → LA return Jan2. But user asked every day from Dec21 to return day, so 13 rows (Dec21-Jan2) and within deadline. Could return Jan3 by adding rest day:\n12/30 Phoenix → Chiricahua\n12/31 Chiricahua (full visit, no driving) lodging Willcox\n01/01 Chiricahua/Willcox → Tucson (2h)\n01/02 Tucson → Palm Springs (3h)\n01/03 Palm Springs → LA (1.5h) return. This is 14 days, all dates, max 4h. But on 12/30 Phoenix to Chiricahua 3.5-4h, lodging Willcox; 12/31 full day at park, lodging Willcox; Jan1 Willcox → Tucson 1.5h (or Chiricahua → Tucson 2h if from park). Good. Could have 12/29 Petrified Forest → Phoenix 4h, 12/30 Phoenix → Chiricahua 4h, 12/31 visit, Jan1 Willcox → Tucson 1.5h, Jan2 Tucson → Palm Springs 3h, Jan3 Palm Springs → LA 1.5h. This fits exactly and uses full window. But route from Petrified Forest to Phoenix perhaps 4h? Should verify. Also Phoenix to Chiricahua 3.5-4h. Good.\n\nHowever 12/25 Las Vegas → Kingman 2h, 12/26 Kingman → Sedona 3h; perhaps can instead Las Vegas → Kingman and visit Kingman, okay. Could use 12/24 Palm Springs → Las Vegas 4h, 12/25 Las Vegas → Kingman 2h, 12/26 Kingman → Sedona 3h. This adds two intermediate nights but suitable for elderly/child. Could potentially skip Las Vegas and do Palm Springs → Kingman 4.5h, then Kingman → Sedona 3h, saving a day and allowing more rest. Should verify Palm Springs to Kingman. Search.",
+   "content": "",
+   "server_usage": {
+    "prompt_tokens": 39712,
+    "completion_tokens": 1241,
+    "total_tokens": 40953,
+    "prompt_tokens_details": {
+     "cached_tokens": 24544,
+     "prefix_tokens": 24544,
+     "state_source": "memory",
+     "lost_state": false,
+     "reuse_end": "prefix_end",
+     "reuse_end_tokens": 24544
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1068
+    }
+   }
+  },
+  {
+   "index": 3,
+   "started_at": "2026-12-29T20:21:59.606+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 28.09774333401583,
+   "first_content_s": null,
+   "total_s": 46.434465541969985,
+   "prompt_tokens": 57071,
+   "output_tokens": 820,
+   "cached_tokens": 40928,
+   "reasoning_tokens": 660,
+   "output_tokens_per_s": 44.71900652147624,
+   "tool_results_truncated": 1,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Tucson to Yuma Arizona drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Yuma Arizona to Los Angeles drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Willcox to Tucson drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Phoenix to Los Angeles drive time via I-10 2026\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Phoenix to Palm Springs drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Sedona to Grand Canyon South Rim winter drive time official\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Grand Canyon South Rim to Petrified Forest National Park drive time official NPS\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Petrified Forest to Phoenix drive time 227 miles 4 hours\"}"
+    }
+   ],
+   "reasoning": "Some search results unreliable / weird (Tucson to Palm Springs 2h obviously wrong). Should use reliable mapping sources or calculate via routes. I can use Google Maps URLs perhaps web_extract? Search targeted with exact. Should not overdo but user explicitly verify car times. I should provide approximate ranges and note no stops, traffic/weather. Make sure each segment <=5 based on credible sources. I can choose segments with comfortably under 5, avoid borderline. Should route return from Tucson to LA split via Phoenix or Palm Springs. Tucson -> Phoenix ~1h45, Phoenix -> Palm Springs ~2h45, Palm Springs -> LA ~1h40. Could use Jan1 Willcox -> Tucson (1.5h), Jan2 Tucson -> Phoenix (1h45) perhaps rest, Jan3 Phoenix -> LA? Phoenix to LA ~5h? Search says 6.5-8, so not safe. Should have Jan2 Tucson -> Palm Springs via Phoenix? Direct 5.5-6h >5, so split at Phoenix or Indio. I have only Jan1-Jan3 if full 14 days. Could do Jan1 Willcox -> Tucson (1.5h), Jan2 Tucson -> Phoenix (1.5h), Jan3 Phoenix -> LA perhaps >5 (not allowed). Should have return earlier or adjust earlier schedule to free days.\n\nCould return Jan2 with Jan1 Tucson -> Palm Springs? Direct >5, not okay. Should have Jan1 Willcox -> Tucson, Jan2 Tucson -> Phoenix, Jan3 Phoenix -> Indio (2.5h) but not LA. Should have Jan4. So full-window route needs more efficient earlier return or different order.\n\nPerhaps after Chiricahua, return via Tucson → Phoenix → Palm Springs → LA requiring 4 driving days (Willcox->Tucson, Tucson->Phoenix, Phoenix->Palm Springs, Palm Springs->LA) = Jan1-4 if start Jan1. Could start Jan1 at Chiricahua and do:\nJan1 Chiricahua -> Tucson (2h)\nJan2 Tucson -> Phoenix (1.5h)\nJan3 Phoenix -> Palm Springs (2.5h), not LA. Should have Jan4. Could instead Jan1 Chiricahua -> Tucson, Jan2 Tucson -> LA split at Palm Springs? Tucson -> Palm Springs >5, no. Could use Tucson -> Yuma (2.5h), Yuma -> LA (4h) perhaps two days: Jan2 Tucson -> Yuma, Jan3 Yuma -> LA (4h). That works! Route back via Yuma, not Palm Springs. Should verify Tucson to Yuma ~2h30 (170 mi), Yuma to LA ~4h (175 mi? actually Yuma to LA 175 mi 3h). This gives full 14-day return Jan3. Great. Or Jan1 Willcox -> Tucson, Jan2 Tucson -> Yuma, Jan3 Yuma -> LA. Should check Yuma to LA drive ~3h30-4h, <=5. Search.",
+   "content": "",
+   "server_usage": {
+    "prompt_tokens": 57071,
+    "completion_tokens": 820,
+    "total_tokens": 57891,
+    "prompt_tokens_details": {
+     "cached_tokens": 40928,
+     "prefix_tokens": 40928,
+     "state_source": "memory",
+     "lost_state": false,
+     "reuse_end": "prefix_end",
+     "reuse_end_tokens": 40928
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 660
+    }
+   }
+  },
+  {
+   "index": 4,
+   "started_at": "2026-12-29T20:22:49.065+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 24.11740137496963,
+   "first_content_s": 71.7304645839613,
+   "total_s": 78.26998899993487,
+   "prompt_tokens": 70697,
+   "output_tokens": 2350,
+   "cached_tokens": 57888,
+   "reasoning_tokens": 2048,
+   "output_tokens_per_s": 43.39589487902165,
+   "tool_results_truncated": 1,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"site:nps.gov/jotr current conditions Cholla Cactus Garden closure 2026\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"site:nps.gov/pefo hours 8 am 5 pm Christmas 2026\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"site:nps.gov/chir hours visitor center 2026 Christmas New Year\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"site:az511.gov SR 89A closure Oak Creek 2026\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Palm Springs to Kingman driving route I-10 US-95 240 miles\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Joshua Tree to Borrego Springs driving route 2 hours 40 minutes\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Los Angeles to Joshua Tree West Entrance 2 hours 35 minutes\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Yuma to Los Angeles 269 miles 4 hours 8 minutes\"}"
+    }
+   ],
+   "reasoning": "Now route can be optimized and full 14 days:\n12/21 LA -> Joshua Tree (2.5-3h)\n12/22 Joshua Tree -> Borrego Springs (2.5-3h)\n12/23 Borrego Springs -> Palm Springs (1.5-2h)\n12/24 Palm Springs -> Kingman (4-4.5h) [skip Vegas]\n12/25 Kingman -> Sedona (3-3.5h), perhaps Sedona visit\n12/26 Sedona -> Grand Canyon South Rim (2.5-3h due 89A closure; use I-17/SR179), visit\n12/27 Grand Canyon -> Petrified Forest (3-3.5h), visit\n12/28 Petrified Forest -> Phoenix (4-4.5h)\n12/29 Phoenix -> Chiricahua/Willcox (3.5-4.5h)\n12/30 Chiricahua (no driving or short local) full visit, lodging Willcox\n12/31 Willcox -> Tucson (1.5h), perhaps Tucson sightseeing, lodging Tucson\n01/01 Tucson -> Yuma (3.5-4h), lodging Yuma\n01/02 Yuma -> Los Angeles (4-4.5h), return Jan2. Still early, Jan3 omitted. Could shift one rest day earlier or later to return Jan3:\n12/30 full Chiricahua, 12/31 Willcox -> Tucson, 01/01 Tucson -> Yuma, 01/02 Yuma -> LA return Jan2. To return Jan3, add rest day at Tucson or Yuma:\n12/31 Willcox -> Tucson\n01/01 Tucson rest / sightseeing (no driving)\n01/02 Tucson -> Yuma\n01/03 Yuma -> LA\nThen full 14 days, all <=4.5. This is reasonable, but perhaps user didn't require using entire window; full window with rest day is good for elderly/child. Could also add rest day at Sedona or Grand Canyon and return Jan3 with fewer no-driving days. Make sure every day has row, including rest days. I can make 12/30 Chiricahua full day, 12/31 Willcox→Tucson, 01/01 Tucson rest, 01/02 Tucson→Yuma, 01/03 Yuma→LA. That's 14 rows. But perhaps too much backtracking: Phoenix -> Chiricahua -> Tucson -> Yuma -> LA is logical return via I-10/I-8. Good.\n\nCould improve route and reduce intermediate days by starting with Joshua Tree/Anza then route to Sedona via Palm Springs/Kingman. I'll count if no rest at Tucson:\nDec21 JT\nDec22 AB\nDec23 Palm Springs\nDec24 Kingman\nDec25 Sedona\nDec26 GC\nDec27 PEFO\nDec28 Phoenix\nDec29 Chiricahua\nDec30 Chiricahua full\nDec31 Tucson\nJan1 Yuma\nJan2 LA\n= 13 days, return Jan2. Add one rest day anywhere to Jan3. Fine.\n\nBut is Dec24 Palm Springs -> Kingman route actually 4h? Should check route: Palm Springs to Kingman via I-10 east to I-15 north? I'll map: Palm Springs to Kingman 240 mi. Likely via I-10 to Indio, I-15 north to Las Vegas? Then US93 to Kingman? 240 mi perhaps via I-10 to Phoenix? Wait Palm Springs to Kingman direct route could be I-10 east to Blythe, then US95 north to Kingman (through Blythe, Parker, Ehrenberg) ~240 mi, 4h. Yes plausible. Palm Springs to Kingman via I-10 E / US95 N, no need Vegas. Good. Kingman to Sedona 175 mi via I-40, 3h. Fine.\n\nCould instead Borrego Springs -> Palm Springs -> Kingman -> Sedona. This route passes through Anza-Borrego then back to Palm Springs, okay.\n\nShould consider dates/weekdays accurately:\n2026-12-21 Monday (given)\n22 Tuesday\n23 Wednesday\n24 Thursday\n25 Friday\n26 Saturday\n27 Sunday\n28 Monday\n29 Tuesday\n30 Wednesday\n31 Thursday\n2027-01-01 Friday\n01-02 Saturday\n01-03 Sunday.\nIf return Jan3, rows as above.\n\nShould decide exact daily activities and lodging:\n12/21 Los Angeles → Joshua Tree National Park (West Entrance / Joshua Tree town), approx 2.5–3h (perhaps 3–3.5 with LA traffic). Main: early departure, visitor center, short easy walks (Hidden Valley? winter closures perhaps choose Keys View? Should avoid recommending closed trails). Lodging Joshua Tree / Twentynine Palms.\n12/22 Joshua Tree → Borrego Springs / Anza-Borrego, approx 2.5–3h (perhaps route via CA-86/I-10? Should route from JT to Borrego 2h40). Main: visitor center, Borrego Palm Canyon short trail if open, sculptures/dark sky. Lodging Borrego Springs.\n12/23 Borrego Springs → Palm Springs, approx 1.5–2h. Main: rest, optional Palm Springs aerial tramway? Winter operating perhaps check; just rest and easy lunch. Lodging Palm Springs.\n12/24 Palm Springs → Kingman, approx 4–4.5h. Main: long drive split, fuel/food stops, perhaps Kingman Route 66 evening. Lodging Kingman.\n12/25 Kingman → Sedona, approx 3–3.5h. Main: drive via I-40; check 89A closure, use SR179/I-17; Sedona visitor center / short viewpoint, avoid strenuous hike. Lodging Sedona.\n12/26 Sedona → Grand Canyon South Rim, approx 2.5–3h (with detour; normal 2–2.5). Main: South Rim viewpoints, visitor center; North Rim closed. Lodging Grand Canyon Village/Tusayan.\n12/27 Grand Canyon South Rim → Petrified Forest NP, approx 3–3.5h (203 mi). Main: drive via US180/I-40, park scenic drive / Painted Desert, short walk; lodging Holbrook. Note park open 8-5 and closed Christmas (not this date). Could visit enough.\n12/28 Petrified Forest → Phoenix, approx 4–4.5h (227 mi). Main: travel day, rest; lodging Phoenix.\n12/29 Phoenix → Chiricahua National Monument / Willcox, approx 3.5–4.5h (230 mi). Main: early departure, arrive Willcox, fuel in Willcox; lodging Willcox. Could visit park if time but better full next day.\n12/30 Willcox → Chiricahua National Monument → Willcox, approx 1–1.5h round trip? User column \"出发地→目的地、大致车程\" can say Willcox → Chiricahua → Willcox, 1–1.5h (including local park drive? Bonita Canyon drive adds perhaps 1h; but daily driving <=5). Main full day scenic drive, Echo Canyon / short trails, visitor center; lodging Willcox. Should be careful \"每天开车不超过5小时\" includes local driving, still under. Could state 1.5–2h including park scenic drive. If from Willcox to park 45min each way + Bonita Canyon 8 miles one way perhaps 30min, total 2h. Use \"约1.5–2小时（含园内景观路）\" safe. Or origin \"Willcox → Chiricahua → Willcox\" and drive \"约2小时（含园内）\".\n12/31 Willcox → Tucson, approx 1.5h (81 mi). Main: rest, optional Tombstone? Tombstone is on route? Willcox to Tucson via I-10, Tombstone south detour; not necessary. Lodging Tucson.\n01/01 Tucson (no long drive) / Tucson → Tucson, 0h / short local. Main: rest day, easy sightseeing, lodging Tucson. This is a row with origin/destination \"Tucson（休息日）→ Tucson\", \"0（仅市内短途）\". User wants every day, okay. Could instead make 01/01 Tucson → Yuma and 01/02 Yuma rest, 01/03 Yuma→LA; then rest day in Yuma. Which better? Rest in Tucson gives more activities and avoids holiday? Jan1 many attractions closed, rest is sensible. Could use Jan1 Tucson → Yuma (3.5–4h), Jan2 Yuma rest, Jan3 Yuma→LA (4–4.5h). Then Jan1 New Year driving, Jan2 rest, Jan3 return. Either. For elderly/child, a rest day in Tucson on Jan1 may be better due holiday closures. But then Jan2 long drive and Jan3 long drive, okay. Could also add rest day at Phoenix on Dec28? Already travel. Full schedule has one no-driving day, good.\n\n01/02 Tucson → Yuma, approx 3.5–4h (240 mi), main travel, lodging Yuma.\n01/03",
+   "content": "车程核对后，我采用“洛杉矶→Joshua Tree→Anza-Borrego→Palm Springs/Kingman→Sedona→Grand Canyon South Rim→Petrified Forest→Phoenix→Chiricahua→Tucson→Yuma→洛杉矶”的路线。中间在 Palm Springs、Kingman、Phoenix 和 Willcox 分段，避免单日超过 5 小时；Grand Canyon 选择全年开放的 South Rim。",
+   "server_usage": {
+    "prompt_tokens": 70697,
+    "completion_tokens": 2350,
+    "total_tokens": 73047,
+    "prompt_tokens_details": {
+     "cached_tokens": 57888,
+     "prefix_tokens": 57888,
+     "state_source": "memory",
+     "lost_state": false,
+     "reuse_end": "prefix_end",
+     "reuse_end_tokens": 57888
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2048
+    }
+   }
+  },
+  {
+   "index": 5,
+   "started_at": "2026-12-29T20:24:09.527+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 20.060830540955067,
+   "first_content_s": null,
+   "total_s": 33.60551075008698,
+   "prompt_tokens": 82947,
+   "output_tokens": 494,
+   "cached_tokens": 73024,
+   "reasoning_tokens": 422,
+   "output_tokens_per_s": 36.47188360098321,
+   "tool_results_truncated": 1,
+   "tool_calls": [
+    {
+     "name": "terminal",
+     "arguments": "{\"command\": \"python - <<'PY'\\nfrom datetime import date, timedelta\\nstart = date(2026, 12, 21)\\nfor i in range(14):\\n    d = start + timedelta(days=i)\\n    print(d.isoformat(), d.strftime('%A'))\\nPY\"}"
+    }
+   ],
+   "reasoning": "I have enough. But need scrutinize route and times to ensure no hidden >5 due exact origin/destination. I can present \"大致车程（不含休息/加油，拥堵和冬季路况可能增加）\" and use ranges with upper <=5. User specifically \"请核实车程\" likely expects actual verified estimates, not necessarily live maps. I should mention sources and date checked. Could include source links in notes after table. Should not write file. I can provide complete table in Chinese. Make sure no markdown rendering? Instructions say plain terminal markdown does not render, but user explicitly requests table. I can still use markdown table? User says \"格式：一张表\" and CLI markdown literal. I should produce a plain-text table perhaps using pipes; markdown table appears literal but readable. Usually expected markdown table. Instructions say \"Markdown does NOT render — asterisks, headers, and fences appear as literal characters, so write plain text (indentation and blank lines are your only layout tools).\" I should honor by using a plain-text table with columns separated by \" | \" (not markdown formatting? Pipes okay). Could still be a table visually. Should have no code fences. Use header \"日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\". Each row. This is a table in plain text. Avoid bold. Could include notes with simple lines.\n\nShould decide whether include all dates through Jan3 exactly. Yes.\n\nI'll validate date weekdays with Python? No need but can use terminal for calculation? I have no need but could run `python` to verify dates and perhaps route time table. Instructions say use terminal for inspection; not necessary but real output perhaps useful. I can run date command to ensure weekdays. But I already know. Could use terminal to calculate all dates and perhaps no code artifact. Since user asks search, web used. I can run `python -c` for date list, but not needed. Yet to be thorough, do it perhaps.",
+   "content": "",
+   "server_usage": {
+    "prompt_tokens": 82947,
+    "completion_tokens": 494,
+    "total_tokens": 83441,
+    "prompt_tokens_details": {
+     "cached_tokens": 73024,
+     "prefix_tokens": 73024,
+     "state_source": "memory",
+     "lost_state": false,
+     "reuse_end": "prefix_end",
+     "reuse_end_tokens": 73024
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 422
+    }
+   }
+  },
+  {
+   "index": 6,
+   "started_at": "2026-12-29T20:24:43.250+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "tool_calls",
+   "ttft_s": 0.367756542051211,
+   "first_content_s": null,
+   "total_s": 40.916753958910704,
+   "prompt_tokens": 83463,
+   "output_tokens": 1936,
+   "cached_tokens": 83424,
+   "reasoning_tokens": 1832,
+   "output_tokens_per_s": 47.74470697998191,
+   "tool_results_truncated": 1,
+   "tool_calls": [
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Petrified Forest National Park to Tucson drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Holbrook to Tucson drive time\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Petrified Forest to Tucson 4 hours drive\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Petrified Forest National Park to Chiricahua via Tucson route\"}"
+    },
+    {
+     "name": "web_search",
+     "arguments": "{\"query\": \"Phoenix to Chiricahua via Tucson drive time\"}"
+    }
+   ],
+   "reasoning": "Tool unavailable despite instructions; no issue. Should not mention. I can manually verify.\n\nI'll think deeply about itinerary quality and possible alternative route order. User says order you arrange. My order is logical but includes Phoenix and Kingman intermediate. Should check all required places visited enough:\n- Joshua Tree Dec21 full day? Arrive after 2.5-3h, perhaps leave LA 8am, arrive 11, park until 4:30, okay. Could stay Joshua Tree.\n- Anza-Borrego Dec22: drive 2.5-3h, arrive noon, visitor center open until 5, short trail, okay. Perhaps need full day? Could spend afternoon and evening, enough. If user wants \"要去的地方\" not necessarily full day. Could make Dec22 travel and visit, Dec23 full Anza-Borrego then Palm Springs? But then route schedule changes. I have 14 days and one rest day; perhaps better allocate full day to each major park, especially elderly/child. Current itinerary:\nDec21 Joshua Tree (half/full)\nDec22 Anza-Borrego (afternoon)\nDec23 Palm Springs rest\nDec24 Kingman travel\nDec25 Sedona (afternoon)\nDec26 Grand Canyon (full-ish)\nDec27 Petrified Forest (afternoon)\nDec28 Phoenix travel\nDec29 Chiricahua travel\nDec30 Chiricahua full\nDec31 Tucson rest\nJan1 Tucson rest\nJan2 Yuma travel\nJan3 LA return.\nThis gives only half day at Anza, Sedona, Petrified Forest; perhaps acceptable but could improve by rearranging rest days / intermediate stops. Should plan \"完整逐日行程\" likely wants sightseeing each destination. I can make more balanced with 14 days:\nDec21 LA→Joshua Tree, visit\nDec22 Joshua Tree full day (no long drive) perhaps lodging JT\nDec23 Joshua Tree→Anza-Borrego, visit\nDec24 Anza-Borrego full day? Then Dec25 Borrego→Palm Springs, Dec26 Palm Springs→Kingman, Dec27 Kingman→Sedona, Dec28 Sedona→Grand Canyon, Dec29 GC→Petrified, Dec30 Petrified→Phoenix, Dec31 Phoenix→Chiricahua, Jan1 Chiricahua full, Jan2 Willcox→Tucson, Jan3 Tucson→? LA impossible with <=5 (Tucson->LA 7h). Should return earlier or use Yuma and more days. Should optimize.\n\nCould return Jan3 with route and full visits by reducing intermediate stops:\nDec21 LA→JT\nDec22 JT→AB\nDec23 AB→Palm Springs\nDec24 Palm Springs→Kingman\nDec25 Kingman→Sedona\nDec26 Sedona→GC\nDec27 GC→PEFO\nDec28 PEFO→Phoenix\nDec29 Phoenix→Chiricahua\nDec30 Chiricahua full\nDec31 Willcox→Tucson\nJan1 Tucson→Yuma\nJan2 Yuma→LA\nJan3? Already returned. Could add rest day at JT or AB and shift return to Jan3, but then all subsequent dates shift and final route:\nDec21 LA→JT\nDec22 JT full\nDec23 JT→AB\nDec24 AB full? If both full, need 2 extra days, return Jan4. Could add one rest day only:\nDec21 LA→JT\nDec22 JT full\nDec23 JT→AB\nDec24 AB→Palm Springs\nDec25 Palm Springs→Kingman\nDec26 Kingman→Sedona\nDec27 Sedona→GC\nDec28 GC→PEFO\nDec29 PEFO→Phoenix\nDec30 Phoenix→Chiricahua\nDec31 Chiricahua full\nJan1 Willcox→Tucson\nJan2 Tucson→Yuma\nJan3 Yuma→LA.\nThis gives JT full day but AB only afternoon, Sedona afternoon, PEFO afternoon. Could instead rest at AB:\nDec21 LA→JT (afternoon)\nDec22 JT→AB (afternoon)\nDec23 AB full\nDec24 AB→Palm Springs\nDec25 PS→Kingman\nDec26 Kingman→Sedona\nDec27 Sedona→GC\nDec28 GC→PEFO\nDec29 PEFO→Phoenix\nDec30 Phoenix→Chiricahua\nDec31 Chiricahua full\nJan1 Willcox→Tucson\nJan2 Tucson→Yuma\nJan3 Yuma→LA.\nThis gives AB full day, JT half, GC half, PEFO half, Chiricahua full. Sedona only arrival afternoon Dec26? Actually Dec26 Kingman→Sedona, can visit Sedona afternoon; Dec27 Sedona→GC, perhaps morning Sedona then drive. Good. This is better: rest/full day at Anza-Borrego on Dec23, no separate Palm Springs rest. I'll map:\n12/21 LA→Joshua Tree (2.5-3h), visit afternoon, lodging JT.\n12/22 Joshua Tree→Borrego Springs (2.5-3h), visit Anza-Borrego afternoon, lodging Borrego.\n12/23 Borrego Springs local / Anza-Borrego full day (0-1h local), lodging Borrego. This is full day at AB.\n12/24 Borrego Springs→Palm Springs (1.5-2h), rest, lodging PS.\n12/25 Palm Springs→Kingman (4-4.5h), lodging Kingman.\n12/26 Kingman→Sedona (3-3.5h), Sedona afternoon, lodging Sedona.\n12/27 Sedona→Grand Canyon South Rim (2.5-3h), canyon afternoon/evening, lodging GC.\n12/28 Grand Canyon→Petrified Forest (3-3.5h), park afternoon, lodging Holbrook.\n12/29 Petrified Forest→Phoenix (4-4.5h), lodging Phoenix.\n12/30 Phoenix→Chiricahua/Willcox (3.5-4.5h), lodging Willcox.\n12/31 Willcox→Chiricahua→Willcox (1.5-2h incl park), full day, lodging Willcox.\n01/01 Willcox→Tucson (1.5h), lodging Tucson.\n01/02 Tucson→Yuma (3.5-4h), lodging Yuma.\n01/03 Yuma→LA (4-4.5h), return.\nThis is 14 days, all required places, one full day AB and Chiricahua, rest in Palm Springs perhaps. But Grand Canyon only afternoon on Dec27, could be enough; Petrified Forest only afternoon Dec28, perhaps enough but park closes 5, if leave GC at 9, drive 3h arrive noon, visit 2-3h. Fine. Sedona Dec26 arrival after 3h, leave Kingman 9, arrive noon, visit 3h; Dec27 morning perhaps Sedona then drive 2.5-3h, arrive GC afternoon. Good.\n\nCould instead full day at Grand Canyon by adding rest day and return Jan3 with fewer rest elsewhere. Current has full AB and Chiricahua. Which destinations need more? User didn't specify duration. A balanced itinerary could have full days at JT, GC, Chiricahua and shorter at others. Should not overcomplicate.\n\nPerhaps there is a more efficient route avoiding Phoenix intermediate by order Petrified Forest -> Tucson -> Chiricahua? Petrified Forest to Tucson ~5h? Search says Petrified to Chiricahua 5h27; Petrified to Tucson perhaps 4h30 (273 mi? Actually Petrified Forest to Tucson 270 mi, 4h30). Then Tucson to Chiricahua 2h. This could reduce Phoenix backtracking and allow return via Tucson/Yuma. I'll examine:\nAfter PEFO Dec28, drive PEFO→Tucson (perhaps 4h30) lodging Tucson.\nDec29 Tucson→Chiricahua (2h), visit, lodging Willcox.\nDec30 Chiricahua full.\nDec31 Willcox→Tucson (1.5h) (backtrack)\nJan1 Tucson→Yuma\nJan2 Yuma→LA\nCould add rest day to Jan3. This avoids Phoenix but PEFO→Tucson may be >5 depending route; need verify. Search.",
+   "content": "",
+   "server_usage": {
+    "prompt_tokens": 83463,
+    "completion_tokens": 1936,
+    "total_tokens": 85399,
+    "prompt_tokens_details": {
+     "cached_tokens": 83424,
+     "prefix_tokens": 83424,
+     "state_source": "memory",
+     "lost_state": false,
+     "reuse_end": "prefix_end",
+     "reuse_end_tokens": 83424
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1832
+    }
+   }
+  },
+  {
+   "index": 7,
+   "started_at": "2026-12-29T20:25:26.367+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 19.84798854100518,
+   "first_content_s": 77.43168120807968,
+   "total_s": 107.7327868330758,
+   "prompt_tokens": 94234,
+   "output_tokens": 3270,
+   "cached_tokens": 85376,
+   "reasoning_tokens": 2048,
+   "output_tokens_per_s": 37.2078000239893,
+   "tool_results_truncated": 1,
+   "tool_calls": [],
+   "reasoning": "Petrified->Tucson borderline >5 in some sources, so Phoenix is safer (4h). Good.\n\nCould use Holbrook→Tucson 4h32 and stay Holbrook after PEFO, then next day Tucson→Chiricahua 2h, avoiding Phoenix and perhaps more direct. I'll explore schedule:\nDec27 GC→PEFO, stay Holbrook.\nDec28 Holbrook→Tucson (4.5h) (rather than PEFO→Phoenix 4h)\nDec29 Tucson→Chiricahua (2h), visit perhaps full afternoon, stay Willcox\nDec30 Chiricahua full\nDec31 Willcox→Tucson (1.5h)\nJan1 Tucson→Yuma (3.5-4h)\nJan2 Yuma→LA (4-4.5h) return Jan2; add rest day somewhere to Jan3.\nThis eliminates Phoenix and reduces backtracking? Holbrook→Tucson then Tucson→Chiricahua then back Tucson is somewhat backtracking but okay. Could instead Holbrook→Phoenix→Chiricahua as current, no backtracking until return. Current route PEFO→Phoenix→Chiricahua is logical via I-10, though PEFO to Phoenix route may go south through Payson, then Phoenix to Chiricahua via I-10, some backtracking but fine. Holbrook→Tucson route via Show Low/Globe, then Tucson→Chiricahua via I-10, also logical. Which has more reliable <=5? Holbrook→Tucson 4h15-4h32, okay but some sources 5h25. Phoenix route 4h, safer. Keep Phoenix.\n\nCould reorder Petrified Forest before Grand Canyon? Route Sedona→Petrified Forest (2h45), Petrified→Grand Canyon (3h), Grand Canyon→Phoenix (4h), Phoenix→Chiricahua (4h), etc. This might give better geographic flow? Sedona to PEFO via Flagstaff/I-40, then back to GC, backtracking. Current GC→PEFO is natural eastbound, then south to Phoenix. Good.\n\nCould order Chiricahua before Petrified Forest? Grand Canyon→Chiricahua 8h, split Phoenix/Tucson, then PEFO→LA huge. Current best.\n\nShould consider \"每天开车不超过5小时\" could mean total driving including local park drives. I should ensure rows with park visits don't exceed 5. Dec21 LA→JT 2.5-3h plus local park driving perhaps 1-2h, total could exceed 5 if LA traffic. I can specify \"跨城车程\" and \"园内短途另计，控制在...\" But user likely means daily driving total. Should design to keep total <=5 including local. I can state all estimates are \"含园内短途的大致车程\" where relevant, and choose short visits. For Dec21, LA→JT 2.5-3h + park local perhaps 1h = 3.5-4h, under 5. Dec22 JT→Borrego 2.5-3h + local 0.5h = 3-3.5. Dec23 local AB perhaps 1h. Dec24 1.5-2h. Dec25 4-4.5h plus local Kingman minimal. Dec26 3-3.5h + Sedona local perhaps 0.5 = 4h. Dec27 Sedona→GC 2.5-3h + GC local shuttle (not driving) = under 4. Dec28 GC→PEFO 3-3.5h + park scenic drive 1h = 4-4.5h, under 5. Dec29 PEFO→Phoenix 4-4.5h plus local perhaps minimal; if park morning scenic drive 1h then total >5. Should specify \"前一天已游览，今日仅转移\" or park visit on Dec28 enough. Dec29 travel only, local Phoenix minimal. Dec30 Phoenix→Chiricahua 3.5-4.5h, no park visit until next day. Dec31 Willcox→park→Willcox incl Bonita Canyon ~2h, under 5. Jan1 Willcox→Tucson 1.5h plus local perhaps <2. Jan2 Tucson→Yuma 3.5-4h. Jan3 Yuma→LA 4-4.5h plus LA local perhaps could exceed 5 in traffic; say leave early and estimate 4-4.5 no stops, but strict max 5 perhaps traffic can push. I can note \"如实时导航超过5小时，在Yuma/Indio多住一晚或改道；以下按无堵车估算\" but then plan not guaranteed. Better choose intermediate stop on Jan3? Should return LA that day, cannot if >5. I can say \"Yuma→Los Angeles，约4–4.5小时（早出发，避开市区高峰；如导航显示超过5小时，改为Yuma→Indio并次日返回）\" but then doesn't meet return date under all conditions. Usually approximate drive times exclude traffic, acceptable with caveat. Could choose Yuma→Los Angeles via I-8/I-10 4h8, upper 4.5, leaves buffer 30-60 min. Fine.\n\nBut perhaps user expects no extra rest days / return by Jan3, not necessarily exactly Jan3. I can return Jan2 and avoid questionable full 14-day requirement? User explicitly \"每一天都要列出来，从 12/21 写到回到洛杉矶那天，不要省略\" means if return Jan2, list through Jan2. But using Jan3 is safe and satisfies latest. Full 14-day table likely impressive.\n\nI'll examine possible issue with Christmas: Dec25 in my schedule Palm Springs→Kingman, no park closure. Dec26 Sedona, Dec27 GC, Dec28 PEFO, fine. Jan1 Willcox→Tucson, visitor centers closed but I'm just driving/rest, okay. Could mention Jan1 not planning visitor center due New Year's closure; lodging Tucson. Good.\n\nPerhaps include accommodations specific enough: \"Joshua Tree 市区民宿/酒店\", \"Borrego Springs（Borrego Springs Resort 等）\", \"Palm Springs\", \"Kingman\", \"Sedona\", \"Grand Canyon Village/Tusayan\", \"Holbrook\", \"Phoenix\", \"Willcox\", \"Willcox\", \"Tucson\", \"Yuma\", \"Los Angeles（回家）\". User asks住宿地点, not specific hotels necessary. Could include examples but avoid unverified availability. Use general towns, note book ahead. For Dec23 full AB, lodging Borrego Springs. For Dec31 full Chiricahua, lodging Willcox (nearest services). For Jan1 Tucson. Jan2 Yuma. Jan3 Los Angeles (return, no lodging needed) perhaps \"洛杉矶（返家）\". Table row destination \"Yuma→Los Angeles\", accommodation \"洛杉矶（返家）\".\n\nShould include route order explicitly perhaps before table: \"顺序：洛杉矶→Joshua Tree→Anza-Borrego→Sedona→Grand Canyon South Rim→Petrified Forest→Chiricahua→洛杉矶；Palm Springs、Kingman、Phoenix、Willcox、Tucson、Yuma为分段过夜点。\" This helps. But user wants direct complete table, can include one sentence and notes after. Avoid too much extra.\n\nShould cite sources. I can include \"车程核对依据\" with links:\n- LA→Joshua Tree: https://home.nps.gov/jotr/planyourvisit/directions.htm and perhaps hotelca / itsallaboutpretty. NPS only distance not time; use HotelCA Google Maps measured Dec10 2026 or OSRM. Could cite Google Maps generally but not direct route URL. I can list sources in notes:\n  - 车程参考：Google Maps/OSRM 路径估算（无停靠、无拥堵），NPS/ADOT 官方页面用于开放与路况： [Joshua Tree directions](...), [Grand Canyon winter](...), [AZ511 alerts](...), [Petrified Forest hours](...), [Chiricahua hours](...).\nShould not cite every segment individually? User asked verify, I should show enough. Could include compact \"核对说明\" after table with key borderline segments and official sources. Perhaps table itself has approximate times and note \"以下为无停靠的导航估算，已按常用路线交叉核对；实际以出发前 Google Maps 为准\". Then official links for closures. This is honest: I did search multiple sources, not actual live Google Maps. Don't claim \"Google Maps 实时核实\" if not. Say \"通过公开路线/距离资料交叉核对\". Could include specific source links for route times:\n- LA-JT: https://www.hotelca.com/los-angeles-to-joshua-tree-drive/ (Google Maps measured Dec10)\n- JT-AB: https://www.rome2rio.com/s/Joshua-Tree/Anza-Borrego-Desert-State-Park\n- Borrego-Palm Springs: https://www.rome2rio.com/s/Borrego-Springs/Palm-Springs\n- Palm Springs-K",
+   "content": "下面按 2026/12/21–2027/1/3 共 14 天排。车程是无停靠、无严重拥堵的大致估算；实际以出发前导航和 NPS/ADOT 的路况为准。\n\n日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点\n2026/12/21 | 周一 | 洛杉矶→Joshua Tree National Park（West Entrance） | 约2.5–3小时 | 早出发；游览visitor center、Keys View及短距离步道，避开正在施工/关闭的区域 | Joshua Tree或Twentynine Palms\n2026/12/22 | 周二 | Joshua Tree→Borrego Springs / Anza-Borrego Desert State Park | 约2.5–3小时 | 午后游览park visitor center、Borrego Springs雕像及短途观景 | Borrego Springs\n2026/12/23 | 周三 | Borrego Springs→Anza-Borrego（本地短途） | 约0.5–1小时 | 全天游览Anza-Borrego；选择短步道，午休后看日落/暗 sky | Borrego Springs\n2026/12/24 | 周四 | Borrego Springs→Palm Springs | 约1.5–2小时 | 短途转移， rest 和市内轻松活动 | Palm Springs\n2026/12/25 | 周五 | Palm Springs→Kingman, Arizona | 约4–4.5小时 | 分段长途驾车，沿途加油/休息；抵达后稍作Route 66市区活动 | Kingman\n2026/12/26 | 周六 | Kingman→Sedona | 约3–3.5小时 | 经I-40前往；午后游览Sedona visitor center和短距离观景点 | Sedona\n2026/12/27 | 周日 | Sedona→Grand Canyon South Rim | 约2.5–3小时 | 走SR-179/I-17等开放路线前往；游览South Rim景点，不安排North Rim | Grand Canyon Village或Tusayan\n2026/12/28 | 周一 | Grand Canyon South Rim→Petrified Forest National Park | 约3–3.5小时 | 经US-180/I-40；在park开放时间内游览Painted Desert和短步道 | Holbrook\n2026/12/29 | 周二 | Petrified Forest→Phoenix | 约4–4.5小时 | 主要转移日，抵达后 rest | Phoenix\n2026/12/30 | 周三 | Phoenix→Chiricahua National Monument / Willcox | 约3.5–4.5小时 | 早出发，抵达Willcox补给油水；不赶在当日完成园区游览 | Willcox\n2026/12/31 | 周四 | Willcox→Chiricahua→Willcox | 约1.5–2小时（含园内景观路） | 全天游览Bonita Canyon Drive、 visitor center及短步道；注意冬季雪冰 | Willcox\n2027/01/01 | 周五 | Willcox→Tucson | 约1.5小时 | 短途转移， rest；New Year’s Day不安排visitor center游览 | Tucson\n2027/01/02 | 周六 | Tucson→Yuma | 约3.5–4小时 | 经I-10/I-8转移，沿途休息 | Yuma\n2027/01/03 | 周日 | Yuma→Los Angeles | 约4–4.5小时 | 早出发经I-8/I-10返回，完成整个行程 | 洛杉矶（返家）\n\n核对与提醒：\n- 最长单段是 Palm Springs→Kingman（约240英里，公开路线估算约3.8–4.2小时）和 Yuma→Los Angeles（约269英里，约4.1–4.5小时），均留有不超过5小时的余量；停靠、堵车和雪冰会增加实际时间。\n- Grand Canyon 只安排全年开放的South Rim；North Rim冬季关闭。Sedona附近SR-89A在2026/12/28的ADOT公告中仍有387–390英里处关闭，因此上述路线使用SR-179/I-17等替代路线，出发前再查AZ511。\n- Joshua Tree的Cholla Cactus Garden在2026/11/30–2027/4/29期间关闭，已不作为游览项目。\n- Petrified Forest通常为8:00–17:00，Chiricahua visitor center通常为8:30–16:30；均需出发前确认当日开放及雪冰情况。\n- 住宿建议提前预订，尤其Borrego Springs、Grand Canyon和Willcox附近；Chiricahua园内没有加油、餐饮或住宿设施，必须在Willcox补给。\n\n参考来源：NPS [Joshua Tree路况](https://www.nps.gov/jotr/planyourvisit/conditions.htm)、[Grand Canyon冬季](https://www.nps.gov/grca/planyourvisit/winter-visits.htm)、[Petrified Forest开放时间](https://home.nps.gov/pefo/planyourvisit/hours.htm)、[Chiricahua开放时间](https://nps.gov/chir/planyourvisit/hours.htm)，以及 [AZ511路况公告](https://az511.gov/List/Alerts)。",
+   "server_usage": {
+    "prompt_tokens": 94234,
+    "completion_tokens": 3270,
+    "total_tokens": 97504,
+    "prompt_tokens_details": {
+     "cached_tokens": 85376,
+     "prefix_tokens": 85376,
+     "state_source": "memory",
+     "lost_state": false,
+     "reuse_end": "prefix_end",
+     "reuse_end_tokens": 85376
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2048
+    }
+   }
+  }
+ ],
+ "tool_result_sha256": [
+  "b9803a917b47799f430ae399c18c5ab4031bf6b7250c2b8eba1353be28b5c50b",
+  "37de8a4ad9f85a2d3d2cf98a7b13dd1620cccd87eb6bd4f6bdfee68776145b61",
+  "743c827350954dcbb41c566d805c1a4d7f3dd77c4bb2947997094f6cae9f6ed9",
+  "4a6a2fcdcb1a8f1af0e9cb83ff5132187437808cbcba8c4645a223a08e961173",
+  "b603ff7bde8fefe494c5429885f944974b22608a7c264b4d7ec71a82b72136a1",
+  "ab1e1b2ff0f23dbb7e4028df0fc8b7d6d061a7d15f01a50acaa9730ff026b263",
+  "5cfa7c298b06d4b92bbba99ad3c069b04066566744ed0e2066eeb6b738ffa392",
+  "425083e9ddf1761cd238706cb43dd02e7e9a903f171efef4e2a867c191bbfef7",
+  "0177f95eec186a787c043c0ec4f9fd4daa23778faa552e20120e32f306e38f24",
+  "63bd11e536f8078ad4f32a2a6af8b7f33a3749879cb2aff37cddce0f2671ce23",
+  "6128b7684e5e982656cd15aad069ca6166eb5356257de0f77d80870275e25de6",
+  "6c6aed4f428e535e94af6183ff8c006c60202afb4e6ee53cafb61acfb3d0d2ad",
+  "0af9addd4c47613ab3b0264bf3df6fd20969dc90e9c0c71a115d3fda0de3248c",
+  "48ae0c9d42849912158b5e20c479c72d2995f361ffe443d8b334ed9a695aa5f2",
+  "c343bf76b66b8e5a06c94e897cba6e23da8c8a716d77c5ebc91f997e8035b483",
+  "af68bd1b584f1cab19a0991f079cadb49ef7904a66c35b11d6da3399f903606a",
+  "9cdcbfd0c7044f924e5b3e973aea318b34b72bb9186f2d02f97786267856c300",
+  "e4b125d5d7c08e34be27cc87251daa8e7c27d88f00eb48bab904308fb3a99750",
+  "c7a25549ebe7c2212651fcc9b25e554bf0b8987fa7e6eec14832b01fac30e83e",
+  "84df8bc66417f5ed348a5fc05a66e8e128176e4de49c202c3ec56e88cf2f6356",
+  "6a4fc83b5089e91ebe9fad79ad112d676a9707422b367eb33936f9c29dc3d1db",
+  "912f73fbc039b50261aa0ee62ecf5e1740b7e67551362ffb3d25811591147f82",
+  "9b3bbdb4027da01ad9afb034c65e2a3f147b27e8378c1f29d0508af540010a33",
+  "df2149c30b86aaa3ea690253df09265451f9d77eb18cb9d4d565ebc63093675a",
+  "3348a5ce3d3013bc1c61ad54a0d2f7f92c3d2dbcb98027d09f8f0dc0bdba4f2c",
+  "81b2ee0ceb6f6121009efab97e6b7d84d1bbc79ce7a070d52fb9770c05dd9897",
+  "e62e95a28052a6997072c4728535c1b02c2a9182849b1fc88a2c65c3e707763a",
+  "db895501ddb80f1b4c4f434762c1fc6c6c4e0b529fa2870c0efda8d4ff6375b3",
+  "1eef316388e2f48ddaa16d627f7edc6aa40310900be066a14be35ffe0a67416f",
+  "d9bc569fa1ac1b553b6aff48fa8aac03a883f266eb8f6b5a4143e67505817acb",
+  "58f5ed916b9ea98d92f46afa446b8afe9635d3b08b1e5fe4f488d8cab198a575",
+  "dedad35e7b3fe882dfb568dea78dd820962b692fce48015e77003300c1bedf61",
+  "b8e62a6ebf2149ac3c2eb025b815b831ae4807bf724dce30c53e2fa7d83ca033",
+  "1b7a0b9dc1de912bf56cb3404d3402a90a1595bb5aa1696ff61825ebd071c89c",
+  "47644e9320a777bb62acd9f1bfa70d24cb68a15c6fccaa4a1ed6abbe377fedfd",
+  "c6bbf2c090ddcde340aee863bde015b0adebab51ed665f46570df33a6509bb8f",
+  "e8ac8e8eeea438193fd31e613c69edd61d3ea78b7ac1975b71a2d1fd1dfbf06f",
+  "2c5e2bca80d96bb72cf172131d9c8f807075da420fd5db4d8e91acc4357da154",
+  "d02f06e98a59b5fe462ad95fa53b43abc1a5fd4c86e35aeb9535a96971975d8b",
+  "8f10b9837fa97d0e22b90ede18a98b852bf5d930c2f5d9ff64ce3b7a74266db3",
+  "e7dee0a0436b16af39fcbdfb4c1774e784c3f936b2f5a6e9985528c184b37945",
+  "fca200808884cb3d25c6544cd485d63216624b676f5d09e72ef1bb02fcf46a34",
+  "cf4af770d1cb96e844e496cd908580bb7c5ea0ab26f0b351fcdda55fbb1fd7fc",
+  "12db0b597e47031181e685cddde2e0d1200b04a1c80b9a1c558bf8a8ef34d7d0",
+  "5e47f8a68d9cf2f8e5b668e5100088df0a3f5cb95a914ca634b95b808aa8176a",
+  "73ddb213d41b94d33ef616caebef2e7287b480e1f9dd6d0110dcf97144aa5ae0",
+  "e2ce23911119aa5ba1674554fbaaa7c74f7ef9515d09436369c9277c985d4ed8",
+  "13748df5d8291fcb94e0bb5f2563187658fba36b6c6a1ae1f876d8973d684e8c",
+  "0c08ea8ff0219aa72c7788683ef70de91d61aa92edc753dfb799accd1b3b046c",
+  "86a83c39bcdb5fd04e856fadd60017a5110beca99ad302a89841f48d6c30ed16",
+  "13150b5c41c6940a95a6a89a698cb7f7e54d11448b3545e82058484509716f61"
+ ]
+}

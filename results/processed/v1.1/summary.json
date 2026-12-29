@@ -1161,6 +1161,124 @@
    "thinking_budget_hit_rate": 0.4
   },
   {
+   "model": "nemochonk-nano-iq3xxs",
+   "group": "offline_zh",
+   "planned": 10,
+   "finished": 10,
+   "answered": 10,
+   "statuses": {
+    "success": 10
+   },
+   "level1": {
+    "pass": 7,
+    "pending": 0,
+    "n": 10,
+    "rate": 0.7,
+    "ci95": [
+     0.3967781453459709,
+     0.892208733443606
+    ]
+   },
+   "level2": {
+    "pass": 1,
+    "pending": 0,
+    "n": 10,
+    "rate": 0.1,
+    "ci95": [
+     0.017876212896073995,
+     0.4041500295247722
+    ]
+   },
+   "level3": {
+    "pass": 0,
+    "pending": 0,
+    "n": 10,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2775328030260577
+    ]
+   },
+   "drivable": {
+    "pass": 1,
+    "pending": 1,
+    "n": 10,
+    "rate": 0.1,
+    "ci95": [
+     0.017876212896073995,
+     0.4041500295247722
+    ]
+   },
+   "failed_checks": {
+    "all_destinations": 1,
+    "weekdays_correct": 2
+   },
+   "accuracy": {
+    "driving_days": 123,
+    "scored_days": 121,
+    "coverage": 0.983739837398374,
+    "mae": 39.67355371900827,
+    "median_abs_error": 25.4,
+    "mean_signed_error": -25.23388429752066,
+    "underestimation_rate": 0.7272727272727273,
+    "overestimation_rate": 0.2727272727272727,
+    "under_by_more_than_tolerance": 0.35537190082644626,
+    "over_by_more_than_tolerance": 0.09090909090909091,
+    "long_days": 32,
+    "long_days_mean_signed_error": -78.321875,
+    "long_days_under_by_more_than_tolerance": 0.8125
+   },
+   "mae_per_run": {
+    "n": 10,
+    "mean": 39.652049783549785,
+    "median": 40.2875,
+    "sd": 8.622092724561291,
+    "min": 22.316666666666666,
+    "max": 50.32142857142857
+   },
+   "model_s": {
+    "n": 10,
+    "mean": 57.73424677483272,
+    "median": 56.714353291434236,
+    "sd": 3.7476917030659416,
+    "min": 53.09677379112691,
+    "max": 65.10891445796005
+   },
+   "ttft_s": {
+    "n": 10,
+    "mean": 0.1807073290226981,
+    "median": 0.16698260395787656,
+    "sd": 0.03397913961151307,
+    "min": 0.1580893329810351,
+    "max": 0.2678992080036551
+   },
+   "tokens_per_s": {
+    "n": 10,
+    "mean": 50.342804974527304,
+    "median": 49.49514183093172,
+    "sd": 2.1262131265951,
+    "min": 47.88676796797574,
+    "max": 55.303377487325804
+   },
+   "output_tokens": {
+    "n": 10,
+    "mean": 2899.4,
+    "median": 2813.0,
+    "sd": 263.102514874589,
+    "min": 2714.0,
+    "max": 3592.0
+   },
+   "searches": {
+    "n": 10,
+    "mean": 0.0,
+    "median": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "thinking_budget_hit_rate": 1.0
+  },
+  {
    "model": "gemini-4-carbon",
    "group": "offline_zh",
    "planned": 5,
@@ -3009,6 +3127,122 @@
    "thinking_budget_hit_rate": 0.6
   },
   {
+   "model": "nemochonk-nano-iq3xxs",
+   "group": "online_zh",
+   "planned": 5,
+   "finished": 5,
+   "answered": 3,
+   "statuses": {
+    "success": 3,
+    "no_answer": 2
+   },
+   "level1": {
+    "pass": 3,
+    "pending": 0,
+    "n": 5,
+    "rate": 0.6,
+    "ci95": [
+     0.23072427940911855,
+     0.8823792268590028
+    ]
+   },
+   "level2": {
+    "pass": 3,
+    "pending": 0,
+    "n": 5,
+    "rate": 0.6,
+    "ci95": [
+     0.23072427940911855,
+     0.8823792268590028
+    ]
+   },
+   "level3": {
+    "pass": 0,
+    "pending": 0,
+    "n": 5,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.43448246865939283
+    ]
+   },
+   "drivable": {
+    "pass": 3,
+    "pending": 0,
+    "n": 5,
+    "rate": 0.6,
+    "ci95": [
+     0.23072427940911855,
+     0.8823792268590028
+    ]
+   },
+   "failed_checks": {},
+   "accuracy": {
+    "driving_days": 41,
+    "scored_days": 41,
+    "coverage": 1.0,
+    "mae": 16.09268292682927,
+    "median_abs_error": 12.1,
+    "mean_signed_error": 6.770731707317073,
+    "underestimation_rate": 0.3902439024390244,
+    "overestimation_rate": 0.6097560975609756,
+    "under_by_more_than_tolerance": 0.024390243902439025,
+    "over_by_more_than_tolerance": 0.07317073170731707,
+    "long_days": 4,
+    "long_days_mean_signed_error": -25.599999999999998,
+    "long_days_under_by_more_than_tolerance": 0.25
+   },
+   "mae_per_run": {
+    "n": 3,
+    "mean": 16.173443223443222,
+    "median": 15.15,
+    "sd": 2.936409440546034,
+    "min": 13.885714285714286,
+    "max": 19.484615384615385
+   },
+   "model_s": {
+    "n": 3,
+    "mean": 398.8647175563189,
+    "median": 409.1313712494448,
+    "sd": 62.113717763125905,
+    "min": 332.25732462643646,
+    "max": 455.2054567930754
+   },
+   "ttft_s": {
+    "n": 3,
+    "mean": 1.342576389045765,
+    "median": 0.16836866596713662,
+    "sd": 2.0391106081157697,
+    "min": 0.16222466714680195,
+    "max": 3.6971358340233564
+   },
+   "tokens_per_s": {
+    "n": 3,
+    "mean": 42.329289560336235,
+    "median": 42.632793511543696,
+    "sd": 4.976683374393107,
+    "min": 37.2078000239893,
+    "max": 47.14727514547572
+   },
+   "output_tokens": {
+    "n": 3,
+    "mean": 12966.333333333334,
+    "median": 13362.0,
+    "sd": 735.2308027642295,
+    "min": 12118.0,
+    "max": 13419.0
+   },
+   "searches": {
+    "n": 3,
+    "mean": 37.666666666666664,
+    "median": 39.0,
+    "sd": 13.051181300301261,
+    "min": 24.0,
+    "max": 50.0
+   },
+   "thinking_budget_hit_rate": 1.0
+  },
+  {
    "model": "gemini-4-carbon",
    "group": "online_zh",
    "planned": 5,
@@ -3517,6 +3751,14 @@
    1
   ],
   [
+   "朱树树",
+   1
+  ],
+  [
+   "朱树树国家公园",
+   1
+  ],
+  [
    "Big Bend South",
    1
   ],
@@ -3592,6 +3834,7 @@
  "google_requests": {
   "2026-12-16": 49,
   "2026-12-17": 29,
-  "2026-12-19": 2
+  "2026-12-19": 2,
+  "2026-12-29": 9
  }
 }

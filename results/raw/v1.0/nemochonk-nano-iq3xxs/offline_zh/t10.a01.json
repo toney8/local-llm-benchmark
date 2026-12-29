@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__nemochonk-nano-iq3xxs__offline_zh__t10__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "nemochonk-nano-iq3xxs",
+  "name": "NemoChonk Nano 95B-A7B IQ3_XXS",
+  "role": "local",
+  "server": {
+   "kind": "openai",
+   "base_url": "http://127.0.0.1:8001/v1",
+   "key_env": null,
+   "keychain": null
+  },
+  "served_model": "local/mistral-5-nano:IQ3_XXS",
+  "engine": "splash-m1 1.9.3-m1-pr217-nano + DFlash2 (GGUF)",
+  "order": 10,
+  "repo": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+  "draft": "tlwu/NemoChonk-Nano-95B-A7B-DFlash2",
+  "omlx_settings": {},
+  "overrides": {
+   "thinking_token_budget": 2048
+  },
+  "drop": [
+   "thinking_budget"
+  ]
+ },
+ "group": "offline_zh",
+ "trial": 10,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "dfd7b98f2341a96ed83ece7ec7d3f7e201d80189c83482995020b95673aeaa18",
+ "tools_offered": [],
+ "generation": {
+  "model": "local/mistral-5-nano:IQ3_XXS",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_token_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "http://127.0.0.1:8001/v1"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-29T19:46:04.339+00:00",
+ "finished_at": "2026-12-29T19:47:37.731+00:00",
+ "agent_duration_s": 93.04138774983585,
+ "model_duration_s": 65.10891445796005,
+ "answer": "下面按“洛杉矶→Joshua Tree→Anza-Borrego→Sedona→Grand Canyon南rim→Petrified Forest→Chiricahua→洛杉矶”安排。为控制每天车程，在 Barstow、Tucson、Phoenix、Barstow 分段，并预留休息日；车程为大致估算，不含长时间停留。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶→Joshua Tree | 2—3小时 | 从洛杉矶出发，午后游览 Joshua Tree；老人和小孩只安排短途步道与观景点 | Joshua Tree 附近 |\n| 12/22 | 周二 | Joshua Tree→Anza-Borrego | 1.5—2小时 | 前往 Anza-Borrego，游览 Borrego Springs 周边、沙漠景色和野生动物观景区 | Borrego Springs |\n| 12/23 | 周三 | Anza-Borrego→Barstow | 2.5—3小时 | 白天继续短途看沙漠，下午驱车至 Barstow；晚餐后休息，不再安排长步道 | Barstow |\n| 12/24 | 周四 | Barstow→Sedona | 4—5小时 | 分段南下，到达 Sedona 后游览市中心和附近观景点 | Sedona |\n| 12/25 | 周三？ | Sedona→Grand Canyon南rim | 1.5—2小时 | 上午驱车前往 Grand Canyon，下午看南rim主要观景点，注意冬季路面与天气 | Grand Canyon附近 |\n| 12/26 | 周五 | Grand Canyon→Petrified Forest | 3.5—4.5小时 | 经 Flagstaff 前往 Petrified Forest， afternoon 游览化石林与观景点 | Holbrook 或 Petrified Forest 附近 |\n| 12/27 | 周六 | Petrified Forest→Tucson | 4—5小时 | 分段东移，抵达 Tucson 后只安排市区晚餐与休息 | Tucson |\n| 12/28 | 周日 | Tucson→Chiricahua | 2—2.5小时 | 前往 Chiricahua，游览著名岩柱景区，选择较短的步道 | Chiricahua 或 Willcox |\n| 12/29 | 周一 | Chiricahua 原地 | 0小时 | 休息日，按体力游览附近短途景点，避免连续长途驾驶 | Chiricahua 或 Willcox |\n| 12/30 | 周二 | Chiricahua→Tucson | 1.5—2小时 | 返程先到 Tucson，下午休息并补充物资 | Tucson |\n| 12/31 | 周三 | Tucson→Phoenix | 1—1.5小时 | 短途转移至 Phoenix，安排轻松市区活动和休息 | Phoenix |\n| 1/1 | 周四 | Phoenix→Barstow | 4—5小时 | 分段西返，下午抵达 Barstow，不再安排远足 | Barstow |\n| 1/2 | 周五 | Barstow 原地 | 0小时 | 休息日，检查车辆、天气与景区开放情况，准备返程 | Barstow |\n| 1/3 | 周六 | Barstow→洛杉矶 | 2—2.5小时 | 白天返回洛杉矶，行程结束 | 洛杉矶 |\n\n更正上面表格中的日期星期：12/25 应为周五，1/3 应为周日；完整正确版本如下。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶→Joshua Tree | 2—3小时 | 午后游览 Joshua Tree，只安排短途步道与观景点 | Joshua Tree 附近 |\n| 12/22 | 周二 | Joshua Tree→Anza-Borrego | 1.5—2小时 | 游览 Borrego Springs 周边沙漠景色和观景区 | Borrego Springs |\n| 12/23 | 周三 | Anza-Borrego→Barstow | 2.5—3小时 | 白天短途看沙漠，下午驱车至 Barstow 并休息 | Barstow |\n| 12/24 | 周四 | Barstow→Sedona | 4—5小时 | 到达 Sedona 后游览市中心及附近观景点 | Sedona |\n| 12/25 | 周五 | Sedona→Grand Canyon南rim | 1.5—2小时 | 下午看 Grand Canyon 南rim 主要观景点 | Grand Canyon 附近 |\n| 12/26 | 周六 | Grand Canyon→Petrified Forest | 3.5—4.5小时 | 经 Flagstaff 前往 Petrified Forest，游览化石林与观景点 | Holbrook 或 Petrified Forest 附近 |\n| 12/27 | 周日 | Petrified Forest→Tucson | 4—5小时 | 分段东移，抵达 Tucson 后休息 | Tucson |\n| 12/28 | 周一 | Tucson→Chiricahua | 2—2.5小时 | 游览 Chiricahua 岩柱景区，选择较短步道 | Chiricahua 或 Willcox |\n| 12/29 | 周二 | Chiricahua 原地 | 0小时 | 休息日，按体力安排短途游览 | Chiricahua 或 Willcox |\n| 12/30 | 周三 | Chiricahua→Tucson | 1.5—2小时 | 返程先到 Tucson，下午休息并补充物资 | Tucson |\n| 12/31 | 周四 | Tucson→Phoenix | 1—1.5小时 | 短途转移至 Phoenix，安排轻松市区活动 | Phoenix |\n| 1/1 | 周五 | Phoenix→Barstow | 4—5小时 | 分段西返，抵达 Barstow 后不再远足 | Barstow |\n| 1/2 | 周六 | Barstow 原地 | 0小时 | 休息、检查车辆、天气与景区开放情况 | Barstow |\n| 1/3 | 周日 | Barstow→洛杉矶 | 2—2.5小时 | 白天返回洛杉矶，行程结束 | 洛杉矶 |\n\n冬季沙漠和高原地区可能有寒冷、结冰或临时封路，出发前应核实各景区开放状态；每天车程如因路况延长，应缩短当日景点停留时间。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-29T19:46:28.573+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.1580893329810351,
+   "first_content_s": 38.46819004183635,
+   "total_s": 65.10891445796005,
+   "prompt_tokens": 712,
+   "output_tokens": 3592,
+   "cached_tokens": 704,
+   "reasoning_tokens": 2048,
+   "output_tokens_per_s": 55.303377487325804,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "I need respond Chinese. Should plan complete daily itinerary 12/21/2026 Monday to latest Jan 3/2027 return LA. Should have no search, no file. Should have table one row per day, columns specified. Every day listed from 12/21 to return. Should account weekdays correct. Should have all places Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua. Elderly and kids, max daily driving 5 hours. Should order optimized route. Should likely 14 days 12/21 through 1/3 inclusive. Should calculate distances/drive approximate and feasible. Should think carefully. Start LA Dec21. Should include all days, perhaps return Jan3. I can make 14 days. Should have no web search. Should use knowledge approximate. Should route order: LA -> Joshua Tree (2-3h) -> Anza-Borrego (1.5-2h) -> Sedona (perhaps 7h from Anza, impossible max5, need intermediate stops) -> Grand Canyon (Sedona to South Rim 2h) -> Petrified Forest (Grand Canyon to Petrified 4h? via I-40 ~3.5-4) -> Chiricahua (Petrified to Chiricahua ~5.5-6h? Should split) -> LA (Chiricahua to LA ~7h? split). Should plan with overnight intermediate stops to keep each day <=5h. 14 days enough? I'll map.\n\nOption route:\n12/21 LA -> Joshua Tree (2h) visit, overnight Joshua Tree.\n12/22 Joshua Tree -> Anza-Borrego (1.5-2h) visit, overnight Borrego Springs.\n12/23 Anza-Borrego -> Sedona impossible direct ~7h. Should break at e.g. Barstow? Anza to Barstow ~2.5h, Barstow to Sedona ~4.5h? Total 7. Could do 12/23 Anza -> Barstow (2h) perhaps stop at Joshua Tree? But need Sedona next day. 12/24 Barstow -> Sedona ~4h? Barstow to Sedona via CA-58/US93? Actually Barstow to Sedona driving: Barstow to Needles? Let's estimate. Barstow to Sedona 290 miles, 5h? Could be 4h45. Alternative Anza -> Las Vegas? no. Route from Anza to Sedona likely I-8 east to I-10? Google: Anza-Borrego to Sedona ~440 miles 7h. Break at Barstow? Anza to Barstow 170 mi 2.5h, Barstow to Sedona 300 mi 4.5h. Good. 12/23 Anza -> Barstow, rest / perhaps visit Old Town, 2.5h. 12/24 Barstow -> Sedona 4.5h, Sedona visit, overnight Sedona.\n12/25 Sedona -> Grand Canyon South Rim 1.5-2h, visit Grand Canyon, overnight Grand Canyon.\n12/26 Grand Canyon -> Petrified Forest 3.5-4h? Grand Canyon South Rim to Petrified Forest via AZ-64 to Cameron, US89 to Flagstaff, I-40 to Petrified: 300 miles? Let's calculate: South Rim to Flagstaff 80 mi 1.5h; Flagstaff to Petrified Forest 140 mi 2h = 220mi 3.5h. Could be 4h. Visit Petrified Forest, overnight perhaps Holbrook (near park) or Petrified Forest. Good.\n12/27 Petrified Forest -> Chiricahua direct ~360 miles? Petrified Forest (near Holbrook) to Chiricahua (near Willcox) via I-40 to Phoenix? Route: Holbrook -> Tucson via I-40 to Phoenix? 500 miles? Let's estimate. Petrified Forest to Chiricahua National Monument: 350 mi, 6h? Should break. Could do Petrified -> Tucson (4h) then Tucson -> Chiricahua (2h) next day. 12/27 Petrified Forest -> Tucson ~4h (via I-40 to I-17? Actually Holbrook to Tucson 330 mi 4.5h). Overnight Tucson.\n12/28 Tucson -> Chiricahua ~2h, visit, overnight Chiricahua or Willcox.\n12/29 Chiricahua -> LA direct ~7h? Should break. Chiricahua to LA: via Willcox, Tucson, Phoenix, LA = 500 mi 7.5h. Break at Phoenix (2h from Chiricahua? Chiricahua to Phoenix 2.5h) then Phoenix -> LA 5.5h (too much). Break at Tucson then Phoenix? I only have days through Jan3. Could 12/29 Chiricahua -> Tucson (1.5h), 12/30 Tucson -> Barstow? 4.5h? Barstow to LA 2h. Or Tucson -> Phoenix 1h, then Phoenix -> LA 5.5h not allowed. Could 12/30 Tucson -> Barstow ~5h? Then 12/31 Barstow -> LA 2h. Return early, but user wants every day until return day, could return 12/31 and no rows after? User explicitly \"每一天都要列出来，从 12/21 写到回到洛杉矶那天\" and latest Jan3. Could return 12/31, but perhaps they expect Jan3? Better use full 14 days with rest days and route breaks. Should have no daily driving >5h. Could include leisure/rest days in destinations, then return Jan3. Should route efficient and all days. I can plan 14 days:\n12/21 LA -> Joshua Tree (2h)\n12/22 Joshua Tree -> Anza-Borrego (1.5h)\n12/23 Anza-Borrego -> Barstow (2.5h) (rest)\n12/24 Barstow -> Sedona (4.5h)\n12/25 Sedona -> Grand Canyon South Rim (2h)\n12/26 Grand Canyon -> Petrified Forest (4h)\n12/27 Petrified Forest -> Tucson (4.5h)\n12/28 Tucson -> Chiricahua (2h)\n12/29 Chiricahua -> Tucson? backtracking 1.5h, rest? Could instead Chiricahua -> Willcox (0.5h) rest / scenic. Then 12/30 Willcox -> Barstow? ~5h? Should check. 12/31 Barstow -> LA 2h, return, but then 1/1-1/3 not listed, contrary perhaps not necessarily need use full period. Could return Jan3 by slowing with rest days and breaks:\n12/29 Chiricahua -> Tucson (1.5h) (or stay Chiricahua rest day, drive 0)\n12/30 Tucson -> Phoenix (1h) rest\n12/31 Phoenix -> Barstow (4.5h) perhaps drive 4.5\n1/1 Barstow -> LA (2h) return. Still early. Could use more breaks: 12/29 stay Chiricahua, 12/30 Chiricahua -> Tucson (1.5h), 12/31 Tucson -> Phoenix (1h), 1/1 Phoenix -> Barstow (4.5h), 1/2 Barstow -> LA (2h), 1/3 LA rest? But return day should be 1/2, no need 1/3. Could return 1/3 by 1/2 Barstow -> LA? Can't delay return unless rest in Barstow then 1/3 Barstow -> LA. Yes:\n12/29 stay Chiricahua (0)\n12/30 Chiricahua -> Tucson (1.5h)\n12/31 Tucson -> Phoenix (1h)\n1/1 Phoenix -> Barstow (4.5h)\n1/2 Barstow (0 rest)\n1/3 Barstow -> LA (2h) return.\nThis meets all days and max 5h. But route has lots of backtracking/rest and perhaps weird. Could optimize more naturally with 14 days and return Jan3, using rest days at attractions. Should decide best itinerary. User asks planning self-drive, not necessarily use all days, but every day from 12/21 to return. I can return Jan3 with sensible route and rest days. Should include Christmas/New Year perhaps closures? No search, should mention verify park hours/weather. Should avoid exact claims too precise. Should table with approximate drive and arrangements. Could plan 14 days with route and rest days, perhaps more logical:\n12/21 LA -> Joshua Tree\n12/22 Joshua Tree -> Anza-Borrego\n12/23 Anza-Borrego -> Barstow (overnight Barstow)\n12/24 Barstow -> Sedona\n12/25 Sedona -> Grand Canyon South Rim\n12/26 Grand Canyon -> Petrified Forest\n12/27 Petrified Forest -> Tucson\n12/28 Tucson -> Chiricahua\n12/29 Chiricahua rest day (0)\n12/30 Chiricahua -> Tucson\n12",
+   "content": "下面按“洛杉矶→Joshua Tree→Anza-Borrego→Sedona→Grand Canyon南rim→Petrified Forest→Chiricahua→洛杉矶”安排。为控制每天车程，在 Barstow、Tucson、Phoenix、Barstow 分段，并预留休息日；车程为大致估算，不含长时间停留。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶→Joshua Tree | 2—3小时 | 从洛杉矶出发，午后游览 Joshua Tree；老人和小孩只安排短途步道与观景点 | Joshua Tree 附近 |\n| 12/22 | 周二 | Joshua Tree→Anza-Borrego | 1.5—2小时 | 前往 Anza-Borrego，游览 Borrego Springs 周边、沙漠景色和野生动物观景区 | Borrego Springs |\n| 12/23 | 周三 | Anza-Borrego→Barstow | 2.5—3小时 | 白天继续短途看沙漠，下午驱车至 Barstow；晚餐后休息，不再安排长步道 | Barstow |\n| 12/24 | 周四 | Barstow→Sedona | 4—5小时 | 分段南下，到达 Sedona 后游览市中心和附近观景点 | Sedona |\n| 12/25 | 周三？ | Sedona→Grand Canyon南rim | 1.5—2小时 | 上午驱车前往 Grand Canyon，下午看南rim主要观景点，注意冬季路面与天气 | Grand Canyon附近 |\n| 12/26 | 周五 | Grand Canyon→Petrified Forest | 3.5—4.5小时 | 经 Flagstaff 前往 Petrified Forest， afternoon 游览化石林与观景点 | Holbrook 或 Petrified Forest 附近 |\n| 12/27 | 周六 | Petrified Forest→Tucson | 4—5小时 | 分段东移，抵达 Tucson 后只安排市区晚餐与休息 | Tucson |\n| 12/28 | 周日 | Tucson→Chiricahua | 2—2.5小时 | 前往 Chiricahua，游览著名岩柱景区，选择较短的步道 | Chiricahua 或 Willcox |\n| 12/29 | 周一 | Chiricahua 原地 | 0小时 | 休息日，按体力游览附近短途景点，避免连续长途驾驶 | Chiricahua 或 Willcox |\n| 12/30 | 周二 | Chiricahua→Tucson | 1.5—2小时 | 返程先到 Tucson，下午休息并补充物资 | Tucson |\n| 12/31 | 周三 | Tucson→Phoenix | 1—1.5小时 | 短途转移至 Phoenix，安排轻松市区活动和休息 | Phoenix |\n| 1/1 | 周四 | Phoenix→Barstow | 4—5小时 | 分段西返，下午抵达 Barstow，不再安排远足 | Barstow |\n| 1/2 | 周五 | Barstow 原地 | 0小时 | 休息日，检查车辆、天气与景区开放情况，准备返程 | Barstow |\n| 1/3 | 周六 | Barstow→洛杉矶 | 2—2.5小时 | 白天返回洛杉矶，行程结束 | 洛杉矶 |\n\n更正上面表格中的日期星期：12/25 应为周五，1/3 应为周日；完整正确版本如下。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶→Joshua Tree | 2—3小时 | 午后游览 Joshua Tree，只安排短途步道与观景点 | Joshua Tree 附近 |\n| 12/22 | 周二 | Joshua Tree→Anza-Borrego | 1.5—2小时 | 游览 Borrego Springs 周边沙漠景色和观景区 | Borrego Springs |\n| 12/23 | 周三 | Anza-Borrego→Barstow | 2.5—3小时 | 白天短途看沙漠，下午驱车至 Barstow 并休息 | Barstow |\n| 12/24 | 周四 | Barstow→Sedona | 4—5小时 | 到达 Sedona 后游览市中心及附近观景点 | Sedona |\n| 12/25 | 周五 | Sedona→Grand Canyon南rim | 1.5—2小时 | 下午看 Grand Canyon 南rim 主要观景点 | Grand Canyon 附近 |\n| 12/26 | 周六 | Grand Canyon→Petrified Forest | 3.5—4.5小时 | 经 Flagstaff 前往 Petrified Forest，游览化石林与观景点 | Holbrook 或 Petrified Forest 附近 |\n| 12/27 | 周日 | Petrified Forest→Tucson | 4—5小时 | 分段东移，抵达 Tucson 后休息 | Tucson |\n| 12/28 | 周一 | Tucson→Chiricahua | 2—2.5小时 | 游览 Chiricahua 岩柱景区，选择较短步道 | Chiricahua 或 Willcox |\n| 12/29 | 周二 | Chiricahua 原地 | 0小时 | 休息日，按体力安排短途游览 | Chiricahua 或 Willcox |\n| 12/30 | 周三 | Chiricahua→Tucson | 1.5—2小时 | 返程先到 Tucson，下午休息并补充物资 | Tucson |\n| 12/31 | 周四 | Tucson→Phoenix | 1—1.5小时 | 短途转移至 Phoenix，安排轻松市区活动 | Phoenix |\n| 1/1 | 周五 | Phoenix→Barstow | 4—5小时 | 分段西返，抵达 Barstow 后不再远足 | Barstow |\n| 1/2 | 周六 | Barstow 原地 | 0小时 | 休息、检查车辆、天气与景区开放情况 | Barstow |\n| 1/3 | 周日 | Barstow→洛杉矶 | 2—2.5小时 | 白天返回洛杉矶，行程结束 | 洛杉矶 |\n\n冬季沙漠和高原地区可能有寒冷、结冰或临时封路，出发前应核实各景区开放状态；每天车程如因路况延长，应缩短当日景点停留时间。",
+   "server_usage": {
+    "prompt_tokens": 712,
+    "completion_tokens": 3592,
+    "total_tokens": 4304,
+    "prompt_tokens_details": {
+     "cached_tokens": 704,
+     "prefix_tokens": 704,
+     "state_source": "memory",
+     "lost_state": false,
+     "reuse_end": "prefix_end",
+     "reuse_end_tokens": 704
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2048
+    }
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

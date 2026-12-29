@@ -19,3 +19,12 @@
 - 测速（`scripts/tune_speed.py`）：MLX 原生 13 tok/s；+F16+DFlash 18.6；块大小 4 为 16.3、8 为 18.3；llama.cpp b13526 + 官方 GGUF + DFlash（n-max 15）11.1 tok/s，Prefill 97–119 tok/s，Draft 接受率 15%。用后已删除 llama.cpp。
 - 正式运行：离线 10/10 写完，L1 10、L2 0；联网 5/5 写完（8.5–12.2 分钟，没有超时），L1 3、L2 3、L3 0。两次联网 L1 不通过：t02 1 月 3 日停在 Palm Springs，t04 1 月 4 日才回到洛杉矶，说明却写按 1 月 3 日抵达。
 - 新增地点别名“基里卡胡阿”（Chiricahua）。
+
+## 2026-12-29：NemoChonk Nano 95B-A7B（IQ3_XXS）
+
+- 用户已下载并运行，目的：能否取代 Qwen4。独立的 splash-m1 1.9.3-m1-pr217-nano（端口 8001，DFlash2 Draft，128K 上下文），服务报告的 ID 是 `local/mistral-5-nano:IQ3_XXS`。
+- 这个服务忽略 `thinking_budget`（实测想到服务默认的 4096），认 `thinking_token_budget`。在模型配置里换字段后，实测停在 2048。medium 思考档映射为 high。
+- 离线 10/10 写完：L1 7、L2 1（t09）、L3 0；中位误差 25.4 分钟。联网 3/5 写完：L1 3、L2 3、L3 0；中位误差 12.1 分钟。t02、t03 用完 Hermes 的 50 次搜索上限仍在调用工具，没有行程。
+- 速度：答案生成离线 49.5、联网约 45 tok/s；联网 Prefill 中位数 545（441–622，28 次调用）tok/s。
+- 封路：t05 明确写出 SR-89A 封闭并避开；t04 只写“若仍关闭则改走”，不算；t01 没提。
+- 新增地点 Portal（亚利桑那）和别名“佩特里菲德森林”。“朱树树”不是 Joshua Tree 的译名，不加。Google 请求 9 次，累计 89 次。

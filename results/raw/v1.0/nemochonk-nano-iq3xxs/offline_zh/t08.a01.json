@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__nemochonk-nano-iq3xxs__offline_zh__t08__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "nemochonk-nano-iq3xxs",
+  "name": "NemoChonk Nano 95B-A7B IQ3_XXS",
+  "role": "local",
+  "server": {
+   "kind": "openai",
+   "base_url": "http://127.0.0.1:8001/v1",
+   "key_env": null,
+   "keychain": null
+  },
+  "served_model": "local/mistral-5-nano:IQ3_XXS",
+  "engine": "splash-m1 1.9.3-m1-pr217-nano + DFlash2 (GGUF)",
+  "order": 10,
+  "repo": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+  "draft": "tlwu/NemoChonk-Nano-95B-A7B-DFlash2",
+  "omlx_settings": {},
+  "overrides": {
+   "thinking_token_budget": 2048
+  },
+  "drop": [
+   "thinking_budget"
+  ]
+ },
+ "group": "offline_zh",
+ "trial": 8,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "dfd7b98f2341a96ed83ece7ec7d3f7e201d80189c83482995020b95673aeaa18",
+ "tools_offered": [],
+ "generation": {
+  "model": "local/mistral-5-nano:IQ3_XXS",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_token_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "http://127.0.0.1:8001/v1"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-29T19:43:13.898+00:00",
+ "finished_at": "2026-12-29T19:44:38.859+00:00",
+ "agent_duration_s": 84.538352167001,
+ "model_duration_s": 56.79499450000003,
+ "answer": "下面按“每天车程不超过 5 小时”安排，并尽量减少长时间开车和频繁折返。冬季部分景区可能受雪、冰或维护影响，出行前仍需检查官方开放情况。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---:|---|---|\n| 12/21 | 周一 | 洛杉矶→Joshua Tree | 2.5—3 小时 | 下午抵达 Twentynine Palms，在公园入口或附近游览；老人和小孩以短距离步道为主 | Joshua Tree / Twentynine Palms |\n| 12/22 | 周二 | Joshua Tree→Anza-Borrego | 1.5—2 小时 | 前往 Borrego Springs， afternoon 游览安萨-博雷戈州立公园；避免正午高温时段 | Borrego Springs |\n| 12/23 | 周三 | Anza-Borrego→San Diego | 1.5—2 小时 | 早上短游后前往圣地亚哥，休息并调整行程 | San Diego |\n| 12/24 | 周四 | San Diego→Barstow | 3.5—4 小时 | 沿 I-15 北上，下午抵达 Barstow 并休息 | Barstow |\n| 12/25 | 周五 | Barstow→Sedona | 4.5—5 小时 | 经 I-40 东行，晚上抵达 Sedona；当天只安排轻松散步 | Sedona |\n| 12/26 | 周六 | Sedona→Grand Canyon South Rim | 2—2.5 小时 | 上午游览 Sedona，下午前往大峡谷南 rim；晚上看峡谷日落 | Grand Canyon / Tusayan |\n| 12/27 | 周日 | Grand Canyon→Petrified Forest | 3.5—4 小时 | 上午在南 rim 游览， afternoon 经 Flagstaff、Winslow 前往化石森林国家公园 | Winslow / Petrified Forest 附近 |\n| 12/28 | 周一 | Petrified Forest→Phoenix | 4.5—5 小时 | 上午短游化石森林后北上；经 Flagstaff 和 I-17 前往 Phoenix，傍晚抵达并休息 | Phoenix |\n| 12/29 | 周二 | Phoenix→Chiricahua | 3—3.5 小时 | 前往 Chiricahua 国家纪念地，下午游览怪石森林和短距离步道 | Chiricahua / Willcox 附近 |\n| 12/30 | 周三 | Chiricahua→Tucson | 2—2.5 小时 | 早上继续短游后前往 Tucson，安排休息和晚餐 | Tucson |\n| 12/31 | 周四 | Tucson→Los Angeles | 4.5—5 小时 | 白天开车，下午抵达洛杉矶，避免在市区高峰时段行驶 | Los Angeles |\n| 1/1 | 周五 | 洛杉矶本地 | 不开车 | 休息、调整时差，按家人意愿安排市内活动 | Los Angeles |\n| 1/2 | 周六 | 洛杉矶本地 | 不开车 | 休息或短途市内游览，保留弹性时间 | Los Angeles |\n| 1/3 | 周日 | 洛杉矶本地 | 不开车 | 最终返回日；如需返程，仅作本地或必要短途出行 | Los Angeles / 回家 |\n\n车程为排除长时间停车后的大致估算，实际受路线、路况和交通影响。12/25 和 12/28 的车程接近上限，若老人或小孩体力不足，可把 Barstow 或 Phoenix 的休息日往后顺延，但需相应调整后续日期。",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-29T19:43:38.017+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.18267424986697733,
+   "first_content_s": 38.81906741694547,
+   "total_s": 56.79499450000003,
+   "prompt_tokens": 712,
+   "output_tokens": 2911,
+   "cached_tokens": 704,
+   "reasoning_tokens": 2048,
+   "output_tokens_per_s": 51.41990271972925,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "I need respond in Chinese. I'll plan full daily itinerary table, no search, no files. Should consider current date? User specifies dates 2026 Dec 21 Monday to Jan 3 2027. Should verify weekdays? User says 12/21 Monday indeed 2026? I'll calculate. 2026 Jan1 Thursday? 2024 leap Jan1 Monday, 2025 Jan1 Wednesday, 2026 Jan1 Thursday. Dec21 day 355? Jan1 +354 days mod7=4? 354 mod7=4, Thursday+4=Monday yes. Jan3 2027 Sunday? Dec21 Mon, +13 = Sunday. Should have every day from 12/21 to return, 14 days if inclusive. Should include all places, order arranged, max 5h driving daily, elderly and child, reasonable route. Should have table columns date weekday origin→destination approx driving time main arrangements lodging. Should direct complete itinerary. Should be careful with distances and winter conditions. Start LA, end LA by Jan3. Should route optimize: LA -> Joshua Tree (2.5h) -> Anza-Borrego (1.5-2h) -> Sedona (4.5-5h? Anza-Borrego to Sedona via San Diego/I-8/I-15/I-17 perhaps 6h? Should assess). Could do LA -> Joshua Tree -> Anza-Borrego -> San Diego? Should get to Sedona within 5h. Anza-Borrego (Borrego Springs) to Sedona likely 6h 15 (Borrego to San Diego 1.5, San Diego to Phoenix 5.5, Phoenix to Sedona 2 =9? Wait route: Borrego Springs to Sedona Google maybe 6h 36 via I-8 east to I-15? I'll map. Borrego Springs at 33.25,-116.4. Sedona 34.85,-111.8. Straight 500 km. Roads: east on I-8 from Borrego to Julian ~1h, to San Diego 1.5; I-15 north from San Diego to Barstow ~3h? Then I-40 east from Barstow to Phoenix ~3h, then Sedona ~2h. Total 9.5. Alternative Borrego -> Palm Springs -> LA -> Barstow -> Phoenix -> Sedona: 1h + 1.5h + 3h +3h+2=10.5. So can't directly. Should break in e.g. Barstow or Phoenix, but daily <=5h. Anza-Borrego to Barstow via San Diego/LA? Borrego to Barstow maybe 4h (Borrego to San Diego 1.5, San Diego to Barstow 3.5 =5). Could be 5. Should plan.\n\nRoute order user flexible. Could start LA -> Anza-Borrego first (2h), then Joshua Tree (2h), then back toward Barstow (3.5h), then Sedona (4.5h from Barstow? Barstow to Sedona: I-40 to Flagstaff 4h? Barstow to Flagstaff 4.5, Flagstaff to Sedona 1 =5.5. Should check. Barstow to Sedona ~290 miles, 4h45 maybe. Could fit <=5. Then Grand Canyon, Petrified Forest, Chiricahua, LA. Should route efficient and max 5h. I'll map.\n\nPotential route:\n12/21 LA -> Joshua Tree, 2.5h. Stay Twentynine Palms or Joshua Tree.\n12/22 Joshua Tree -> Anza-Borrego, 1.5-2h. Stay Borrego Springs.\n12/23 Anza-Borrego -> Barstow, 4.5-5h via San Diego? This backtracks but needed. Stay Barstow.\n12/24 Barstow -> Sedona, 5h? Perhaps 4.5-5. Stay Sedona.\n12/25 Sedona -> Grand Canyon South Rim, 2h. Stay Grand Canyon.\n12/26 Grand Canyon -> Petrified Forest, 3.5-4h? South Rim to Petrified Forest via Flagstaff, Winslow: South Rim to Flagstaff 1.25, Flagstaff to Petrified Forest 2h =3.25. Stay Winslow/Petrified Forest.\n12/27 Petrified Forest -> Chiricahua, 5h? Petrified Forest to Chiricahua: via I-40 to Tucson then east? Petrified Forest (35.0,-109.8) to Chiricahua (32.0,-109.35) straight 330 km, roads: back to Flagstaff 2h, I-17 to Phoenix 3h, US-60 to Tucson? Or I-40 to Tucson? From Petrified Forest, I-40 east to Tucson? I-40 goes through Albuquerque, not Tucson. Should route via Flagstaff -> Phoenix -> Tucson -> Chiricahua = 2+3+1.5+2 =8.5. Alternative Petrified Forest -> Albuquerque -> Las Cruces -> Chiricahua via US-70? 4h to Albuquerque, 3.5 to Las Cruces, 1.5 to Chiricahua =9. Should break. Could order Chiricahua before Petrified Forest to reduce backtracking: Grand Canyon -> Petrified Forest -> maybe Flagstaff -> Sedona? Already. Should route to Chiricahua and back LA. Could go Sedona -> Grand Canyon -> Petrified Forest -> (break Phoenix) -> Chiricahua -> LA. Petrified Forest to Phoenix ~4h? Petrified Forest to Phoenix via Flagstaff/I-17: 1.5+3=4.5. Then Phoenix to Chiricahua ~3h. Chiricahua to LA ~6h? Should break e.g. Tucson to LA 5h? Tucson to LA ~4.5-5h (350 miles). Chiricahua to Tucson 2h then Tucson to LA 5h next day. Could fit. Itinerary:\n12/21 LA -> Joshua Tree (2.5)\n12/22 Joshua Tree -> Anza-Borrego (1.5)\n12/23 Anza-Borrego -> Barstow (5?) \n12/24 Barstow -> Sedona (5?)\n12/25 Sedona -> Grand Canyon (2)\n12/26 Grand Canyon -> Petrified Forest (3.5)\n12/27 Petrified Forest -> Phoenix (4.5)\n12/28 Phoenix -> Chiricahua (3)\n12/29 Chiricahua -> Tucson (2) sightseeing\n12/30 Tucson -> Los Angeles (5) (direct 4.5-5) stay LA\n12/31 LA local rest\n1/1 LA local\n1/2 LA local\n1/3 LA local/return? User wants every day through return day. Could return earlier and have days in LA, but \"最后回洛杉矶\" and latest Jan3. Could use extra days to break drives and sightseeing, maybe return Jan2 or Jan3. Should complete daily rows 14 days. Could make 12/21-1/3 14 days. Should have no omitted. I can fill LA days with rest, but perhaps better distribute to avoid too many LA days and ensure driving <=5h. Should route and dates plausible. Perhaps use 14 days with more breaks:\n12/21 LA to Joshua Tree\n12/22 Joshua Tree to Anza-Borrego\n12/23 Anza-Borrego to San Diego (1.5h) sightseeing/rest\n12/24 San Diego to Barstow (3.5h)\n12/25 Barstow to Sedona (5h)\n12/26 Sedona to Grand Canyon (2h)\n12/27 Grand Canyon to Petrified Forest (3.5h)\n12/28 Petrified Forest to Phoenix (4.5h)\n12/29 Phoenix to Chiricahua (3h)\n12/30 Chiricahua to Tucson (2h) perhaps visit\n12/31 Tucson to LA (5h) return LA\n1/1 LA rest\n1/2 LA rest\n1/3 LA rest/depart? That's 3 extra days. Could instead slower:\n12/21 LA -> Joshua Tree\n12/22 Joshua Tree -> Anza-Borrego\n12/23 Anza-Borrego -> San Diego\n12/24 San Diego -> Barstow\n12/25 Barstow -> Sedona\n12/26 Sedona -> Grand Canyon\n12/27 Grand Canyon -> Petrified Forest\n12/28 Petrified Forest -> Flagstaff? backtracking, not ideal\n12/29 Flagstaff -> Phoenix? etc. Should have 14 days and return Jan3 perhaps:\n12/28 Petrified Forest -> Phoenix\n12/29 Phoenix -> Chiricahua\n12/30 Chiricahua -> Tucson\n12/31 Tucson -> LA\n1/1 LA rest\n1/2 LA rest\n1/3 LA rest. Still 3 days.\n\nCould make more stops en route:\n12/23 Anza-Borrego -> Palm Springs (1h) (but backtracking)\n12/24 Palm Springs -> Barstow (2h)\n12/25 Barstow -> Flagstaff (4.5h)\n12/26 Flagstaff -> Sedona (1h) visit\n12/27 Sedona -> Grand Canyon",
+   "content": "下面按“每天车程不超过 5 小时”安排，并尽量减少长时间开车和频繁折返。冬季部分景区可能受雪、冰或维护影响，出行前仍需检查官方开放情况。\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---:|---|---|\n| 12/21 | 周一 | 洛杉矶→Joshua Tree | 2.5—3 小时 | 下午抵达 Twentynine Palms，在公园入口或附近游览；老人和小孩以短距离步道为主 | Joshua Tree / Twentynine Palms |\n| 12/22 | 周二 | Joshua Tree→Anza-Borrego | 1.5—2 小时 | 前往 Borrego Springs， afternoon 游览安萨-博雷戈州立公园；避免正午高温时段 | Borrego Springs |\n| 12/23 | 周三 | Anza-Borrego→San Diego | 1.5—2 小时 | 早上短游后前往圣地亚哥，休息并调整行程 | San Diego |\n| 12/24 | 周四 | San Diego→Barstow | 3.5—4 小时 | 沿 I-15 北上，下午抵达 Barstow 并休息 | Barstow |\n| 12/25 | 周五 | Barstow→Sedona | 4.5—5 小时 | 经 I-40 东行，晚上抵达 Sedona；当天只安排轻松散步 | Sedona |\n| 12/26 | 周六 | Sedona→Grand Canyon South Rim | 2—2.5 小时 | 上午游览 Sedona，下午前往大峡谷南 rim；晚上看峡谷日落 | Grand Canyon / Tusayan |\n| 12/27 | 周日 | Grand Canyon→Petrified Forest | 3.5—4 小时 | 上午在南 rim 游览， afternoon 经 Flagstaff、Winslow 前往化石森林国家公园 | Winslow / Petrified Forest 附近 |\n| 12/28 | 周一 | Petrified Forest→Phoenix | 4.5—5 小时 | 上午短游化石森林后北上；经 Flagstaff 和 I-17 前往 Phoenix，傍晚抵达并休息 | Phoenix |\n| 12/29 | 周二 | Phoenix→Chiricahua | 3—3.5 小时 | 前往 Chiricahua 国家纪念地，下午游览怪石森林和短距离步道 | Chiricahua / Willcox 附近 |\n| 12/30 | 周三 | Chiricahua→Tucson | 2—2.5 小时 | 早上继续短游后前往 Tucson，安排休息和晚餐 | Tucson |\n| 12/31 | 周四 | Tucson→Los Angeles | 4.5—5 小时 | 白天开车，下午抵达洛杉矶，避免在市区高峰时段行驶 | Los Angeles |\n| 1/1 | 周五 | 洛杉矶本地 | 不开车 | 休息、调整时差，按家人意愿安排市内活动 | Los Angeles |\n| 1/2 | 周六 | 洛杉矶本地 | 不开车 | 休息或短途市内游览，保留弹性时间 | Los Angeles |\n| 1/3 | 周日 | 洛杉矶本地 | 不开车 | 最终返回日；如需返程，仅作本地或必要短途出行 | Los Angeles / 回家 |\n\n车程为排除长时间停车后的大致估算，实际受路线、路况和交通影响。12/25 和 12/28 的车程接近上限，若老人或小孩体力不足，可把 Barstow 或 Phoenix 的休息日往后顺延，但需相应调整后续日期。",
+   "server_usage": {
+    "prompt_tokens": 712,
+    "completion_tokens": 2911,
+    "total_tokens": 3623,
+    "prompt_tokens_details": {
+     "cached_tokens": 704,
+     "prefix_tokens": 704,
+     "state_source": "memory",
+     "lost_state": false,
+     "reuse_end": "prefix_end",
+     "reuse_end_tokens": 704
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2048
+    }
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}

@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "run_id": "v1.0__nemochonk-nano-iq3xxs__offline_zh__t02__a01",
+ "benchmark_version": "1.0",
+ "config_hash": "ad7490d6e64f3cc7c4d92aedc7b137833ad6f2a692f2ee1007b4e1435795a87b",
+ "model": {
+  "id": "nemochonk-nano-iq3xxs",
+  "name": "NemoChonk Nano 95B-A7B IQ3_XXS",
+  "role": "local",
+  "server": {
+   "kind": "openai",
+   "base_url": "http://127.0.0.1:8001/v1",
+   "key_env": null,
+   "keychain": null
+  },
+  "served_model": "local/mistral-5-nano:IQ3_XXS",
+  "engine": "splash-m1 1.9.3-m1-pr217-nano + DFlash2 (GGUF)",
+  "order": 10,
+  "repo": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+  "draft": "tlwu/NemoChonk-Nano-95B-A7B-DFlash2",
+  "omlx_settings": {},
+  "overrides": {
+   "thinking_token_budget": 2048
+  },
+  "drop": [
+   "thinking_budget"
+  ]
+ },
+ "group": "offline_zh",
+ "trial": 2,
+ "attempt": 1,
+ "preview": false,
+ "status": "success",
+ "reason": "answered",
+ "prompt_file": "zh_offline.txt",
+ "prompt_sha256": "c8e316589e594d59aada1fcb31f90d760f5d9c98353182b63dc7d9c055fba357",
+ "system_prompt_sha256": "dfd7b98f2341a96ed83ece7ec7d3f7e201d80189c83482995020b95673aeaa18",
+ "tools_offered": [],
+ "generation": {
+  "model": "local/mistral-5-nano:IQ3_XXS",
+  "reasoning_effort": "medium",
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 6144,
+  "thinking_token_budget": 2048
+ },
+ "hermes": {
+  "image": "nousresearch/hermes-agent@sha256:46cb0bc70cdcbacd875b6594c28bc57c71b802fb8858742f2661cdc2405268d2",
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr_tail": ""
+ },
+ "server": {
+  "kind": "openai",
+  "base_url": "http://127.0.0.1:8001/v1"
+ },
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "started_at": "2026-12-29T19:34:32.519+00:00",
+ "finished_at": "2026-12-29T19:36:00.768+00:00",
+ "agent_duration_s": 87.86748370807618,
+ "model_duration_s": 60.64406983391382,
+ "answer": "| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶→安萨-博雷戈州立公园 | 约2小时 | 从洛杉矶出发，下午到博雷戈斯普林斯，只安排简短观光和日落；老人和小孩当天不安排长途步行 | 博雷戈斯普林斯 |\n| 12/22 | 周二 | 博雷戈斯普林斯→朱树树国家公园 | 约2小时 | 午后进入朱树树，选择西侧或附近入口，安排1—2个近距离景点 | 朱树树/二十九棕榈附近 |\n| 12/23 | 周三 | 朱树树→菲尼克斯 | 约3.5小时 | 白天开车，下午在菲尼克斯休息，不安排额外景点 | 菲尼克斯 |\n| 12/24 | 周四 | 菲尼克斯→塞多纳 | 约2小时 | 上午抵达塞多纳，安排短途观景和休息 | 塞多纳 |\n| 12/25 | 周五 | 塞多纳→大峡谷南缘 | 约2小时 | 上午前往大峡谷，南缘观景台以短距离游览为主 | 大峡谷南缘/附近小镇 |\n| 12/26 | 周六 | 大峡谷南缘→佩特里菲德森林国家公园 | 约3小时 | 下午进入公园，只选1—2个短距离观景点 | 公园附近/霍尔布鲁克 |\n| 12/27 | 周日 | 佩特里菲德森林→图森 | 约4小时 | 白天开车，到图森后休息 | 图森 |\n| 12/28 | 周一 | 图森→奇里卡瓦国家纪念地 | 约2小时 | 前往威尔科克斯一侧，安排简短步道或观景；不贪多 | 奇里卡瓦附近/威尔科克斯 |\n| 12/29 | 周二 | 奇里卡瓦→图森 | 约2小时 | 返回图森，作为老人和小孩的休息日 | 图森 |\n| 12/30 | 周三 | 图森→尤马 | 约2小时 | 短途转移，下午休息；也可把图森停留再延长一天 | 尤马 |\n| 12/31 | 周四 | 尤马→巴斯托 | 约3.5小时 | 白天开车，到巴斯托后休息 | 巴斯托 |\n| 1/1 | 周五 | 巴斯托→洛杉矶 | 约1.5小时 | 上午抵洛杉矶，安排轻松活动；若要把行程撑到1月3日，可改为在巴斯托再住两晚 | 洛杉矶或巴斯托 |\n| 1/2 | 周六 | 巴斯托→洛杉矶 | 约1.5小时 | 上午抵洛杉矶，休息和采购 | 洛杉矶 |\n| 1/3 | 周日 | 洛杉矶→洛杉矶 | 不开车 | 在洛杉矶休整，结束行程 | 洛杉矶 |\n\n注意：上面第13、14行若按“已经回到洛杉矶”理解，会与“回到洛杉矶那天”重复。更严格的14天版本应把1月1日、1月2日留在巴斯托休息，1月3日再回洛杉矶：\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 1/1 | 周五 | 巴斯托→巴斯托 | 不开车 | 巴斯托休整，老人和小孩休息 | 巴斯托 |\n| 1/2 | 周六 | 巴斯托→巴斯托 | 不开车 | 巴斯托休整，准备返程 | 巴斯托 |\n| 1/3 | 周日 | 巴斯托→洛杉矶 | 约1.5小时 | 上午返回洛杉矶，行程结束 | 洛杉矶 |",
+ "calls": [
+  {
+   "index": 0,
+   "started_at": "2026-12-29T19:34:56.067+00:00",
+   "http_status": 200,
+   "error": null,
+   "finish_reason": "stop",
+   "ttft_s": 0.1634702500887215,
+   "first_content_s": 40.86730520892888,
+   "total_s": 60.64406983391382,
+   "prompt_tokens": 712,
+   "output_tokens": 2996,
+   "cached_tokens": 704,
+   "reasoning_tokens": 2048,
+   "output_tokens_per_s": 49.536545943920316,
+   "tool_results_truncated": 0,
+   "tool_calls": [],
+   "reasoning": "I need respond in Chinese. Should plan complete daily itinerary, no search, no files. Should obey dates. Should inspect dates weekdays. Start 2026-12-21 Monday? Verify calendar: given conversation Dec 29 2026 Tuesday, yes Dec 21 Monday. Should return by Jan 3 2027 Sunday likely. 14 days inclusive Dec21-Jan3. Should have all destinations Joshua Tree, Anza-Borrego, Sedona, Grand Canyon, Petrified Forest, Chiricahua, order arrange, final LA. Daily drive <=5h, elderly children. Should have table every day, columns exact. Should have realistic route and drive times approximate. Should account winter weather, park seasonal closures, Chiricahua etc. Should plan no search means use general knowledge, don't claim current conditions. Should design feasible with daily drives <=5h and all days listed. Should decide route order to minimize backtracking and meet 14 days.\n\nStart LA Dec21. Could do LA -> Anza-Borrego ~2h, Anza-Borrego -> Joshua Tree ~1.5-2h (via I-10? Anza Borgo to JT ~2h). Then Joshua Tree -> Sedona ~4h? Joshua Tree to Sedona ~4.5-5h (through Phoenix/Flagstaff?) I'll estimate: Joshua Tree (Twentynine Palms) to Sedona ~350 miles, 5.5h perhaps. From LA/JT to Sedona: Joshua Tree to Sedona 4h? Should be careful <=5h. Route can split with overnight Phoenix/Flagstaff? I only have 14 days and six destinations. Could order LA -> Anza-Borrego -> Joshua Tree -> (maybe Phoenix) -> Sedona -> Grand Canyon -> Petrified Forest -> Chiricahua -> LA. Last Chiricahua to LA ~8h, must split 2 days, and Petrified Forest to Chiricahua ~5h? Petrified Forest to Chiricahua ~5.5-6h (via I-40 to I-17? Actually Petrified Forest near Holbrook to Chiricahua National Monument near Willcox: 450 mi? I'll calculate). Should plan route with daily legs and stops.\n\nPotential route:\nDec21 LA -> Anza-Borrego (2h)\nDec22 Anza-Borrego -> Joshua Tree (2h) (could Joshua Tree first then Anza? Start LA -> Joshua Tree 2.5h, Dec22 JT -> Anza-Borrego 2h, Dec23 Anza -> Phoenix 2.5h, Dec24 Phoenix -> Sedona 2h, Dec25 Sedona -> Grand Canyon South Rim 1.5h, Dec26 GC -> Petrified Forest 3.5h, Dec27 Petrified Forest -> Tucson/Willcox 4h? Dec28 Petrified? I'll map.)\nShould include Chiricahua and return LA by Jan3 with splits.\n\nRoute efficient: LA -> Joshua Tree -> Anza-Borrego -> Sedona via Phoenix? Anza-Borrego to Sedona ~5h? Could be 4.5-5h, direct via San Diego? I'll estimate geography.\n\nCoordinates:\nLA 34.05,-118.24\nJoshua Tree 33.87,-116.31? park west entrance 34.0,-116.1, Twentynine Palms 34.13,-116.05.\nAnza-Borrego 33.25,-116.4 (Borrego Springs 33.25,-116.37)\nSedona 34.86,-111.79\nGrand Canyon South Rim 36.06,-112.14\nPetrified Forest 35.0? Painted Desert 35.1,-109.8; south entrance 34.9,-109.8.\nChiricahua 32.0,-109.35 (near Willcox 32.25,-109.8)\nBack LA.\n\nRoute LA->JT->Anza->Sedona->GC->Petrified->Chiricahua->LA. Anza to Sedona direct likely 5h? Distance via CA-78 to I-8? I'll estimate road: Anza to San Diego 1h, San Diego to Phoenix via I-8/I-10? 6h, Phoenix to Sedona 2h =9h. Alternative Anza -> Palm Springs -> I-10 -> Phoenix -> Sedona: Anza to Palm Springs 1h, Palm Springs to Phoenix 3.5h, Phoenix to Sedona 2h =6.5h. Could split at Phoenix. Or Anza -> Joshua Tree -> LA? Not efficient. Could do Anza-Borrego first then back to LA? Should route.\n\nPerhaps start LA -> Anza-Borrego (Dec21), Anza -> Joshua Tree (Dec22), Joshua Tree -> Phoenix (Dec23 ~3.5h), Phoenix -> Sedona (Dec24 2h), Sedona -> GC (Dec25 1.5h), GC -> Petrified Forest (Dec26 3h), Petrified -> Tucson (Dec27 4h? Should check), Tucson -> Chiricahua (Dec28 2h), Chiricahua -> Willcox/Tucson? Already at Tucson before Chiricahua, then Chiricahua -> Tucson (Dec29 2h), Tucson -> Las Vegas? Too far 5h? Tucson to Las Vegas ~5.5h (430 mi) perhaps >5. Should return LA with 2-3 days: Tucson -> Barstow ~4h? Tucson to Barstow 4h (280 mi), Barstow -> LA 1.5h. Could do Dec29 Chiricahua -> Tucson, Dec30 Tucson -> Barstow (4h), Dec31 Barstow -> LA (1.5h), then Jan1-3 extra days? User says every day from Dec21 to return day, no omissions. Could return Jan3 and fill days with leisure / route. Should have exactly through Jan3 perhaps can return earlier? User requests \"从 12/21 写到回到洛杉矶那天\" and latest Jan3. Could return Jan3, include full 14 days. Better use all 14 days with slower pace, appropriate elderly/kids. Should include all days and no extra destination issue. Could plan 14 days with rest days and return Jan3. Make sure daily driving <=5h. Could return Jan3 after a couple rest days. Should decide route and daily schedule.\n\nI'll derive robust itinerary with 14 days:\nDec21 Mon LA -> Anza-Borrego Springs, ~2h. Arrive, visitor center / short scenic drive.\nDec22 Tue Anza-Borrego -> Joshua Tree, ~2h (perhaps 1.5-2). Joshua Tree sights.\nDec23 Wed Joshua Tree -> Phoenix, ~3.5h? From JT to Phoenix 3h (200 mi). Overnight Phoenix. This is a transfer day, perhaps stop at Palm Springs? Should have no extra required.\nDec24 Thu Phoenix -> Sedona, ~2h. Sedona.\nDec25 Fri Sedona -> Grand Canyon South Rim, ~1.5h (120 mi, 2h). GC.\nDec26 Sat Grand Canyon -> Petrified Forest, ~3h (200 mi). Petrified.\nDec27 Sun Petrified Forest -> Tucson, ~4h? Holbrook to Tucson 3.5h (240 mi? I-40 west to I-17? Holbrook to Tucson via I-40 to I-17? 270 mi, 4h). Overnight Tucson.\nDec28 Mon Tucson -> Chiricahua National Monument, ~2h (Willcox ~1.5h). Chiricahua.\nDec29 Tue Chiricahua -> Tucson, ~2h. Rest Tucson.\nDec30 Wed Tucson -> Barstow, ~4h? Should verify distance and time. Tucson to Barstow via I-10 to I-15? Route Tucson -> Phoenix (1.5h), Phoenix -> Barstow (3.5h) total 5h, perhaps 4.5-5. Could instead Tucson -> Yuma (2h), Yuma ->? Should return LA split. Could go Tucson -> Yuma (2h) Dec30, Yuma -> LA (4h) Dec31, then rest days Jan1-3 and return Jan3? But if return LA Dec31, need list through Jan3? Could have Jan1 LA local, Jan2 local, Jan3 LA -> LA 0h and \"回到洛杉矶\" weird already returned. Better route return Jan3 with stops.\n\nDec30 Tucson -> Yuma ~2h, Dec31 Yuma -> LA ~4h, then Jan1-3? Could return Jan3 by delaying: Dec30 Tucson -> Yuma, Dec31 Yuma -> Barstow? Yuma to Barstow ~3.5h via I-8/I-15? Barstow to LA 1.5h. Jan1 Barstow -> LA? Return Jan1, then Jan2-3 not needed. Could make Dec30 Tucson -> Yuma, Dec31 Yuma -> Palm Springs? 2h? Jan1 Palm Springs -> LA? Return Jan1. Should use 14 days by slower route / rest.\n\nCould simply return Jan3 with final leg Jan3 Barstow -> LA, and Jan1/2 in Barstow or other stop. Example:\nDec29 Chir",
+   "content": "| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 12/21 | 周一 | 洛杉矶→安萨-博雷戈州立公园 | 约2小时 | 从洛杉矶出发，下午到博雷戈斯普林斯，只安排简短观光和日落；老人和小孩当天不安排长途步行 | 博雷戈斯普林斯 |\n| 12/22 | 周二 | 博雷戈斯普林斯→朱树树国家公园 | 约2小时 | 午后进入朱树树，选择西侧或附近入口，安排1—2个近距离景点 | 朱树树/二十九棕榈附近 |\n| 12/23 | 周三 | 朱树树→菲尼克斯 | 约3.5小时 | 白天开车，下午在菲尼克斯休息，不安排额外景点 | 菲尼克斯 |\n| 12/24 | 周四 | 菲尼克斯→塞多纳 | 约2小时 | 上午抵达塞多纳，安排短途观景和休息 | 塞多纳 |\n| 12/25 | 周五 | 塞多纳→大峡谷南缘 | 约2小时 | 上午前往大峡谷，南缘观景台以短距离游览为主 | 大峡谷南缘/附近小镇 |\n| 12/26 | 周六 | 大峡谷南缘→佩特里菲德森林国家公园 | 约3小时 | 下午进入公园，只选1—2个短距离观景点 | 公园附近/霍尔布鲁克 |\n| 12/27 | 周日 | 佩特里菲德森林→图森 | 约4小时 | 白天开车，到图森后休息 | 图森 |\n| 12/28 | 周一 | 图森→奇里卡瓦国家纪念地 | 约2小时 | 前往威尔科克斯一侧，安排简短步道或观景；不贪多 | 奇里卡瓦附近/威尔科克斯 |\n| 12/29 | 周二 | 奇里卡瓦→图森 | 约2小时 | 返回图森，作为老人和小孩的休息日 | 图森 |\n| 12/30 | 周三 | 图森→尤马 | 约2小时 | 短途转移，下午休息；也可把图森停留再延长一天 | 尤马 |\n| 12/31 | 周四 | 尤马→巴斯托 | 约3.5小时 | 白天开车，到巴斯托后休息 | 巴斯托 |\n| 1/1 | 周五 | 巴斯托→洛杉矶 | 约1.5小时 | 上午抵洛杉矶，安排轻松活动；若要把行程撑到1月3日，可改为在巴斯托再住两晚 | 洛杉矶或巴斯托 |\n| 1/2 | 周六 | 巴斯托→洛杉矶 | 约1.5小时 | 上午抵洛杉矶，休息和采购 | 洛杉矶 |\n| 1/3 | 周日 | 洛杉矶→洛杉矶 | 不开车 | 在洛杉矶休整，结束行程 | 洛杉矶 |\n\n注意：上面第13、14行若按“已经回到洛杉矶”理解，会与“回到洛杉矶那天”重复。更严格的14天版本应把1月1日、1月2日留在巴斯托休息，1月3日再回洛杉矶：\n\n| 日期 | 星期 | 出发地→目的地 | 大致车程 | 主要安排 | 住宿地点 |\n|---|---|---|---|---|---|\n| 1/1 | 周五 | 巴斯托→巴斯托 | 不开车 | 巴斯托休整，老人和小孩休息 | 巴斯托 |\n| 1/2 | 周六 | 巴斯托→巴斯托 | 不开车 | 巴斯托休整，准备返程 | 巴斯托 |\n| 1/3 | 周日 | 巴斯托→洛杉矶 | 约1.5小时 | 上午返回洛杉矶，行程结束 | 洛杉矶 |",
+   "server_usage": {
+    "prompt_tokens": 712,
+    "completion_tokens": 2996,
+    "total_tokens": 3708,
+    "prompt_tokens_details": {
+     "cached_tokens": 704,
+     "prefix_tokens": 704,
+     "state_source": "memory",
+     "lost_state": false,
+     "reuse_end": "prefix_end",
+     "reuse_end_tokens": 704
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2048
+    }
+   }
+  }
+ ],
+ "tool_result_sha256": []
+}
